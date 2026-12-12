@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: curso-preparatorio-pmba
+    runtime: static
+    plan: free
+    buildCommand: ""
+    staticPublishPath: .
