@@ -1,0 +1,1154 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Curso Preparatório PMBA — Plataforma Oficial de Estudos para Soldado PM-BA</title>
+    <meta name="description" content="Curso Preparatório PMBA: simulado completo de 80 questões estilo FCC, treino por matéria, aulas completas do edital SAEB/05/2022, redação, flashcards e TAF para o concurso de Soldado da Polícia Militar da Bahia." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+    </style>
+    <style>
+      :root {
+        --bg: #e8ead9;
+        --surface: #fcfdf6;
+        --surface-2: #dde1c9;
+        --ink: #181b10;
+        --muted: #59614a;
+        --line: #bfc6a4;
+        --navy: #0b0d06;
+        --navy-2: #33431f;
+        --olive: #556b2f;
+        --olive-claro: #7d8f57;
+        --gold: #e0a80e;
+        --gold-ink: #6d5200;
+        --ok: #177245;
+        --ok-bg: #e2f3e8;
+        --bad: #b3261e;
+        --bad-bg: #fbe7e5;
+        --warn-bg: #fdf3d7;
+        --warn-ink: #6d5200;
+        --radius: 14px;
+        color-scheme: light dark;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0a0c06;
+          --surface: #171b0f;
+          --surface-2: #242c16;
+          --ink: #eef0dd;
+          --muted: #a8b08e;
+          --line: #3a4423;
+          --navy: #060704;
+          --navy-2: #232f14;
+          --olive: #7d8f57;
+          --olive-claro: #9db177;
+          --gold: #f0bc1e;
+          --gold-ink: #ffd968;
+          --ok: #5fd598;
+          --ok-bg: #123526;
+          --bad: #ff9d94;
+          --bad-bg: #3d1a16;
+          --warn-bg: #3a2f0d;
+          --warn-ink: #ffd968;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Barlow", system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        font-size: 17px;
+        line-height: 1.5;
+      }
+      h1, h2, h3, .cond { font-family: "Barlow Condensed", "Barlow", sans-serif; letter-spacing: .02em; }
+      h1 { font-size: 2.1rem; line-height: 1.05; margin: 0 0 .4rem; text-transform: uppercase; }
+      h2 { font-size: 1.55rem; margin: 0 0 .5rem; text-transform: uppercase; }
+      h3 { font-size: 1.2rem; margin: 0 0 .35rem; }
+      p { margin: 0 0 .7rem; }
+      .wrap { max-width: 1060px; margin: 0 auto; padding: 0 16px 48px; }
+
+      /* Header / nav */
+      header.topo {
+        background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
+        color: #fff;
+        border-bottom: 4px solid var(--gold);
+        position: sticky; top: 0; z-index: 40;
+      }
+      .topo-in { max-width: 1060px; margin: 0 auto; padding: 10px 16px 0; }
+      .marca { display: flex; align-items: center; gap: 12px; }
+      .marca .brasao {
+        width: 44px; height: 44px; flex: 0 0 44px; border-radius: 10px;
+        background: var(--gold); color: #12233d;
+        display: flex; align-items: center; justify-content: center;
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.05rem; line-height: 1;
+        text-align: center;
+      }
+      .marca .nome { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.35rem; text-transform: uppercase; line-height: 1.05; }
+      .marca .sub { font-size: .82rem; color: #c8d6ea; }
+      nav.abas { display: flex; gap: 4px; overflow-x: auto; margin-top: 10px; scrollbar-width: none; }
+      nav.abas::-webkit-scrollbar { display: none; }
+      nav.abas button {
+        flex: 0 0 auto; background: transparent; border: 0; color: #c8d6ea;
+        font: 600 1rem "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .04em;
+        padding: 10px 14px; min-height: 44px; cursor: pointer; border-bottom: 3px solid transparent;
+      }
+      nav.abas button.ativa { color: #fff; border-bottom-color: var(--gold); }
+
+      /* Views */
+      .view { display: none; padding-top: 22px; }
+      .view.ativa { display: block; }
+
+      .aviso {
+        background: var(--warn-bg); color: var(--warn-ink);
+        border: 1px solid var(--gold); border-radius: var(--radius);
+        padding: 12px 16px; font-size: .95rem; margin-bottom: 18px;
+      }
+      .aviso strong { text-transform: uppercase; font-family: "Barlow Condensed", sans-serif; letter-spacing: .03em; }
+
+      .hero {
+        background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
+        color: #fff; border-radius: 18px; padding: 26px 22px; margin-bottom: 20px;
+        border-bottom: 5px solid var(--gold);
+      }
+      .hero h1 { color: #fff; }
+      .hero h1 .destaque { color: var(--gold); }
+      .hero p { color: #d5e0f0; max-width: 620px; }
+      .hero .meta-linha { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+      .chip {
+        background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25);
+        border-radius: 999px; padding: 5px 12px; font-size: .85rem; font-weight: 600;
+      }
+      .chip.ouro { background: var(--gold); color: #12233d; border-color: var(--gold); }
+
+      .grade { display: grid; gap: 14px; }
+      .grade.c2 { grid-template-columns: 1fr; }
+      .grade.c3 { grid-template-columns: 1fr; }
+      @media (min-width: 720px) {
+        .grade.c2 { grid-template-columns: 1fr 1fr; }
+        .grade.c3 { grid-template-columns: repeat(3, 1fr); }
+      }
+      .card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 18px;
+      }
+      .card > .num { font-family: "Barlow Condensed", sans-serif; font-size: 2rem; font-weight: 700; color: var(--navy-2); line-height: 1; }
+      @media (prefers-color-scheme: dark) { .card > .num { color: var(--gold); } }
+      @media (max-width: 560px) { .col-barra { display: none; } }
+      @media (max-width: 560px) {
+        table.taf th, table.taf td { padding: 8px 6px; font-size: .9rem; }
+        table.taf td.num, table.taf th.num { white-space: normal; }
+      }
+      .card .rot { color: var(--muted); font-size: .9rem; }
+
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        background: var(--navy-2); color: #fff; border: 0; border-radius: 10px;
+        font: 600 1.05rem "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .04em;
+        padding: 10px 20px; min-height: 48px; cursor: pointer; text-decoration: none;
+      }
+      .btn.ouro { background: var(--gold); color: #12233d; }
+      .btn.fantasma { background: transparent; color: var(--ink); border: 1.5px solid var(--line); }
+      .btn:disabled { opacity: .45; cursor: not-allowed; }
+      .btn.bloco { width: 100%; }
+      .acoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+
+      .materia-card { text-align: left; width: 100%; cursor: pointer; font: inherit; color: inherit; }
+      .materia-card:hover { border-color: var(--gold); }
+      .materia-card .qtd { color: var(--gold-ink); font-weight: 700; font-size: .9rem; }
+      .tag {
+        display: inline-block; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em;
+        padding: 2px 8px; border-radius: 999px; background: var(--surface-2); color: var(--muted);
+      }
+      .tag.alta { background: var(--bad-bg); color: var(--bad); }
+      .tag.media { background: var(--warn-bg); color: var(--warn-ink); }
+
+      /* Prova / treino */
+      .barra-prova {
+        display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 10px 14px; margin-bottom: 14px; position: sticky; top: 118px; z-index: 20;
+      }
+      .cronometro { font-family: "Barlow Condensed", sans-serif; font-size: 1.5rem; font-weight: 700; }
+      .cronometro.urgente { color: var(--bad); }
+      .progresso { height: 8px; background: var(--surface-2); border-radius: 99px; overflow: hidden; flex: 1 1 140px; }
+      .progresso > div { height: 100%; background: var(--gold); width: 0%; transition: width .3s; }
+      .questao { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+      .questao .qmeta { display: flex; justify-content: space-between; gap: 8px; color: var(--muted); font-size: .88rem; margin-bottom: 8px; }
+      .questao .enunciado { font-size: 1.08rem; font-weight: 500; margin-bottom: 16px; white-space: pre-line; }
+      .alt {
+        display: flex; gap: 12px; width: 100%; text-align: left; align-items: flex-start;
+        background: var(--bg); border: 1.5px solid var(--line); border-radius: 12px;
+        padding: 12px 14px; margin-bottom: 10px; cursor: pointer; font: inherit; color: inherit; min-height: 52px;
+      }
+      .alt .letra {
+        flex: 0 0 30px; width: 30px; height: 30px; border-radius: 50%;
+        border: 2px solid var(--muted); color: var(--muted);
+        display: flex; align-items: center; justify-content: center; font-weight: 700; margin-top: 1px;
+      }
+      .alt.escolhida { border-color: var(--navy-2); background: var(--surface-2); }
+      .alt.escolhida .letra { background: var(--navy-2); border-color: var(--navy-2); color: #fff; }
+      .alt.certa { border-color: var(--ok); background: var(--ok-bg); }
+      .alt.certa .letra { background: var(--ok); border-color: var(--ok); color: #fff; }
+      .alt.errada { border-color: var(--bad); background: var(--bad-bg); }
+      .alt.errada .letra { background: var(--bad); border-color: var(--bad); color: #fff; }
+      .alt:disabled { cursor: default; opacity: 1; }
+      .comentario {
+        border-radius: 12px; padding: 14px 16px; margin-top: 6px; font-size: .98rem; display: none;
+      }
+      .comentario.visivel { display: block; }
+      .comentario.ok { background: var(--ok-bg); }
+      .comentario.bad { background: var(--bad-bg); }
+      .nav-questoes { display: flex; justify-content: space-between; gap: 10px; margin-top: 16px; }
+      .mapa { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+      .mapa button {
+        width: 40px; height: 40px; border-radius: 9px; border: 1.5px solid var(--line);
+        background: var(--surface); color: var(--ink); font-weight: 600; cursor: pointer; padding: 0;
+      }
+      .mapa button.respondida { background: var(--navy-2); color: #fff; border-color: var(--navy-2); }
+      .mapa button.atual { outline: 3px solid var(--gold); outline-offset: 1px; }
+
+      /* Resultado */
+      .placar { text-align: center; padding: 28px 18px; }
+      .placar .pct { font-family: "Barlow Condensed", sans-serif; font-size: 4rem; font-weight: 700; line-height: 1; }
+      .placar .situacao { font-size: 1.15rem; font-weight: 600; margin-top: 6px; }
+      table { width: 100%; border-collapse: collapse; font-size: .98rem; }
+      th, td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+      th { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .04em; font-size: .92rem; }
+      td.num, th.num { text-align: right; white-space: nowrap; }
+      .barra-mini { height: 7px; background: var(--surface-2); border-radius: 99px; overflow: hidden; min-width: 70px; }
+      .barra-mini > div { height: 100%; background: var(--gold); }
+      .revisao-item { border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; margin-bottom: 12px; background: var(--surface); }
+      .revisao-item .enunciado { font-weight: 500; margin-bottom: 8px; white-space: pre-line; }
+      .revisao-item .resp { font-size: .95rem; margin: 3px 0; }
+      .revisao-item .exp { color: var(--muted); font-size: .95rem; margin-top: 8px; }
+      .ok-tx { color: var(--ok); font-weight: 700; }
+      .bad-tx { color: var(--bad); font-weight: 700; }
+
+      /* Estudo */
+      details.topico { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 10px; }
+      details.topico summary { padding: 14px 16px; cursor: pointer; font-weight: 600; min-height: 48px; display: flex; align-items: center; }
+      details.topico .corpo { padding: 0 16px 16px; color: var(--ink); }
+      details.topico .corpo p { color: var(--muted); }
+      .nivel { font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--gold-ink); }
+
+      /* Flashcards */
+      .flash {
+        background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff;
+        border-radius: 18px; min-height: 240px; padding: 26px 22px; cursor: pointer;
+        display: flex; flex-direction: column; justify-content: center; text-align: center;
+        border-bottom: 5px solid var(--gold); width: 100%; font: inherit;
+      }
+      .flash .frente { font-family: "Barlow Condensed", sans-serif; font-size: 1.6rem; font-weight: 600; text-transform: uppercase; }
+      .flash .verso { font-size: 1.12rem; line-height: 1.55; }
+      .flash .dica { color: #b9c9de; font-size: .85rem; margin-top: 14px; }
+      .flash-controles { display: flex; gap: 10px; justify-content: center; margin-top: 14px; flex-wrap: wrap; }
+
+      .taf-alerta { background: var(--warn-bg); color: var(--warn-ink); border-radius: var(--radius); padding: 12px 16px; margin-bottom: 16px; font-size: .95rem; }
+      footer { color: var(--muted); font-size: .88rem; text-align: center; padding: 26px 16px 10px; }
+      .escondido { display: none !important; }
+      .centro { text-align: center; }
+      .mt { margin-top: 18px; }
+      select.sel {
+        width: 100%; padding: 10px 12px; border-radius: 10px; border: 1.5px solid var(--line);
+        background: var(--surface); color: var(--ink); font: inherit; min-height: 48px;
+      }
+      label.rotulo { display: block; font-weight: 600; margin-bottom: 6px; }
+
+      /* ===== Evolução visual v2 ===== */
+      header.topo { box-shadow: 0 4px 18px rgba(9, 25, 51, .28); }
+      nav.abas button { border-radius: 10px 10px 0 0; transition: background .2s, color .2s; }
+      nav.abas button:hover { background: rgba(255,255,255,.10); color: #fff; }
+      nav.abas button.ativa { background: rgba(255,255,255,.08); }
+      .hero { position: relative; overflow: hidden; box-shadow: 0 10px 28px rgba(9, 25, 51, .25); }
+      .hero::after {
+        content: ""; position: absolute; right: -70px; top: -70px; width: 230px; height: 230px;
+        border-radius: 50%; border: 34px solid rgba(233, 168, 19, .16); pointer-events: none;
+      }
+      .hero > * { position: relative; z-index: 1; }
+      .card { box-shadow: 0 2px 10px rgba(18, 35, 61, .07); }
+      .materia-card { transition: border-color .2s, transform .2s, box-shadow .2s; }
+      .materia-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(18, 35, 61, .13); }
+      .btn { transition: transform .15s, filter .15s, background .2s; }
+      .btn:hover { filter: brightness(1.08); }
+      .btn:active { transform: scale(.98); }
+      .alt { transition: border-color .15s, background .15s; }
+      .alt:hover { border-color: var(--gold); }
+      .questao { box-shadow: 0 4px 16px rgba(18, 35, 61, .09); }
+      details.topico summary:hover { color: var(--navy-2); }
+      @media (prefers-color-scheme: dark) { details.topico summary:hover { color: var(--gold); } }
+      .flash { transition: transform .18s; box-shadow: 0 10px 26px rgba(9, 25, 51, .28); }
+      .flash:active { transform: scale(.99); }
+      .barra-prova { box-shadow: 0 3px 12px rgba(18, 35, 61, .10); backdrop-filter: blur(4px); }
+      .miniaula { border-left: 5px solid var(--gold); }
+      .miniaula p { color: var(--ink); margin-bottom: .55rem; }
+      .miniaula p:last-child { margin-bottom: 0; }
+      .btn.zap { background: #1faa55; color: #fff; }
+      .cronometro.rel { color: var(--navy-2); }
+      @media (prefers-color-scheme: dark) { .cronometro.rel { color: var(--gold); } }
+      @media (max-width: 560px) {
+        h1 { font-size: 1.8rem; }
+        .hero { padding: 20px 16px; }
+        .questao { padding: 16px 14px; }
+        .placar .pct { font-size: 3.2rem; }
+        .barra-prova { top: 104px; }
+        .nav-questoes .btn { flex: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        * { transition: none !important; }
+      }
+
+      /* ===== v3 MILITAR — Curso Preparatório PMBA ===== */
+      body {
+        background-image:
+          radial-gradient(420px 200px at 12% -40px, rgba(85,107,47,.10), transparent 70%),
+          radial-gradient(520px 240px at 88% -60px, rgba(85,107,47,.08), transparent 70%);
+        background-repeat: no-repeat;
+      }
+      header.topo {
+        background:
+          radial-gradient(300px 130px at 8% 0%, rgba(125,143,87,.35), transparent 70%),
+          radial-gradient(380px 160px at 55% 110%, rgba(85,107,47,.30), transparent 70%),
+          radial-gradient(300px 140px at 95% 10%, rgba(125,143,87,.22), transparent 70%),
+          linear-gradient(120deg, #070805 0%, #141a0a 55%, #232f14 100%);
+        border-bottom: none;
+        box-shadow: 0 6px 22px rgba(5, 8, 2, .45);
+      }
+      header.topo::after {
+        content: ""; display: block; height: 7px;
+        background: repeating-linear-gradient(45deg, var(--gold) 0 16px, #0b0d06 16px 32px);
+      }
+      .marca .brasao {
+        background: linear-gradient(160deg, #f4c233, #c78f06);
+        border: 2px solid rgba(0,0,0,.35);
+        box-shadow: inset 0 0 0 2px rgba(255,255,255,.22), 0 3px 10px rgba(0,0,0,.4);
+        border-radius: 12px;
+      }
+      .marca .nome { font-size: 1.5rem; letter-spacing: .05em; text-shadow: 0 2px 6px rgba(0,0,0,.5); }
+      .marca .sub { color: #cfd6ae; text-transform: uppercase; letter-spacing: .08em; font-size: .72rem; font-weight: 600; }
+      nav.abas { gap: 6px; padding-bottom: 10px; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; }
+      nav.abas button {
+        border: 1.5px solid rgba(207,214,174,.35); border-bottom: 1.5px solid rgba(207,214,174,.35);
+        border-radius: 999px; padding: 8px 16px; min-height: 42px; margin-bottom: 2px;
+        background: rgba(255,255,255,.05); backdrop-filter: blur(2px);
+        transition: background .18s, color .18s, border-color .18s, transform .12s;
+        white-space: nowrap;
+      }
+      nav.abas button:hover { background: rgba(224,168,14,.22); color: #fff; transform: translateY(-1px); }
+      nav.abas button:active { transform: scale(.97); }
+      nav.abas button.ativa {
+        background: var(--gold); color: #141408; border-color: var(--gold);
+        box-shadow: 0 3px 12px rgba(224,168,14,.45);
+      }
+      .hero {
+        background:
+          radial-gradient(340px 170px at 6% 0%, rgba(125,143,87,.38), transparent 70%),
+          radial-gradient(420px 200px at 60% 115%, rgba(85,107,47,.34), transparent 70%),
+          radial-gradient(300px 160px at 98% 8%, rgba(125,143,87,.25), transparent 70%),
+          linear-gradient(125deg, #070805 0%, #131a09 58%, #26351a 100%);
+        border-bottom: 6px solid var(--gold);
+      }
+      .hero::after { border-color: rgba(224,168,14,.14); }
+      .hero .skull-bg { position: absolute; right: -18px; bottom: -30px; width: 250px; height: 250px; opacity: .13; pointer-events: none; z-index: 0; }
+      h2 {
+        display: flex; align-items: center; gap: 10px;
+      }
+      h2::before {
+        content: ""; flex: 0 0 auto; width: 10px; height: 1.05em;
+        background: linear-gradient(180deg, var(--gold), var(--olive));
+        clip-path: polygon(0 0, 100% 22%, 100% 78%, 0 100%);
+      }
+      .card { border-top: 3px solid transparent; }
+      .card:hover { border-top-color: var(--olive-claro); }
+      .btn { box-shadow: 0 3px 10px rgba(10, 14, 4, .22); letter-spacing: .06em; }
+      .btn.ouro { background: linear-gradient(160deg, #f4c233, #d9a50c); box-shadow: 0 4px 14px rgba(217,165,12,.4); }
+      .questao { border-top: 4px solid var(--olive); }
+      .flash {
+        background:
+          radial-gradient(300px 150px at 10% 0%, rgba(125,143,87,.35), transparent 70%),
+          linear-gradient(130deg, #0a0c06, #22300f);
+      }
+      .placar .pct { color: var(--olive); }
+      @media (prefers-color-scheme: dark) { .placar .pct { color: var(--gold); } }
+      .barra-prova { top: 140px; }
+      @media (max-width: 560px) { .barra-prova { top: 134px; } .hero .skull-bg { width: 170px; height: 170px; } }
+      footer strong { color: var(--ink); text-transform: uppercase; letter-spacing: .05em; font-family: "Barlow Condensed", sans-serif; font-size: 1rem; }
+
+      /* ===== v4 VIDEOAULAS ===== */
+      .video-grade { display: grid; gap: 14px; grid-template-columns: 1fr; }
+      @media (min-width: 720px) { .video-grade { grid-template-columns: 1fr 1fr; } }
+      @media (min-width: 1020px) { .video-grade { grid-template-columns: repeat(3, 1fr); } }
+      .video-card { background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--olive); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
+      .video-fachada { position: relative; display: block; width: 100%; padding: 0; border: 0; cursor: pointer; background: #0b0d06; aspect-ratio: 16 / 9; }
+      .video-fachada img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .92; }
+      .video-fachada .play {
+        position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+        color: #fff; font: 700 .95rem "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .06em; text-shadow: 0 2px 8px rgba(0,0,0,.7);
+      }
+      .video-fachada .play .bola {
+        width: 62px; height: 62px; border-radius: 50%; background: var(--gold); color: #141408;
+        display: flex; align-items: center; justify-content: center; font-size: 1.5rem; padding-left: 4px;
+        box-shadow: 0 6px 18px rgba(0,0,0,.45); transition: transform .15s;
+      }
+      .video-fachada:hover .play .bola { transform: scale(1.08); }
+      .video-player { position: relative; aspect-ratio: 16 / 9; background: #000; }
+      .video-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+      .video-info { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+      .video-info h3 { font-size: 1.12rem; line-height: 1.25; margin: 0; }
+      .video-info .canal { color: var(--muted); font-size: .9rem; }
+      .video-info .tema { align-self: flex-start; }
+      .video-info .yt-link { margin-top: auto; font-weight: 600; color: var(--gold-ink); text-decoration: none; font-size: .92rem; }
+      .video-info .yt-link:hover { text-decoration: underline; }
+    </style>
+  </head>
+  <body>
+    <header class="topo">
+      <div class="topo-in">
+        <div class="marca">
+          <div class="brasao" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 48 48" role="img" aria-label="Caveira estilizada">
+              <path fill="#171a0c" d="M24 3C14.5 3 8 10.6 8 20.2c0 5.3 2 9.3 5.2 11.7v6.6c0 2.4 1.9 4 4.2 4h13.6c2.3 0 4.2-1.6 4.2-4v-6.6C38 29.5 40 25.5 40 20.2 40 10.6 33.5 3 24 3z"/>
+              <ellipse cx="17.2" cy="21.5" rx="4.4" ry="5" fill="#eec53a"/>
+              <ellipse cx="30.8" cy="21.5" rx="4.4" ry="5" fill="#eec53a"/>
+              <path d="M24 27l-2.8 5h5.6z" fill="#eec53a"/>
+              <path d="M18 35.5h12M20.5 35v5M24 35v5M27.5 35v5" stroke="#eec53a" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="nome">Curso Preparatório PMBA</div>
+            <div class="sub">Soldado PM-BA · Banca FCC · Plataforma oficial de estudos</div>
+          </div>
+        </div>
+        <nav class="abas" id="abas">
+          <button data-view="inicio" class="ativa">Início</button>
+          <button data-view="simulado">Simulado 80 questões</button>
+          <button data-view="relampago">Relâmpago 10Q</button>
+          <button data-view="treino">Treino por matéria</button>
+          <button data-view="estudar">Estudar</button>
+          <button data-view="videos">▶ Videoaulas</button>
+          <button data-view="redacao">Redação</button>
+          <button data-view="flashcards">Flashcards</button>
+          <button data-view="taf">TAF</button>
+          <button data-view="concurso">O concurso</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <!-- INÍCIO -->
+      <section class="view ativa" id="view-inicio">
+        <div class="hero">
+          <svg class="skull-bg" viewBox="0 0 48 48" aria-hidden="true">
+            <path fill="#eec53a" d="M24 3C14.5 3 8 10.6 8 20.2c0 5.3 2 9.3 5.2 11.7v6.6c0 2.4 1.9 4 4.2 4h13.6c2.3 0 4.2-1.6 4.2-4v-6.6C38 29.5 40 25.5 40 20.2 40 10.6 33.5 3 24 3z"/>
+            <ellipse cx="17.2" cy="21.5" rx="4.4" ry="5" fill="#0b0d06"/>
+            <ellipse cx="30.8" cy="21.5" rx="4.4" ry="5" fill="#0b0d06"/>
+            <path d="M24 27l-2.8 5h5.6z" fill="#0b0d06"/>
+          </svg>
+          <span class="chip ouro" style="margin-bottom:12px">Plataforma oficial de estudos · Soldado PM-BA · FCC</span>
+          <h1>Sua aprovação na PM Bahia começa <span class="destaque">aqui</span></h1>
+          <p>O <strong>Curso Preparatório PMBA</strong> reúne tudo o que você precisa em um só lugar: simulado completo de 80 questões
+             no formato real da prova, treino por matéria com gabarito comentado, aulas completas de todos os tópicos do edital,
+             <strong>videoaulas gratuitas nas 12 matérias</strong>, redação no padrão FCC, flashcards de lei seca e os índices oficiais do TAF. Sem cadastro, direto no celular.</p>
+          <div class="meta-linha">
+            <span class="chip ouro">Meta: 60+ acertos de 80</span>
+            <span class="chip">1,25 ponto por questão</span>
+            <span class="chip">Mínimo do edital: 60 pontos</span>
+            <span class="chip">Corte real de 2023: 74% a 83%</span>
+          </div>
+          <div class="acoes">
+            <button class="btn ouro" data-ir="simulado">Começar o simulado completo</button>
+            <button class="btn" data-ir="relampago" style="background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35)">Relâmpago: 10 questões em 15 min</button>
+            <button class="btn" data-ir="estudar" style="background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35)">Ir para as aulas</button>
+            <button class="btn" data-ir="videos" style="background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35)">▶ Assistir videoaulas</button>
+          </div>
+        </div>
+
+        <div class="grade c3">
+          <div class="card"><div class="num" id="stat-banco">0</div><div class="rot">questões autorais estilo FCC no banco</div></div>
+          <div class="card"><div class="num">12</div><div class="rot">matérias completas do edital, com aula de cada uma</div></div>
+          <div class="card"><div class="num" id="stat-flash">0</div><div class="rot">flashcards de lei seca, prazos, penas e fórmulas</div></div>
+        </div>
+        <div class="grade c3" style="margin-top:14px">
+          <div class="card"><div class="num" id="stat-respondidas">0</div><div class="rot">questões que você respondeu nesta visita</div></div>
+          <div class="card"><div class="num" id="stat-acerto">—</div><div class="rot">seu acerto geral nesta visita</div></div>
+          <div class="card"><div class="num">80 + redação</div><div class="rot">formato completo da prova: objetiva de 100 pontos e redação de 100 pontos</div></div>
+        </div>
+
+        <h2 class="mt">Por que estudar pelo Curso Preparatório PMBA</h2>
+        <div class="grade c3">
+          <div class="card">
+            <h3>Fiel ao edital e à banca</h3>
+            <p>Cada questão, aula e flashcard nasce do conteúdo programático do edital SAEB/05/2022 e do raio-x da prova real de 2023:
+               o que a FCC mais cobrou, repetiu e usou como pegadinha está priorizado em toda a plataforma.</p>
+          </div>
+          <div class="card">
+            <h3>Gabarito comentado de verdade</h3>
+            <p>Não basta saber a letra certa: cada questão explica por que ela é a resposta e onde estava a armadilha —
+               palavra trocada, exceção escondida ou caso prático. É assim que o erro vira ponto na próxima prova.</p>
+          </div>
+          <div class="card">
+            <h3>Do zero ao avançado</h3>
+            <p>As aulas de cada matéria partem do conceito mais básico e avançam até o nível da prova, com os tópicos
+               organizados em trilha: básico, intermediário e avançado. Você sempre sabe o que estudar em seguida.</p>
+          </div>
+          <div class="card">
+            <h3>Treino em três ritmos</h3>
+            <p>Simulado completo de 80 questões com cronômetro de prova, relâmpago de 10 questões em 15 minutos para
+               qualquer intervalo do dia e treino por matéria com correção imediata para fechar buracos específicos.</p>
+          </div>
+          <div class="card">
+            <h3>Redação levada a sério</h3>
+            <p>A redação vale tanto quanto a prova objetiva inteira. Aqui você encontra temas prováveis, a estrutura
+               dissertativo-argumentativa que a FCC espera, critérios de correção e os erros que mais eliminam candidatos.</p>
+          </div>
+          <div class="card">
+            <h3>Corpo pronto para o TAF</h3>
+            <p>Os índices oficiais do novo teste físico — barra, abdominal, corridas, natação e circuito — para você
+               construir o físico junto com a teoria, sem ser surpreendido depois da aprovação na objetiva.</p>
+          </div>
+        </div>
+
+        <h2 class="mt">Para quem é</h2>
+        <div class="grade c2">
+          <div class="card">
+            <h3>Quem vai fazer o próximo concurso de Soldado</h3>
+            <p>Um novo concurso com 2.500 vagas de Soldado foi autorizado e o edital pode sair a qualquer momento.
+               Quem começa antes do edital estuda sem correria: esta plataforma foi feita para você chegar ao dia da
+               prova com o conteúdo fechado e o ritmo de prova treinado.</p>
+          </div>
+          <div class="card">
+            <h3>Quem estuda trabalhando</h3>
+            <p>Tudo funciona no celular, sem cadastro e sem instalar nada. Quinze minutos livres viram um simulado
+               relâmpago; o fim do dia vira treino por matéria e flashcards. O importante é não passar um dia sem avançar.</p>
+          </div>
+        </div>
+
+        <h2 class="mt">Como funciona a prova</h2>
+        <div class="grade c2">
+          <div class="card">
+            <h3>Conhecimentos Gerais — 50 questões</h3>
+            <p>Português (10), Matemática (8), História (8), Geografia (8), Atualidades (8) e Informática (8),
+               na divisão que a FCC aplicou na prova real de 2023.</p>
+          </div>
+          <div class="card">
+            <h3>Conhecimentos Específicos — 30 questões</h3>
+            <p>Direito Constitucional, Direitos Humanos, Direito Administrativo, Direito Penal,
+               Igualdade Racial e de Gênero e Direito Penal Militar — 5 questões de cada.</p>
+          </div>
+          <div class="card">
+            <h3>Nota e corte</h3>
+            <p>Cada questão vale 1,25 ponto. O edital elimina quem faz menos de 60 pontos (48 acertos),
+               mas o corte final de 2023 ficou entre 74% e 83% do total. Treine mirando 60+ acertos e redação forte.</p>
+          </div>
+          <div class="card">
+            <h3>Estilo FCC</h3>
+            <p>Alternativas muito parecidas, letra da lei com uma palavra trocada, exceção escondida e caso prático.
+               O gabarito comentado de cada questão mostra onde estava a pegadinha.</p>
+          </div>
+        </div>
+
+        <h2 class="mt">Como funciona — seu ciclo de estudos</h2>
+        <div class="grade c3">
+          <div class="card">
+            <h3>1 · Diagnóstico</h3>
+            <p>Faça o simulado completo cronometrado e descubra seu nível de partida, matéria por matéria, com acerto detalhado por disciplina.</p>
+            <button class="btn bloco" data-ir="simulado">Começar simulado</button>
+          </div>
+          <div class="card">
+            <h3>2 · Aula + treino focado</h3>
+            <p>Estude a aula da matéria mais fraca, do básico ao avançado, e treine em seguida com correção imediata e gabarito comentado.</p>
+            <button class="btn bloco" data-ir="estudar">Abrir as aulas</button>
+          </div>
+          <div class="card">
+            <h3>3 · Redação toda semana</h3>
+            <p>Escreva sobre um tema provável por semana seguindo a estrutura da FCC. Redação forte é o que separa o aprovado do eliminado.</p>
+            <button class="btn bloco" data-ir="redacao">Ver temas e estrutura</button>
+          </div>
+          <div class="card">
+            <h3>4 · Revisão rápida diária</h3>
+            <p>Vire os flashcards de lei seca: artigos, prazos e penas que a FCC mais repete — revisão de minutos que fixa o conteúdo.</p>
+            <button class="btn bloco" data-ir="flashcards">Abrir flashcards</button>
+          </div>
+          <div class="card">
+            <h3>5 · Corpo em dia</h3>
+            <p>Acompanhe os índices do TAF e treine o físico em paralelo. Barra, abdominal e natação se constroem com meses, não com semanas.</p>
+            <button class="btn bloco" data-ir="taf">Ver índices do TAF</button>
+          </div>
+          <div class="card">
+            <h3>6 · Compartilhe e desafie</h3>
+            <p>Ao fim de cada simulado, envie seu resultado no WhatsApp e desafie um amigo que também quer a farda. Quem estuda acompanhado rende mais.</p>
+            <button class="btn bloco" data-ir="relampago">Fazer o relâmpago e compartilhar</button>
+          </div>
+        </div>
+
+        <div class="aviso" style="margin-top:20px">
+          <strong>Transparência:</strong> o Curso Preparatório PMBA é uma <strong>plataforma independente de estudos</strong>,
+          sem vínculo oficial com a Polícia Militar da Bahia, com o Governo do Estado ou com a banca FCC. O conteúdo é baseado no
+          <strong>edital SAEB/05/2022 (FCC)</strong>, o último edital publicado, e será atualizado quando o novo edital sair.
+          As questões são autorais, criadas no estilo da banca para fins de estudo. Suas respostas ficam somente neste aparelho, enquanto a página estiver aberta.
+        </div>
+      </section>
+
+      <!-- SIMULADO COMPLETO -->
+      <section class="view" id="view-simulado">
+        <div id="sim-inicio">
+          <h2>Simulado completo — 80 questões</h2>
+          <p>Formato da prova real de Soldado PM-BA (2023): 50 questões de Conhecimentos Gerais + 30 de Específicos,
+             5 alternativas, 1,25 ponto por questão, total de 100 pontos. Cronômetro de <strong>4h30</strong> (o tempo da prova com a redação);
+             ao zerar, o simulado é entregue automaticamente. Você pode navegar livremente entre as questões antes de entregar.</p>
+          <div class="grade c3">
+            <div class="card"><div class="num">80</div><div class="rot">questões sorteadas do banco</div></div>
+            <div class="card"><div class="num">60 pts</div><div class="rot">mínimo do edital (48 acertos)</div></div>
+            <div class="card"><div class="num">75%+</div><div class="rot">meta realista de aprovação</div></div>
+          </div>
+          <div class="acoes">
+            <button class="btn ouro" id="btn-iniciar-sim">Iniciar simulado</button>
+          </div>
+        </div>
+
+        <div id="sim-prova" class="escondido">
+          <div class="barra-prova">
+            <span class="cronometro" id="sim-tempo">4:30:00</span>
+            <div class="progresso"><div id="sim-progresso"></div></div>
+            <span id="sim-contagem" style="font-weight:600">0/80 respondidas</span>
+            <button class="btn ouro" id="btn-entregar-sim">Entregar</button>
+          </div>
+          <div class="questao" id="sim-questao"></div>
+          <div class="nav-questoes">
+            <button class="btn fantasma" id="sim-anterior">← Anterior</button>
+            <button class="btn" id="sim-proxima">Próxima →</button>
+          </div>
+          <div class="mapa" id="sim-mapa"></div>
+        </div>
+
+        <div id="sim-resultado" class="escondido"></div>
+      </section>
+
+      <!-- SIMULADO RELÂMPAGO -->
+      <section class="view" id="view-relampago">
+        <div id="rel-inicio">
+          <h2>Simulado relâmpago — 10 questões</h2>
+          <p>Sem tempo para as 80 questões agora? Faça o relâmpago: <strong>10 questões sorteadas de todas as matérias</strong>,
+             no ritmo da prova real — <strong>15 minutos</strong> no cronômetro. Ideal para aquecer antes do treino,
+             revisar no intervalo do trabalho ou fechar o dia de estudos. Ao final, veja sua porcentagem e compartilhe o resultado.</p>
+          <div class="grade c3">
+            <div class="card"><div class="num">10</div><div class="rot">questões de todas as matérias</div></div>
+            <div class="card"><div class="num">15 min</div><div class="rot">tempo total (ritmo de prova)</div></div>
+            <div class="card"><div class="num">75%+</div><div class="rot">meta: 8 ou mais acertos</div></div>
+          </div>
+          <div class="acoes">
+            <button class="btn ouro" id="btn-iniciar-rel">Iniciar relâmpago</button>
+          </div>
+        </div>
+
+        <div id="rel-prova" class="escondido">
+          <div class="barra-prova">
+            <span class="cronometro rel" id="rel-tempo">15:00</span>
+            <div class="progresso"><div id="rel-progresso"></div></div>
+            <span id="rel-contagem" style="font-weight:600">0/10 respondidas</span>
+            <button class="btn ouro" id="btn-entregar-rel">Entregar</button>
+          </div>
+          <div class="questao" id="rel-questao"></div>
+          <div class="nav-questoes">
+            <button class="btn fantasma" id="rel-anterior">← Anterior</button>
+            <button class="btn" id="rel-proxima">Próxima →</button>
+          </div>
+          <div class="mapa" id="rel-mapa"></div>
+        </div>
+
+        <div id="rel-resultado" class="escondido"></div>
+      </section>
+
+      <!-- TREINO POR MATÉRIA -->
+      <section class="view" id="view-treino">
+        <div id="treino-inicio">
+          <h2>Treino por matéria</h2>
+          <p>Escolha uma matéria e responda 10 questões com correção imediata e gabarito comentado — o jeito mais rápido de fechar buracos.</p>
+          <div class="grade c3" id="treino-materias"></div>
+        </div>
+        <div id="treino-prova" class="escondido">
+          <div class="barra-prova">
+            <span class="cond" id="treino-titulo" style="font-size:1.3rem;font-weight:700"></span>
+            <div class="progresso"><div id="treino-progresso"></div></div>
+            <span id="treino-contagem" style="font-weight:600"></span>
+            <button class="btn fantasma" id="btn-sair-treino">Sair</button>
+          </div>
+          <div class="questao" id="treino-questao"></div>
+          <div class="nav-questoes">
+            <span></span>
+            <button class="btn escondido" id="treino-proxima">Próxima questão →</button>
+          </div>
+        </div>
+        <div id="treino-resultado" class="escondido"></div>
+      </section>
+
+      <!-- ESTUDAR -->
+      <section class="view" id="view-estudar">
+        <h2>Área de estudo — tópicos do edital</h2>
+        <p>Os tópicos abaixo são os do conteúdo programático do edital SAEB/05/2022, organizados do básico ao avançado,
+           com um resumo direto de cada um e o que a FCC mais cobrou na prova de 2023.</p>
+        <label class="rotulo" for="sel-materia-estudo">Matéria</label>
+        <select class="sel" id="sel-materia-estudo"></select>
+        <div id="estudo-conteudo" class="mt"></div>
+      </section>
+
+      <!-- VIDEOAULAS -->
+      <section class="view" id="view-videos">
+        <h2>Videoaulas — foco 100% PM Bahia</h2>
+        <p>Esta área foi refeita com um critério só: <strong>tudo aqui serve ao concurso de Soldado da PM Bahia</strong> (edital SAEB/05/2022, banca FCC).
+           Nada de aula de ENEM, de outro estado ou de outro concurso. Cada cartão traz um selo:</p>
+        <p><span class="tag alta">★ PMBA</span> aula feita <strong>especificamente para a PM Bahia</strong> — aulões, reta final, resolução da prova FCC 2023 e o Estatuto dos PMs da Bahia (Lei 7.990/2001).<br />
+           <span class="tag">Edital PMBA</span> aula do <strong>conteúdo exato do edital</strong> (crase, concordância, art. 5º, art. 144, Sabinada, Malês, crimes do CPM…), no padrão que a FCC cobra — entra só onde ainda não existe aula pública específica de PMBA sobre o assunto.</p>
+        <p>O núcleo desta área são <strong>28 videoaulas específicas de PMBA com link verificado</strong> (pesquisa de 12/12/2026), mais as
+           <strong>correções completas das provas de 2023 e 2020</strong> logo abaixo da lista. A preferência é por <strong>aulas completas de 30 minutos a 1 hora</strong>,
+           públicas e gratuitas do YouTube, com a duração real em cada cartão — quando a duração não consta na fonte, o cartão diz “Aula completa” em vez de inventar um número.
+           Filtre pela matéria ou busque pelo assunto — e toque em <strong>Assistir</strong>: o vídeo toca <strong>aqui dentro da plataforma</strong>, sem sair da página.</p>
+        <div class="aviso"><strong>Transparência:</strong> nem todo assunto do edital tem hoje uma videoaula pública feita só para a PMBA.
+          Nesses casos, em vez de encher a página com aula de outro concurso, mantivemos apenas aulas fiéis ao tópico do edital — e o selo de cada cartão mostra qual é qual.
+          <strong>História e Igualdade Racial e de Gênero não têm, até aqui, nenhuma videoaula pública específica de PMBA com link verificável</strong> — por isso essas duas matérias não têm selo ★ PMBA:
+          nelas entram só os tópicos exatos do edital (Sabinada, Revolta dos Malês, Estatuto da Igualdade Racial, Lei Maria da Penha), sem marca de outro concurso ou de outro estado.
+          Aulas com marca de outro concurso ou estado (outras PMs, Polícia Civil, Polícia Penal de outros estados, ENEM etc.) foram removidas desta área.
+          Os vídeos pertencem aos seus canais públicos no YouTube (citados em cada cartão); o Curso Preparatório PMBA apenas organiza e indica esse conteúdo gratuito.
+          Se um vídeo sair do ar no canal de origem, ele para de tocar aqui também.</div>
+        <label class="rotulo" for="sel-materia-video">Matéria</label>
+        <select class="sel" id="sel-materia-video"></select>
+        <label class="rotulo" for="busca-video" style="margin-top:12px">Buscar por assunto (ex.: crase, art. 144, deserção, porcentagem)</label>
+        <input class="sel" type="search" id="busca-video" placeholder="Digite o assunto da aula…" autocomplete="off" />
+        <p id="videos-status" style="font-weight:600;margin-top:12px"></p>
+        <div class="video-grade" id="videos-grade"></div>
+
+        <h3 class="mt">★ Correções completas da prova — PMBA (FCC)</h3>
+        <p>Depois de fazer o simulado, assista à correção da prova inteira, questão por questão, nas duas últimas edições do concurso:</p>
+        <div class="video-grade">
+          <article class="video-card">
+            <div class="video-player"><iframe loading="lazy" title="Gabarito e correção — Concurso PM BA e CBM BA 2022, Soldado (prova FCC de 22/01/2023) — AlfaCon" src="https://www.youtube-nocookie.com/embed/s7EiqoI7ZO4?rel=0" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+            <div class="video-info">
+              <span class="tag tema"><span class="tag alta">★ PMBA</span> Correção completa · Todas as matérias</span>
+              <h3>Gabarito e Correção — Prova de Soldado PM BA 2023 (FCC)</h3>
+              <div class="canal">AlfaCon Concursos Públicos · prova aplicada em 22/01/2023</div>
+              <a class="yt-link" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=s7EiqoI7ZO4">Abrir no YouTube ↗</a>
+            </div>
+          </article>
+          <article class="video-card">
+            <div class="video-player"><iframe loading="lazy" title="Correção e gabarito extraoficial — PM BA Soldado 2020 — Gran Cursos Online" src="https://www.youtube-nocookie.com/embed/XtbeJzMDixg?rel=0" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+            <div class="video-info">
+              <span class="tag tema"><span class="tag alta">★ PMBA</span> Correção completa · Todas as matérias</span>
+              <h3>Correção e Gabarito Extraoficial — Prova de Soldado PM BA 2020</h3>
+              <div class="canal">Gran Cursos Online · prova aplicada em 19/01/2020</div>
+              <a class="yt-link" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=XtbeJzMDixg">Abrir no YouTube ↗</a>
+            </div>
+          </article>
+        </div>
+        <div class="card mt">
+          <h3>Como usar as videoaulas na sua rotina</h3>
+          <p><strong>1.</strong> Assista à aula do tema da semana (comece pelos temas marcados como os mais cobrados).<br />
+             <strong>2.</strong> Logo depois, abra a aba <strong>Estudar</strong> e leia a aula escrita da mesma matéria — o vídeo fixa, o texto aprofunda.<br />
+             <strong>3.</strong> Feche o ciclo no <strong>Treino por matéria</strong>: vídeo sem questão vira só lembrança; com questão, vira ponto.</p>
+          <div class="acoes"><button class="btn" data-ir="treino">Treinar depois de assistir</button></div>
+        </div>
+      </section>
+
+      <!-- FLASHCARDS -->
+      <section class="view" id="view-flashcards">
+        <h2>Flashcards de lei seca</h2>
+        <p>Artigos, prazos, penas e fórmulas que mais se repetem nas provas. Toque no cartão para virar.
+           Marque os que você já domina e revise os demais.</p>
+        <p id="flash-status" style="font-weight:600"></p>
+        <button class="flash" id="flash-card" aria-label="Virar flashcard"></button>
+        <div class="flash-controles">
+          <button class="btn fantasma" id="flash-anterior">← Anterior</button>
+          <button class="btn" id="flash-sei" style="background:var(--ok)">Já sei ✓</button>
+          <button class="btn" id="flash-revisar" style="background:var(--bad)">Revisar depois</button>
+          <button class="btn fantasma" id="flash-proximo">Próximo →</button>
+        </div>
+        <div class="acoes centro" style="justify-content:center">
+          <button class="btn fantasma" id="flash-embaralhar">Embaralhar cartões</button>
+          <button class="btn fantasma" id="flash-reiniciar">Recomeçar progresso</button>
+        </div>
+      </section>
+
+      <!-- REDAÇÃO -->
+      <section class="view" id="view-redacao">
+        <h2>Redação — vale 100 pontos, igual à objetiva inteira</h2>
+        <p>Na prova de Soldado PM-BA, a redação é uma dissertação argumentativa sobre tema da atualidade, avaliada pela FCC
+           em conteúdo, estrutura e expressão. Quem negligencia a redação entrega metade da prova: treine uma por semana.</p>
+
+        <div class="card" style="margin-bottom:14px">
+          <h3>Tema para treinar hoje</h3>
+          <p id="tema-hoje" style="font-size:1.12rem;font-weight:600"></p>
+          <div class="acoes">
+            <button class="btn ouro" id="btn-sortear-tema">Sortear outro tema</button>
+            <button class="btn zap" id="btn-zap-tema">Enviar tema no WhatsApp</button>
+          </div>
+        </div>
+
+        <div class="grade c2">
+          <div class="card">
+            <h3>Temas prováveis (padrão FCC)</h3>
+            <p>• O papel das redes sociais na segurança pública<br />
+               • Violência urbana e sensação de insegurança<br />
+               • Tecnologia e policiamento: câmeras corporais e reconhecimento facial<br />
+               • Saúde mental dos profissionais de segurança<br />
+               • Desinformação e seus efeitos na democracia<br />
+               • Inclusão digital e desigualdade de oportunidades<br />
+               • Meio ambiente: eventos climáticos extremos nas cidades<br />
+               • Envelhecimento da população brasileira e seus desafios</p>
+          </div>
+          <div class="card">
+            <h3>A estrutura que a FCC espera</h3>
+            <p><strong>Introdução (1 parágrafo):</strong> apresente o tema e sua tese — o ponto de vista que você vai defender.<br />
+               <strong>Desenvolvimento (2 parágrafos):</strong> um argumento por parágrafo, com causa, consequência e, se possível, um exemplo ou dado.<br />
+               <strong>Conclusão (1 parágrafo):</strong> retome a tese e apresente uma proposta de intervenção ou fechamento coerente.<br />
+               Extensão indicada no edital 2022: texto em prosa, com atenção ao mínimo e ao máximo de linhas da folha oficial — confira no novo edital.</p>
+          </div>
+          <div class="card">
+            <h3>Como a banca corrige</h3>
+            <p>A FCC avalia três frentes: <strong>conteúdo</strong> (pertinência ao tema, profundidade e repertório),
+               <strong>estrutura</strong> (organização das ideias, coesão e progressão) e <strong>expressão</strong>
+               (gramática, ortografia, pontuação e legibilidade). Fuga total ao tema zera a redação — leia a proposta com calma antes de escrever.</p>
+          </div>
+          <div class="card">
+            <h3>Erros que mais eliminam</h3>
+            <p>• Fugir do tema ou tangenciá-lo<br />
+               • Escrever abaixo do mínimo de linhas<br />
+               • Rasuras e letra ilegível<br />
+               • Repetir o mesmo argumento com palavras diferentes<br />
+               • Conclusão que contradiz a introdução<br />
+               • Erros de crase, concordância e pontuação — os mesmos que você treina em Português aqui na plataforma</p>
+          </div>
+        </div>
+
+        <div class="card mt">
+          <h3>Roteiro de treino semanal</h3>
+          <p><strong>Dia 1:</strong> leia o tema, sublinhe as palavras-chave e monte o esquema (tese + 2 argumentos + conclusão) em 10 minutos.<br />
+             <strong>Dia 2:</strong> escreva a redação completa à mão, cronometrando 1 hora — na prova, o tempo é dividido com a objetiva.<br />
+             <strong>Dia 3:</strong> releia com o olhar da banca: confira tema, estrutura e expressão; reescreva os trechos fracos.<br />
+             Repita toda semana com um tema novo. Em dois meses, a estrutura vira automática.</p>
+          <div class="acoes"><button class="btn" data-ir="estudar">Reforçar Português para a redação</button></div>
+        </div>
+      </section>
+
+      <!-- TAF -->
+      <section class="view" id="view-taf">
+        <h2>Teste de Aptidão Física (TAF)</h2>
+        <p>O TAF é eliminatório e vem depois da prova objetiva. A Portaria nº 113-CG/2026 ampliou o teste de 3 para
+           <strong>6 provas em 2 dias</strong> — é esse formato que deve valer no próximo edital.</p>
+        <div class="taf-alerta"><strong>Atenção:</strong> Dia 1 — abdominal, barra, corrida de 50 m e corrida de 2.400 m.
+          Dia 2 — natação de 50 m e circuito de aptidão física (CAFPM). Quem reprova em qualquer índice está eliminado.</div>
+        <div class="card">
+          <table class="taf">
+            <thead><tr><th>Teste</th><th class="num">Homens</th><th class="num">Mulheres</th></tr></thead>
+            <tbody>
+              <tr><td>Abdominal remador (1 minuto)</td><td class="num">36 repetições</td><td class="num">32 repetições</td></tr>
+              <tr><td>Barra fixa (pegada pronada)</td><td class="num">5 repetições</td><td class="num">15 s de sustentação</td></tr>
+              <tr><td>Corrida de 50 m</td><td class="num">até 8 s</td><td class="num">até 9,20 s</td></tr>
+              <tr><td>Corrida de 2.400 m</td><td class="num">até 13 min</td><td class="num">até 15 min</td></tr>
+              <tr><td>Natação de 50 m (qualquer estilo)</td><td class="num">até 1min10s</td><td class="num">até 1min20s</td></tr>
+              <tr><td>Circuito CAFPM (obstáculos)</td><td class="num">até 3min15s</td><td class="num">até 3min30s</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="grade c2 mt">
+          <div class="card">
+            <h3>Como era em 2022</h3>
+            <p>No último edital, o TAF tinha só 3 testes: barra fixa (homens 3 repetições; mulheres 10 s de sustentação),
+               corrida de 50 m e corrida de 2.400 m, com os mesmos tempos de corrida do formato novo.</p>
+          </div>
+          <div class="card">
+            <h3>Prepare-se desde já</h3>
+            <p>Barra, abdominal e natação se constroem com meses de treino — não deixe para depois do edital.
+               Corrida e circuito envolvem impacto: aumente a carga aos poucos e, em caso de dor persistente
+               (calcanhar, joelho, canela), procure avaliação médica ou fisioterapêutica antes de forçar.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- O CONCURSO -->
+      <section class="view" id="view-concurso">
+        <h2>O concurso de Soldado PM-BA</h2>
+        <div class="aviso"><strong>Base:</strong> edital SAEB/05/2022 (FCC). Novo concurso com 2.500 vagas de Soldado foi autorizado em 2026,
+          mas o edital ainda não foi publicado — datas e banca podem mudar. Confirme sempre no edital oficial quando sair.
+          O Curso Preparatório PMBA é uma plataforma independente de estudos, sem vínculo oficial com a PM-BA ou o Governo do Estado.</div>
+        <div class="grade c2">
+          <div class="card">
+            <h3>Requisitos (edital 2022)</h3>
+            <p>• Idade de 18 a 30 anos<br />• Altura mínima: 1,60 m (homens) e 1,55 m (mulheres)<br />
+               • Ensino médio completo<br />• CNH válida, categoria B<br />• Nacionalidade brasileira e direitos políticos em dia</p>
+          </div>
+          <div class="card">
+            <h3>Etapas depois da prova</h3>
+            <p>Avaliação psicológica, exames médico-odontológicos, TAF, exame de documentação e investigação social.
+               Aprovado em tudo, o candidato entra como Aluno Soldado no Curso de Formação (cerca de 9 meses, bolsa de 1 salário mínimo).</p>
+          </div>
+          <div class="card">
+            <h3>Nota de corte real (2023)</h3>
+            <p>O mínimo do edital (60 pontos) não aprovou ninguém: o último classificado dentro das vagas somou
+               entre 148,75 e 165 pontos de 200 (objetiva + redação). Em Salvador, 151,25 (homens) e 153,75 (mulheres).</p>
+          </div>
+          <div class="card">
+            <h3>Salário de Soldado</h3>
+            <p>Soldo + gratificação (GAP): cerca de R$ 3.134 a R$ 4.719 conforme a referência, mais auxílio-fardamento
+               (valores da Lei estadual nº 14.890/2025). A carreira de praças vai de Soldado a Subtenente.</p>
+          </div>
+        </div>
+        <h3 class="mt">Fontes</h3>
+        <p style="color:var(--muted);font-size:.95rem">
+          Edital SAEB/05/2022 (FCC) · Raio-x da prova de Soldado PM-BA 2023 (Rumo Concursos) ·
+          Portaria nº 113-CG/2026 (novo TAF) · Lei estadual nº 14.890/2025 (remuneração) ·
+          Lei estadual nº 7.990/2001 (Estatuto dos Policiais Militares da Bahia).
+          Questões desta plataforma são autorais, criadas no estilo da FCC para fins de estudo — não são questões oficiais da banca.
+        </p>
+      </section>
+
+      <footer>
+        <strong>Curso Preparatório PMBA</strong> — plataforma independente de estudos para o concurso de Soldado da Polícia Militar da Bahia,
+        sem vínculo oficial com a PM-BA, o Governo do Estado da Bahia ou a FCC.<br />
+        Conteúdo baseado no edital SAEB/05/2022 (FCC); questões autorais criadas no estilo da banca, para fins de estudo.<br />
+        Bons estudos — e até a farda!
+      </footer>
+    </main>
+
+    <script>
+    "use strict";
+    /* ============ MATÉRIAS ============ */
+    var MATERIAS = [
+      { id: "port",  nome: "Língua Portuguesa", bloco: "gerais", qtdProva: 10, prioridade: "Alta" },
+      { id: "mat",   nome: "Matemática", bloco: "gerais", qtdProva: 8, prioridade: "Alta" },
+      { id: "hist",  nome: "História do Brasil e da Bahia", bloco: "gerais", qtdProva: 8, prioridade: "Média-alta" },
+      { id: "geo",   nome: "Geografia do Brasil e da Bahia", bloco: "gerais", qtdProva: 8, prioridade: "Média" },
+      { id: "atual", nome: "Atualidades", bloco: "gerais", qtdProva: 8, prioridade: "Média" },
+      { id: "info",  nome: "Informática", bloco: "gerais", qtdProva: 8, prioridade: "Média" },
+      { id: "const", nome: "Direito Constitucional", bloco: "especificos", qtdProva: 5, prioridade: "Alta" },
+      { id: "dh",    nome: "Direitos Humanos", bloco: "especificos", qtdProva: 5, prioridade: "Alta" },
+      { id: "adm",   nome: "Direito Administrativo", bloco: "especificos", qtdProva: 5, prioridade: "Alta" },
+      { id: "penal", nome: "Direito Penal", bloco: "especificos", qtdProva: 5, prioridade: "Alta" },
+      { id: "igual", nome: "Igualdade Racial e de Gênero", bloco: "especificos", qtdProva: 5, prioridade: "Alta" },
+      { id: "pm",    nome: "Direito Penal Militar", bloco: "especificos", qtdProva: 5, prioridade: "Alta" }
+    ];
+    function materia(id) { for (var i = 0; i < MATERIAS.length; i++) if (MATERIAS[i].id === id) return MATERIAS[i]; return null; }
+
+    /* ============ BANCO DE QUESTÕES (autorais, estilo FCC) ============ */
+    var QUESTOES = [
+    /* ---------- PORTUGUÊS ---------- */
+    { s:"port", t:"Crase", q:"Assinale a alternativa que preenche corretamente as lacunas:\n\"Chegaremos ___ Bahia ___ uma hora da tarde e, em seguida, iremos ___ casa de um amigo.\"",
+      o:["à – à – à","à – à – a","à – a – à","a – a – à","a – à – a"], a:0,
+      e:"Bahia admite artigo definido (\"a Bahia\"), logo há crase; hora determinada pede crase (\"à uma hora\"); \"casa\" determinada pelo adjunto \"de um amigo\" também pede crase." },
+    { s:"port", t:"Vozes verbais", q:"Transpondo para a voz passiva analítica a frase \"Os policiais prenderam o suspeito em flagrante\", obtém-se:",
+      o:["Prendeu-se o suspeito em flagrante.","O suspeito foi preso em flagrante pelos policiais.","O suspeito era preso em flagrante pelos policiais.","O suspeito foi preso em flagrante.","O suspeito foi prendido em flagrante pelos policiais."], a:1,
+      e:"Na passiva analítica, o objeto direto vira sujeito, o verbo vai para ser + particípio no mesmo tempo (pretérito perfeito: \"foi preso\") e o sujeito vira agente da passiva." },
+    { s:"port", t:"Concordância verbal", q:"Assinale a alternativa que preenche corretamente a lacuna:\n\"___ muitos candidatos inscritos para o concurso da Polícia Militar.\"",
+      o:["Haveram","Existia","Havia","Hão","Haviam"], a:2,
+      e:"O verbo \"haver\" com sentido de \"existir\" é impessoal e fica na 3ª pessoa do singular: \"Havia muitos candidatos\"." },
+    { s:"port", t:"Pronomes", q:"Assinale a alternativa gramaticalmente correta:",
+      o:["Ele entregou o documento para mim mesmo assinar.","Ele entregou o documento para mim assinar.","Ele entregou o documento para mim assinar ele.","Ele entregou o documento para eu assinar.","Ele entregou o documento para eu mesmo assinar ele."], a:3,
+      e:"Depois da preposição \"para\", quando o pronome é sujeito do infinitivo, usa-se o pronome reto: \"para eu assinar\". \"Mim\" não pode ser sujeito." },
+    { s:"port", t:"Regência verbal", q:"O verbo \"assistir\", no sentido de presenciar/estar presente, é transitivo indireto. Está correta a frase:",
+      o:["O soldado assistiu o treinamento de tiro.","O soldado assistiu no treinamento de tiro.","O soldado assistiu pelo treinamento de tiro.","O soldado assistiu do treinamento de tiro.","O soldado assistiu ao treinamento de tiro."], a:4,
+      e:"\"Assistir\" no sentido de presenciar exige a preposição \"a\": assistir ao treinamento, ao jogo, à aula." },
+    { s:"port", t:"Pontuação", q:"Na frase \"Soldados, mantenham a formação!\", a vírgula foi empregada para:",
+      o:["isolar o vocativo","isolar um aposto explicativo","separar o sujeito do predicado","separar orações coordenadas","indicar a omissão de um verbo"], a:0,
+      e:"\"Soldados\" é vocativo — o termo usado para chamar/interpelar o interlocutor — e deve ser isolado por vírgula." },
+    { s:"port", t:"Sintaxe", q:"Assinale a alternativa em que se encontra uma oração sem sujeito:",
+      o:["Eles chegaram cedo ao batalhão.","Choveu durante toda a madrugada.","Alguém ligou para o quartel.","Nós estudamos o edital inteiro.","Os recrutas marcharam pelo pátio."], a:1,
+      e:"Verbos que indicam fenômeno da natureza (chover, nevar, trovejar) são impessoais: a oração não tem sujeito." },
+    { s:"port", t:"Interpretação de texto", q:"Leia o texto:\n\"Quem estuda um pouco por dia nem sempre percebe o próprio avanço. É como quem sobe uma escada longa olhando apenas para os pés: cada degrau parece igual ao anterior. Só quando para e olha para trás é que enxerga a altura que já venceu.\"\nDe acordo com o texto, o progresso nos estudos:",
+      o:["só existe quando é percebido de imediato","ocorre em grandes saltos, de uma vez","é gradual e muitas vezes só é notado em retrospectiva","depende de comparações com outros estudantes","é interrompido quando o estudante faz pausas"], a:2,
+      e:"A comparação com a escada mostra um avanço degrau a degrau, percebido apenas quando se \"olha para trás\" — ou seja, em retrospectiva." },
+    { s:"port", t:"Conjunções", q:"Na frase \"Embora estivesse exausto, o policial continuou o patrulhamento\", a conjunção \"embora\" expressa ideia de:",
+      o:["conclusão","causa","finalidade","concessão","condição"], a:3,
+      e:"\"Embora\" é conjunção subordinativa concessiva: admite um fato contrário ao da oração principal sem impedir sua realização." },
+    { s:"port", t:"Reescrita de frases", q:"Assinale a alternativa que reescreve, mantendo o sentido original, a frase: \"Apesar de a prova ser difícil, muitos candidatos foram aprovados.\"",
+      o:["A prova era tão difícil que muitos candidatos foram aprovados.","Muitos candidatos foram aprovados porque a prova era difícil.","Como a prova era difícil, muitos candidatos foram aprovados.","Se a prova fosse difícil, muitos candidatos seriam aprovados.","Conquanto a prova fosse difícil, muitos candidatos foram aprovados."], a:4,
+      e:"\"Apesar de\" e \"conquanto\" são concessivas e mantêm a relação de contraste. As demais alternativas mudam a relação lógica (causa, consequência, condição)." },
+    { s:"port", t:"Acentuação e ortografia", q:"Segundo o Novo Acordo Ortográfico, está grafada corretamente a palavra:",
+      o:["pôde","análize","idéia","vôo","heróico"], a:0,
+      e:"\"Pôde\" mantém o acento diferencial (pretérito de \"poder\" × presente \"pode\"). Perderam o acento: voo, ideia, heroico; \"análise\" é com s." },
+    { s:"port", t:"Significação das palavras", q:"Assinale a alternativa que preenche corretamente a lacuna:\n\"A ___ de treinamento dos novos soldados começará às 8 horas.\"",
+      o:["censsão","sessão","cessão de direitos","cessão","seção"], a:1,
+      e:"\"Sessão\" é o intervalo de tempo de uma reunião ou atividade. \"Seção\" é divisão/repartição; \"cessão\" é ato de ceder." },
+    /* ---------- MATEMÁTICA ---------- */
+    { s:"mat", t:"Razão e proporção", q:"Um instrutor vai distribuir 240 questões de treino entre 3 grupos de alunos, em partes diretamente proporcionais a 2, 3 e 5. O maior grupo receberá:",
+      o:["120 questões","144 questões","48 questões","96 questões","72 questões"], a:0,
+      e:"Soma das partes: 2+3+5 = 10. Cada parte vale 240 ÷ 10 = 24. Maior grupo: 5 × 24 = 120 questões." },
+    { s:"mat", t:"Sistemas de equações", q:"Duas camisas e uma calça custam, juntas, R$ 190,00. Uma camisa e duas calças custam, juntas, R$ 230,00. O preço de uma calça é:",
+      o:["R$ 110,00","R$ 90,00","R$ 50,00","R$ 80,00","R$ 70,00"], a:1,
+      e:"2x + y = 190 e x + 2y = 230. Da primeira, y = 190 − 2x. Substituindo: x + 2(190 − 2x) = 230 → −3x = −150 → x = 50 (camisa). Logo, y = 190 − 100 = R$ 90,00 (calça)." },
+    { s:"mat", t:"Sequências", q:"Uma sequência de figuras é montada com palitos de fósforo: a 1ª figura usa 4 palitos, a 2ª usa 7, a 3ª usa 10, e assim por diante, sempre somando 3 palitos a cada nova figura. A 20ª figura usará:",
+      o:["57 palitos","60 palitos","61 palitos","67 palitos","63 palitos"], a:2,
+      e:"É uma PA de a1 = 4 e razão 3. a20 = 4 + 19 × 3 = 4 + 57 = 61 palitos." },
+    { s:"mat", t:"Análise combinatória", q:"Certo código é formado por 3 letras distintas escolhidas entre as 26 letras do alfabeto. O número de códigos diferentes que podem ser formados é:",
+      o:["78","17.576","650","15.600","19.500"], a:3,
+      e:"Sem repetição e com ordem importando: 26 × 25 × 24 = 15.600 códigos." },
+    { s:"mat", t:"Equação do 2º grau", q:"A soma das raízes da equação x² − 5x + 6 = 0 é igual a:",
+      o:["11","−6","6","−5","5"], a:4,
+      e:"Nas equações do tipo ax² + bx + c = 0, a soma das raízes é −b/a = −(−5)/1 = 5. (As raízes são 2 e 3.)" },
+    { s:"mat", t:"Trigonometria", q:"Uma rampa de acesso tem 10 metros de comprimento e faz um ângulo de 30° com o solo. A altura que a rampa alcança é de:\n(Dado: sen 30° = 0,5)",
+      o:["5 m","10 m","20 m","8,6 m","2,5 m"], a:0,
+      e:"sen 30° = altura ÷ comprimento → 0,5 = h ÷ 10 → h = 5 m." },
+    { s:"mat", t:"Geometria plana", q:"Um terreno em forma de trapézio tem bases de 8 m e 12 m e altura de 5 m. Sua área é de:",
+      o:["60 m²","50 m²","80 m²","40 m²","100 m²"], a:1,
+      e:"Área do trapézio = (base maior + base menor) × altura ÷ 2 = (12 + 8) × 5 ÷ 2 = 50 m²." },
+    { s:"mat", t:"Geometria espacial", q:"Um tanque em forma de cilindro tem raio da base de 3 m e altura de 10 m. Seu volume é de:\n(Use π = 3)",
+      o:["90 m³","900 m³","270 m³","180 m³","300 m³"], a:2,
+      e:"V = π × r² × h = 3 × 9 × 10 = 270 m³." },
+    { s:"mat", t:"Porcentagem", q:"Um produto que custava R$ 250,00 foi vendido com desconto de 20%. O valor pago pelo comprador foi de:",
+      o:["R$ 230,00","R$ 180,00","R$ 210,00","R$ 200,00","R$ 190,00"], a:3,
+      e:"Desconto: 20% de 250 = R$ 50,00. Valor pago: 250 − 50 = R$ 200,00." },
+    { s:"mat", t:"Progressão aritmética", q:"Em uma progressão aritmética de primeiro termo 3 e razão 4, o 15º termo é:",
+      o:["63","67","51","55","59"], a:4,
+      e:"a15 = a1 + 14 × r = 3 + 14 × 4 = 3 + 56 = 59." },
+    { s:"mat", t:"Probabilidade", q:"Em uma urna há 4 bolas vermelhas e 6 bolas azuis, todas do mesmo tamanho. Retirando-se uma bola ao acaso, a probabilidade de ela ser vermelha é de:",
+      o:["2/5","1/2","3/5","2/3","1/5"], a:0,
+      e:"Total de bolas: 10. Favoráveis: 4. Probabilidade = 4/10 = 2/5." },
+    { s:"mat", t:"Funções", q:"Seja a função f(x) = 3x − 7, definida para os números reais. O valor de f(5) é:",
+      o:["9","8","7","5","6"], a:1,
+      e:"f(5) = 3 × 5 − 7 = 15 − 7 = 8." },
+    /* ---------- HISTÓRIA ---------- */
+    { s:"hist", t:"Sabinada", q:"A Sabinada (1837–1838), revolta ocorrida em Salvador durante o Período Regencial, caracterizou-se por:",
+      o:["proclamar uma república provisória na Bahia até a maioridade de D. Pedro II","ser um levante exclusivo de escravizados muçulmanos","exigir o fim imediato do tráfico negreiro no Atlântico","lutar pela anexação da Bahia a Portugal","defender a volta de D. Pedro I ao trono"], a:0,
+      e:"Liderada por Francisco Sabino, a Sabinada proclamou a República Baiana, de caráter provisório — duraria até D. Pedro II atingir a maioridade." },
+    { s:"hist", t:"Revolta dos Malês", q:"A Revolta dos Malês, ocorrida em Salvador em 1835, foi:",
+      o:["uma revolta de soldados contra o atraso do soldo","a maior revolta urbana de escravizados do Brasil, liderada por africanos muçulmanos","um movimento de senhores de engenho contra os impostos coloniais","um conflito entre portugueses e brasileiros pela independência","uma conspiração de alfaiates por igualdade racial"], a:1,
+      e:"Os malês eram africanos escravizados de religião islâmica (principalmente nagôs). O levante de janeiro de 1835 foi a maior revolta escrava urbana do país." },
+    { s:"hist", t:"Capitanias Hereditárias", q:"O sistema de Capitanias Hereditárias, implantado a partir de 1534, consistia em:",
+      o:["entregar toda a administração à Igreja Católica","proibir a escravidão nas terras doadas","dividir a colônia em faixas de terra doadas a particulares, que deviam colonizá-las por conta própria","eleger governadores por voto dos colonos","criar cidades muradas ao longo do litoral"], a:2,
+      e:"A Coroa doou lotes (capitanias) a donatários, que recebiam direitos e deveres de administrar, povoar e explorar a terra às próprias custas." },
+    { s:"hist", t:"Conjuração Baiana", q:"A Conjuração Baiana (1798), também chamada de Revolta dos Alfaiates, defendia, entre outras ideias:",
+      o:["o aumento dos impostos sobre o comércio","a volta da Bahia ao domínio espanhol","a expulsão dos portugueses de Portugal continental","a independência, a república e a abolição da escravidão","a manutenção da escravidão e da monarquia"], a:3,
+      e:"Influenciada pelo Iluminismo e pela Revolução Francesa, a Conjuração Baiana foi um movimento popular que defendia república, independência e o fim da escravidão." },
+    { s:"hist", t:"Guerra de Canudos", q:"A Guerra de Canudos (1896–1897), no sertão da Bahia, envolveu:",
+      o:["adeptos da Proclamação da República no interior do estado","tropas portuguesas que resistiam à independência","escravizados fugidos que fundaram um quilombo no litoral","soldados baianos em guerra contra a Argentina","seguidores de Antônio Conselheiro, destruídos após expedições militares do Exército"], a:4,
+      e:"O arraial de Belo Monte, liderado por Antônio Conselheiro, resistiu a três expedições e foi destruído pela quarta, em 1897." },
+    { s:"hist", t:"Independência da Bahia", q:"A Independência da Bahia é comemorada em 2 de julho porque, em 1823, nessa data:",
+      o:["as tropas portuguesas foram definitivamente expulsas de Salvador","D. Pedro I proclamou a independência às margens do Ipiranga","a Bahia aderiu formalmente ao Império espanhol","ocorreu a batalha do Jenipapo","foi assinado o tratado de reconhecimento por Portugal"], a:0,
+      e:"Mesmo após o 7 de setembro de 1822, tropas portuguesas permaneceram em Salvador. A expulsão definitiva ocorreu em 2 de julho de 1823." },
+    { s:"hist", t:"Tenentismo e Coluna Prestes", q:"A Coluna Prestes (1925–1927) foi:",
+      o:["a construção de uma ferrovia no sertão baiano","uma marcha militar rebelde que percorreu o interior do Brasil pregando reformas políticas","um movimento de fazendeiros paulistas pelo café","uma coluna de voluntários na Guerra do Paraguai","uma expedição científica ao rio São Francisco"], a:1,
+      e:"Ligada ao tenentismo, a coluna comandada por Luís Carlos Prestes marchou por cerca de 25 mil km pelo interior, denunciando o coronelismo e as oligarquias." },
+    { s:"hist", t:"Era Vargas", q:"Durante o Estado Novo (1937–1945), regime de Getúlio Vargas, ocorreu:",
+      o:["a promulgação da Constituição de 1946","a extinção dos sindicatos de trabalhadores","a outorga da Constituição de 1937 e a criação da CLT, em 1943","a abolição da censura à imprensa","o retorno imediato das eleições diretas para presidente"], a:2,
+      e:"O Estado Novo começou com a Constituição outorgada de 1937 (a \"Polaca\") e concentrou a legislação trabalhista na CLT, de 1943." },
+    { s:"hist", t:"Escravidão e abolição", q:"A abolição da escravidão no Brasil ocorreu em 13 de maio de 1888, por meio da:",
+      o:["Lei dos Sexagenários","Lei do Ventre Livre","Lei Eusébio de Queirós","Lei Áurea","Lei de Terras"], a:3,
+      e:"A Lei Áurea, assinada pela Princesa Isabel, declarou extinta a escravidão. Ventre Livre (1871) e Sexagenários (1885) foram etapas anteriores e parciais." },
+    { s:"hist", t:"Independência do Brasil", q:"O \"Dia do Fico\", em 9 de janeiro de 1822, refere-se à decisão de D. Pedro de:",
+      o:["proclamar a República","abdicar do trono em favor do filho","assinar a abertura dos portos","partir definitivamente para Portugal","permanecer no Brasil, desobedecendo às ordens das Cortes de Lisboa"], a:4,
+      e:"Pressionado a retornar a Portugal, D. Pedro declarou que ficaria no Brasil — episódio decisivo no caminho para a Independência, em setembro de 1822." },
+    { s:"hist", t:"Primeiro Reinado", q:"A Constituição de 1824, a primeira do Brasil, instituiu um quarto poder, exclusivo do Império brasileiro, denominado:",
+      o:["Poder Moderador","Poder Legislativo","Poder Judiciário","Poder Constituinte","Poder Executivo"], a:0,
+      e:"O Poder Moderador era exercido pelo imperador e estava \"acima\" dos demais, permitindo-lhe, por exemplo, dissolver a Câmara dos Deputados." },
+    { s:"hist", t:"Brasil pós-1964", q:"Após o fim do regime militar, o primeiro presidente civil eleito pelo voto direto popular foi:",
+      o:["José Sarney","Fernando Collor de Mello","Tancredo Neves","Fernando Henrique Cardoso","Itamar Franco"], a:1,
+      e:"Tancredo Neves (1985) foi eleito pelo Colégio Eleitoral e faleceu antes da posse, assumindo José Sarney. A primeira eleição direta foi a de 1989, vencida por Fernando Collor." },
+    /* ---------- GEOGRAFIA ---------- */
+    { s:"geo", t:"Relevo brasileiro", q:"Sobre as formas de relevo do Brasil, é correto afirmar que:",
+      o:["predominam planaltos e depressões, com planícies de menor extensão","as planícies ocupam a maior parte do território","não existem depressões no território brasileiro","o país possui cadeias montanhosas acima de 5.000 m","o relevo brasileiro é formado apenas por planícies costeiras"], a:0,
+      e:"O Brasil é um país de planaltos de altitudes modestas e extensas depressões; as planícies (Amazônica, Pantanal, costeira) ocupam área menor." },
+    { s:"geo", t:"Semiárido", q:"O clima semiárido, predominante no sertão baiano, caracteriza-se por:",
+      o:["baixas temperaturas o ano inteiro","altas temperaturas e chuvas escassas e irregulares","chuvas abundantes e regulares o ano todo","neve frequente no inverno","umidade elevada e rios perenes em toda a região"], a:1,
+      e:"O semiárido tem precipitação baixa e mal distribuída, com longos períodos de estiagem — é o clima do Polígono das Secas, onde predomina a caatinga." },
+    { s:"geo", t:"Rio São Francisco", q:"Sobre o rio São Francisco, é correto afirmar que:",
+      o:["não é utilizado para geração de energia elétrica","é um rio temporário, que seca por completo na estiagem","nasce na Serra da Canastra (MG) e deságua no Atlântico, entre Alagoas e Sergipe","atravessa apenas o estado da Bahia","nasce na Bahia e deságua no oceano Pacífico"], a:2,
+      e:"O \"Velho Chico\" nasce em Minas Gerais, atravessa a Bahia (onde fica a represa de Sobradinho) e deságua no Atlântico, na divisa AL/SE. É perene e grande gerador de energia." },
+    { s:"geo", t:"Matriz energética", q:"Na matriz energética brasileira (conjunto de todas as fontes de energia consumidas no país), a fonte de maior participação é:",
+      o:["energia solar","energia eólica","energia nuclear","petróleo e seus derivados","energia hidráulica"], a:3,
+      e:"Pegadinha clássica da FCC: na matriz elétrica, manda a hidráulica; mas na matriz energética total, que inclui combustíveis de transporte, a maior participação é do petróleo e derivados." },
+    { s:"geo", t:"Urbanização", q:"A região brasileira com o maior grau de urbanização e a maior concentração populacional é o:",
+      o:["Nordeste","Sul","Norte","Centro-Oeste","Sudeste"], a:4,
+      e:"O Sudeste concentra as maiores metrópoles (São Paulo, Rio de Janeiro, Belo Horizonte) e a maior parcela da população urbana do país." },
+    { s:"geo", t:"Biomas", q:"O único bioma exclusivamente brasileiro, adaptado ao clima semiárido, é:",
+      o:["Caatinga","Mata Atlântica","Amazônia","Cerrado","Pampa"], a:0,
+      e:"A Caatinga só existe no Brasil. Cerrado, Amazônia e Mata Atlântica se estendem por outros países sul-americanos." },
+    { s:"geo", t:"Chapada Diamantina", q:"A Chapada Diamantina, localizada na região central da Bahia, é historicamente conhecida por:",
+      o:["abrigar a maior usina nuclear do país","a exploração de diamantes e garimpos no século XIX","ser o maior porto exportador do estado","concentrar a produção de petróleo baiana","ser uma planície de inundação anual"], a:1,
+      e:"O nome vem do ciclo do diamante (e do ouro) no século XIX, em cidades como Lençóis e Mucugê. Hoje é área de ecoturismo, com o Parque Nacional da Chapada Diamantina." },
+    { s:"geo", t:"Agricultura na Bahia", q:"O oeste baiano (região de Barreiras e Luís Eduardo Magalhães) destaca-se nacionalmente pela:",
+      o:["produção de cacau no sistema cabruca","pecuária leiteira em pequenas propriedades","agricultura moderna de grãos, como soja e algodão, no cerrado","produção de cana-de-açúcar para exportação","extração de sal marinho"], a:2,
+      e:"O oeste da Bahia integra a fronteira agrícola do MATOPIBA, com produção mecanizada de soja, milho e algodão no cerrado. O cacau é típico do sul do estado (Ilhéus)." },
+    { s:"geo", t:"Mudanças climáticas", q:"O aumento do efeito estufa, associado às mudanças climáticas globais, é provocado principalmente pelo acúmulo na atmosfera de gases como:",
+      o:["hélio e argônio","vapor de água, apenas","ozônio estratosférico","dióxido de carbono e metano","oxigênio e nitrogênio"], a:3,
+      e:"CO₂ (queima de combustíveis fósseis e desmatamento) e metano (pecuária, resíduos) são os principais gases de efeito estufa de origem humana." },
+    { s:"geo", t:"Energia eólica", q:"A Bahia se destaca no cenário nacional da geração de energia eólica porque:",
+      o:["é o estado mais frio do Brasil","não possui nenhuma outra fonte de energia","seus ventos vêm exclusivamente do oceano Pacífico","possui as maiores hidrelétricas do país","o interior do estado tem ventos fortes e constantes, ideais para parques eólicos"], a:4,
+      e:"A Bahia está entre os maiores geradores eólicos do Brasil, com grandes parques no interior (regiões de Caetité, Guanambi e Sento Sé, entre outras)." },
+    { s:"geo", t:"Hidrografia da Bahia", q:"O maior rio genuinamente baiano — que nasce e deságua dentro do estado, na Baía de Todos-os-Santos — é o rio:",
+      o:["Paraguaçu","São Francisco","Contas","Jequitinhonha","Grande"], a:0,
+      e:"O Paraguaçu nasce na Chapada Diamantina e deságua na Baía de Todos-os-Santos, sendo o maior rio totalmente baiano. O São Francisco nasce em Minas Gerais." },
+    { s:"geo", t:"Clima", q:"As brisas marítima e terrestre, cobradas em provas da FCC, são ventos locais causados por:",
+      o:["erupções vulcânicas submarinas","diferenças de aquecimento entre a terra e o mar ao longo do dia e da noite","movimento de rotação da Lua","variações da maré oceânica","correntes marítimas polares"], a:1,
+      e:"Durante o dia, a terra aquece mais rápido e o vento sopra do mar para a terra (brisa marítima); à noite, o processo se inverte (brisa terrestre)." },
+    /* ---------- ATUALIDADES ---------- */
+    { s:"atual", t:"Globalização", q:"Entre as características do processo de globalização, destaca-se:",
+      o:["a crescente interdependência entre economias, culturas e comunicações no mundo","o fim do comércio internacional","a eliminação das empresas multinacionais","o isolamento econômico dos países","a proibição de fluxos migratórios"], a:0,
+      e:"Globalização é a intensificação da integração econômica, cultural e informacional entre países — tema expresso do edital." },
+    { s:"atual", t:"Tecnologia e sociedade", q:"O conceito de \"exclusão digital\" refere-se:",
+      o:["à proibição do uso de celulares em escolas","à desigualdade de acesso às tecnologias de informação e comunicação entre grupos sociais","à exclusão de arquivos em computadores","ao desligamento programado de aparelhos antigos","à censura de conteúdos na internet"], a:1,
+      e:"Exclusão digital é a falta de acesso (ou de letramento) a internet, dispositivos e serviços digitais, que aprofunda desigualdades sociais." },
+    { s:"atual", t:"Migrações", q:"A Operação Acolhida, criada pelo governo federal em 2018, é uma ação humanitária voltada ao atendimento e à interiorização de migrantes:",
+      o:["ucranianos, pelo aeroporto de Guarulhos","afegãos, na fronteira com o Paquistão","venezuelanos, principalmente a partir de Roraima","haitianos, pelo porto de Santos","sírios, pelo litoral da Bahia"], a:2,
+      e:"A Operação Acolhida recebe venezuelanos que entram por Pacaraima (RR) e promove a interiorização para outros estados. Migrações são tema recorrente nas provas da PM-BA." },
+    { s:"atual", t:"Migrações e refúgio", q:"Em 2021, o Brasil passou a conceder visto humanitário a nacionais de qual país, após a retomada do poder pelo Talibã?",
+      o:["Haiti","Venezuela","Síria","Afeganistão","Ucrânia"], a:3,
+      e:"Com a volta do Talibã ao poder em 2021, o Brasil instituiu o visto de acolhida humanitária para afegãos — questão de refugiados caiu na prova de 2023." },
+    { s:"atual", t:"Meio ambiente", q:"O Acordo de Paris, adotado em 2015, é um tratado internacional que tem como objetivo central:",
+      o:["transferir a sede da ONU para a França","proibir totalmente o uso de petróleo no mundo","extinguir as usinas nucleares até 2030","criar uma moeda única mundial","limitar o aquecimento global, mantendo o aumento da temperatura bem abaixo de 2 °C"], a:4,
+      e:"Assinado por quase 200 países, o Acordo de Paris busca conter o aumento da temperatura média global, com esforços para limitá-lo a 1,5 °C." },
+    { s:"atual", t:"Tecnologia", q:"Nos últimos anos, o avanço da inteligência artificial generativa (capaz de criar textos, imagens e vídeos) intensificou debates sobre:",
+      o:["regulação, desinformação, direitos autorais e impactos no mercado de trabalho","a extinção dos livros impressos","a volta das máquinas de escrever","a proibição de computadores pessoais","o fim da internet no mundo"], a:0,
+      e:"Ferramentas de IA generativa levantaram discussões sobre fake news, autoria, privacidade e substituição de tarefas — pauta constante de atualidades." },
+    { s:"atual", t:"Relações internacionais", q:"Atualmente, o maior parceiro comercial do Brasil — principal destino das exportações e origem das importações brasileiras — é:",
+      o:["Estados Unidos","China","Argentina","Alemanha","Japão"], a:1,
+      e:"A China é o maior parceiro comercial do Brasil desde 2009, comprando principalmente soja, minério de ferro e petróleo." },
+    { s:"atual", t:"Cultura e diversidade", q:"O conceito de multiculturalidade, previsto no edital, refere-se:",
+      o:["à separação obrigatória entre grupos culturais","à imposição de uma cultura única sobre as demais","à coexistência e ao reconhecimento de diferentes culturas em uma mesma sociedade","à proibição de manifestações culturais estrangeiras","ao fim das culturas regionais"], a:2,
+      e:"Multiculturalidade é a convivência de múltiplas culturas com reconhecimento e respeito à diversidade — conceito, efeitos e implicações são tema do edital." },
+    { s:"atual", t:"Sociedade e trabalho", q:"Entre as transformações recentes no mundo do trabalho no Brasil e no mundo, intensificadas a partir da pandemia de covid-19, destaca-se:",
+      o:["o retorno massivo ao trabalho rural","a extinção dos empregos formais urbanos","a jornada única de 12 horas em todos os setores","a expansão do home office e das plataformas digitais de trabalho","a proibição legal do trabalho remoto"], a:3,
+      e:"A pandemia acelerou o trabalho remoto e o trabalho por aplicativos/plataformas, temas recorrentes de atualidades e de redação." },
+    { s:"atual", t:"Demografia", q:"Os resultados do Censo Demográfico 2022 do IBGE confirmaram, no Brasil, a tendência de:",
+      o:["predominância de crianças de até 5 anos","crescimento acelerado da população jovem","retorno da maioria da população ao campo","dobro da população em dez anos","envelhecimento da população e redução do ritmo de crescimento populacional"], a:4,
+      e:"O Censo 2022 mostrou crescimento populacional menor que o esperado e envelhecimento progressivo — menos jovens, mais idosos." },
+    { s:"atual", t:"Economia e tecnologia", q:"O Pix, sistema criado pelo Banco Central e lançado em novembro de 2020, é:",
+      o:["um meio de pagamento instantâneo que funciona 24 horas, todos os dias","uma criptomoeda privada brasileira","um cartão de crédito estatal","uma rede social de pagamentos entre bancos","um imposto sobre transações bancárias"], a:0,
+      e:"O Pix permite transferências e pagamentos em segundos, a qualquer hora, e mudou os hábitos de pagamento no país — tema típico de atualidades e informática." },
+    { s:"atual", t:"Desinformação", q:"O fenômeno das \"fake news\" preocupa autoridades e plataformas porque:",
+      o:["não têm qualquer impacto na sociedade","a desinformação em massa pode influenciar eleições, saúde pública e a confiança nas instituições","são proibidas em todos os países desde 2010","elas existem apenas em jornais impressos","são notícias verdadeiras publicadas com atraso"], a:1,
+      e:"A circulação rápida de informações falsas pelas redes sociais afeta processos democráticos e campanhas de saúde — por isso é tema constante de prova e de redação." },
+    /* ---------- INFORMÁTICA ---------- */
+    { s:"info", t:"Suítes de escritório", q:"No LibreOffice, os aplicativos equivalentes ao Word, ao Excel e ao PowerPoint do Microsoft Office são, respectivamente:",
+      o:["Writer, Calc e Impress","Writer, Impress e Calc","Impress, Writer e Calc","Calc, Writer e Impress","Base, Calc e Draw"], a:0,
+      e:"Writer = textos (Word), Calc = planilhas (Excel), Impress = apresentações (PowerPoint). As suítes LibreOffice foram o assunto mais cobrado de Informática em 2023." },
+    { s:"info", t:"Planilhas", q:"Em uma planilha do Excel, a fórmula =SOMA(A1:A5) calcula:",
+      o:["a soma das células A1 e A5, apenas","a soma dos valores das células A1 até A5","apenas o valor da célula A1","a média das células A1 e A5","o produto das células A1 e A5"], a:1,
+      e:"Os dois-pontos indicam intervalo: A1:A5 abrange A1, A2, A3, A4 e A5. Já o ponto e vírgula separa argumentos ou células isoladas." },
+    { s:"info", t:"Planilhas", q:"Para calcular a média aritmética dos valores contidos nas células B3 até B6 de uma planilha do LibreOffice Calc, deve-se usar a fórmula:",
+      o:["=MÉDIA(B3;B6)","=TOTAL(B3:B6)","=MEDIA(B3:B6)","=SOMA(B3:B6)","=MEDIA(B3+B6)"], a:2,
+      e:"No Calc em português, a função é MÉDIA; com o intervalo indicado por dois-pontos: =MÉDIA(B3:B6). (O sistema aceita a grafia sem acento em algumas versões.)" },
+    { s:"info", t:"Windows", q:"No Windows 10, o Gerenciador de Tarefas — que permite ver e encerrar programas em execução — pode ser aberto diretamente pelo atalho:",
+      o:["Ctrl + P","Ctrl + Alt + Del, apenas","Alt + F4","Ctrl + Shift + Esc","Windows + L"], a:3,
+      e:"Ctrl + Shift + Esc abre o Gerenciador de Tarefas diretamente. Ctrl + Alt + Del abre a tela de segurança, onde ele também pode ser acessado." },
+    { s:"info", t:"Linux", q:"Em um terminal Linux, o comando utilizado para criar um novo diretório (pasta) é:",
+      o:["md","ls","rmdir","cd","mkdir"], a:4,
+      e:"mkdir (make directory) cria pastas no Linux. \"md\" é comando do Windows; cd navega entre pastas; ls lista o conteúdo." },
+    { s:"info", t:"Redes", q:"No prompt de comando do Windows, o comando que exibe as configurações de rede do computador, incluindo o endereço IP, é:",
+      o:["ipconfig","format","dir","tasklist","ping"], a:0,
+      e:"ipconfig mostra endereço IP, máscara de sub-rede e gateway. Caiu na prova de 2023 e já havia caído em 2020." },
+    { s:"info", t:"Atalhos de teclado", q:"O atalho Alt + F4, no Windows, tem a função de:",
+      o:["abrir o menu Iniciar","fechar a janela ou o programa ativo","renomear o arquivo selecionado","atualizar a página","capturar a tela inteira"], a:1,
+      e:"Alt + F4 fecha a janela/programa em uso (e, na área de trabalho, abre as opções de desligamento). F2 renomeia; F5 atualiza." },
+    { s:"info", t:"Atalhos de teclado", q:"Para desfazer a última ação realizada em editores de texto e planilhas, o atalho padrão é:",
+      o:["Ctrl + B","Ctrl + R","Ctrl + Z","Ctrl + Y","Ctrl + X"], a:2,
+      e:"Ctrl + Z desfaz; Ctrl + Y (ou Ctrl + Shift + Z) refaz. Ctrl + X recorta; Ctrl + C copia; Ctrl + V cola." },
+    { s:"info", t:"Computação em nuvem", q:"Computação em nuvem (cloud computing) é o modelo em que:",
+      o:["a internet deixa de ser necessária","os dados são guardados exclusivamente em pendrives","o computador funciona sem sistema operacional","recursos como armazenamento e programas são acessados pela internet, em servidores remotos","os arquivos ficam apenas no disco rígido do próprio computador"], a:3,
+      e:"Serviços como Google Drive, OneDrive e iCloud guardam dados em servidores remotos acessíveis pela internet — item expresso do edital." },
+    { s:"info", t:"Correio eletrônico", q:"Ao enviar um e-mail, o campo \"Cco\" (cópia oculta) 
