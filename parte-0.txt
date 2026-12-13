@@ -408,6 +408,40 @@
       .video-info .tema { align-self: flex-start; }
       .video-info .yt-link { margin-top: auto; font-weight: 600; color: var(--gold-ink); text-decoration: none; font-size: .92rem; }
       .video-info .yt-link:hover { text-decoration: underline; }
+
+      /* ===== v5 UNIFICAÇÃO — PLANO + PROGRESSO SALVO ===== */
+      .dia-btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 16px; }
+      .dia-btns button {
+        border: 1.5px solid var(--line); background: var(--surface); color: var(--ink);
+        border-radius: 999px; padding: 8px 14px; min-height: 44px; cursor: pointer;
+        font: 600 .98rem "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .04em;
+      }
+      .dia-btns button.sel { background: var(--gold); border-color: var(--gold); color: #141408; }
+      .dia-btns button .hj { display: block; font-size: .68rem; letter-spacing: .06em; }
+      .bloco-plano {
+        display: flex; gap: 12px; align-items: center; flex-wrap: wrap;
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 12px 16px; margin-bottom: 10px;
+      }
+      .bloco-plano .hora { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.05rem; min-width: 108px; }
+      .bloco-plano .oque { flex: 1 1 200px; }
+      .bloco-plano .oque .nome { font-weight: 600; }
+      .bloco-plano .oque .det { color: var(--muted); font-size: .9rem; }
+      .bloco-plano.feito { opacity: .72; border-color: var(--ok); }
+      .bloco-plano.feito .nome { text-decoration: line-through; }
+      .btn-mini { min-height: 40px; padding: 6px 14px; font-size: .95rem; }
+      .btn-mini.feito { background: var(--ok); }
+      .salvo-aviso {
+        display: flex; gap: 10px; align-items: flex-start;
+        background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 12px 16px; font-size: .95rem; margin-bottom: 18px;
+      }
+      .hist-item { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 9px 0; border-bottom: 1px solid var(--line); }
+      .hist-item:last-child { border-bottom: 0; }
+      input.nota-in {
+        width: 110px; padding: 10px 12px; border-radius: 10px; border: 1.5px solid var(--line);
+        background: var(--surface); color: var(--ink); font: inherit; min-height: 48px;
+      }
     </style>
   </head>
   <body>
@@ -425,11 +459,13 @@
           </div>
           <div>
             <div class="nome">Curso Preparatório PMBA</div>
-            <div class="sub">Soldado PM-BA · Banca FCC · Plataforma oficial de estudos</div>
+            <div class="sub">Soldado PM-BA · Edital base SAEB/05/2022 (FCC) · Plataforma de estudos</div>
           </div>
         </div>
         <nav class="abas" id="abas">
           <button data-view="inicio" class="ativa">Início</button>
+          <button data-view="plano">Plano de estudos</button>
+          <button data-view="progresso">Meu progresso</button>
           <button data-view="simulado">Simulado 80 questões</button>
           <button data-view="relampago">Relâmpago 10Q</button>
           <button data-view="treino">Treino por matéria</button>
@@ -472,14 +508,23 @@
           </div>
         </div>
 
+        <div class="card" id="painel-hoje" style="margin-bottom:20px">
+          <h3>Seu dia de hoje</h3>
+          <div id="painel-hoje-corpo"><p style="color:var(--muted)">Carregando seu plano e sua revisão do dia…</p></div>
+          <div class="acoes">
+            <button class="btn ouro" data-ir="plano">Abrir o plano de hoje</button>
+            <button class="btn fantasma" data-ir="progresso">Ver meu progresso</button>
+          </div>
+        </div>
+
         <div class="grade c3">
           <div class="card"><div class="num" id="stat-banco">0</div><div class="rot">questões autorais estilo FCC no banco</div></div>
           <div class="card"><div class="num">12</div><div class="rot">matérias completas do edital, com aula de cada uma</div></div>
           <div class="card"><div class="num" id="stat-flash">0</div><div class="rot">flashcards de lei seca, prazos, penas e fórmulas</div></div>
         </div>
         <div class="grade c3" style="margin-top:14px">
-          <div class="card"><div class="num" id="stat-respondidas">0</div><div class="rot">questões que você respondeu nesta visita</div></div>
-          <div class="card"><div class="num" id="stat-acerto">—</div><div class="rot">seu acerto geral nesta visita</div></div>
+          <div class="card"><div class="num" id="stat-respondidas">0</div><div class="rot">questões respondidas por você — salvo neste aparelho</div></div>
+          <div class="card"><div class="num" id="stat-acerto">—</div><div class="rot">seu acerto geral — salvo neste aparelho</div></div>
           <div class="card"><div class="num">80 + redação</div><div class="rot">formato completo da prova: objetiva de 100 pontos e redação de 100 pontos</div></div>
         </div>
 
@@ -521,7 +566,8 @@
         <div class="grade c2">
           <div class="card">
             <h3>Quem vai fazer o próximo concurso de Soldado</h3>
-            <p>Um novo concurso com 2.500 vagas de Soldado foi autorizado e o edital pode sair a qualquer momento.
+            <p>Um novo concurso com 2.500 vagas de Soldado foi anunciado em junho de 2026 e a banca está em contratação
+               (situação verificada em 13/12/2026), com previsão de edital entre dezembro de 2026 e fevereiro de 2027.
                Quem começa antes do edital estuda sem correria: esta plataforma foi feita para você chegar ao dia da
                prova com o conteúdo fechado e o ritmo de prova treinado.</p>
           </div>
@@ -594,7 +640,78 @@
           <strong>Transparência:</strong> o Curso Preparatório PMBA é uma <strong>plataforma independente de estudos</strong>,
           sem vínculo oficial com a Polícia Militar da Bahia, com o Governo do Estado ou com a banca FCC. O conteúdo é baseado no
           <strong>edital SAEB/05/2022 (FCC)</strong>, o último edital publicado, e será atualizado quando o novo edital sair.
-          As questões são autorais, criadas no estilo da banca para fins de estudo. Suas respostas ficam somente neste aparelho, enquanto a página estiver aberta.
+          As questões são autorais, criadas no estilo da banca para fins de estudo. Seu progresso (simulados, acertos por matéria,
+          caderno de erros, plano, videoaulas e flashcards) fica <strong>salvo neste aparelho e neste navegador</strong> — não vai para a nuvem,
+          não é compartilhado com ninguém e não acompanha você se trocar de celular ou limpar os dados do navegador.
+        </div>
+      </section>
+
+      <!-- PLANO DE ESTUDOS -->
+      <section class="view" id="view-plano">
+        <h2>Plano de estudos — planilha fechada da semana</h2>
+        <p>Nada de estudo aleatório: cada dia já vem fechado, é só seguir os blocos na ordem. De <strong>segunda a sexta são 5 horas por dia,
+           das 18h às 23h</strong>, divididas pelo peso de cada matéria na prova real de 2023 (Português, com 10 questões, tem 2 dias;
+           o bloco jurídico soma o maior tempo; Matemática vem logo atrás). Cada dia útil combina aula, questões, revisão espaçada e
+           caderno de erros. <strong>Fim de semana sem conteúdo novo:</strong> sábado é só o simulado completo de 80 questões + correção dos erros;
+           domingo é só simulado da matéria fraca/relâmpago + revisão dos erros da semana.</p>
+        <div class="salvo-aviso"><span aria-hidden="true">💾</span><span>Os blocos que você marcar como feitos ficam <strong>salvos neste aparelho e neste navegador</strong>.
+          Se você trocar de celular, usar outro navegador ou limpar os dados de navegação, as marcações não acompanham você.</span></div>
+        <div class="dia-btns" id="plano-dias"></div>
+        <p id="plano-info" style="font-weight:600"></p>
+        <div id="plano-blocos"></div>
+        <h3 class="mt">Sua semana num relance</h3>
+        <div class="card"><table><thead><tr><th>Dia</th><th class="num">Blocos feitos</th><th class="num">Carga</th><th class="num">Situação</th></tr></thead><tbody id="plano-semana"></tbody></table></div>
+        <div class="acoes">
+          <button class="btn ouro" data-ir="simulado">Ir para o simulado completo</button>
+          <button class="btn fantasma" data-ir="progresso">Ver meu progresso</button>
+        </div>
+      </section>
+
+      <!-- MEU PROGRESSO -->
+      <section class="view" id="view-progresso">
+        <h2>Meu progresso</h2>
+        <p>Tudo o que você faz na plataforma — simulados, treinos, erros, videoaulas e flashcards — fica registrado aqui,
+           com suas metas de aprovação: <strong>60+ acertos no simulado completo, redação 80+ e acerto geral acima de 75%</strong>.</p>
+        <div class="salvo-aviso"><span aria-hidden="true">💾</span><span><strong>Seu progresso fica salvo somente neste aparelho e neste navegador.</strong>
+          Ele não vai para a nuvem, não é compartilhado com ninguém e não aparece em outro celular ou computador.
+          Se limpar os dados do navegador, o progresso é apagado.</span></div>
+
+        <h3>Suas metas</h3>
+        <div class="grade c3" id="prog-metas"></div>
+
+        <h3 class="mt">Seus números</h3>
+        <div class="grade c3" id="prog-resumo"></div>
+
+        <h3 class="mt">Revisão do dia — caderno de erros</h3>
+        <p>As questões que você erra entram aqui e voltam para revisão em intervalos de <strong>1, 3, 7 e 14 dias</strong>.
+           Acertar a mesma questão 2 vezes seguidas em treinos ou simulados tira ela do caderno. Errou de novo? O ciclo recomeça.</p>
+        <div id="prog-erros"></div>
+
+        <h3 class="mt">Acerto por matéria</h3>
+        <div class="card"><table><thead><tr><th>Matéria</th><th class="num">Respondidas</th><th class="num">Acertos</th><th class="num">Acerto</th><th class="col-barra"></th></tr></thead><tbody id="prog-materias"></tbody></table></div>
+
+        <h3 class="mt">Redação — registre suas práticas</h3>
+        <div class="card">
+          <p>Escreveu uma redação de treino? Corrija pelos critérios da FCC (conteúdo, estrutura e expressão), estime sua nota de 0 a 100 e registre aqui.
+             A meta é <strong>80+</strong>. Suas redações registradas: <strong id="red-total">0</strong> · última nota: <strong id="red-ultima">—</strong></p>
+          <div class="acoes" style="align-items:center">
+            <label for="red-nota" style="font-weight:600">Nota estimada:</label>
+            <input class="nota-in" type="number" id="red-nota" min="0" max="100" step="1" placeholder="0–100" />
+            <button class="btn" id="btn-red-salvar">Registrar redação</button>
+          </div>
+          <p id="red-msg" style="color:var(--muted);margin:8px 0 0"></p>
+          <div class="acoes"><button class="btn fantasma" data-ir="redacao">Ir para a área de redação</button></div>
+        </div>
+
+        <h3 class="mt">Histórico</h3>
+        <div class="card" id="prog-historico"></div>
+
+        <h3 class="mt">Zona de perigo</h3>
+        <div class="card">
+          <p>Quer começar do zero neste aparelho? Apagar o progresso remove simulados, acertos, caderno de erros, marcações do plano,
+             videoaulas assistidas e flashcards dominados <strong>somente deste navegador</strong>. Não dá para desfazer.</p>
+          <div class="acoes"><button class="btn fantasma" id="btn-apagar-prog">Apagar todo o meu progresso</button></div>
+          <div id="apagar-confirm"></div>
         </div>
       </section>
 
@@ -875,9 +992,20 @@
       <!-- O CONCURSO -->
       <section class="view" id="view-concurso">
         <h2>O concurso de Soldado PM-BA</h2>
-        <div class="aviso"><strong>Base:</strong> edital SAEB/05/2022 (FCC). Novo concurso com 2.500 vagas de Soldado foi autorizado em 2026,
-          mas o edital ainda não foi publicado — datas e banca podem mudar. Confirme sempre no edital oficial quando sair.
+        <div class="aviso"><strong>Base:</strong> edital SAEB/05/2022 (FCC) — <strong>continua sendo o último edital de Soldado PM-BA publicado</strong>
+          (prova aplicada em 22/01/2023). Pesquisamos em 13/12/2026: <strong>não existe edital de Soldado de 2023, 2024 ou 2025</strong>.
+          O edital PMBA de 2024 foi para <strong>Oficial (CFO)</strong>, não para Soldado, e o Edital SAEB 03/2026 é de oficiais de saúde —
+          nenhum dos dois serve de base para Soldado. O novo concurso foi anunciado pelo Governo da Bahia em junho de 2026, mas o edital
+          ainda não saiu. Confirme sempre no edital oficial quando sair.
           O Curso Preparatório PMBA é uma plataforma independente de estudos, sem vínculo oficial com a PM-BA ou o Governo do Estado.</div>
+        <div class="card" style="margin-bottom:14px">
+          <h3>Situação do novo concurso — verificado em 13/12/2026</h3>
+          <p>• <strong>Anunciado/autorizado em junho de 2026:</strong> 2.700 vagas no total — <strong>2.500 para Soldado</strong> e 200 para Oficial (CFO).<br />
+             • <strong>Banca:</strong> ainda em contratação — em 18/11/2026 a própria PMBA informou que o certame de Soldado está nessa fase. A FCC foi a banca de 2022; a do novo concurso <strong>ainda não foi definida</strong>.<br />
+             • <strong>Previsão do edital:</strong> o comandante-geral fala em dezembro de 2026, com provas no fim de janeiro ou em fevereiro de 2027; o governador falou em edital até fevereiro de 2027, no máximo. <strong>São previsões de autoridades, não datas oficiais</strong> — nada de inscrição aberta por enquanto.<br />
+             • <strong>Escolaridade:</strong> o comando indicou a manutenção do <strong>ensino médio</strong> para Soldado — a confirmação só vem no edital.<br />
+             • <strong>Enquanto o edital não sai:</strong> o conteúdo programático, o formato de prova (80 questões + redação) e os requisitos desta plataforma seguem o edital SAEB/05/2022, o último de Soldado. Quando o novo edital for publicado no Diário Oficial, esta base será atualizada.</p>
+        </div>
         <div class="grade c2">
           <div class="card">
             <h3>Requisitos (edital 2022)</h3>
@@ -895,16 +1023,22 @@
                entre 148,75 e 165 pontos de 200 (objetiva + redação). Em Salvador, 151,25 (homens) e 153,75 (mulheres).</p>
           </div>
           <div class="card">
-            <h3>Salário de Soldado</h3>
-            <p>Soldo + gratificação (GAP): cerca de R$ 3.134 a R$ 4.719 conforme a referência, mais auxílio-fardamento
-               (valores da Lei estadual nº 14.890/2025). A carreira de praças vai de Soldado a Subtenente.</p>
+            <h3>Salário de Soldado (valores atuais)</h3>
+            <p>Pela Lei estadual nº 14.890/2025: soldo de <strong>R$ 1.633,88</strong> (desde 01/05/2026) + GAP de
+               <strong>R$ 1.500,56</strong> (referência I) a <strong>R$ 3.085,14</strong> (referência V), desde 01/06/2026 —
+               total entre <strong>R$ 3.134,44 e R$ 4.719,02</strong>, mais auxílio-fardamento. A remuneração oficial do novo
+               concurso só será confirmada no edital. A carreira de praças vai de Soldado a Subtenente.</p>
           </div>
         </div>
         <h3 class="mt">Fontes</h3>
         <p style="color:var(--muted);font-size:.95rem">
           Edital SAEB/05/2022 (FCC) · Raio-x da prova de Soldado PM-BA 2023 (Rumo Concursos) ·
           Portaria nº 113-CG/2026 (novo TAF) · Lei estadual nº 14.890/2025 (remuneração) ·
-          Lei estadual nº 7.990/2001 (Estatuto dos Policiais Militares da Bahia).
+          Lei estadual nº 7.990/2001 (Estatuto dos Policiais Militares da Bahia) ·
+          Situação do novo concurso (verificação de 13/12/2026):
+          <a href="https://blog.grancursosonline.com.br/concurso-pm-ba/" target="_blank" rel="noopener">Gran Cursos — Concurso PM BA</a> ·
+          <a href="https://concursos.estrategia.com/portal/concurso-pm-ba/" target="_blank" rel="noopener">Estratégia Concursos — Concurso PM BA</a> ·
+          <a href="https://rumoconcursos.com.br/blog/como-entrar-na-pm-da-bahia/" target="_blank" rel="noopener">Rumo Concursos — Como entrar na PM da Bahia</a>.
           Questões desta plataforma são autorais, criadas no estilo da FCC para fins de estudo — não são questões oficiais da banca.
         </p>
       </section>
@@ -1052,103 +1186,4 @@
     /* ---------- GEOGRAFIA ---------- */
     { s:"geo", t:"Relevo brasileiro", q:"Sobre as formas de relevo do Brasil, é correto afirmar que:",
       o:["predominam planaltos e depressões, com planícies de menor extensão","as planícies ocupam a maior parte do território","não existem depressões no território brasileiro","o país possui cadeias montanhosas acima de 5.000 m","o relevo brasileiro é formado apenas por planícies costeiras"], a:0,
-      e:"O Brasil é um país de planaltos de altitudes modestas e extensas depressões; as planícies (Amazônica, Pantanal, costeira) ocupam área menor." },
-    { s:"geo", t:"Semiárido", q:"O clima semiárido, predominante no sertão baiano, caracteriza-se por:",
-      o:["baixas temperaturas o ano inteiro","altas temperaturas e chuvas escassas e irregulares","chuvas abundantes e regulares o ano todo","neve frequente no inverno","umidade elevada e rios perenes em toda a região"], a:1,
-      e:"O semiárido tem precipitação baixa e mal distribuída, com longos períodos de estiagem — é o clima do Polígono das Secas, onde predomina a caatinga." },
-    { s:"geo", t:"Rio São Francisco", q:"Sobre o rio São Francisco, é correto afirmar que:",
-      o:["não é utilizado para geração de energia elétrica","é um rio temporário, que seca por completo na estiagem","nasce na Serra da Canastra (MG) e deságua no Atlântico, entre Alagoas e Sergipe","atravessa apenas o estado da Bahia","nasce na Bahia e deságua no oceano Pacífico"], a:2,
-      e:"O \"Velho Chico\" nasce em Minas Gerais, atravessa a Bahia (onde fica a represa de Sobradinho) e deságua no Atlântico, na divisa AL/SE. É perene e grande gerador de energia." },
-    { s:"geo", t:"Matriz energética", q:"Na matriz energética brasileira (conjunto de todas as fontes de energia consumidas no país), a fonte de maior participação é:",
-      o:["energia solar","energia eólica","energia nuclear","petróleo e seus derivados","energia hidráulica"], a:3,
-      e:"Pegadinha clássica da FCC: na matriz elétrica, manda a hidráulica; mas na matriz energética total, que inclui combustíveis de transporte, a maior participação é do petróleo e derivados." },
-    { s:"geo", t:"Urbanização", q:"A região brasileira com o maior grau de urbanização e a maior concentração populacional é o:",
-      o:["Nordeste","Sul","Norte","Centro-Oeste","Sudeste"], a:4,
-      e:"O Sudeste concentra as maiores metrópoles (São Paulo, Rio de Janeiro, Belo Horizonte) e a maior parcela da população urbana do país." },
-    { s:"geo", t:"Biomas", q:"O único bioma exclusivamente brasileiro, adaptado ao clima semiárido, é:",
-      o:["Caatinga","Mata Atlântica","Amazônia","Cerrado","Pampa"], a:0,
-      e:"A Caatinga só existe no Brasil. Cerrado, Amazônia e Mata Atlântica se estendem por outros países sul-americanos." },
-    { s:"geo", t:"Chapada Diamantina", q:"A Chapada Diamantina, localizada na região central da Bahia, é historicamente conhecida por:",
-      o:["abrigar a maior usina nuclear do país","a exploração de diamantes e garimpos no século XIX","ser o maior porto exportador do estado","concentrar a produção de petróleo baiana","ser uma planície de inundação anual"], a:1,
-      e:"O nome vem do ciclo do diamante (e do ouro) no século XIX, em cidades como Lençóis e Mucugê. Hoje é área de ecoturismo, com o Parque Nacional da Chapada Diamantina." },
-    { s:"geo", t:"Agricultura na Bahia", q:"O oeste baiano (região de Barreiras e Luís Eduardo Magalhães) destaca-se nacionalmente pela:",
-      o:["produção de cacau no sistema cabruca","pecuária leiteira em pequenas propriedades","agricultura moderna de grãos, como soja e algodão, no cerrado","produção de cana-de-açúcar para exportação","extração de sal marinho"], a:2,
-      e:"O oeste da Bahia integra a fronteira agrícola do MATOPIBA, com produção mecanizada de soja, milho e algodão no cerrado. O cacau é típico do sul do estado (Ilhéus)." },
-    { s:"geo", t:"Mudanças climáticas", q:"O aumento do efeito estufa, associado às mudanças climáticas globais, é provocado principalmente pelo acúmulo na atmosfera de gases como:",
-      o:["hélio e argônio","vapor de água, apenas","ozônio estratosférico","dióxido de carbono e metano","oxigênio e nitrogênio"], a:3,
-      e:"CO₂ (queima de combustíveis fósseis e desmatamento) e metano (pecuária, resíduos) são os principais gases de efeito estufa de origem humana." },
-    { s:"geo", t:"Energia eólica", q:"A Bahia se destaca no cenário nacional da geração de energia eólica porque:",
-      o:["é o estado mais frio do Brasil","não possui nenhuma outra fonte de energia","seus ventos vêm exclusivamente do oceano Pacífico","possui as maiores hidrelétricas do país","o interior do estado tem ventos fortes e constantes, ideais para parques eólicos"], a:4,
-      e:"A Bahia está entre os maiores geradores eólicos do Brasil, com grandes parques no interior (regiões de Caetité, Guanambi e Sento Sé, entre outras)." },
-    { s:"geo", t:"Hidrografia da Bahia", q:"O maior rio genuinamente baiano — que nasce e deságua dentro do estado, na Baía de Todos-os-Santos — é o rio:",
-      o:["Paraguaçu","São Francisco","Contas","Jequitinhonha","Grande"], a:0,
-      e:"O Paraguaçu nasce na Chapada Diamantina e deságua na Baía de Todos-os-Santos, sendo o maior rio totalmente baiano. O São Francisco nasce em Minas Gerais." },
-    { s:"geo", t:"Clima", q:"As brisas marítima e terrestre, cobradas em provas da FCC, são ventos locais causados por:",
-      o:["erupções vulcânicas submarinas","diferenças de aquecimento entre a terra e o mar ao longo do dia e da noite","movimento de rotação da Lua","variações da maré oceânica","correntes marítimas polares"], a:1,
-      e:"Durante o dia, a terra aquece mais rápido e o vento sopra do mar para a terra (brisa marítima); à noite, o processo se inverte (brisa terrestre)." },
-    /* ---------- ATUALIDADES ---------- */
-    { s:"atual", t:"Globalização", q:"Entre as características do processo de globalização, destaca-se:",
-      o:["a crescente interdependência entre economias, culturas e comunicações no mundo","o fim do comércio internacional","a eliminação das empresas multinacionais","o isolamento econômico dos países","a proibição de fluxos migratórios"], a:0,
-      e:"Globalização é a intensificação da integração econômica, cultural e informacional entre países — tema expresso do edital." },
-    { s:"atual", t:"Tecnologia e sociedade", q:"O conceito de \"exclusão digital\" refere-se:",
-      o:["à proibição do uso de celulares em escolas","à desigualdade de acesso às tecnologias de informação e comunicação entre grupos sociais","à exclusão de arquivos em computadores","ao desligamento programado de aparelhos antigos","à censura de conteúdos na internet"], a:1,
-      e:"Exclusão digital é a falta de acesso (ou de letramento) a internet, dispositivos e serviços digitais, que aprofunda desigualdades sociais." },
-    { s:"atual", t:"Migrações", q:"A Operação Acolhida, criada pelo governo federal em 2018, é uma ação humanitária voltada ao atendimento e à interiorização de migrantes:",
-      o:["ucranianos, pelo aeroporto de Guarulhos","afegãos, na fronteira com o Paquistão","venezuelanos, principalmente a partir de Roraima","haitianos, pelo porto de Santos","sírios, pelo litoral da Bahia"], a:2,
-      e:"A Operação Acolhida recebe venezuelanos que entram por Pacaraima (RR) e promove a interiorização para outros estados. Migrações são tema recorrente nas provas da PM-BA." },
-    { s:"atual", t:"Migrações e refúgio", q:"Em 2021, o Brasil passou a conceder visto humanitário a nacionais de qual país, após a retomada do poder pelo Talibã?",
-      o:["Haiti","Venezuela","Síria","Afeganistão","Ucrânia"], a:3,
-      e:"Com a volta do Talibã ao poder em 2021, o Brasil instituiu o visto de acolhida humanitária para afegãos — questão de refugiados caiu na prova de 2023." },
-    { s:"atual", t:"Meio ambiente", q:"O Acordo de Paris, adotado em 2015, é um tratado internacional que tem como objetivo central:",
-      o:["transferir a sede da ONU para a França","proibir totalmente o uso de petróleo no mundo","extinguir as usinas nucleares até 2030","criar uma moeda única mundial","limitar o aquecimento global, mantendo o aumento da temperatura bem abaixo de 2 °C"], a:4,
-      e:"Assinado por quase 200 países, o Acordo de Paris busca conter o aumento da temperatura média global, com esforços para limitá-lo a 1,5 °C." },
-    { s:"atual", t:"Tecnologia", q:"Nos últimos anos, o avanço da inteligência artificial generativa (capaz de criar textos, imagens e vídeos) intensificou debates sobre:",
-      o:["regulação, desinformação, direitos autorais e impactos no mercado de trabalho","a extinção dos livros impressos","a volta das máquinas de escrever","a proibição de computadores pessoais","o fim da internet no mundo"], a:0,
-      e:"Ferramentas de IA generativa levantaram discussões sobre fake news, autoria, privacidade e substituição de tarefas — pauta constante de atualidades." },
-    { s:"atual", t:"Relações internacionais", q:"Atualmente, o maior parceiro comercial do Brasil — principal destino das exportações e origem das importações brasileiras — é:",
-      o:["Estados Unidos","China","Argentina","Alemanha","Japão"], a:1,
-      e:"A China é o maior parceiro comercial do Brasil desde 2009, comprando principalmente soja, minério de ferro e petróleo." },
-    { s:"atual", t:"Cultura e diversidade", q:"O conceito de multiculturalidade, previsto no edital, refere-se:",
-      o:["à separação obrigatória entre grupos culturais","à imposição de uma cultura única sobre as demais","à coexistência e ao reconhecimento de diferentes culturas em uma mesma sociedade","à proibição de manifestações culturais estrangeiras","ao fim das culturas regionais"], a:2,
-      e:"Multiculturalidade é a convivência de múltiplas culturas com reconhecimento e respeito à diversidade — conceito, efeitos e implicações são tema do edital." },
-    { s:"atual", t:"Sociedade e trabalho", q:"Entre as transformações recentes no mundo do trabalho no Brasil e no mundo, intensificadas a partir da pandemia de covid-19, destaca-se:",
-      o:["o retorno massivo ao trabalho rural","a extinção dos empregos formais urbanos","a jornada única de 12 horas em todos os setores","a expansão do home office e das plataformas digitais de trabalho","a proibição legal do trabalho remoto"], a:3,
-      e:"A pandemia acelerou o trabalho remoto e o trabalho por aplicativos/plataformas, temas recorrentes de atualidades e de redação." },
-    { s:"atual", t:"Demografia", q:"Os resultados do Censo Demográfico 2022 do IBGE confirmaram, no Brasil, a tendência de:",
-      o:["predominância de crianças de até 5 anos","crescimento acelerado da população jovem","retorno da maioria da população ao campo","dobro da população em dez anos","envelhecimento da população e redução do ritmo de crescimento populacional"], a:4,
-      e:"O Censo 2022 mostrou crescimento populacional menor que o esperado e envelhecimento progressivo — menos jovens, mais idosos." },
-    { s:"atual", t:"Economia e tecnologia", q:"O Pix, sistema criado pelo Banco Central e lançado em novembro de 2020, é:",
-      o:["um meio de pagamento instantâneo que funciona 24 horas, todos os dias","uma criptomoeda privada brasileira","um cartão de crédito estatal","uma rede social de pagamentos entre bancos","um imposto sobre transações bancárias"], a:0,
-      e:"O Pix permite transferências e pagamentos em segundos, a qualquer hora, e mudou os hábitos de pagamento no país — tema típico de atualidades e informática." },
-    { s:"atual", t:"Desinformação", q:"O fenômeno das \"fake news\" preocupa autoridades e plataformas porque:",
-      o:["não têm qualquer impacto na sociedade","a desinformação em massa pode influenciar eleições, saúde pública e a confiança nas instituições","são proibidas em todos os países desde 2010","elas existem apenas em jornais impressos","são notícias verdadeiras publicadas com atraso"], a:1,
-      e:"A circulação rápida de informações falsas pelas redes sociais afeta processos democráticos e campanhas de saúde — por isso é tema constante de prova e de redação." },
-    /* ---------- INFORMÁTICA ---------- */
-    { s:"info", t:"Suítes de escritório", q:"No LibreOffice, os aplicativos equivalentes ao Word, ao Excel e ao PowerPoint do Microsoft Office são, respectivamente:",
-      o:["Writer, Calc e Impress","Writer, Impress e Calc","Impress, Writer e Calc","Calc, Writer e Impress","Base, Calc e Draw"], a:0,
-      e:"Writer = textos (Word), Calc = planilhas (Excel), Impress = apresentações (PowerPoint). As suítes LibreOffice foram o assunto mais cobrado de Informática em 2023." },
-    { s:"info", t:"Planilhas", q:"Em uma planilha do Excel, a fórmula =SOMA(A1:A5) calcula:",
-      o:["a soma das células A1 e A5, apenas","a soma dos valores das células A1 até A5","apenas o valor da célula A1","a média das células A1 e A5","o produto das células A1 e A5"], a:1,
-      e:"Os dois-pontos indicam intervalo: A1:A5 abrange A1, A2, A3, A4 e A5. Já o ponto e vírgula separa argumentos ou células isoladas." },
-    { s:"info", t:"Planilhas", q:"Para calcular a média aritmética dos valores contidos nas células B3 até B6 de uma planilha do LibreOffice Calc, deve-se usar a fórmula:",
-      o:["=MÉDIA(B3;B6)","=TOTAL(B3:B6)","=MEDIA(B3:B6)","=SOMA(B3:B6)","=MEDIA(B3+B6)"], a:2,
-      e:"No Calc em português, a função é MÉDIA; com o intervalo indicado por dois-pontos: =MÉDIA(B3:B6). (O sistema aceita a grafia sem acento em algumas versões.)" },
-    { s:"info", t:"Windows", q:"No Windows 10, o Gerenciador de Tarefas — que permite ver e encerrar programas em execução — pode ser aberto diretamente pelo atalho:",
-      o:["Ctrl + P","Ctrl + Alt + Del, apenas","Alt + F4","Ctrl + Shift + Esc","Windows + L"], a:3,
-      e:"Ctrl + Shift + Esc abre o Gerenciador de Tarefas diretamente. Ctrl + Alt + Del abre a tela de segurança, onde ele também pode ser acessado." },
-    { s:"info", t:"Linux", q:"Em um terminal Linux, o comando utilizado para criar um novo diretório (pasta) é:",
-      o:["md","ls","rmdir","cd","mkdir"], a:4,
-      e:"mkdir (make directory) cria pastas no Linux. \"md\" é comando do Windows; cd navega entre pastas; ls lista o conteúdo." },
-    { s:"info", t:"Redes", q:"No prompt de comando do Windows, o comando que exibe as configurações de rede do computador, incluindo o endereço IP, é:",
-      o:["ipconfig","format","dir","tasklist","ping"], a:0,
-      e:"ipconfig mostra endereço IP, máscara de sub-rede e gateway. Caiu na prova de 2023 e já havia caído em 2020." },
-    { s:"info", t:"Atalhos de teclado", q:"O atalho Alt + F4, no Windows, tem a função de:",
-      o:["abrir o menu Iniciar","fechar a janela ou o programa ativo","renomear o arquivo selecionado","atualizar a página","capturar a tela inteira"], a:1,
-      e:"Alt + F4 fecha a janela/programa em uso (e, na área de trabalho, abre as opções de desligamento). F2 renomeia; F5 atualiza." },
-    { s:"info", t:"Atalhos de teclado", q:"Para desfazer a última ação realizada em editores de texto e planilhas, o atalho padrão é:",
-      o:["Ctrl + B","Ctrl + R","Ctrl + Z","Ctrl + Y","Ctrl + X"], a:2,
-      e:"Ctrl + Z desfaz; Ctrl + Y (ou Ctrl + Shift + Z) refaz. Ctrl + X recorta; Ctrl + C copia; Ctrl + V cola." },
-    { s:"info", t:"Computação em nuvem", q:"Computação em nuvem (cloud computing) é o modelo em que:",
-      o:["a internet deixa de ser necessária","os dados são guardados exclusivamente em pendrives","o computador funciona sem sistema operacional","recursos como armazenamento e programas são acessados pela internet, em servidores remotos","os arquivos ficam apenas no disco rígido do próprio computador"], a:3,
-      e:"Serviços como Google Drive, OneDrive e iCloud guardam dados em servidores remotos acessíveis pela internet — item expresso do edital." },
-    { s:"info", t:"Correio eletrônico", q:"Ao enviar um e-mail, o campo \"Cco\" (cópia oculta) 
+      e:"O Brasil é um país
