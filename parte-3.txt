@@ -1,4 +1,137 @@
-idas, a:",
+is restritos e determinados, por prazo de até:",
+      o:["60 dias, sem prorrogação","10 dias, sem prorrogação","90 dias, prorrogáveis livremente","180 dias, com aprovação do Senado","30 dias, prorrogável uma vez por igual período"], a:4,
+      e:"Estado de defesa: até 30 dias + uma prorrogação de 30. Não confunda com estado de sítio (arts. 137 a 141), mais grave e com participação do Congresso." },
+    { s:"const", t:"Princípios das relações internacionais", q:"Entre os princípios que regem as relações internacionais do Brasil (CF, art. 4º), encontram-se:",
+      o:["independência nacional, prevalência dos direitos humanos, autodeterminação dos povos e não intervenção","isolamento diplomático e autarquia econômica","intervenção armada preventiva e expansão territorial","revisão obrigatória de todas as fronteiras","supremacia militar regional e corrida armamentista"], a:0,
+      e:"O art. 4º lista: independência nacional, prevalência dos direitos humanos, autodeterminação, não intervenção, igualdade entre os Estados, defesa da paz, solução pacífica de conflitos, repúdio ao terrorismo e ao racismo, cooperação e asilo político." },
+    /* ---------- DIREITOS HUMANOS ---------- */
+    { s:"dh", t:"DUDH — liberdade de opinião", q:"O art. 19 da Declaração Universal dos Direitos Humanos garante a todo ser humano o direito:",
+      o:["de portar armas para defesa pessoal","de recusar qualquer decisão judicial","de não pagar impostos por motivos de consciência","de votar e ser votado em qualquer país","à liberdade de opinião e expressão, incluindo procurar, receber e transmitir informações por qualquer meio"], a:4,
+      e:"O art. 19 da DUDH é a base internacional da liberdade de expressão — direito que a CF reproduz no art. 5º, IV e IX." },
+    { s:"dh", t:"Convenção Americana — garantias judiciais", q:"O art. 8º da Convenção Americana de Direitos Humanos trata, principalmente:",
+      o:["das garantias judiciais: ser ouvido por juiz ou tribunal competente, independente e imparcial, com as devidas garantias","do direito à vida desde a concepção","do direito de propriedade comunal","da liberdade de circulação entre os países americanos","da proibição de penas de morte em qualquer caso"], a:0,
+      e:"Art. 8º = garantias judiciais (devido processo). Vida é o art. 4º; integridade, o 5º; circulação e residência, o art. 22." },
+    { s:"dh", t:"PIDESC — direito ao trabalho", q:"No Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais, o direito ao trabalho está previsto no:",
+      o:["art. 1º","art. 6º","art. 12","art. 30","art. 15"], a:1,
+      e:"PIDESC: art. 6º reconhece o direito ao trabalho livremente escolhido ou aceito; saúde é o art. 12 e educação, os arts. 13 e 14." },
+    { s:"dh", t:"Características dos direitos humanos", q:"Os direitos humanos são tradicionalmente caracterizados como:",
+      o:["revogáveis pelo Estado em tempos de crise econômica","relativos, negociáveis e limitados a cada cultura","universais, indivisíveis, interdependentes e inter-relacionados","criados apenas após a Segunda Guerra Mundial, sem raízes anteriores","exclusivos dos cidadãos de cada país"], a:2,
+      e:"A Declaração de Viena (1993) reafirmou: todos os direitos humanos são universais, indivisíveis e interdependentes — nenhum grupo vale mais que outro." },
+    { s:"dh", t:"Comissão Interamericana", q:"A Comissão Interamericana de Direitos Humanos tem como uma de suas funções principais:",
+      o:["aplicar sanções econômicas automáticas","elaborar as constituições dos Estados americanos","julgar e condenar Estados a pagar indenizações","promover a observância dos direitos humanos, receber petições e examinar casos, podendo encaminhá-los à Corte Interamericana","comandar as polícias dos países membros"], a:3,
+      e:"Quem julga e condena é a Corte Interamericana. A Comissão (sede em Washington, D.C.) recebe petições, investiga e pode submeter o caso à Corte." },
+    { s:"dh", t:"Corte Interamericana", q:"A Corte Interamericana de Direitos Humanos, com sede em São José da Costa Rica, exerce função contenciosa, o que significa que ela pode:",
+      o:["declarar guerra entre Estados membros","prender chefes de Estado diretamente","substituir os tribunais superiores dos países","anular eleições nacionais","julgar casos de violação de direitos humanos atribuídos a Estados que reconheceram sua competência, determinando reparações"], a:4,
+      e:"O Brasil reconheceu a competência contenciosa da Corte em 1998: condenações geram dever de reparar e de adequar práticas internas." },
+    { s:"dh", t:"DUDH — educação", q:"Segundo o art. 26 da Declaração Universal dos Direitos Humanos, a educação:",
+      o:["será gratuita, pelo menos nos graus elementares e fundamentais, e o ensino elementar será obrigatório","não é mencionada na Declaração","deve ser paga em todos os níveis de ensino","deve ser ministrada exclusivamente pelo Estado","é direito apenas das crianças do sexo masculino"], a:0,
+      e:"Art. 26 da DUDH: gratuidade ao menos no ensino elementar/fundamental, obrigatoriedade do elementar e acesso ao superior por mérito." },
+    { s:"dh", t:"Convenção Americana — proteção judicial", q:"O art. 25 da Convenção Americana assegura a toda pessoa o direito a:",
+      o:["indenização automática sem processo","um recurso simples e rápido perante juízes ou tribunais competentes contra atos que violem seus direitos fundamentais","asilo em qualquer embaixada americana","escolher o juiz que julgará sua causa","não ser processada em nenhuma hipótese"], a:1,
+      e:"Art. 25 = proteção judicial (amparo): recurso efetivo contra violações de direitos, ainda que cometidas por agentes oficiais." },
+    { s:"dh", t:"Declaração de Pequim — áreas críticas", q:"A Plataforma de Ação de Pequim (1995) definiu áreas críticas de preocupação para o avanço das mulheres. Entre elas, figuram:",
+      o:["padronização de currículos militares","turismo e hotelaria de luxo","pobreza, educação, saúde, violência contra a mulher e participação no poder e na tomada de decisões","exploração espacial e mineração submarina","comércio internacional de armas leves"], a:2,
+      e:"São 12 áreas críticas — da pobreza à menina criança. Violência contra a mulher e mulheres no poder estão entre as mais lembradas pelas bancas." },
+    { s:"dh", t:"PIDESC — saúde", q:"O art. 12 do PIDESC reconhece o direito de toda pessoa:",
+      o:["de portar medicamentos controlados sem receita","de escolher o médico de qualquer hospital público sem fila","à internação gratuita em hospitais privados","ao desfrute do mais elevado nível possível de saúde física e mental","de recusar qualquer tratamento médico estatal"], a:3,
+      e:"O art. 12 é a base internacional do direito à saúde, que a CF/88 internalizou como direito social e dever do Estado (arts. 6º e 196)." },
+    { s:"dh", t:"Convenção Americana — liberdade de pensamento", q:"O art. 13 da Convenção Americana trata da liberdade de pensamento e de expressão, estabelecendo, em regra:",
+      o:["o monopólio estatal dos meios de comunicação","a proibição de críticas a autoridades","a censura prévia obrigatória de jornais","a liberdade absoluta sem qualquer responsabilidade","a proibição de censura prévia, admitida a responsabilidade posterior prevista em lei"], a:4,
+      e:"Art. 13: não pode haver censura prévia (salvo espetáculos públicos para proteção da infância, no § 4º), mas há responsabilidade ulterior fixada em lei." },
+    { s:"dh", t:"DUDH — vedação da escravidão", q:"A proibição da escravidão e da servidão na Declaração Universal dos Direitos Humanos está no:",
+      o:["art. 4º","art. 1º","art. 21","art. 10","art. 30"], a:0,
+      e:"Art. 4º da DUDH: 'Ninguém será mantido em escravidão ou servidão; a escravidão e o tráfico de escravos serão proibidos em todas as suas formas.'" },
+    /* ---------- DIREITO ADMINISTRATIVO ---------- */
+    { s:"adm", t:"Autarquias", q:"As autarquias, entes da administração indireta, caracterizam-se por:",
+      o:["terem capital exclusivamente privado e fins lucrativos","serem órgãos sem personalidade jurídica própria","poderem ser criadas por simples decreto do chefe do Executivo","não se submeterem a nenhum controle estatal","serem pessoas jurídicas de direito público, criadas por lei, com patrimônio e receita próprios, para atividades típicas da Administração"], a:4,
+      e:"Autarquia: criada por lei específica, direito público, autonomia administrativa e financeira. INSS e universidades federais são exemplos clássicos." },
+    { s:"adm", t:"Empresa pública × sociedade de economia mista", q:"A diferença essencial entre empresa pública e sociedade de economia mista está em que:",
+      o:["na empresa pública o capital é integralmente público; na sociedade de economia mista, há capital público e privado, com controle acionário estatal","a sociedade de economia mista é pessoa de direito público","a empresa pública é criada sem autorização legal","ambas têm capital totalmente privado","a empresa pública não pode prestar serviços"], a:0,
+      e:"Empresa pública: 100% de capital público (ex.: Correios, Caixa). SEM: capital misto com maioria das ações com direito a voto nas mãos do Estado (ex.: Petrobras, Banco do Brasil)." },
+    { s:"adm", t:"Anulação × revogação", q:"A Administração pode anular seus atos ilegais e revogar os atos inconvenientes ou inoportunos. Sobre o tema, é correto afirmar que:",
+      o:["o Judiciário pode revogar atos administrativos por conveniência","a anulação decorre de ilegalidade e retroage (ex tunc); a revogação decorre de mérito e produz efeitos futuros (ex nunc)","anulação e revogação são sinônimos perfeitos","a revogação pode atingir atos vinculados e direitos adquiridos","a anulação produz efeitos apenas futuros (ex nunc)"], a:1,
+      e:"Súmula 473 do STF: a Administração pode anular os atos ilegais (efeitos retroativos) e revogar os inconvenientes (efeitos futuros), respeitados os direitos adquiridos." },
+    { s:"adm", t:"Responsabilidade civil do Estado", q:"Nos termos do art. 37, § 6º, da CF, a responsabilidade civil das pessoas jurídicas de direito público por danos causados por seus agentes é:",
+      o:["subjetiva, exigindo prova de dolo do agente","limitada a danos materiais de pequeno valor","objetiva, independentemente de dolo ou culpa, assegurado o regresso contra o agente nos casos de dolo ou culpa","inexistente, pois o Estado é imune","sempre solidária com a vítima"], a:2,
+      e:"Responsabilidade objetiva do Estado (teoria do risco administrativo), com ação de regresso contra o agente causador em caso de dolo ou culpa." },
+    { s:"adm", t:"Ato administrativo — elementos", q:"São elementos (requisitos) do ato administrativo:",
+      o:["sujeito, lugar, tempo e assinatura de testemunhas","motivação, publicação, registro e arquivamento","preço, prazo, garantia e fiscalização","competência, finalidade, forma, motivo e objeto","legalidade, moralidade, publicidade e eficiência"], a:3,
+      e:"Os cinco elementos clássicos: competência, finalidade, forma, motivo e objeto. Vício em competência e forma pode ser convalidado; em finalidade e objeto, não." },
+    { s:"adm", t:"Licitação — princípios", q:"A Lei nº 14.133/2021 rege as licitações e contratos administrativos. Entre os princípios expressos dessa lei, figuram:",
+      o:["discricionariedade total do gestor","preferência obrigatória por empresas estrangeiras","apenas o menor preço, sem qualquer outro critério","sigilo absoluto e livre escolha do contratado","legalidade, impessoalidade, moralidade, publicidade, eficiência, igualdade e julgamento objetivo"], a:4,
+      e:"A nova lei de licitações reforça governança, planejamento e julgamento objetivo — a licitação busca a proposta mais vantajosa com isonomia entre os licitantes." },
+    { s:"adm", t:"Improbidade administrativa", q:"Após a Lei nº 14.230/2021, os atos de improbidade administrativa (Lei nº 8.429/1992) passaram a exigir, em regra:",
+      o:["a comprovação de dolo (vontade livre e consciente de alcançar o resultado ilícito)","apenas culpa grave do agente","a condenação criminal prévia do agente","a prova de enriquecimento em todos os casos, inclusive nos de atentado a princípios","a devolução do cargo pelo agente"], a:0,
+      e:"A reforma de 2021 tornou o dolo elemento obrigatório das modalidades de improbidade e afastou a punição por mera culpa." },
+    { s:"adm", t:"Poder regulamentar", q:"O poder regulamentar da Administração consiste em:",
+      o:["editar leis em sentido formal, substituindo o Legislativo","expedir decretos e regulamentos para a fiel execução das leis, sem inovar no ordenamento contra ou além da lei","revogar leis consideradas inconvenientes","aplicar penalidades aos servidores","julgar os processos administrativos disciplinares"], a:1,
+      e:"Regulamentar é detalhar a lei para executá-la (CF, art. 84, IV): regulamento não pode criar obrigação nova nem contrariar a lei regulamentada." },
+    { s:"adm", t:"Controle da Administração", q:"O controle externo da Administração Pública, a cargo do Congresso Nacional, é exercido com o auxílio:",
+      o:["do Ministério Público de Contas apenas","das ouvidorias internas de cada órgão","do Tribunal de Contas (da União, nos termos do art. 71 da CF)","da Controladoria-Geral da União","do Poder Judiciário, que aprova as contas"], a:2,
+      e:"Art. 71: o controle externo é do Congresso, com auxílio do TCU. A CGU atua no controle interno do Executivo federal." },
+    { s:"adm", t:"Serviço público — concessão", q:"Na concessão de serviço público (Lei nº 8.987/1995), o serviço é delegado a particular que o executa:",
+      o:["sem fiscalização do poder concedente","por prazo indeterminado e sem possibilidade de encampação","gratuitamente e sem contrato","por sua conta e risco, mediante licitação e contrato, sendo remunerado principalmente pela tarifa paga pelos usuários","como órgão da administração direta"], a:3,
+      e:"Concessão: delegação por licitação (concorrência), contrato, conta e risco do concessionário e remuneração tarifária — com fiscalização e intervenção possíveis." },
+    { s:"adm", t:"Estatuto PMBA — hierarquia", q:"Segundo o Estatuto dos Policiais Militares da Bahia (Lei nº 7.990/2001), a hierarquia militar se organiza em círculos hierárquicos. São círculos de oficiais:",
+      o:["coronéis e tenentes-coronéis apenas","oficiais-generais, superiores e praças","apenas o círculo de oficiais superiores","oficiais e praças especiais apenas","oficiais superiores, intermediários e subalternos"], a:4,
+      e:"Os oficiais se distribuem em superiores (coronel, tenente-coronel e major), intermediários (capitão) e subalternos (1º e 2º tenentes); as praças têm seus próprios círculos (subtenentes/sargentos e cabos/soldados)." },
+    { s:"adm", t:"Agentes públicos", q:"Na classificação clássica dos agentes públicos, os servidores estatutários, os empregados públicos celetistas e os temporários são espécies de:",
+      o:["agentes administrativos (servidores públicos em sentido amplo)","agentes delegados","agentes honoríficos","agentes políticos","agentes credenciados"], a:0,
+      e:"Agentes administrativos são os que exercem função pública com vínculo profissional — estatutários, celetistas e temporários. Agentes políticos são os eleitos e seus auxiliares imediatos." },
+    /* ---------- DIREITO PENAL ---------- */
+    { s:"penal", t:"Estelionato", q:"O crime de estelionato (CP, art. 171) consiste em:",
+      o:["apropriar-se de coisa achada","exigir vantagem indevida em razão da função pública","subtrair coisa alheia móvel mediante violência","danificar coisa alheia por motivo egoístico","obter vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro mediante artifício, ardil ou qualquer outro meio fraudulento"], a:4,
+      e:"Estelionato = fraude + erro da vítima + vantagem ilícita + prejuízo. A vítima entrega o bem enganada — diferente do furto (subtração) e do roubo (violência)." },
+    { s:"penal", t:"Calúnia", q:"Imputar falsamente a alguém fato definido como crime, sabendo que a imputação é falsa, configura o crime de:",
+      o:["calúnia","injúria","falso testemunho","difamação","denunciação caluniosa apenas administrativa"], a:0,
+      e:"Calúnia (art. 138): imputar fato criminoso falso. Difamação (139) é imputar fato ofensivo à reputação; injúria (140) ofende a dignidade/decoro." },
+    { s:"penal", t:"Receptação", q:"Adquirir, receber ou ocultar, em proveito próprio ou alheio, coisa que sabe ser produto de crime configura:",
+      o:["furto qualificado","receptação","apropriação indébita","favorecimento pessoal","extorsão indireta"], a:1,
+      e:"Receptação (art. 180): o agente não participou do crime anterior, mas explora seu produto sabendo da origem criminosa." },
+    { s:"penal", t:"Legítima defesa — requisitos", q:"Para a configuração da legítima defesa (CP, art. 25), exige-se que a agressão repelida seja:",
+      o:["praticada por autoridade pública em serviço regular","provocada dolosamente pelo próprio agente para justificar a reação","injusta, atual ou iminente, contra direito próprio ou de terceiro, repelida com meios necessários e uso moderado","apenas verbal, sem qualquer perigo","passada e já consumada há dias"], a:2,
+      e:"Os elementos: agressão injusta + atualidade/iminência + direito próprio ou alheio + necessidade dos meios + moderação no uso." },
+    { s:"penal", t:"Estado de necessidade", q:"O estado de necessidade (CP, art. 24) exclui a ilicitude quando o agente pratica o fato para salvar de perigo atual direito próprio ou alheio, desde que:",
+      o:["o bem sacrificado seja sempre de maior valor","haja autorização judicial prévia","o perigo tenha sido provocado por sua vontade e ele pudesse evitá-lo de outro modo","o perigo não tenha sido provocado por sua vontade e ele não podia de outro modo evitar o sacrifício do direito","a vítima seja sempre um desconhecido"], a:3,
+      e:"Requisitos: perigo atual não provocado voluntariamente, inevitabilidade e razoabilidade do sacrifício. Quem tem dever legal de enfrentar o perigo não pode alegá-lo." },
+    { s:"penal", t:"Dano", q:"Destruir, inutilizar ou deteriorar coisa alheia configura o crime de dano (CP, art. 163), cuja pena-base é de:",
+      o:["detenção de 3 a 5 anos","reclusão de 2 a 8 anos","reclusão de 6 a 20 anos","prisão simples de 15 dias","detenção de 1 a 6 meses, ou multa"], a:4,
+      e:"Dano simples: detenção de 1 a 6 meses ou multa. Com violência, grave ameaça ou motivo egoístico/prejuízo considerável, vira dano qualificado (detenção de 6 meses a 3 anos e multa)." },
+    { s:"penal", t:"Lesão corporal", q:"Ofender a integridade corporal ou a saúde de outra pessoa é a conduta típica do crime de:",
+      o:["lesão corporal","abandono de incapaz","rixa","homicídio culposo","periclitação da vida"], a:0,
+      e:"Art. 129: lesão corporal. Se resulta morte e as circunstâncias evidenciam que o agente não quis nem assumiu o risco do resultado, é lesão seguida de morte (preterdolosa)." },
+    { s:"penal", t:"Ameaça", q:"Ameaçar alguém, por palavra, escrito, gesto ou qualquer outro meio simbólico, de causar-lhe mal injusto e grave, configura o crime do art. 147 do CP, punido com:",
+      o:["reclusão de 4 a 10 anos","detenção de 1 a 6 meses, ou multa","reclusão de 1 a 3 anos","multa apenas, sem detenção","detenção de 2 a 4 anos"], a:1,
+      e:"Ameaça: detenção de 1 a 6 meses ou multa, e a ação penal é condicionada à representação da vítima." },
+    { s:"penal", t:"Roubo × extorsão", q:"A diferença central entre roubo (art. 157) e extorsão (art. 158) é que:",
+      o:["na extorsão, a vantagem é sempre lícita","no roubo não há violência","no roubo, o agente subtrai a coisa; na extorsão, a vítima é constrangida a entregar o bem ou fazer/tolerar algo para o agente obter vantagem","no roubo, a vítima entrega o bem de livre vontade","a extorsão só ocorre entre familiares"], a:2,
+      e:"No roubo, a violência serve à subtração feita pelo agente. Na extorsão, a vítima, coagida, pratica a conduta de entregar — o mal futuro é a marca da extorsão." },
+    { s:"penal", t:"Reincidência", q:"A reincidência, circunstância agravante da pena (CP, arts. 61, I, e 63), verifica-se quando o agente:",
+      o:["é processado duas vezes pelo mesmo fato","comete qualquer crime pela segunda vez na vida, mesmo sem condenação anterior","confessa espontaneamente o crime","comete novo crime depois de transitar em julgado sentença que o tenha condenado por crime anterior, no país ou no estrangeiro","comete crime durante o cumprimento de pena privativa de liberdade apenas"], a:3,
+      e:"Reincidência exige condenação anterior definitiva por crime. Ela se apaga após 5 anos do cumprimento/extinção da pena (art. 64, I)." },
+    { s:"penal", t:"Prescrição — conceito", q:"A prescrição, no Direito Penal, pode ser definida como:",
+      o:["a substituição da pena de prisão por multa","a redução automática da pena por bom comportamento","o perdão judicial concedido à vítima","o arquivamento do inquérito por falta de provas","a perda, pelo decurso do tempo, da pretensão punitiva ou executória do Estado"], a:4,
+      e:"Prescrição é causa de extinção da punibilidade (art. 107, IV): antes da condenação definitiva, atinge a pretensão de punir; depois, a de executar a pena." },
+    { s:"penal", t:"Furto qualificado", q:"É qualificadora do crime de furto (CP, art. 155, § 4º), entre outras:",
+      o:["a destruição ou rompimento de obstáculo à subtração, o abuso de confiança e o emprego de chave falsa","a subtração de coisa de valor inferior a um salário mínimo","a devolução espontânea da coisa antes da denúncia","o fato de a vítima ser desconhecida do agente","a prática durante o dia, em local movimentado"], a:0,
+      e:"As qualificadoras do § 4º: rompimento de obstáculo, abuso de confiança/fraude/escalada/destreza, chave falsa e concurso de pessoas. Furto qualificado: reclusão de 2 a 8 anos." },
+    /* ---------- IGUALDADE RACIAL E DE GÊNERO ---------- */
+    { s:"igual", t:"Lei 12.711/2012 — cotas", q:"A Lei nº 12.711/2012 (Lei de Cotas) reserva vagas nas universidades e institutos federais para estudantes que cursaram integralmente o ensino médio em escolas públicas, com subcotas por renda e para:",
+      o:["filhos de servidores públicos federais","moradores de capitais","apenas atletas de alto rendimento","estudantes de escolas militares","pretos, pardos, indígenas e pessoas com deficiência, em proporção à população do estado segundo o IBGE"], a:4,
+      e:"A política de cotas combina origem escolar pública, renda e critérios étnico-raciais e de deficiência — instrumento de igualdade material ligado ao Estatuto da Igualdade Racial." },
+    { s:"igual", t:"Estatuto — saúde da população negra", q:"O Estatuto da Igualdade Racial dedica capítulo à saúde, prevendo, entre outras diretrizes:",
+      o:["a promoção da saúde integral da população negra, com atenção a doenças de maior prevalência, como a anemia falciforme","a dispensa de vacinação para a população negra","a extinção dos programas de saúde da família","a proibição de pesquisas sobre doenças prevalentes na população negra","a criação de hospitais exclusivos por raça"], a:0,
+      e:"O Estatuto manda o SUS olhar para as especificidades: anemia falciforme, hipertensão e diabetes têm maior prevalência e exigem políticas específicas." },
+    { s:"igual", t:"Maria da Penha — medidas protetivas", q:"As medidas protetivas de urgência da Lei Maria da Penha (como afastamento do lar e proibição de aproximação) são concedidas por:",
+      o:["o Ministério Público, sem participação do Judiciário","juiz, que decide em até 48 horas após o pedido/expediente policial","delegado de polícia, de forma definitiva","o prefeito do município onde ocorreu a violência","a própria vítima, por declaração em cartório"], a:1,
+      e:"Art. 18: o juiz decide em 48 horas. A autoridade policial pode aplicar medidas imediatas de afastamento em situações específicas (art. 12-C), mas a concessão é judicial." },
+    { s:"igual", t:"Maria da Penha — violência psicológica", q:"Segundo o art. 7º, II, da Lei Maria da Penha, a violência psicológica inclui condutas como:",
+      o:["qualquer discussão entre o casal","a recusa de pensão alimentícia apenas","ameaça, constrangimento, humilhação, manipulação, isolamento, vigilância constante e perseguição contumaz","apenas agressões físicas sem lesão aparente","a separação de fato do casal"], a:2,
+      e:"O rol do art. 7º, II é amplo e exemplificativo: qualquer conduta que cause dano emocional e diminuição da autoestima da mulher." },
+    { s:"igual", t:"Lei 7.716/1989 — crimes de preconceito", q:"Constitui crime previsto na Lei nº 7.716/1989, entre outros:",
+      o:["criticar publicamente uma autoridade","cobrar preço mais alto por um produto em promoção","deixar de cumprimentar um vizinho","recusar ou impedir acesso de alguém a estabelecimento comercial, emprego ou escola em razão de discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional","negar fiado a cliente sem cadastro"], a:3,
+      e:"A Lei 7.716 define os crimes resultantes de preconceito: impedir acesso a serviços, empregos, transporte, escola e hospedagem são condutas típicas dos arts. 3º a 14." },
+    { s:"igual", t:"CEDAW — objetivo", q:"A Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher (CEDAW, 1979) obriga os Estados Partes, entre outras medidas, a:",
       o:["garantir cotas apenas em empresas privadas estrangeiras","impedir a participação política das mulheres","extinguir as licenças-maternidade","proibir o trabalho feminino fora do lar","eliminar a discriminação contra a mulher em todas as esferas, inclusive com a modificação de padrões sociais e culturais de conduta"], a:4,
       e:"A CEDAW (Decreto 4.377/2002) é o tratado-matriz da igualdade de gênero: direitos civis, políticos, econômicos, sociais e culturais das mulheres." },
     { s:"igual", t:"Convenção contra a Discriminação Racial — conceito", q:"Na Convenção Internacional sobre a Eliminação de Todas as Formas de Discriminação Racial (Decreto 65.810/1969), 'discriminação racial' significa:",
@@ -240,409 +373,4 @@ idas, a:",
       ["CPM — prevaricação (art. 319)","Retardar ou deixar de praticar, indevidamente, ato de ofício, para satisfazer interesse ou sentimento pessoal."],
       ["CPM — peculato culposo (art. 303, § 3º)","Concorrer culposamente para o crime de outrem. Reparado o dano antes da sentença irrecorrível, extingue-se a punibilidade."],
       ["CP — arrependimento posterior (art. 16)","Crime sem violência ou grave ameaça + reparação do dano até o RECEBIMENTO da denúncia ou queixa = pena reduzida de 1 a 2/3."],
-      ["CP — tentativa (art. 14, II)","Iniciada a execução, o crime não se consuma por circunstâncias alheias à vontade do agente. Pena reduzida de 1 a 2/3."],
-      ["CP — corrupção ativa × passiva","Ativa (art. 333): particular oferece/promete vantagem. Passiva (art. 317): funcionário solicita/recebe ou aceita promessa."],
-      ["Lei de Tortura — regime inicial","Lei 9.455/1997, art. 1º, § 7º: o condenado por tortura inicia o cumprimento da pena em regime FECHADO. Pena-base: reclusão de 2 a 8 anos."],
-      ["Homicídio simples — pena","CP, art. 121, caput: reclusão de 6 a 20 anos. Homicídio qualificado: 12 a 30 anos."],
-      ["Importunação sexual × assédio sexual","Importunação (215-A): ato libidinoso sem anuência. Assédio (216-A): constranger para obter vantagem sexual usando superioridade hierárquica ou ascendência."],
-      ["Maria da Penha — 5 formas de violência (art. 7º)","Física, psicológica, sexual, patrimonial e moral."],
-      ["Estatuto da Igualdade Racial, art. 11","É obrigatório o estudo da história geral da África e da história da população negra no Brasil no ensino fundamental e médio, público e privado."],
-      ["Injúria racial (Lei 14.532/2023)","Equiparada ao crime de racismo: inafiançável e imprescritível, com pena de reclusão de 2 a 5 anos."],
-      ["Estatuto dos PMs da Bahia — base institucional","Lei 7.990/2001: a hierarquia e a disciplina são a base institucional da Polícia Militar da Bahia."],
-      ["Poder de polícia — conceito","Atividade que limita ou disciplina direito, interesse ou liberdade, regulando ato ou abstenção de fato, em razão de interesse público (CTN, art. 78)."],
-      ["Abuso de poder — modalidades","Excesso de poder (fora dos limites da competência) e desvio de finalidade (fim diverso do previsto em lei)."],
-      ["Crase — três casos que sempre caem","Hora determinada (à 1h), \"a Bahia\" (admite artigo) e casa/terra determinadas (à casa do vizinho)."],
-      ["Voz passiva analítica — como montar","Objeto vira sujeito + verbo ser no mesmo tempo + particípio. \"Prenderam o suspeito\" → \"O suspeito foi preso\"."],
-      ["PA — termo geral","aₙ = a₁ + (n − 1) × r. Soma: Sₙ = (a₁ + aₙ) × n ÷ 2."],
-      ["PG — termo geral","aₙ = a₁ × qⁿ⁻¹."],
-      ["Área do trapézio","A = (base maior + base menor) × altura ÷ 2."],
-      ["Volume do cilindro","V = π × r² × h."],
-      ["Soma das raízes — equação do 2º grau","Soma = −b/a; Produto = c/a."],
-      ["Excel/Calc — dois-pontos × ponto e vírgula","Dois-pontos = intervalo (A1:A5). Ponto e vírgula = separa argumentos ou células isoladas (A1;A5)."],
-      ["Linux — criar pasta","mkdir. No Windows (prompt), o equivalente é md."],
-      ["Windows — ver o endereço IP","Comando ipconfig no prompt de comando. Gerenciador de Tarefas: Ctrl + Shift + Esc."],
-      ["CF, art. 5º, XI — casa inviolável","Ninguém penetra sem consentimento do morador, salvo flagrante delito, desastre, prestar socorro ou, durante o dia, por determinação judicial."],
-      ["CF, art. 5º, IV — manifestação do pensamento","É livre, sendo VEDADO o anonimato."],
-      ["Habeas corpus — quando cabe","Sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação na liberdade de locomoção, por ilegalidade ou abuso de poder (CF, art. 5º, LXVIII)."],
-      ["DUDH, art. 3º","Todo ser humano tem direito à vida, à liberdade e à segurança pessoal."],
-      ["Convenção Americana, art. 5º — integridade","Ninguém deve ser submetido a tortura nem a penas ou tratos cruéis, desumanos ou degradantes; processados ficam separados dos condenados."],
-      ["PIDESC, art. 13 — educação","Ensino primário obrigatório e acessível gratuitamente a todos; ensino secundário generalizado e progressivamente gratuito."],
-      ["CPM — abandono de posto (art. 195)","Abandonar, sem ordem superior, o posto ou lugar de serviço, antes de ser substituído."],
-      ["CPM — embriaguez em serviço (art. 202)","Detenção de 6 meses a 2 anos para o militar que se embriaga em serviço ou se apresenta embriagado para prestá-lo."],
-      ["CPM — dormir em serviço (art. 203)","Detenção de 3 meses a 1 ano."],
-      ["CPM — motim (art. 149)","Reunirem-se militares agindo contra ordem de superior, recusando obediência ou resistindo com violência. Com armamento, vira revolta."],
-      ["CP — concussão (art. 316)","Funcionário público EXIGE vantagem indevida em razão da função. Não confunda: corrupção passiva é solicitar/receber."],
-      ["CP — peculato comum (art. 312)","Apropriar-se ou desviar, em proveito próprio ou alheio, de dinheiro ou bem de que tem a posse em razão do cargo."],
-      ["Perseguição / stalking (CP, art. 147-A)","Perseguir alguém reiteradamente, ameaçando sua integridade ou restringindo sua locomoção: reclusão de 6 meses a 2 anos e multa."],
-      ["Feminicídio (CP, art. 121-A)","Matar mulher por razões da condição do sexo feminino: crime autônomo desde a Lei 14.994/2024, pena de reclusão de 20 a 40 anos."],
-      ["Maria da Penha — âmbitos (art. 5º)","Unidade doméstica, família e qualquer relação íntima de afeto, independentemente de coabitação."],
-      ["20 de novembro — feriado nacional","Dia Nacional de Zumbi e da Consciência Negra: feriado em todo o país desde a Lei nº 14.759/2023."],
-      ["Sabinada — resumo em 1 linha","Salvador, 1837–1838: república provisória na Bahia até a maioridade de D. Pedro II, liderada por Francisco Sabino."],
-      ["Revolta dos Malês — resumo em 1 linha","Salvador, 1835: maior revolta urbana de escravizados do Brasil, liderada por africanos muçulmanos (malês)."],
-      ["2 de Julho de 1823","Independência da Bahia: expulsão definitiva das tropas portuguesas de Salvador."],
-      ["Matriz energética × matriz elétrica","Energética total: lidera petróleo e derivados. Elétrica: lidera a hidrelétrica. Pegadinha clássica da FCC."],
-      ["Referência absoluta em planilha","$A$1: o cifrão trava linha e coluna ao copiar a fórmula. Sem cifrão, a referência é relativa e se desloca."],
-      ["Função SE no Excel/Calc","=SE(teste; valor_se_verdadeiro; valor_se_falso). Ex.: =SE(A1>=60;\"Aprovado\";\"Reprovado\")."],
-      ["Phishing — o que é","Fraude que imita bancos, empresas ou órgãos para roubar senhas e dados. Defesa: conferir remetente e endereço real, desconfiar de urgência."],
-      ["Soma dos termos de uma PA","Sₙ = (a₁ + aₙ) × n ÷ 2."],
-      ["Probabilidade — regra de ouro","Casos favoráveis ÷ casos possíveis. Em dois dados, o total de resultados é 36."],
-      ["LibreOffice — formatos padrão","Texto .odt, planilha .ods, apresentação .odp."],
-      ["Crase proibida — memorize","Nunca há crase antes de verbo, de pronome pessoal (a ela, a mim), de palavra masculina e de numeral cardinal isolado."],
-      ["Habeas data — objeto","Conhecer e retificar dados pessoais em registros/bancos de dados de entidades governamentais ou de caráter público (CF, art. 5º, LXXII)."],
-      ["PEC — quórum de aprovação","Dois turnos em cada Casa do Congresso e 3/5 dos votos dos membros (CF, art. 60, § 2º)."],
-      ["CF, art. 144, § 6º","PMs e CBMs: forças auxiliares e reserva do Exército, subordinados aos governadores dos Estados, do DF e dos Territórios."],
-      ["Convenção Americana, art. 22 — circulação","Toda pessoa que se ache legalmente no território de um Estado tem direito de circular nele e de nele residir, com as restrições legais."],
-      ["PIDESC, art. 6º","Direito ao trabalho: oportunidade de ganhar a vida mediante trabalho livremente escolhido ou aceito."],
-      ["Anulação × revogação (Súmula 473 STF)","Anulação: ilegalidade, efeitos retroativos (ex tunc). Revogação: conveniência/oportunidade, efeitos futuros (ex nunc), respeitados os direitos adquiridos."],
-      ["Responsabilidade do Estado (CF, art. 37, § 6º)","Objetiva: o Estado responde pelos danos de seus agentes independentemente de culpa, com regresso contra o agente em caso de dolo ou culpa."],
-      ["Legítima defesa (CP, art. 25)","Repelir, usando moderadamente dos meios necessários, injusta agressão atual ou iminente a direito próprio ou de terceiro."],
-      ["Estado de necessidade (CP, art. 24)","Salvar de perigo atual, não provocado pela vontade do agente, direito próprio ou alheio cujo sacrifício não era razoável exigir-se."],
-      ["Estelionato (CP, art. 171)","Obter vantagem ilícita em prejuízo alheio, induzindo ou mantendo alguém em erro por artifício, ardil ou meio fraudulento."],
-      ["Juros simples — fórmula","J = C × i × t. Montante: M = C + J."],
-      ["Volume do cone","V = (π × r² × h) ÷ 3 — um terço do cilindro de mesma base e altura."],
-      ["Área do círculo","A = π × r². Comprimento da circunferência: C = 2 × π × r."],
-      ["PROCV em planilhas","Procura um valor na primeira coluna de uma tabela e retorna o valor de outra coluna na mesma linha (procura vertical)."],
-      ["Ctrl + Shift + T","Reabre a última guia fechada no navegador. Janela anônima no Chrome: Ctrl + Shift + N."],
-      ["RAM × HD/SSD","RAM é volátil (apaga ao desligar) e guarda o que está em uso. HD/SSD guarda de forma permanente."],
-      ["Canudos — líder e anos","Antônio Conselheiro, 1896–1897: arraial de Belo Monte destruído pela 4ª expedição do Exército."],
-      ["Rio Paraguaçu","Maior rio totalmente baiano: nasce na Chapada Diamantina e deságua na Baía de Todos-os-Santos."],
-      ["Sub-regiões do Nordeste","Zona da Mata, Agreste (transição), Sertão e Meio-Norte."],
-      ["Acordo de Paris — meta","Aquecimento global bem abaixo de 2 °C, com esforços para 1,5 °C sobre os níveis pré-industriais."],
-      ["AI-5 (1968)","Fechou o Congresso, cassou mandatos e suspendeu o habeas corpus para crimes políticos — o ato mais duro do regime militar."],
-      ["Diretas Já","1983–1984: campanha pela Emenda Dante de Oliveira (eleição direta para presidente), rejeitada em 1984, mas decisiva para a redemocratização."],
-      ["CPM — desrespeito × desacato","Desrespeito (art. 160): faltar com consideração/respeito ao superior. Desacato (art. 298): ofender a dignidade ou o decoro do superior."],
-      ["CPM — motim × revolta","Motim (art. 149): militares reunidos contra ordem de superior. Com emprego de armamento, o motim vira revolta."],
-      ["Maria da Penha — decisão em 48h","Recebido o pedido de medidas protetivas de urgência, o juiz decide em até 48 horas (art. 18)."],
-      ["Lei de Cotas (12.711/2012)","Vagas em universidades/institutos federais para alunos de escola pública, com subcotas de renda e para pretos, pardos, indígenas e pessoas com deficiência."],
-      ["CEDAW — decreto","Decreto nº 4.377/2002. Não confunda: Convenção contra a Discriminação Racial = Decreto nº 65.810/1969."],
-      ["Feminicídio (CP, art. 121-A)","Crime autônomo desde a Lei 14.994/2024: matar mulher por razões da condição do sexo feminino — reclusão de 20 a 40 anos."],
-      ["Tortura — aumento de pena","Lei 9.455/1997, art. 1º, § 4º: a pena aumenta de 1/6 a 1/3 se o crime é cometido por agente público, contra criança, gestante, pessoa com deficiência, adolescente ou maior de 60 anos, ou mediante sequestro."],
-      ["Voto — obrigatório e facultativo","Obrigatório: maiores de 18 anos. Facultativo: 16 e 17 anos, maiores de 70 e analfabetos (CF, art. 14, § 1º)."],
-      ["DUDH, art. 19","Liberdade de opinião e de expressão: procurar, receber e transmitir informações e ideias por quaisquer meios e sem fronteiras."],
-      ["Função MÉDIA no Calc/Excel","=MÉDIA(A1:A5) soma o intervalo e divide pela quantidade de valores — parente de SOMA, MÁXIMO e MÍNIMO."],
-      ["PG — soma dos termos","Sₙ = a₁ × (qⁿ − 1) ÷ (q − 1), para q ≠ 1."],
-      ["MMC em problemas de encontro","Sinais, ônibus ou engrenagens que 'voltam a coincidir' pedem MMC dos intervalos — não some os tempos!"],
-      ["Conjuração Baiana (1798)","Revolta dos Alfaiates: movimento popular influenciado pela Revolução Francesa — república, independência e abolição da escravidão."]
-
-    ];
-    </script>
-
-    <script>
-    "use strict";
-    var LETRAS = ["A", "B", "C", "D", "E"];
-    var stats = { respondidas: 0, acertos: 0 };
-
-    function $(id) { return document.getElementById(id); }
-    function embaralhar(arr) {
-      var a = arr.slice();
-      for (var i = a.length - 1; i > 0; i--) {
-        var j = Math.floor(Math.random() * (i + 1));
-        var t = a[i]; a[i] = a[j]; a[j] = t;
-      }
-      return a;
-    }
-    function questoesDa(materiaId) {
-      return QUESTOES.filter(function (q) { return q.s === materiaId; });
-    }
-    function atualizarStats() {
-      $("stat-respondidas").textContent = stats.respondidas;
-      $("stat-acerto").textContent = stats.respondidas ? Math.round(stats.acertos / stats.respondidas * 100) + "%" : "—";
-      $("stat-banco").textContent = QUESTOES.length;
-      var sf = $("stat-flash");
-      if (sf && typeof FLASHCARDS !== "undefined") sf.textContent = FLASHCARDS.length;
-    }
-
-    /* ---------- Navegação ---------- */
-    function irPara(view) {
-      var botoes = document.querySelectorAll("#abas button");
-      botoes.forEach(function (b) { b.classList.toggle("ativa", b.getAttribute("data-view") === view); });
-      document.querySelectorAll(".view").forEach(function (v) { v.classList.toggle("ativa", v.id === "view-" + view); });
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-    document.querySelectorAll("#abas button").forEach(function (b) {
-      b.addEventListener("click", function () { irPara(b.getAttribute("data-view")); });
-    });
-    document.querySelectorAll("[data-ir]").forEach(function (b) {
-      b.addEventListener("click", function () { irPara(b.getAttribute("data-ir")); });
-    });
-
-    /* ---------- Render de uma questão ---------- */
-    function htmlQuestao(q, selecionada, corrigida) {
-      var html = '<div class="qmeta"><span>' + materia(q.s).nome + ' · ' + q.t + '</span></div>';
-      html += '<div class="enunciado">' + q.q + '</div>';
-      q.o.forEach(function (op, i) {
-        var cls = "alt";
-        if (corrigida) {
-          if (i === q.a) cls += " certa";
-          else if (i === selecionada) cls += " errada";
-        } else if (i === selecionada) cls += " escolhida";
-        html += '<button class="' + cls + '" data-alt="' + i + '"' + (corrigida ? " disabled" : "") + '>' +
-          '<span class="letra">' + LETRAS[i] + '</span><span>' + op + '</span></button>';
-      });
-      if (corrigida) {
-        var acertou = selecionada === q.a;
-        html += '<div class="comentario visivel ' + (acertou ? "ok" : "bad") + '">' +
-          '<strong>' + (acertou ? "✓ Você acertou!" : "✗ Resposta certa: letra " + LETRAS[q.a] + ".") + '</strong><br />' + q.e + '</div>';
-      }
-      return html;
-    }
-
-    /* ---------- SIMULADO COMPLETO ---------- */
-    var sim = null;
-    function montarSimulado() {
-      var lista = [];
-      MATERIAS.forEach(function (m) {
-        var qs = embaralhar(questoesDa(m.id)).slice(0, m.qtdProva);
-        lista = lista.concat(qs);
-      });
-      return embaralhar(lista);
-    }
-    function formatarTempo(seg) {
-      var h = Math.floor(seg / 3600), m = Math.floor((seg % 3600) / 60), s = seg % 60;
-      function p(n) { return (n < 10 ? "0" : "") + n; }
-      return h + ":" + p(m) + ":" + p(s);
-    }
-    function iniciarSimulado() {
-      sim = { questoes: montarSimulado(), respostas: {}, atual: 0, tempo: 4 * 3600 + 30 * 60, timer: null, entregue: false };
-      sim.questoes.forEach(function (_, i) { sim.respostas[i] = null; });
-      $("sim-inicio").classList.add("escondido");
-      $("sim-resultado").classList.add("escondido");
-      $("sim-prova").classList.remove("escondido");
-      clearInterval(sim.timer);
-      sim.timer = setInterval(function () {
-        sim.tempo--;
-        atualizarBarraSim();
-        if (sim.tempo <= 0) entregarSimulado();
-      }, 1000);
-      mostrarQuestaoSim();
-    }
-    function atualizarBarraSim() {
-      var resp = Object.keys(sim.respostas).filter(function (k) { return sim.respostas[k] !== null; }).length;
-      $("sim-tempo").textContent = formatarTempo(Math.max(sim.tempo, 0));
-      $("sim-tempo").classList.toggle("urgente", sim.tempo <= 600);
-      $("sim-progresso").style.width = (resp / sim.questoes.length * 100) + "%";
-      $("sim-contagem").textContent = resp + "/" + sim.questoes.length + " respondidas";
-    }
-    function mostrarQuestaoSim() {
-      var q = sim.questoes[sim.atual];
-      $("sim-questao").innerHTML = '<div class="qmeta"><span>Questão ' + (sim.atual + 1) + ' de ' + sim.questoes.length + '</span></div>' +
-        htmlQuestao(q, sim.respostas[sim.atual], false).replace(/^<div class="qmeta">.*?<\/div>/, "");
-      $("sim-questao").querySelectorAll("[data-alt]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          sim.respostas[sim.atual] = parseInt(btn.getAttribute("data-alt"), 10);
-          mostrarQuestaoSim();
-        });
-      });
-      var mapa = "";
-      sim.questoes.forEach(function (_, i) {
-        mapa += '<button data-ir-q="' + i + '" class="' + (sim.respostas[i] !== null ? "respondida" : "") + (i === sim.atual ? " atual" : "") + '">' + (i + 1) + "</button>";
-      });
-      $("sim-mapa").innerHTML = mapa;
-      $("sim-mapa").querySelectorAll("[data-ir-q]").forEach(function (btn) {
-        btn.addEventListener("click", function () { sim.atual = parseInt(btn.getAttribute("data-ir-q"), 10); mostrarQuestaoSim(); });
-      });
-      $("sim-anterior").disabled = sim.atual === 0;
-      $("sim-proxima").disabled = sim.atual === sim.questoes.length - 1;
-      atualizarBarraSim();
-    }
-    function entregarSimulado() {
-      if (!sim || sim.entregue) return;
-      sim.entregue = true;
-      clearInterval(sim.timer);
-      var acertos = 0, porMateria = {};
-      sim.questoes.forEach(function (q, i) {
-        if (!porMateria[q.s]) porMateria[q.s] = { total: 0, acertos: 0 };
-        porMateria[q.s].total++;
-        if (sim.respostas[i] === q.a) { acertos++; porMateria[q.s].acertos++; }
-        if (sim.respostas[i] !== null) { stats.respondidas++; if (sim.respostas[i] === q.a) stats.acertos++; }
-      });
-      atualizarStats();
-      var pontos = (acertos * 1.25).toFixed(2).replace(".", ",");
-      var pct = Math.round(acertos / sim.questoes.length * 100);
-      var situacao = acertos >= 60 ? "Acima da meta de treino (60+ acertos). Continue subindo!" :
-                     acertos >= 48 ? "Você passou do mínimo do edital (48 acertos), mas o corte real de 2023 foi bem maior. Bora treinar!" :
-                     "Abaixo do mínimo do edital (48 acertos). Use o treino por matéria e a área de estudo para fechar os buracos.";
-      var html = '<div class="card placar"><div class="rot">Seu resultado no simulado completo</div>' +
-        '<div class="pct">' + pct + '%</div>' +
-        '<div class="situacao">' + acertos + ' acertos de ' + sim.questoes.length + ' · ' + pontos + ' pontos de 100</div>' +
-        '<p style="color:var(--muted);max-width:560px;margin:10px auto 0">' + situacao + '</p>' +
-        '<div class="acoes" style="justify-content:center"><button class="btn ouro" id="btn-novo-sim">Fazer outro simulado</button>' +
-        '<button class="btn zap" id="btn-zap-sim">Compartilhar no WhatsApp</button>' +
-        '<button class="btn fantasma" id="btn-ir-treino">Treinar matérias fracas</button></div></div>';
-      html += '<div class="card mt"><h3>Acerto por matéria</h3><table><thead><tr><th>Matéria</th><th class="num">Acertos</th><th class="num">Acerto</th><th class="col-barra"></th></tr></thead><tbody>';
-      MATERIAS.forEach(function (m) {
-        var d = porMateria[m.id]; if (!d) return;
-        var p = Math.round(d.acertos / d.total * 100);
-        html += '<tr><td>' + m.nome + '</td><td class="num">' + d.acertos + '/' + d.total + '</td><td class="num">' + p + '%</td>' +
-          '<td class="col-barra"><div class="barra-mini"><div style="width:' + p + '%"></div></div></td></tr>';
-      });
-      html += '</tbody></table></div>';
-      html += '<h2 class="mt">Gabarito comentado</h2>';
-      sim.questoes.forEach(function (q, i) {
-        var r = sim.respostas[i];
-        var status = r === null ? '<span class="bad-tx">Não respondida</span>' : (r === q.a ? '<span class="ok-tx">✓ Você acertou</span>' : '<span class="bad-tx">✗ Você marcou ' + LETRAS[r] + '</span>');
-        html += '<div class="revisao-item"><div class="qmeta" style="color:var(--muted);font-size:.88rem">Questão ' + (i + 1) + ' · ' + materia(q.s).nome + ' · ' + q.t + '</div>' +
-          '<div class="enunciado">' + q.q + '</div>' +
-          '<div class="resp">' + status + ' · Resposta certa: <strong>' + LETRAS[q.a] + ') ' + q.o[q.a] + '</strong></div>' +
-          '<div class="exp">' + q.e + '</div></div>';
-      });
-      $("sim-prova").classList.add("escondido");
-      var res = $("sim-resultado");
-      res.innerHTML = html;
-      res.classList.remove("escondido");
-      $("btn-novo-sim").addEventListener("click", iniciarSimulado);
-      $("btn-ir-treino").addEventListener("click", function () { irPara("treino"); });
-      $("btn-zap-sim").addEventListener("click", function () {
-        var texto = "Fiz o simulado completo de Soldado PM-BA (80 questões, estilo FCC) e acertei " + pct + "% — " +
-          acertos + " de " + sim.questoes.length + " questões (" + pontos + " pontos de 100). " +
-          "A meta de aprovação é 60+ acertos. Treine também no Curso Preparatório PMBA e me conta seu resultado!";
-        window.open("https://wa.me/?text=" + encodeURIComponent(texto), "_blank");
-      });
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-    $("btn-iniciar-sim").addEventListener("click", iniciarSimulado);
-    $("btn-entregar-sim").addEventListener("click", entregarSimulado);
-    $("sim-anterior").addEventListener("click", function () { if (sim.atual > 0) { sim.atual--; mostrarQuestaoSim(); } });
-    $("sim-proxima").addEventListener("click", function () { if (sim.atual < sim.questoes.length - 1) { sim.atual++; mostrarQuestaoSim(); } });
-
-    /* ---------- SIMULADO RELÂMPAGO ---------- */
-    var rel = null;
-    function formatarTempoCurto(seg) {
-      var m = Math.floor(seg / 60), s = seg % 60;
-      return m + ":" + (s < 10 ? "0" : "") + s;
-    }
-    function iniciarRelampago() {
-      var pool = embaralhar(QUESTOES.slice()).slice(0, 10);
-      rel = { questoes: pool, respostas: {}, atual: 0, tempo: 15 * 60, timer: null, entregue: false };
-      rel.questoes.forEach(function (_, i) { rel.respostas[i] = null; });
-      $("rel-inicio").classList.add("escondido");
-      $("rel-resultado").classList.add("escondido");
-      $("rel-prova").classList.remove("escondido");
-      clearInterval(rel.timer);
-      rel.timer = setInterval(function () {
-        rel.tempo--;
-        atualizarBarraRel();
-        if (rel.tempo <= 0) entregarRelampago();
-      }, 1000);
-      mostrarQuestaoRel();
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-    function atualizarBarraRel() {
-      if (!rel) return;
-      var resp = Object.keys(rel.respostas).filter(function (k) { return rel.respostas[k] !== null; }).length;
-      $("rel-tempo").textContent = formatarTempoCurto(Math.max(rel.tempo, 0));
-      $("rel-tempo").classList.toggle("urgente", rel.tempo <= 120);
-      $("rel-progresso").style.width = (resp / rel.questoes.length * 100) + "%";
-      $("rel-contagem").textContent = resp + "/" + rel.questoes.length + " respondidas";
-    }
-    function mostrarQuestaoRel() {
-      var q = rel.questoes[rel.atual];
-      $("rel-questao").innerHTML = '<div class="qmeta"><span>Questão ' + (rel.atual + 1) + ' de ' + rel.questoes.length + '</span></div>' +
-        htmlQuestao(q, rel.respostas[rel.atual], false).replace(/^<div class="qmeta">.*?<\/div>/, "");
-      $("rel-questao").querySelectorAll("[data-alt]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          rel.respostas[rel.atual] = parseInt(btn.getAttribute("data-alt"), 10);
-          mostrarQuestaoRel();
-        });
-      });
-      var mapa = "";
-      rel.questoes.forEach(function (_, i) {
-        mapa += '<button data-rel-q="' + i + '" class="' + (rel.respostas[i] !== null ? "respondida" : "") + (i === rel.atual ? " atual" : "") + '">' + (i + 1) + "</button>";
-      });
-      $("rel-mapa").innerHTML = mapa;
-      $("rel-mapa").querySelectorAll("[data-rel-q]").forEach(function (btn) {
-        btn.addEventListener("click", function () { rel.atual = parseInt(btn.getAttribute("data-rel-q"), 10); mostrarQuestaoRel(); });
-      });
-      $("rel-anterior").disabled = rel.atual === 0;
-      $("rel-proxima").disabled = rel.atual === rel.questoes.length - 1;
-      atualizarBarraRel();
-    }
-    function entregarRelampago() {
-      if (!rel || rel.entregue) return;
-      rel.entregue = true;
-      clearInterval(rel.timer);
-      var acertos = 0;
-      rel.questoes.forEach(function (q, i) {
-        if (rel.respostas[i] === q.a) acertos++;
-        if (rel.respostas[i] !== null) { stats.respondidas++; if (rel.respostas[i] === q.a) stats.acertos++; }
-      });
-      atualizarStats();
-      var pct = Math.round(acertos / rel.questoes.length * 100);
-      var msg = acertos >= 8 ? "Ritmo de aprovado! Se mantiver isso nas 80 questões, a farda vem." :
-                acertos >= 5 ? "Bom aquecimento. Corrija as erradas abaixo e treine as matérias delas." :
-                "Relâmpago serve para isso: achar os buracos. Leia o gabarito comentado e passe na área de estudo.";
-      var html = '<div class="card placar"><div class="rot">Seu resultado no simulado relâmpago</div>' +
-        '<div class="pct">' + pct + '%</div>' +
-        '<div class="situacao">' + acertos + ' acertos de ' + rel.questoes.length + '</div>' +
-        '<p style="color:var(--muted);max-width:520px;margin:10px auto 0">' + msg + '</p>' +
-        '<div class="acoes" style="justify-content:center"><button class="btn ouro" id="btn-novo-rel">Outro relâmpago</button>' +
-        '<button class="btn zap" id="btn-zap-rel">Compartilhar no WhatsApp</button>' +
-        '<button class="btn fantasma" id="btn-rel-sim">Fazer o completo (80Q)</button></div></div>';
-      html += '<h2 class="mt">Gabarito comentado</h2>';
-      rel.questoes.forEach(function (q, i) {
-        var r = rel.respostas[i];
-        var status = r === null ? '<span class="bad-tx">Não respondida</span>' : (r === q.a ? '<span class="ok-tx">✓ Você acertou</span>' : '<span class="bad-tx">✗ Você marcou ' + LETRAS[r] + '</span>');
-        html += '<div class="revisao-item"><div class="qmeta" style="color:var(--muted);font-size:.88rem">Questão ' + (i + 1) + ' · ' + materia(q.s).nome + ' · ' + q.t + '</div>' +
-          '<div class="enunciado">' + q.q + '</div>' +
-          '<div class="resp">' + status + ' · Resposta certa: <strong>' + LETRAS[q.a] + ') ' + q.o[q.a] + '</strong></div>' +
-          '<div class="exp">' + q.e + '</div></div>';
-      });
-      $("rel-prova").classList.add("escondido");
-      var res = $("rel-resultado");
-      res.innerHTML = html;
-      res.classList.remove("escondido");
-      $("btn-novo-rel").addEventListener("click", iniciarRelampago);
-      $("btn-rel-sim").addEventListener("click", function () { irPara("simulado"); });
-      $("btn-zap-rel").addEventListener("click", function () {
-        var texto = "Fiz o simulado relâmpago de Soldado PM-BA (10 questões, estilo FCC) e acertei " + pct + "% — " +
-          acertos + " de " + rel.questoes.length + ". Desafio você a fazer melhor no Curso Preparatório PMBA!";
-        window.open("https://wa.me/?text=" + encodeURIComponent(texto), "_blank");
-      });
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-    $("btn-iniciar-rel").addEventListener("click", iniciarRelampago);
-    $("btn-entregar-rel").addEventListener("click", entregarRelampago);
-    $("rel-anterior").addEventListener("click", function () { if (rel && rel.atual > 0) { rel.atual--; mostrarQuestaoRel(); } });
-    $("rel-proxima").addEventListener("click", function () { if (rel && rel.atual < rel.questoes.length - 1) { rel.atual++; mostrarQuestaoRel(); } });
-
-    /* ---------- TREINO POR MATÉRIA ---------- */
-    var treino = null;
-    function montarCardsTreino() {
-      $("treino-materias").innerHTML = MATERIAS.map(function (m) {
-        var tagCls = m.prioridade === "Alta" ? "alta" : (m.prioridade.indexOf("Média") === 0 ? "media" : "");
-        return '<button class="card materia-card" data-treino="' + m.id + '"><h3>' + m.nome + '</h3>' +
-          '<p class="qtd">' + questoesDa(m.id).length + ' questões no banco · ' + m.qtdProva + ' na prova</p>' +
-          '<span class="tag ' + tagCls + '">Prioridade ' + m.prioridade + '</span></button>';
-      }).join("");
-      document.querySelectorAll("[data-treino]").forEach(function (b) {
-        b.addEventListener("click", function () { iniciarTreino(b.getAttribute("data-treino")); });
-      });
-    }
-    function iniciarTreino(materiaId) {
-      treino = { materia: materiaId, questoes: embaralhar(questoesDa(materiaId)).slice(0, 10), atual: 0, acertos: 0, respondeu: false };
-      $("treino-inicio").classList.add("escondido");
-      $("treino-resultado").classList.add("escondido");
-      $("treino-prova").classList.remove("escondido");
-      $("treino-titulo").textContent = materia(materiaId).nome;
-      mostrarQuestaoTreino();
-    }
-    function mostrarQuestaoTreino() {
-      var q = treino.questoes[treino.atual];
-      treino.respondeu = false;
-      $("treino-questao").innerHTML = '<div class="qmeta"><span>Questão ' + (treino.atual + 1) + ' de ' + treino.questoes.length + '</span><span>Acertos: ' + treino.acertos + '</span></div>' +
-        htmlQuestao(q, null, false).replace(/^<div class="qmeta">.*?<\/div>/, "");
-      $("treino-progresso").style.width = (treino.atual / treino.questoes.length * 100) + "%";
-      $("treino-contagem").textContent = (treino.atual + 1) + "/" + treino.questoes.length;
-      $("treino-proxima").classList.add("escondido");
-      $("treino-questao").querySelectorAll("[data-alt]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          if (treino.respondeu) return;
-          treino.respondeu = true;
-          var esc = parseInt(btn.getAttribute("data-alt"), 10);
-          stats.respondidas++;
-          if (esc === q.a) { treino.acertos++; stats.acertos++; }
-          atualizarStats();
-          $("treino-questao").innerHTML = '<div class="qmeta"><span>Questão ' + (treino.atual + 1) + ' de ' + treino.questoes.length + '</span><span>Acertos: ' + treino.acertos + '</span></div>' +
-            htmlQuestao(q, esc, true).replace(/^<div class="qmeta">.*?<\/div>/, "");
-          var prox = $("treino-proxima");
-          prox.textContent = treino.atu
+      ["CP — tentativa (art. 14, II)","Iniciada a execução, o crime não se consuma por circunstâncias alheias à vontade do agente. Pena r
