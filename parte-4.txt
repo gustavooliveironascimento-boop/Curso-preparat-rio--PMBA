@@ -1,1023 +1,171 @@
-eduzida de 1 a 2/3."],
-      ["CP — corrupção ativa × passiva","Ativa (art. 333): particular oferece/promete vantagem. Passiva (art. 317): funcionário solicita/recebe ou aceita promessa."],
-      ["Lei de Tortura — regime inicial","Lei 9.455/1997, art. 1º, § 7º: o condenado por tortura inicia o cumprimento da pena em regime FECHADO. Pena-base: reclusão de 2 a 8 anos."],
-      ["Homicídio simples — pena","CP, art. 121, caput: reclusão de 6 a 20 anos. Homicídio qualificado: 12 a 30 anos."],
-      ["Importunação sexual × assédio sexual","Importunação (215-A): ato libidinoso sem anuência. Assédio (216-A): constranger para obter vantagem sexual usando superioridade hierárquica ou ascendência."],
-      ["Maria da Penha — 5 formas de violência (art. 7º)","Física, psicológica, sexual, patrimonial e moral."],
-      ["Estatuto da Igualdade Racial, art. 11","É obrigatório o estudo da história geral da África e da história da população negra no Brasil no ensino fundamental e médio, público e privado."],
-      ["Injúria racial (Lei 14.532/2023)","Equiparada ao crime de racismo: inafiançável e imprescritível, com pena de reclusão de 2 a 5 anos."],
-      ["Estatuto dos PMs da Bahia — base institucional","Lei 7.990/2001: a hierarquia e a disciplina são a base institucional da Polícia Militar da Bahia."],
-      ["Poder de polícia — conceito","Atividade que limita ou disciplina direito, interesse ou liberdade, regulando ato ou abstenção de fato, em razão de interesse público (CTN, art. 78)."],
-      ["Abuso de poder — modalidades","Excesso de poder (fora dos limites da competência) e desvio de finalidade (fim diverso do previsto em lei)."],
-      ["Crase — três casos que sempre caem","Hora determinada (à 1h), \"a Bahia\" (admite artigo) e casa/terra determinadas (à casa do vizinho)."],
-      ["Voz passiva analítica — como montar","Objeto vira sujeito + verbo ser no mesmo tempo + particípio. \"Prenderam o suspeito\" → \"O suspeito foi preso\"."],
-      ["PA — termo geral","aₙ = a₁ + (n − 1) × r. Soma: Sₙ = (a₁ + aₙ) × n ÷ 2."],
-      ["PG — termo geral","aₙ = a₁ × qⁿ⁻¹."],
-      ["Área do trapézio","A = (base maior + base menor) × altura ÷ 2."],
-      ["Volume do cilindro","V = π × r² × h."],
-      ["Soma das raízes — equação do 2º grau","Soma = −b/a; Produto = c/a."],
-      ["Excel/Calc — dois-pontos × ponto e vírgula","Dois-pontos = intervalo (A1:A5). Ponto e vírgula = separa argumentos ou células isoladas (A1;A5)."],
-      ["Linux — criar pasta","mkdir. No Windows (prompt), o equivalente é md."],
-      ["Windows — ver o endereço IP","Comando ipconfig no prompt de comando. Gerenciador de Tarefas: Ctrl + Shift + Esc."],
-      ["CF, art. 5º, XI — casa inviolável","Ninguém penetra sem consentimento do morador, salvo flagrante delito, desastre, prestar socorro ou, durante o dia, por determinação judicial."],
-      ["CF, art. 5º, IV — manifestação do pensamento","É livre, sendo VEDADO o anonimato."],
-      ["Habeas corpus — quando cabe","Sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação na liberdade de locomoção, por ilegalidade ou abuso de poder (CF, art. 5º, LXVIII)."],
-      ["DUDH, art. 3º","Todo ser humano tem direito à vida, à liberdade e à segurança pessoal."],
-      ["Convenção Americana, art. 5º — integridade","Ninguém deve ser submetido a tortura nem a penas ou tratos cruéis, desumanos ou degradantes; processados ficam separados dos condenados."],
-      ["PIDESC, art. 13 — educação","Ensino primário obrigatório e acessível gratuitamente a todos; ensino secundário generalizado e progressivamente gratuito."],
-      ["CPM — abandono de posto (art. 195)","Abandonar, sem ordem superior, o posto ou lugar de serviço, antes de ser substituído."],
-      ["CPM — embriaguez em serviço (art. 202)","Detenção de 6 meses a 2 anos para o militar que se embriaga em serviço ou se apresenta embriagado para prestá-lo."],
-      ["CPM — dormir em serviço (art. 203)","Detenção de 3 meses a 1 ano."],
-      ["CPM — motim (art. 149)","Reunirem-se militares agindo contra ordem de superior, recusando obediência ou resistindo com violência. Com armamento, vira revolta."],
-      ["CP — concussão (art. 316)","Funcionário público EXIGE vantagem indevida em razão da função. Não confunda: corrupção passiva é solicitar/receber."],
-      ["CP — peculato comum (art. 312)","Apropriar-se ou desviar, em proveito próprio ou alheio, de dinheiro ou bem de que tem a posse em razão do cargo."],
-      ["Perseguição / stalking (CP, art. 147-A)","Perseguir alguém reiteradamente, ameaçando sua integridade ou restringindo sua locomoção: reclusão de 6 meses a 2 anos e multa."],
-      ["Feminicídio (CP, art. 121-A)","Matar mulher por razões da condição do sexo feminino: crime autônomo desde a Lei 14.994/2024, pena de reclusão de 20 a 40 anos."],
-      ["Maria da Penha — âmbitos (art. 5º)","Unidade doméstica, família e qualquer relação íntima de afeto, independentemente de coabitação."],
-      ["20 de novembro — feriado nacional","Dia Nacional de Zumbi e da Consciência Negra: feriado em todo o país desde a Lei nº 14.759/2023."],
-      ["Sabinada — resumo em 1 linha","Salvador, 1837–1838: república provisória na Bahia até a maioridade de D. Pedro II, liderada por Francisco Sabino."],
-      ["Revolta dos Malês — resumo em 1 linha","Salvador, 1835: maior revolta urbana de escravizados do Brasil, liderada por africanos muçulmanos (malês)."],
-      ["2 de Julho de 1823","Independência da Bahia: expulsão definitiva das tropas portuguesas de Salvador."],
-      ["Matriz energética × matriz elétrica","Energética total: lidera petróleo e derivados. Elétrica: lidera a hidrelétrica. Pegadinha clássica da FCC."],
-      ["Referência absoluta em planilha","$A$1: o cifrão trava linha e coluna ao copiar a fórmula. Sem cifrão, a referência é relativa e se desloca."],
-      ["Função SE no Excel/Calc","=SE(teste; valor_se_verdadeiro; valor_se_falso). Ex.: =SE(A1>=60;\"Aprovado\";\"Reprovado\")."],
-      ["Phishing — o que é","Fraude que imita bancos, empresas ou órgãos para roubar senhas e dados. Defesa: conferir remetente e endereço real, desconfiar de urgência."],
-      ["Soma dos termos de uma PA","Sₙ = (a₁ + aₙ) × n ÷ 2."],
-      ["Probabilidade — regra de ouro","Casos favoráveis ÷ casos possíveis. Em dois dados, o total de resultados é 36."],
-      ["LibreOffice — formatos padrão","Texto .odt, planilha .ods, apresentação .odp."],
-      ["Crase proibida — memorize","Nunca há crase antes de verbo, de pronome pessoal (a ela, a mim), de palavra masculina e de numeral cardinal isolado."],
-      ["Habeas data — objeto","Conhecer e retificar dados pessoais em registros/bancos de dados de entidades governamentais ou de caráter público (CF, art. 5º, LXXII)."],
-      ["PEC — quórum de aprovação","Dois turnos em cada Casa do Congresso e 3/5 dos votos dos membros (CF, art. 60, § 2º)."],
-      ["CF, art. 144, § 6º","PMs e CBMs: forças auxiliares e reserva do Exército, subordinados aos governadores dos Estados, do DF e dos Territórios."],
-      ["Convenção Americana, art. 22 — circulação","Toda pessoa que se ache legalmente no território de um Estado tem direito de circular nele e de nele residir, com as restrições legais."],
-      ["PIDESC, art. 6º","Direito ao trabalho: oportunidade de ganhar a vida mediante trabalho livremente escolhido ou aceito."],
-      ["Anulação × revogação (Súmula 473 STF)","Anulação: ilegalidade, efeitos retroativos (ex tunc). Revogação: conveniência/oportunidade, efeitos futuros (ex nunc), respeitados os direitos adquiridos."],
-      ["Responsabilidade do Estado (CF, art. 37, § 6º)","Objetiva: o Estado responde pelos danos de seus agentes independentemente de culpa, com regresso contra o agente em caso de dolo ou culpa."],
-      ["Legítima defesa (CP, art. 25)","Repelir, usando moderadamente dos meios necessários, injusta agressão atual ou iminente a direito próprio ou de terceiro."],
-      ["Estado de necessidade (CP, art. 24)","Salvar de perigo atual, não provocado pela vontade do agente, direito próprio ou alheio cujo sacrifício não era razoável exigir-se."],
-      ["Estelionato (CP, art. 171)","Obter vantagem ilícita em prejuízo alheio, induzindo ou mantendo alguém em erro por artifício, ardil ou meio fraudulento."],
-      ["Juros simples — fórmula","J = C × i × t. Montante: M = C + J."],
-      ["Volume do cone","V = (π × r² × h) ÷ 3 — um terço do cilindro de mesma base e altura."],
-      ["Área do círculo","A = π × r². Comprimento da circunferência: C = 2 × π × r."],
-      ["PROCV em planilhas","Procura um valor na primeira coluna de uma tabela e retorna o valor de outra coluna na mesma linha (procura vertical)."],
-      ["Ctrl + Shift + T","Reabre a última guia fechada no navegador. Janela anônima no Chrome: Ctrl + Shift + N."],
-      ["RAM × HD/SSD","RAM é volátil (apaga ao desligar) e guarda o que está em uso. HD/SSD guarda de forma permanente."],
-      ["Canudos — líder e anos","Antônio Conselheiro, 1896–1897: arraial de Belo Monte destruído pela 4ª expedição do Exército."],
-      ["Rio Paraguaçu","Maior rio totalmente baiano: nasce na Chapada Diamantina e deságua na Baía de Todos-os-Santos."],
-      ["Sub-regiões do Nordeste","Zona da Mata, Agreste (transição), Sertão e Meio-Norte."],
-      ["Acordo de Paris — meta","Aquecimento global bem abaixo de 2 °C, com esforços para 1,5 °C sobre os níveis pré-industriais."],
-      ["AI-5 (1968)","Fechou o Congresso, cassou mandatos e suspendeu o habeas corpus para crimes políticos — o ato mais duro do regime militar."],
-      ["Diretas Já","1983–1984: campanha pela Emenda Dante de Oliveira (eleição direta para presidente), rejeitada em 1984, mas decisiva para a redemocratização."],
-      ["CPM — desrespeito × desacato","Desrespeito (art. 160): faltar com consideração/respeito ao superior. Desacato (art. 298): ofender a dignidade ou o decoro do superior."],
-      ["CPM — motim × revolta","Motim (art. 149): militares reunidos contra ordem de superior. Com emprego de armamento, o motim vira revolta."],
-      ["Maria da Penha — decisão em 48h","Recebido o pedido de medidas protetivas de urgência, o juiz decide em até 48 horas (art. 18)."],
-      ["Lei de Cotas (12.711/2012)","Vagas em universidades/institutos federais para alunos de escola pública, com subcotas de renda e para pretos, pardos, indígenas e pessoas com deficiência."],
-      ["CEDAW — decreto","Decreto nº 4.377/2002. Não confunda: Convenção contra a Discriminação Racial = Decreto nº 65.810/1969."],
-      ["Feminicídio (CP, art. 121-A)","Crime autônomo desde a Lei 14.994/2024: matar mulher por razões da condição do sexo feminino — reclusão de 20 a 40 anos."],
-      ["Tortura — aumento de pena","Lei 9.455/1997, art. 1º, § 4º: a pena aumenta de 1/6 a 1/3 se o crime é cometido por agente público, contra criança, gestante, pessoa com deficiência, adolescente ou maior de 60 anos, ou mediante sequestro."],
-      ["Voto — obrigatório e facultativo","Obrigatório: maiores de 18 anos. Facultativo: 16 e 17 anos, maiores de 70 e analfabetos (CF, art. 14, § 1º)."],
-      ["DUDH, art. 19","Liberdade de opinião e de expressão: procurar, receber e transmitir informações e ideias por quaisquer meios e sem fronteiras."],
-      ["Função MÉDIA no Calc/Excel","=MÉDIA(A1:A5) soma o intervalo e divide pela quantidade de valores — parente de SOMA, MÁXIMO e MÍNIMO."],
-      ["PG — soma dos termos","Sₙ = a₁ × (qⁿ − 1) ÷ (q − 1), para q ≠ 1."],
-      ["MMC em problemas de encontro","Sinais, ônibus ou engrenagens que 'voltam a coincidir' pedem MMC dos intervalos — não some os tempos!"],
-      ["Conjuração Baiana (1798)","Revolta dos Alfaiates: movimento popular influenciado pela Revolução Francesa — república, independência e abolição da escravidão."]
-
-    ];
-    </script>
-
-    <script>
-    "use strict";
-    var LETRAS = ["A", "B", "C", "D", "E"];
-
-    /* ============ PROGRESSO SALVO NESTE APARELHO (localStorage) ============ */
-    var LS_KEY = "pmba-progresso-v1";
-    function progPadrao() {
-      return { respondidas: 0, acertos: 0, porMateria: {}, historico: [], erros: {},
-               flashSabidos: {}, videos: {}, planoFeito: {},
-               redacoes: { total: 0, ultimaNota: null },
-               simulados: 0, relampagos: 0, treinos: 0, melhorSimulado: 0 };
-    }
-    function carregarProg() {
-      try {
-        var raw = localStorage.getItem(LS_KEY);
-        if (raw) {
-          var p = JSON.parse(raw);
-          if (p && typeof p === "object") {
-            var base = progPadrao();
-            for (var k in base) if (p[k] === undefined) p[k] = base[k];
-            return p;
-          }
-        }
-      } catch (e) {}
-      return progPadrao();
-    }
-    var prog = carregarProg();
-    function salvarProg() {
-      try { localStorage.setItem(LS_KEY, JSON.stringify(prog)); } catch (e) {}
-      atualizarStats();
-      if (typeof atualizarPainelHoje === "function") atualizarPainelHoje();
-    }
-    function pad2(n) { return (n < 10 ? "0" : "") + n; }
-    function chaveData(d) { return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate()); }
-    function hojeKey() { return chaveData(new Date()); }
-    function somarDias(chave, dias) {
-      var p = chave.split("-");
-      var d = new Date(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10) + dias);
-      return chaveData(d);
-    }
-    function formatarDataBR(chave) {
-      if (!chave) return "—";
-      var p = chave.split("-");
-      return p[2] + "/" + p[1] + "/" + p[0];
-    }
-    function chaveQuestao(q) { return q.s + "|" + q.t + "|" + q.q.slice(0, 80); }
-    function adicionarErro(q) {
-      var chave = chaveQuestao(q);
-      var e = prog.erros[chave];
-      if (!e) {
-        e = { s: q.s, t: q.t, q: q.q, certa: q.o[q.a], letra: LETRAS[q.a], exp: q.e, vezes: 0, ciclo: 0 };
-        prog.erros[chave] = e;
-      }
-      e.vezes++;
-      e.ciclo = 0;
-      e.ultima = hojeKey();
-      var intervalos = [1, 3, 7, 14];
-      e.proxima = somarDias(hojeKey(), intervalos[Math.min(e.vezes - 1, 3)]);
-    }
-    function registrarResposta(q, acertou) {
-      prog.respondidas++;
-      if (acertou) prog.acertos++;
-      var pm = prog.porMateria[q.s];
-      if (!pm) { pm = { total: 0, acertos: 0 }; prog.porMateria[q.s] = pm; }
-      pm.total++;
-      if (acertou) pm.acertos++;
-      var chave = chaveQuestao(q);
-      if (!acertou) {
-        adicionarErro(q);
-      } else if (prog.erros[chave]) {
-        var e = prog.erros[chave];
-        e.ciclo = (e.ciclo || 0) + 1;
-        if (e.ciclo >= 2) delete prog.erros[chave];
-      }
-      salvarProg();
-    }
-    function registrarHistorico(tipo, acertos, total) {
-      prog.historico.unshift({ tipo: tipo, data: hojeKey(), acertos: acertos, total: total });
-      if (prog.historico.length > 40) prog.historico.length = 40;
-    }
-    function errosVencidos() {
-      var h = hojeKey(), n = 0;
-      for (var k in prog.erros) if (prog.erros[k].proxima <= h) n++;
-      return n;
-    }
-
-    function $(id) { return document.getElementById(id); }
-    function embaralhar(arr) {
-      var a = arr.slice();
-      for (var i = a.length - 1; i > 0; i--) {
-        var j = Math.floor(Math.random() * (i + 1));
-        var t = a[i]; a[i] = a[j]; a[j] = t;
-      }
-      return a;
-    }
-    function questoesDa(materiaId) {
-      return QUESTOES.filter(function (q) { return q.s === materiaId; });
-    }
-    function atualizarStats() {
-      $("stat-respondidas").textContent = prog.respondidas;
-      $("stat-acerto").textContent = prog.respondidas ? Math.round(prog.acertos / prog.respondidas * 100) + "%" : "—";
-      $("stat-banco").textContent = QUESTOES.length;
-      var sf = $("stat-flash");
-      if (sf && typeof FLASHCARDS !== "undefined") sf.textContent = FLASHCARDS.length;
-    }
-
-    /* ---------- Navegação ---------- */
-    function irPara(view) {
-      var botoes = document.querySelectorAll("#abas button");
-      botoes.forEach(function (b) { b.classList.toggle("ativa", b.getAttribute("data-view") === view); });
-      document.querySelectorAll(".view").forEach(function (v) { v.classList.toggle("ativa", v.id === "view-" + view); });
-      if (view === "plano" && typeof renderPlano === "function") renderPlano();
-      if (view === "progresso" && typeof renderProgresso === "function") renderProgresso();
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-    document.querySelectorAll("#abas button").forEach(function (b) {
-      b.addEventListener("click", function () { irPara(b.getAttribute("data-view")); });
-    });
-    document.querySelectorAll("[data-ir]").forEach(function (b) {
-      b.addEventListener("click", function () { irPara(b.getAttribute("data-ir")); });
-    });
-
-    /* ---------- Render de uma questão ---------- */
-    function htmlQuestao(q, selecionada, corrigida) {
-      var html = '<div class="qmeta"><span>' + materia(q.s).nome + ' · ' + q.t + '</span></div>';
-      html += '<div class="enunciado">' + q.q + '</div>';
-      q.o.forEach(function (op, i) {
-        var cls = "alt";
-        if (corrigida) {
-          if (i === q.a) cls += " certa";
-          else if (i === selecionada) cls += " errada";
-        } else if (i === selecionada) cls += " escolhida";
-        html += '<button class="' + cls + '" data-alt="' + i + '"' + (corrigida ? " disabled" : "") + '>' +
-          '<span class="letra">' + LETRAS[i] + '</span><span>' + op + '</span></button>';
-      });
-      if (corrigida) {
-        var acertou = selecionada === q.a;
-        html += '<div class="comentario visivel ' + (acertou ? "ok" : "bad") + '">' +
-          '<strong>' + (acertou ? "✓ Você acertou!" : "✗ Resposta certa: letra " + LETRAS[q.a] + ".") + '</strong><br />' + q.e + '</div>';
-      }
-      return html;
-    }
-
-    /* ---------- SIMULADO COMPLETO ---------- */
-    var sim = null;
-    function montarSimulado() {
-      var lista = [];
-      MATERIAS.forEach(function (m) {
-        var qs = embaralhar(questoesDa(m.id)).slice(0, m.qtdProva);
-        lista = lista.concat(qs);
-      });
-      return embaralhar(lista);
-    }
-    function formatarTempo(seg) {
-      var h = Math.floor(seg / 3600), m = Math.floor((seg % 3600) / 60), s = seg % 60;
-      function p(n) { return (n < 10 ? "0" : "") + n; }
-      return h + ":" + p(m) + ":" + p(s);
-    }
-    function iniciarSimulado() {
-      sim = { questoes: montarSimulado(), respostas: {}, atual: 0, tempo: 4 * 3600 + 30 * 60, timer: null, entregue: false };
-      sim.questoes.forEach(function (_, i) { sim.respostas[i] = null; });
-      $("sim-inicio").classList.add("escondido");
-      $("sim-resultado").classList.add("escondido");
-      $("sim-prova").classList.remove("escondido");
-      clearInterval(sim.timer);
-      sim.timer = setInterval(function () {
-        sim.tempo--;
-        atualizarBarraSim();
-        if (sim.tempo <= 0) entregarSimulado();
-      }, 1000);
-      mostrarQuestaoSim();
-    }
-    function atualizarBarraSim() {
-      var resp = Object.keys(sim.respostas).filter(function (k) { return sim.respostas[k] !== null; }).length;
-      $("sim-tempo").textContent = formatarTempo(Math.max(sim.tempo, 0));
-      $("sim-tempo").classList.toggle("urgente", sim.tempo <= 600);
-      $("sim-progresso").style.width = (resp / sim.questoes.length * 100) + "%";
-      $("sim-contagem").textContent = resp + "/" + sim.questoes.length + " respondidas";
-    }
-    function mostrarQuestaoSim() {
-      var q = sim.questoes[sim.atual];
-      $("sim-questao").innerHTML = '<div class="qmeta"><span>Questão ' + (sim.atual + 1) + ' de ' + sim.questoes.length + '</span></div>' +
-        htmlQuestao(q, sim.respostas[sim.atual], false).replace(/^<div class="qmeta">.*?<\/div>/, "");
-      $("sim-questao").querySelectorAll("[data-alt]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          sim.respostas[sim.atual] = parseInt(btn.getAttribute("data-alt"), 10);
-          mostrarQuestaoSim();
-        });
-      });
-      var mapa = "";
-      sim.questoes.forEach(function (_, i) {
-        mapa += '<button data-ir-q="' + i + '" class="' + (sim.respostas[i] !== null ? "respondida" : "") + (i === sim.atual ? " atual" : "") + '">' + (i + 1) + "</button>";
-      });
-      $("sim-mapa").innerHTML = mapa;
-      $("sim-mapa").querySelectorAll("[data-ir-q]").forEach(function (btn) {
-        btn.addEventListener("click", function () { sim.atual = parseInt(btn.getAttribute("data-ir-q"), 10); mostrarQuestaoSim(); });
-      });
-      $("sim-anterior").disabled = sim.atual === 0;
-      $("sim-proxima").disabled = sim.atual === sim.questoes.length - 1;
-      atualizarBarraSim();
-    }
-    function entregarSimulado() {
-      if (!sim || sim.entregue) return;
-      sim.entregue = true;
-      clearInterval(sim.timer);
-      var acertos = 0, porMateria = {};
-      sim.questoes.forEach(function (q, i) {
-        if (!porMateria[q.s]) porMateria[q.s] = { total: 0, acertos: 0 };
-        porMateria[q.s].total++;
-        if (sim.respostas[i] === q.a) { acertos++; porMateria[q.s].acertos++; }
-        if (sim.respostas[i] !== null) registrarResposta(q, sim.respostas[i] === q.a);
-        else adicionarErro(q);
-      });
-      prog.simulados++;
-      if (acertos > prog.melhorSimulado) prog.melhorSimulado = acertos;
-      registrarHistorico("Simulado completo (80 questões)", acertos, sim.questoes.length);
-      salvarProg();
-      var pontos = (acertos * 1.25).toFixed(2).replace(".", ",");
-      var pct = Math.round(acertos / sim.questoes.length * 100);
-      var situacao = acertos >= 60 ? "Acima da meta de treino (60+ acertos). Continue subindo!" :
-                     acertos >= 48 ? "Você passou do mínimo do edital (48 acertos), mas o corte real de 2023 foi bem maior. Bora treinar!" :
-                     "Abaixo do mínimo do edital (48 acertos). Use o treino por matéria e a área de estudo para fechar os buracos.";
-      var html = '<div class="card placar"><div class="rot">Seu resultado no simulado completo</div>' +
-        '<div class="pct">' + pct + '%</div>' +
-        '<div class="situacao">' + acertos + ' acertos de ' + sim.questoes.length + ' · ' + pontos + ' pontos de 100</div>' +
-        '<p style="color:var(--muted);max-width:560px;margin:10px auto 0">' + situacao + '</p>' +
-        '<div class="acoes" style="justify-content:center"><button class="btn ouro" id="btn-novo-sim">Fazer outro simulado</button>' +
-        '<button class="btn zap" id="btn-zap-sim">Compartilhar no WhatsApp</button>' +
-        '<button class="btn fantasma" id="btn-ir-treino">Treinar matérias fracas</button></div></div>';
-      html += '<div class="card mt"><h3>Acerto por matéria</h3><table><thead><tr><th>Matéria</th><th class="num">Acertos</th><th class="num">Acerto</th><th class="col-barra"></th></tr></thead><tbody>';
-      MATERIAS.forEach(function (m) {
-        var d = porMateria[m.id]; if (!d) return;
-        var p = Math.round(d.acertos / d.total * 100);
-        html += '<tr><td>' + m.nome + '</td><td class="num">' + d.acertos + '/' + d.total + '</td><td class="num">' + p + '%</td>' +
-          '<td class="col-barra"><div class="barra-mini"><div style="width:' + p + '%"></div></div></td></tr>';
-      });
-      html += '</tbody></table></div>';
-      html += '<h2 class="mt">Gabarito comentado</h2>';
-      sim.questoes.forEach(function (q, i) {
-        var r = sim.respostas[i];
-        var status = r === null ? '<span class="bad-tx">Não respondida</span>' : (r === q.a ? '<span class="ok-tx">✓ Você acertou</span>' : '<span class="bad-tx">✗ Você marcou ' + LETRAS[r] + '</span>');
-        html += '<div class="revisao-item"><div class="qmeta" style="color:var(--muted);font-size:.88rem">Questão ' + (i + 1) + ' · ' + materia(q.s).nome + ' · ' + q.t + '</div>' +
-          '<div class="enunciado">' + q.q + '</div>' +
-          '<div class="resp">' + status + ' · Resposta certa: <strong>' + LETRAS[q.a] + ') ' + q.o[q.a] + '</strong></div>' +
-          '<div class="exp">' + q.e + '</div></div>';
-      });
-      $("sim-prova").classList.add("escondido");
-      var res = $("sim-resultado");
-      res.innerHTML = html;
-      res.classList.remove("escondido");
-      $("btn-novo-sim").addEventListener("click", iniciarSimulado);
-      $("btn-ir-treino").addEventListener("click", function () { irPara("treino"); });
-      $("btn-zap-sim").addEventListener("click", function () {
-        var texto = "Fiz o simulado completo de Soldado PM-BA (80 questões, estilo FCC) e acertei " + pct + "% — " +
-          acertos + " de " + sim.questoes.length + " questões (" + pontos + " pontos de 100). " +
-          "A meta de aprovação é 60+ acertos. Treine também no Curso Preparatório PMBA e me conta seu resultado!";
-        window.open("https://wa.me/?text=" + encodeURIComponent(texto), "_blank");
-      });
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-    $("btn-iniciar-sim").addEventListener("click", iniciarSimulado);
-    $("btn-entregar-sim").addEventListener("click", entregarSimulado);
-    $("sim-anterior").addEventListener("click", function () { if (sim.atual > 0) { sim.atual--; mostrarQuestaoSim(); } });
-    $("sim-proxima").addEventListener("click", function () { if (sim.atual < sim.questoes.length - 1) { sim.atual++; mostrarQuestaoSim(); } });
-
-    /* ---------- SIMULADO RELÂMPAGO ---------- */
-    var rel = null;
-    function formatarTempoCurto(seg) {
-      var m = Math.floor(seg / 60), s = seg % 60;
-      return m + ":" + (s < 10 ? "0" : "") + s;
-    }
-    function iniciarRelampago() {
-      var pool = embaralhar(QUESTOES.slice()).slice(0, 10);
-      rel = { questoes: pool, respostas: {}, atual: 0, tempo: 15 * 60, timer: null, entregue: false };
-      rel.questoes.forEach(function (_, i) { rel.respostas[i] = null; });
-      $("rel-inicio").classList.add("escondido");
-      $("rel-resultado").classList.add("escondido");
-      $("rel-prova").classList.remove("escondido");
-      clearInterval(rel.timer);
-      rel.timer = setInterval(function () {
-        rel.tempo--;
-        atualizarBarraRel();
-        if (rel.tempo <= 0) entregarRelampago();
-      }, 1000);
-      mostrarQuestaoRel();
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-    function atualizarBarraRel() {
-      if (!rel) return;
-      var resp = Object.keys(rel.respostas).filter(function (k) { return rel.respostas[k] !== null; }).length;
-      $("rel-tempo").textContent = formatarTempoCurto(Math.max(rel.tempo, 0));
-      $("rel-tempo").classList.toggle("urgente", rel.tempo <= 120);
-      $("rel-progresso").style.width = (resp / rel.questoes.length * 100) + "%";
-      $("rel-contagem").textContent = resp + "/" + rel.questoes.length + " respondidas";
-    }
-    function mostrarQuestaoRel() {
-      var q = rel.questoes[rel.atual];
-      $("rel-questao").innerHTML = '<div class="qmeta"><span>Questão ' + (rel.atual + 1) + ' de ' + rel.questoes.length + '</span></div>' +
-        htmlQuestao(q, rel.respostas[rel.atual], false).replace(/^<div class="qmeta">.*?<\/div>/, "");
-      $("rel-questao").querySelectorAll("[data-alt]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          rel.respostas[rel.atual] = parseInt(btn.getAttribute("data-alt"), 10);
-          mostrarQuestaoRel();
-        });
-      });
-      var mapa = "";
-      rel.questoes.forEach(function (_, i) {
-        mapa += '<button data-rel-q="' + i + '" class="' + (rel.respostas[i] !== null ? "respondida" : "") + (i === rel.atual ? " atual" : "") + '">' + (i + 1) + "</button>";
-      });
-      $("rel-mapa").innerHTML = mapa;
-      $("rel-mapa").querySelectorAll("[data-rel-q]").forEach(function (btn) {
-        btn.addEventListener("click", function () { rel.atual = parseInt(btn.getAttribute("data-rel-q"), 10); mostrarQuestaoRel(); });
-      });
-      $("rel-anterior").disabled = rel.atual === 0;
-      $("rel-proxima").disabled = rel.atual === rel.questoes.length - 1;
-      atualizarBarraRel();
-    }
-    function entregarRelampago() {
-      if (!rel || rel.entregue) return;
-      rel.entregue = true;
-      clearInterval(rel.timer);
-      var acertos = 0;
-      rel.questoes.forEach(function (q, i) {
-        if (rel.respostas[i] === q.a) acertos++;
-        if (rel.respostas[i] !== null) registrarResposta(q, rel.respostas[i] === q.a);
-        else adicionarErro(q);
-      });
-      prog.relampagos++;
-      registrarHistorico("Simulado relâmpago (10 questões)", acertos, rel.questoes.length);
-      salvarProg();
-      var pct = Math.round(acertos / rel.questoes.length * 100);
-      var msg = acertos >= 8 ? "Ritmo de aprovado! Se mantiver isso nas 80 questões, a farda vem." :
-                acertos >= 5 ? "Bom aquecimento. Corrija as erradas abaixo e treine as matérias delas." :
-                "Relâmpago serve para isso: achar os buracos. Leia o gabarito comentado e passe na área de estudo.";
-      var html = '<div class="card placar"><div class="rot">Seu resultado no simulado relâmpago</div>' +
-        '<div class="pct">' + pct + '%</div>' +
-        '<div class="situacao">' + acertos + ' acertos de ' + rel.questoes.length + '</div>' +
-        '<p style="color:var(--muted);max-width:520px;margin:10px auto 0">' + msg + '</p>' +
-        '<div class="acoes" style="justify-content:center"><button class="btn ouro" id="btn-novo-rel">Outro relâmpago</button>' +
-        '<button class="btn zap" id="btn-zap-rel">Compartilhar no WhatsApp</button>' +
-        '<button class="btn fantasma" id="btn-rel-sim">Fazer o completo (80Q)</button></div></div>';
-      html += '<h2 class="mt">Gabarito comentado</h2>';
-      rel.questoes.forEach(function (q, i) {
-        var r = rel.respostas[i];
-        var status = r === null ? '<span class="bad-tx">Não respondida</span>' : (r === q.a ? '<span class="ok-tx">✓ Você acertou</span>' : '<span class="bad-tx">✗ Você marcou ' + LETRAS[r] + '</span>');
-        html += '<div class="revisao-item"><div class="qmeta" style="color:var(--muted);font-size:.88rem">Questão ' + (i + 1) + ' · ' + materia(q.s).nome + ' · ' + q.t + '</div>' +
-          '<div class="enunciado">' + q.q + '</div>' +
-          '<div class="resp">' + status + ' · Resposta certa: <strong>' + LETRAS[q.a] + ') ' + q.o[q.a] + '</strong></div>' +
-          '<div class="exp">' + q.e + '</div></div>';
-      });
-      $("rel-prova").classList.add("escondido");
-      var res = $("rel-resultado");
-      res.innerHTML = html;
-      res.classList.remove("escondido");
-      $("btn-novo-rel").addEventListener("click", iniciarRelampago);
-      $("btn-rel-sim").addEventListener("click", function () { irPara("simulado"); });
-      $("btn-zap-rel").addEventListener("click", function () {
-        var texto = "Fiz o simulado relâmpago de Soldado PM-BA (10 questões, estilo FCC) e acertei " + pct + "% — " +
-          acertos + " de " + rel.questoes.length + ". Desafio você a fazer melhor no Curso Preparatório PMBA!";
-        window.open("https://wa.me/?text=" + encodeURIComponent(texto), "_blank");
-      });
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-    $("btn-iniciar-rel").addEventListener("click", iniciarRelampago);
-    $("btn-entregar-rel").addEventListener("click", entregarRelampago);
-    $("rel-anterior").addEventListener("click", function () { if (rel && rel.atual > 0) { rel.atual--; mostrarQuestaoRel(); } });
-    $("rel-proxima").addEventListener("click", function () { if (rel && rel.atual < rel.questoes.length - 1) { rel.atual++; mostrarQuestaoRel(); } });
-
-    /* ---------- TREINO POR MATÉRIA ---------- */
-    var treino = null;
-    function montarCardsTreino() {
-      $("treino-materias").innerHTML = MATERIAS.map(function (m) {
-        var tagCls = m.prioridade === "Alta" ? "alta" : (m.prioridade.indexOf("Média") === 0 ? "media" : "");
-        return '<button class="card materia-card" data-treino="' + m.id + '"><h3>' + m.nome + '</h3>' +
-          '<p class="qtd">' + questoesDa(m.id).length + ' questões no banco · ' + m.qtdProva + ' na prova</p>' +
-          '<span class="tag ' + tagCls + '">Prioridade ' + m.prioridade + '</span></button>';
-      }).join("");
-      document.querySelectorAll("[data-treino]").forEach(function (b) {
-        b.addEventListener("click", function () { iniciarTreino(b.getAttribute("data-treino")); });
-      });
-    }
-    function iniciarTreino(materiaId) {
-      treino = { materia: materiaId, questoes: embaralhar(questoesDa(materiaId)).slice(0, 10), atual: 0, acertos: 0, respondeu: false };
-      $("treino-inicio").classList.add("escondido");
-      $("treino-resultado").classList.add("escondido");
-      $("treino-prova").classList.remove("escondido");
-      $("treino-titulo").textContent = materia(materiaId).nome;
-      mostrarQuestaoTreino();
-    }
-    function mostrarQuestaoTreino() {
-      var q = treino.questoes[treino.atual];
-      treino.respondeu = false;
-      $("treino-questao").innerHTML = '<div class="qmeta"><span>Questão ' + (treino.atual + 1) + ' de ' + treino.questoes.length + '</span><span>Acertos: ' + treino.acertos + '</span></div>' +
-        htmlQuestao(q, null, false).replace(/^<div class="qmeta">.*?<\/div>/, "");
-      $("treino-progresso").style.width = (treino.atual / treino.questoes.length * 100) + "%";
-      $("treino-contagem").textContent = (treino.atual + 1) + "/" + treino.questoes.length;
-      $("treino-proxima").classList.add("escondido");
-      $("treino-questao").querySelectorAll("[data-alt]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          if (treino.respondeu) return;
-          treino.respondeu = true;
-          var esc = parseInt(btn.getAttribute("data-alt"), 10);
-          if (esc === q.a) treino.acertos++;
-          registrarResposta(q, esc === q.a);
-          $("treino-questao").innerHTML = '<div class="qmeta"><span>Questão ' + (treino.atual + 1) + ' de ' + treino.questoes.length + '</span><span>Acertos: ' + treino.acertos + '</span></div>' +
-            htmlQuestao(q, esc, true).replace(/^<div class="qmeta">.*?<\/div>/, "");
-          var prox = $("treino-proxima");
-          prox.textContent = treino.atual === treino.questoes.length - 1 ? "Ver resultado →" : "Próxima questão →";
-          prox.classList.remove("escondido");
-        });
-      });
-    }
-    $("treino-proxima").addEventListener("click", function () {
-      if (treino.atual < treino.questoes.length - 1) { treino.atual++; mostrarQuestaoTreino(); }
-      else {
-        prog.treinos++;
-        registrarHistorico("Treino — " + materia(treino.materia).nome, treino.acertos, treino.questoes.length);
-        salvarProg();
-        var pct = Math.round(treino.acertos / treino.questoes.length * 100);
-        $("treino-prova").classList.add("escondido");
-        var res = $("treino-resultado");
-        res.innerHTML = '<div class="card placar"><div class="rot">Treino de ' + materia(treino.materia).nome + '</div>' +
-          '<div class="pct">' + pct + '%</div>' +
-          '<div class="situacao">' + treino.acertos + ' acertos de ' + treino.questoes.length + '</div>' +
-          '<p style="color:var(--muted)">' + (pct >= 75 ? "Nível de aprovação! Mantenha o ritmo e revise os comentários." : pct >= 50 ? "Bom começo. Refaça o treino e leia os resumos da área de estudo." : "Matéria em construção: passe na área de estudo, revise os tópicos e tente de novo.") + '</p>' +
-          '<div class="acoes" style="justify-content:center"><button class="btn ouro" id="btn-refazer-treino">Refazer treino</button>' +
-          '<button class="btn fantasma" id="btn-outra-materia">Outra matéria</button></div></div>';
-        res.classList.remove("escondido");
-        $("btn-refazer-treino").addEventListener("click", function () { iniciarTreino(treino.materia); });
-        $("btn-outra-materia").addEventListener("click", function () {
-          res.classList.add("escondido");
-          $("treino-inicio").classList.remove("escondido");
-        });
-      }
-    });
-    $("btn-sair-treino").addEventListener("click", function () {
-      $("treino-prova").classList.add("escondido");
-      $("treino-resultado").classList.add("escondido");
-      $("treino-inicio").classList.remove("escondido");
-    });
-
-    /* ---------- ESTUDAR ---------- */
-    function montarEstudo() {
-      var sel = $("sel-materia-estudo");
-      sel.innerHTML = MATERIAS.map(function (m) { return '<option value="' + m.id + '">' + m.nome + "</option>"; }).join("");
-      sel.addEventListener("change", function () { mostrarEstudo(sel.value); });
-      mostrarEstudo("port");
-    }
-    function mostrarEstudo(materiaId) {
-      var d = ESTUDO[materiaId], m = materia(materiaId);
-      var html = '<div class="card" style="margin-bottom:14px"><h3>' + m.nome + ' — onde a FCC aperta</h3><p style="color:var(--muted);margin:0">' + d.foco + '</p></div>';
-      var resumoTxt = d.resumo || (typeof RESUMOS !== "undefined" ? RESUMOS[materiaId] : null);
-      if (resumoTxt) {
-        html += '<div class="card miniaula" style="margin-bottom:14px"><h3>Aula da matéria — fundamentos</h3>' +
-          resumoTxt.split("\n").map(function (par) { return "<p>" + par + "</p>"; }).join("") + '</div>';
-      }
-      var extraTxt = (typeof AULAS_EXTRA !== "undefined") ? AULAS_EXTRA[materiaId] : null;
-      if (extraTxt) {
-        html += '<div class="card miniaula" style="margin-bottom:14px"><h3>Aula completa — do zero ao avançado</h3>' +
-          extraTxt.split("\n").map(function (par) { return "<p>" + par + "</p>"; }).join("") + '</div>';
-      }
-      d.topicos.forEach(function (t, i) {
-        html += '<details class="topico"' + (i === 0 ? " open" : "") + '><summary>' + (i + 1) + ". " + t[0] + '</summary>' +
-          '<div class="corpo"><span class="nivel">Nível: ' + t[1] + '</span><p>' + t[2] + '</p>' +
-          '<button class="btn fantasma" data-estudo-treino="' + materiaId + '">Treinar esta matéria</button></div></details>';
-      });
-      $("estudo-conteudo").innerHTML = html;
-      document.querySelectorAll("[data-estudo-treino]").forEach(function (b) {
-        b.addEventListener("click", function () { irPara("treino"); iniciarTreino(b.getAttribute("data-estudo-treino")); });
-      });
-    }
-
-    /* ---------- VIDEOAULAS (YouTube público e gratuito) ---------- */
-    /* Correção 12/12/2026 (pedido do usuário): foco 100% PM Bahia. pmba:true = aula específica
-       de PMBA/PM-BA (aulão, reta final, prova FCC 2023, Estatuto Lei 7.990/2001). pmba:false =
-       aula fiel ao tópico do edital SAEB/05/2022, sem marca de outro concurso/ENEM, 30min–1h.
-       Removidas todas as aulas de outros concursos, outros estados e ENEM. */
-    var VIDEOAULAS = [
-      { s:"port", id:"fvs58XKgdX8", t:"PMBA | Questões Comentadas de Português", c:"Gramatique · Prof. Pedro Lima", tema:"Questões comentadas PMBA", d:"Aula completa", pmba:true },
-      { s:"port", id:"zVpbyfq915I", t:"Concurso PMBA | Flexões Verbais", c:"Prof. Anderson Campos", tema:"Verbos — flexões verbais", d:"Aula completa", pmba:true },
-      { s:"port", id:"BmPeTb0y4kw", t:"PMBA | Concordância Verbal — Tópicos Especiais", c:"Prof. Anderson Campos", tema:"Concordância verbal", d:"Aula completa", pmba:true },
-      { s:"port", id:"OdPGq7qpyFc", t:"Projeto Gênesis PM BA — Português #25", c:"Monster Concursos", tema:"Português para PMBA", d:"Aula completa", pmba:true },
-      { s:"mat", id:"7EBUrQzXoXQ", t:"Concurso PM BA 2022 — Intensivo de Matemática (Edital Aberto)", c:"AlfaCon · Prof. Daniel Lustosa", tema:"Matemática — intensivo do edital", d:"Aula completa", pmba:true },
-      { s:"mat", id:"cGwpMk_ZAQQ", t:"Aulão PMBA — Razão e Proporção", c:"Nuce Concursos", tema:"Razão e proporção", d:"Aula completa", pmba:true },
-      { s:"mat", id:"viMwytaYBZw", t:"Concurso PM BA — Análise Combinatória: Arranjos, Permutações e Combinações", c:"Monster Concursos", tema:"Análise combinatória", d:"Aula completa", pmba:true },
-      { s:"mat", id:"MWkPB8dQsEA", t:"Principais Assuntos de Matemática para PM-BA — Banca FCC", c:"Matemática Pra Passar · Prof. Marcão", tema:"Raio-x da matéria na FCC", d:"15 min", pmba:true },
-      { s:"mat", id:"3x-WFitc2ls", t:"Soldado PM BA 2019 — Questão 13 Resolvida (Probabilidade)", c:"YouTube", tema:"Probabilidade — questão da prova PMBA", d:"Questão da prova de 2019", pmba:true },
-      { s:"geo", id:"e_TDtmunC3U", t:"Concurso PM BA 2022 — Intensivo de Geografia da Bahia (Edital Aberto)", c:"AlfaCon", tema:"Geografia da Bahia", d:"Aula completa", pmba:true },
-      { s:"geo", id:"Q-p6v2dsrFw", t:"PM-BA — Geografia do Brasil em Flashcards", c:"Destruindo Flashcards", tema:"Geografia do Brasil — revisão ativa", d:"Revisão em flashcards", pmba:true },
-      { s:"atual", id:"PLZIcuMePV18wqc_OfofXGHyMR8fu-cIxx", t:"Concurso PM e Bombeiros BA — Revisão Dose Dupla: Atualidades", c:"Gran Cursos Online · Profª. Rebecca Guimarães", tema:"Atualidades — vídeo 9 da playlist Segurança Pública BA", d:"50 min", pmba:true, pl:true },
-      { s:"info", id:"PLZIcuMePV18wqc_OfofXGHyMR8fu-cIxx", t:"Concurso PM e Bombeiros BA — Revisão Dose Dupla: Informática", c:"Gran Cursos Online · Prof. Jeferson Bogo", tema:"Informática — vídeo 7 da playlist Segurança Pública BA", d:"58 min", pmba:true, pl:true },
-      { s:"const", id:"olsrrX0I0BQ", t:"PM BA Soldado — Direito Constitucional: Da Organização do Estado", c:"AlfaCon · Prof. André Adriano", tema:"Organização do Estado", d:"Aula completa", pmba:true },
-      { s:"const", id:"PLZIcuMePV18wqc_OfofXGHyMR8fu-cIxx", t:"Concurso PM e Bombeiros BA — Revisão Dose Dupla: Direito Constitucional", c:"Gran Cursos Online · Prof. Gustavo Brígido", tema:"Revisão — vídeo 2 da playlist Segurança Pública BA", d:"49 min", pmba:true, pl:true },
-      { s:"const", id:"TZelCCvf6Xg", t:"Correção da Prova de Direito Constitucional — PMBA 2020", c:"YouTube", tema:"Correção da prova PMBA 2020", d:"Correção de prova", pmba:true },
-      { s:"dh", id:"jswzPCQzPfg", t:"Concurso PM BA — Soldado — Aula de Direitos Humanos", c:"AlfaCon · Prof. Nilton Matos", tema:"Direitos Humanos para Soldado PM-BA", d:"Aula completa", pmba:true },
-      { s:"dh", id:"PLZIcuMePV18wqc_OfofXGHyMR8fu-cIxx", t:"Concurso PM e Bombeiros BA — Revisão Dose Dupla: Direitos Humanos", c:"Gran Cursos Online · Profª. Alice Rocha", tema:"Revisão — vídeo 5 da playlist Segurança Pública BA", d:"1h03", pmba:true, pl:true },
-      { s:"adm", id:"ZoroxHdMYm4", t:"Estudando para PMBA #8 — Direito Administrativo (Questões Comentadas)", c:"Rumo Concursos", tema:"Questões comentadas PMBA", d:"Aula completa", pmba:true },
-      { s:"adm", id:"pM2VC4QNeEs", t:"Concurso PM BA Soldado — Tópicos Especiais de Direito", c:"Gran Cursos Online · Profª. Ana Paula Blazute", tema:"Tópicos especiais — Administrativo (abertura da live, 19h)", d:"1h49", pmba:true },
-      { s:"adm", id:"7i7jtJnF_-4", t:"Concurso PM BA — Direito Administrativo: Resumão", c:"Monster Concursos", tema:"Resumão da matéria", d:"Aula completa", pmba:true },
-      { s:"adm", id:"IrXVH_bgWo8", t:"Concurso PMBA | Direito Administrativo (Aulão)", c:"Monster Concursos", tema:"Aulão da matéria", d:"Aula completa", pmba:true },
-      { s:"adm", id:"RQ3JMOSovxM", t:"Concurso PMBA | Estatuto PMBA Completo Atualizado — Parte 1 (Lei 7.990/2001)", c:"Manual do Mike · Prof. Gabriel Ferreira", tema:"Estatuto dos PMs da Bahia", d:"Aula completa", pmba:true },
-      { s:"adm", id:"tFiETtXwDKc", t:"Na Mira da Questão — Estatuto PMBA: Diferença de Gratificação e Indenização", c:"Curso Impacto", tema:"Estatuto PMBA — questões", d:"Questões comentadas", pmba:true },
-      { s:"penal", id:"53XRZ63hai4", t:"Concurso PM BA 2022 — Intensivo de Direito Penal Geral (Edital Aberto)", c:"AlfaCon", tema:"Direito Penal — parte geral", d:"Aula completa", pmba:true },
-      { s:"penal", id:"fzY7HQOnRbc", t:"Operação Soldado PMBA — Dia 07: Direito Penal e Redação", c:"Rumo Concursos", tema:"Direito Penal + Redação", d:"Aula completa", pmba:true },
-      { s:"pm", id:"FqUWd0uuknU", t:"Concurso PM BA — Direito Penal Militar: Crimes contra a Autoridade e a Disciplina Militar", c:"Monster Concursos", tema:"Crimes em espécie — CPM", d:"42 min", pmba:true },
-      { s:"pm", id:"tsdZsz0DZiQ", t:"Polícia Militar da Bahia | Penal Militar: Crimes em Espécie", c:"Prof. Willamy Cunha", tema:"Crimes em espécie — CPM", d:"Aula completa", pmba:true },
-      { s:"port", id:"nWQVPQmxWTk", t:"ACENTUAÇÃO para CONCURSO: Oxítona, Paroxítona, Proparoxítona, etc", c:"Prof. Álvaro Ferreira", tema:"Acentuação gráfica", d:"40 min", pmba:false },
-      { s:"port", id:"IsVOh0ve8gg", t:"COMO ACERTAR 90% DAS QUESTÕES DE REESCRITURA DE FRASES - Sidney Martins", c:"Português com SIDOKA - Sidney Martins", tema:"Reescrita de frases", d:"38 min", pmba:false },
-      { s:"port", id:"DqQVqMFmyaY", t:"CONCORDÂNCIA VERBAL - TEORIA COMPLETA PARA PROVAS - Profa. Pamba", c:"Professora Pamba", tema:"Concordância verbal", d:"44 min", pmba:false },
-      { s:"port", id:"yuhzTbBdXaA", t:"CONCORDÂNCIA VERBAL: Os 10 Verbos que Mais Reprovam em Concursos (Aula Completa)", c:"Curso Preparatório Passei", tema:"Concordância verbal", d:"57 min", pmba:false },
-      { s:"port", id:"5uMooAjtVis", t:"CRASE - As 6 regras mais cobradas em CONCURSO (Teoria + Questões)", c:"Prof. Álvaro Ferreira", tema:"Crase", d:"36 min", pmba:false },
-      { s:"port", id:"22iA3PPjr7c", t:"INTERPRETAÇÃO de TEXTOS para CONCURSO - Nunca mais erre!", c:"Prof. Álvaro Ferreira", tema:"Interpretação de textos", d:"46 min", pmba:false },
-      { s:"port", id:"lZJBfZW98SU", t:"PUNCTUATION FOR COMPETITIVE EXAMS: Complete Guide to Acing the Questions", c:"Português sem Enrolação - Professora Lis", tema:"Pontuação", d:"42 min", pmba:false },
-      { s:"port", id:"2sX6NPK4xfU", t:"CONJUNCTION QUESTIONS for COMPETITIONS | Portuguese with PEDRÃO!", c:"Gramatique com PEDRO LIMA!", tema:"Conjunções — questões", d:"42 min", pmba:false },
-      { s:"mat", id:"OjNJlpo1Gr0", t:"Aprenda a interpretar e Resolver problemas com SISTEMA DE EQUAÇÕES DE CONCURSOS - Prof Robson Liers", c:"Prof. Robson Liers - Mathematicamente", tema:"Sistemas de equações", d:"36 min", pmba:false },
-      { s:"mat", id:"IxFblgd8Atc", t:"Equações do 1º grau PARA CONCURSO - Curso completo - aula 1", c:"Felippe Loureiro", tema:"Equações do 1º grau", d:"31 min", pmba:false },
-      { s:"mat", id:"S0nPZnq7ApM", t:"Math for Competitive Exams: How to Learn Percentages Step by Step", c:"Felippe Loureiro", tema:"Porcentagem", d:"57 min", pmba:false },
-      { s:"mat", id:"I-fPlExG5y4", t:"PROPORCIONALIDADE - Razão e Proporção (Parte 1) | MAB #57", c:"Matemática Rio com Prof. Rafael Procopio", tema:"Razão e proporção", d:"57 min", pmba:false },
-      { s:"mat", id:"bM9v6Bgp8qM", t:"RAZÃO E PROPORÇÃO | FÁCIL e RÁPIDO", c:"Dicasdemat Sandro Curió", tema:"Razão e proporção", d:"38 min", pmba:false },
-      { s:"mat", id:"oDjTjNt6D7w", t:"Probability - Learn it the Easy and Simple Way!", c:"Felippe Loureiro", tema:"Probabilidade", d:"34 min", pmba:false },
-      { s:"mat", id:"_RHPAEIx1Ts", t:"Combinatorial Analysis and Probability | Learn it once and for all!", c:"Matemática com Douglas de Souza", tema:"Análise combinatória e probabilidade", d:"50 min", pmba:false },
-      { s:"hist", id:"Fwx7oZkmhLY", t:"Guerra dos Farrapos e as REVOLTAS REGENCIAIS - História do Brasil pelo Brasil ep. 12 (Débora Aladim)", c:"Débora Aladim", tema:"Revoltas regenciais — Sabinada e Malês no período", d:"38 min", pmba:false },
-      { s:"hist", id:"AIXgV7K7_Y8", t:"THE REGENCY PERIOD", c:"Parabólica", tema:"Período Regencial", d:"44 min", pmba:false },
-      { s:"hist", id:"9dS3ppEEUV8", t:"FIRST REIGN COMPLETE | UNDERSTAND ONCE AND FOR ALL - SOS History {Prof. Pedro Riccioppo}", c:"SOS História l SOS TV - Prof. Pedro Riccioppo", tema:"Primeiro Reinado (1822–1831)", d:"37 min", pmba:false },
-      { s:"hist", id:"AlMauso-WS4", t:"História do Brasil: SEGUNDO REINADO", c:"Profa Anelize", tema:"Segundo Reinado", d:"40 min", pmba:false },
-      { s:"hist", id:"ZgojfvtwQKI", t:"BRASIL REPÚBLICA 3 - GUERRA, DITADURA E POPULISMO. TUDO sobre a ERA VARGAS", c:"A máquina do tempo CB37", tema:"Era Vargas", d:"44 min", pmba:false },
-      { s:"geo", id:"bEQz0HijQpA", t:"Clima do Brasil (Aula completa) | Ricardo Marcílio", c:"Professor Ricardo Marcílio", tema:"Clima do Brasil", d:"54 min", pmba:false },
-      { s:"geo", id:"jPZyKuMrAj4", t:"Geografia Urbana (Urbanização) | AULA COMPLETA | Ricardo Marcílio", c:"Professor Ricardo Marcílio", tema:"Urbanização brasileira", d:"45 min", pmba:false },
-      { s:"atual", id:"1Bpcc33GdUc", t:"AULA DE ATUALIDADES 2025: MIGRAÇÕES E REFUGIADOS", c:"História e Atualidades com Sérgio Henrique", tema:"Migrações e refugiados", d:"50 min", pmba:false },
-      { s:"atual", id:"GdeNGYSvFiE", t:"Atualidades – Novembro de 2026", c:"Prof. Márcio Gomes | Atualidades e Geografia", tema:"Retrospectiva do mês", d:"35 min", pmba:false },
-      { s:"info", id:"Rp_T73uIW_8", t:"Computer Science in Practice: LibreOffice Calc on your computer! with Jeferson Bogo", c:"Gran Cursos Online", tema:"LibreOffice Calc na prática", d:"57 min", pmba:false },
-      { s:"info", id:"mw8yUyO4CVM", t:"Maratona LibreOffice: Aula 01", c:"Léo Matos", tema:"LibreOffice — Writer e Calc", d:"45 min", pmba:false },
-      { s:"info", id:"ZePjbOrYAcg", t:"COMPUTER SCIENCE FOR COMPETITIVE EXAMS: Windows and Linux Operating Systems | With Professor Dani...", c:"Cursos do Portal", tema:"Windows e Linux", d:"41 min", pmba:false },
-      { s:"info", id:"I_PD77OX_Lc", t:"Computer Science for Public Exams | Linux Questions | What Most Commonly Appears on the Test | Pr...", c:"Professor Danilo Vilanova | Informática Concursos", tema:"Linux — questões", d:"50 min", pmba:false },
-      { s:"info", id:"SdgTMUWRuO0", t:"LESSON - WINDOWS OPERATING SYSTEM | COMPUTER SCIENCE FOR CIVIL SERVICE EXAMS", c:"Prof. Marcelo Narciso", tema:"Sistema operacional Windows", d:"47 min", pmba:false },
-      { s:"info", id:"On8DGqg28B0", t:"AULA 1 - FÓRMULAS E FUNÇÕES DO EXCEL 365: CONCEITOS BÁSICOS", c:"Prof. Alan Souza", tema:"Excel — fórmulas e funções", d:"37 min", pmba:false },
-      { s:"const", id:"4mKqj5G_MEo", t:"Article 37 of the Constitution: Principles of Public Administration (LIMPE Mnemonic)", c:"Constitucional Sem Complicação", tema:"Art. 37 — princípios (LIMPE)", d:"39 min", pmba:false },
-      { s:"const", id:"nCDGLy8oFDc", t:"CONSTITUTIONAL LAW | ARTICLE 5: INDIVIDUAL AND COLLECTIVE RIGHTS AND DUTIES | UPDATED 2026", c:"FZ Concursos", tema:"Art. 5º — direitos e deveres", d:"34 min", pmba:false },
-      { s:"const", id:"LoAGKCtsc8k", t:"Aula 1 sobre DIREITOS e GARANTIAS FUNDAMENTAIS - Direito Constitucional", c:"JUS POLIS", tema:"Direitos e garantias fundamentais", d:"54 min", pmba:false },
-      { s:"const", id:"1zWiQ4YqKw0", t:"Constituição Federal (Arts. 37 ao 41): Administração Pública Esquematizada + Questões | Concursos", c:"Leis e regimentos BR", tema:"Administração Pública — arts. 37 a 41", d:"40 min", pmba:false },
-      { s:"const", id:"U7wsEC-kuYY", t:"DIREITO CONSTITUCIONAL para Polícia: 24 Questões de Princípios Fundamentais (Arts. 1º a 4º)", c:"Aula pública no YouTube", tema:"Princípios fundamentais — arts. 1º a 4º", d:"48 min", pmba:false },
-      { s:"const", id:"F-rTeC3AuDw", t:"Estado de Defesa, Estado de Sítio e Segurança Pública", c:"Delta Concurso", tema:"Defesa do Estado e segurança pública", d:"47 min", pmba:false },
-      { s:"const", id:"-QD3w6jdzeY", t:"Free Class: General Theory of Fundamental Rights for Competitive Exams", c:"Adriane Fauth", tema:"Teoria dos direitos fundamentais", d:"35 min", pmba:false },
-      { s:"dh", id:"ZKMcthDdSh0", t:"CURSO COMPLETO DE DIREITOS HUMANOS | Declaração Universal dos Direitos Humanos de 1948 - Prof. Jean.", c:"Tribo Concursos", tema:"Declaração Universal (DUDH)", d:"57 min", pmba:false },
-      { s:"dh", id:"E_VDfBh85-k", t:"DECLARAÇÃO UNIVERSAL DOS DIREITOS HUMANOS PARA CONCURSOS PÚBLICOS | Profª. Elisa Moreira", c:"Curso EMDELTA", tema:"Declaração Universal (DUDH)", d:"48 min", pmba:false },
-      { s:"dh", id:"5RIC2pHTQsI", t:"14 Convenção Americana de Direitos Humanos Paco de São José da Costa Rica – Parte I", c:"Acaz Priviat", tema:"Convenção Americana — Pacto de São José", d:"37 min", pmba:false },
-      { s:"dh", id:"dX3vE6DaL74", t:"12 International Covenant on Civil and Political Rights", c:"Acaz Priviat", tema:"Pacto Internacional dos Direitos Civis e Políticos", d:"30 min", pmba:false },
-      { s:"dh", id:"jd_sZqkBg2Q", t:"International Covenant on Economic, Social and Cultural Rights IN AUDIO - Decree 591/1992", c:"Legislação em áudio", tema:"PIDESC — Decreto 591/1992", d:"37 min", pmba:false },
-      { s:"dh", id:"9_upxjZg_9M", t:"50-Questões comentadas de Direitos Humanos (DUDH) para gabaritar em qualquer prova - Part 01", c:"Aula pública no YouTube", tema:"DUDH — questões comentadas", d:"32 min", pmba:false },
-      { s:"adm", id:"QmgXyhZdzvI", t:"ADMINISTRATIVE ACTS: COMPLETE SUMMARY + QUESTIONS | PROFESSOR JOÃO ISAQUE", c:"Prof. João isaac", tema:"Atos administrativos", d:"50 min", pmba:false },
-      { s:"adm", id:"u_0dPgvHxR0", t:"05/04. Police Power Lesson (Administrative Law) - Part 1", c:"TecConcursos", tema:"Poder de polícia", d:"31 min", pmba:false },
-      { s:"adm", id:"eAVIZ6LWg4U", t:"Os Principais Princípios do Direito Administrativo", c:"Monster Concursos", tema:"Princípios da Administração", d:"48 min", pmba:false },
-      { s:"adm", id:"tRaMAOv4gyk", t:"LAW ON ABUSE OF AUTHORITY - Law 13.869/2019 (main points) | with Free Material", c:"Prof. Diego Pureza", tema:"Lei de Abuso de Autoridade — Lei 13.869/2019", d:"59 min", pmba:false },
-      { s:"adm", id:"xolq1y5OJBc", t:"Convalidação e Revogação | Direito Administrativo para Concursos | Aula 11", c:"Escola de Concursados do Mario Tossan", tema:"Atos — convalidação e revogação", d:"41 min", pmba:false },
-      { s:"adm", id:"hDRIv5modxY", t:"ADMINISTRATIVE LAW FOR COMPETITIVE EXAMS - Lesson 1/2 - AlfaCon", c:"AlfaCon", tema:"Direito Administrativo — aula 1", d:"54 min", pmba:false },
-      { s:"penal", id:"uDNVIC55F2M", t:"08.01. Lesson on Crimes Against Property - Theft (Criminal Law) Part 1", c:"TecConcursos", tema:"Crimes contra o patrimônio — furto", d:"30 min", pmba:false },
-      { s:"penal", id:"5B9AL0xdCas", t:"08.02. Class on Crimes Against Property - Robbery (Criminal Law) Part 1", c:"TecConcursos", tema:"Crimes contra o patrimônio — roubo", d:"31 min", pmba:false },
-      { s:"penal", id:"71GcmUxqbCA", t:"CRIMINAL LAW - SELF-DEFENSE", c:"Paulo Henrique Helene", tema:"Legítima defesa", d:"56 min", pmba:false },
-      { s:"penal", id:"1iWc9dajQCw", t:"Crimes Against Property | Theft (Art. 155) | Updated 2026", c:"FZ Concursos", tema:"Furto — art. 155 do CP", d:"48 min", pmba:false },
-      { s:"penal", id:"lPV7JYl9L_4", t:"ROBBERY (Article 157 of the Penal Code) - UPDATED 2026", c:"Prof. Diego Pureza", tema:"Roubo — art. 157 do CP", d:"41 min", pmba:false },
-      { s:"igual", id:"tr07hedTn9c", t:"Extravagant Friday #10: Racial Equality Statute with Prof. Diego Fontes", c:"Gran Cursos Online", tema:"Estatuto da Igualdade Racial — Lei 12.288/2010", d:"59 min", pmba:false },
-      { s:"igual", id:"_HS2KpWjS-c", t:"Law 12.288-10: Racial Equality Statute | Prof. Núbia de Paula", c:"Supremo", tema:"Estatuto da Igualdade Racial — Lei 12.288/2010", d:"33 min", pmba:false },
-      { s:"igual", id:"LEDuoKPOaJc", t:"CONVENTION ON THE ELIMINATION OF ALL FORMS OF RACIAL DISCRIMINATION - DECREE NO. 65.810 OF 1969", c:"Direito Estratégico", tema:"Convenção contra a Discriminação Racial — Decreto 65.810/1969", d:"50 min", pmba:false },
-      { s:"igual", id:"_552u6BB72E", t:"CONVENÇÃO INTERAMERICANA CONTRA O RACISMO | Prof.ª Elisa Moreira", c:"Supremo", tema:"Convenção Interamericana contra o Racismo", d:"33 min", pmba:false },
-      { s:"igual", id:"zOX-vefl7wE", t:"Lei 7.716 - Lei de Racismo | Prof. Fraga", c:"VALE CONCURSOS", tema:"Lei 7.716/1989 — crimes de racismo", d:"49 min", pmba:false },
-      { s:"igual", id:"KiJ9ZtNYRUA", t:"Maria da Penha Law - Law No. 11,340 of 2006 - Strategic Review", c:"Concursos Públicos", tema:"Lei Maria da Penha — Lei 11.340/2006", d:"49 min", pmba:false },
-      { s:"pm", id:"454S98n-XQ0", t:"01.01. Class on Application of Military Criminal Law (Military Criminal Law) Part 6 - Prof. Maico...", c:"TecConcursos", tema:"Aplicação da lei penal militar — CPM", d:"37 min", pmba:false },
-      { s:"pm", id:"OfOBuvslSmY", t:"02.01.02.01. Class on Mutiny and Revolt (Military Criminal Law) - Prof. Maicol Coelho", c:"TecConcursos", tema:"Motim e revolta — CPM", d:"31 min", pmba:false },
-      { s:"pm", id:"MFfgLwoVEXU", t:"Crime de deserção", c:"PREPARATÓRIOS MILITARES", tema:"Deserção — CPM", d:"36 min", pmba:false },
-      { s:"pm", id:"Uw35tJ1bIkE", t:"Aula 07 – Procedimentos de Deserção e Insubmissão | Noções de Direito Processual Penal Militar", c:"Yuri Jurubeba", tema:"Deserção e insubmissão", d:"40 min", pmba:false }
-    ];
-    var VIDEO_NOTAS = {
-      port: "Português tem 4 aulas ★ PMBA verificadas (questões comentadas, flexões verbais, concordância e Projeto Gênesis). Os complementos são só dos tópicos do edital — interpretação, concordância, crase, pontuação e reescrita, os mais cobrados pela FCC — sem marca de nenhum outro concurso.",
-      mat: "Matemática tem 5 aulas ★ PMBA verificadas (intensivo AlfaCon, razão e proporção, análise combinatória e questão real da prova de 2019). Atenção: a aula de raio-x do Método MPP tem 15 min — é revisão rápida, não aula completa. Os complementos cobrem equações, sistemas, porcentagem e probabilidade do edital.",
-      hist: "ATENÇÃO — História: a pesquisa de 12/12/2026 NÃO encontrou nenhuma videoaula pública específica de Soldado PMBA com link verificável. Por isso não há nenhum selo ★ PMBA nesta matéria: ficaram só aulas dos tópicos exatos do edital (Período Regencial — onde entram Sabinada e Revolta dos Malês —, Primeiro e Segundo Reinado e Era Vargas), sem marca de outro concurso. Complete com a aula escrita da aba Estudar.",
-      geo: "Geografia tem só 2 vídeos ★ PMBA verificados (intensivo de Geografia da Bahia do AlfaCon e revisão de Geografia do Brasil em flashcards) — material específico de PMBA nesta matéria é escasso. Os complementos são dos tópicos do edital: clima e urbanização.",
-      atual: "Atualidades tem 1 aula ★ PMBA verificada: a Revisão Dose Dupla do Gran (vídeo 9 da playlist Segurança Pública BA, 50 min). O complemento é do tópico do edital migrações e refugiados, tema de questão real de 2023.",
-      info: "Informática tem 1 aula ★ PMBA verificada: a Revisão Dose Dupla do Gran com o Prof. Jeferson Bogo (vídeo 7 da playlist Segurança Pública BA, 58 min). Os complementos são dos tópicos do edital — LibreOffice (o assunto nº 1 de 2023), Excel, Windows e Linux — sem marca de outro concurso.",
-      const: "Constitucional tem 3 aulas ★ PMBA verificadas, incluindo a correção da prova PMBA 2020 da matéria. Os complementos são só dos artigos do edital: arts. 1º a 4º, art. 5º, art. 37 (LIMPE) e segurança pública (art. 144).",
-      dh: "Direitos Humanos tem 2 aulas ★ PMBA verificadas (AlfaCon e Gran). Os complementos são dos documentos do edital: DUDH, Convenção Americana (Pacto de São José), PIDCP e PIDESC.",
-      adm: "Administrativo é a matéria com mais material ★ PMBA verificado: 6 aulas, incluindo o Estatuto dos Policiais Militares da Bahia (Lei 7.990/2001) e questões do Estatuto. Os complementos cobrem atos, poder de polícia, princípios e Lei de Abuso de Autoridade.",
-      penal: "Penal tem 2 aulas ★ PMBA verificadas (intensivo de Penal Geral do AlfaCon e Operação Soldado do Rumo). Os complementos são dos crimes e institutos do edital: furto, roubo e legítima defesa.",
-      igual: "ATENÇÃO — Igualdade Racial e de Gênero: a pesquisa de 12/12/2026 NÃO encontrou nenhuma videoaula pública específica de PMBA com link verificável. Por isso não há nenhum selo ★ PMBA nesta matéria: ficaram só aulas das leis exatas do edital — Estatuto da Igualdade Racial (Lei 12.288/2010), Lei Maria da Penha (Lei 11.340/2006), Lei 7.716/1989 e as convenções contra o racismo — sem marca de outro concurso nem de outro estado.",
-      pm: "Penal Militar tem 2 aulas ★ PMBA verificadas, de crimes em espécie do CPM. Os complementos são dos tópicos do edital: aplicação da lei penal militar, motim e revolta e deserção. Desacato, peculato e resistência estão dentro das aulas de crimes em espécie."
+vas; tortura e crimes sexuais repetem.",
+        topicos: [
+          ["Do crime: elementos e consumação","Básico","Fato típico, ilicitude e culpabilidade; consumação e tentativa (art. 14), com a redução de pena de 1 a 2/3 na tentativa."],
+          ["Desistência, arrependimentos e crime impossível","Básico","Desistência voluntária e arrependimento eficaz (art. 15), arrependimento posterior (art. 16 — até o RECEBIMENTO da denúncia) e crime impossível (art. 17)."],
+          ["Exclusão de ilicitude e culpabilidade","Intermediário","Legítima defesa, estado de necessidade, estrito cumprimento do dever legal e exercício regular de direito; inimputabilidade."],
+          ["Crimes contra a vida","Intermediário","Homicídio (simples: 6 a 20 anos), lesão corporal e rixa — condutas e penas."],
+          ["Crimes contra a liberdade pessoal","Intermediário","Constrangimento ilegal, ameaça, perseguição (stalking, art. 147-A), sequestro e cárcere privado."],
+          ["Crimes contra o patrimônio","Avançado","Furto × roubo (violência/grave ameaça), extorsão, apropriação indébita e receptação — os pares que a FCC troca."],
+          ["Crimes contra a dignidade sexual","Avançado","Estupro, importunação sexual (215-A) × assédio sexual (216-A, exige hierarquia/ascendência)."],
+          ["Corrupção ativa e passiva; tortura","Avançado","Ativa = particular oferece (333); passiva = funcionário solicita/recebe (317). Tortura (Lei 9.455/97): regime inicial fechado e aumento de 1/6 a 1/3."]
+        ]},
+      igual: { foco: "Lei seca pura, programa fechado: Estatuto da Igualdade Racial, Maria da Penha, CF arts. 3º/5º e CEDAW caem sempre. Aprenda os artigos-chave de cor.",
+        topicos: [
+          ["CF: arts. 1º, 3º, 4º e 5º","Básico","Igualdade sem distinção (art. 5º, caput), objetivo de promover o bem de todos sem preconceitos (art. 3º, IV) e racismo inafiançável e imprescritível (art. 5º, XLII)."],
+          ["Estatuto da Igualdade Racial (Lei 12.288/2010)","Básico","Definições (população negra = pretos e pardos autodeclarados), educação (art. 11), saúde, cultura e trabalho. Caiu nas três provas."],
+          ["Lei Maria da Penha (Lei 11.340/2006)","Básico","Âmbitos de aplicação (art. 5º), cinco formas de violência (art. 7º) e medidas protetivas de urgência."],
+          ["Crimes de preconceito (Leis 7.716/1989 e 9.459/1997)","Intermediário","Crimes resultantes de preconceito de raça ou cor; injúria racial (CP, art. 140, § 3º) equiparada ao racismo pela Lei 14.532/2023."],
+          ["Convenção contra a Discriminação Racial (Decreto 65.810/1969)","Intermediário","Conceito de discriminação racial e obrigações dos Estados de eliminar práticas discriminatórias."],
+          ["CEDAW (Decreto 4.377/2002)","Intermediário","Eliminação de todas as formas de discriminação contra a mulher: compromissos dos Estados Partes. Caiu em 2023."],
+          ["Legislação complementar do edital","Avançado","Lei Caó (7.437/1985), Lei de Tortura (9.455/1997), Constituição da Bahia Cap. XXIII \"Do Negro\", Lei Estadual 10.549/2006 e Lei 10.678/2003 — leitura dos artigos principais."]
+        ]},
+      pm: { foco: "A matéria que mais repete: desacato caiu nas três provas, quase literal. Decore conduta + artigo + pena dos crimes da lista fechada do CPM.",
+        topicos: [
+          ["Crimes contra a autoridade e a disciplina: motim e revolta","Básico","Motim (art. 149), revolta (motim com armamento), conspiração e aliciação — diferenças entre eles."],
+          ["Violência e desrespeito a superior","Básico","Violência contra superior (art. 157) e desrespeito a superior: condutas e penas."],
+          ["Recusa de obediência e resistência","Intermediário","Recusa de obediência (art. 163) × resistência mediante ameaça ou violência (art. 177): a presença de violência separa os dois."],
+          ["Reunião ilícita e publicação ou crítica indevida","Intermediário","Crimes de disciplina ligados a reunião sem permissão e crítica pública indevida a atos de superior ou do governo."],
+          ["Crimes contra o serviço: deserção","Intermediário","Deserção (art. 187): ausência sem licença por mais de 8 dias. Decore o prazo."],
+          ["Abandono de posto, embriaguez e dormir em serviço","Avançado","Arts. 195, 202 e 203 do CPM: condutas típicas da vida de quartel, cobradas em caso prático."],
+          ["Crimes contra a Administração Militar","Avançado","Desacato a superior (art. 298) e a militar, desobediência (art. 301), peculato e peculato-furto (art. 303), peculato culposo (§ 3º) e concussão (art. 305)."],
+          ["Prevaricação","Avançado","Art. 319 do CPM: retardar ou omitir ato de ofício por interesse ou sentimento pessoal. Caiu em 2020 e 2023 em caso prático."]
+        ]}
     };
-    function montarVideos() {
-      var sel = $("sel-materia-video");
-      sel.innerHTML = '<option value="todas">Todas as matérias</option>' + MATERIAS.map(function (m) { return '<option value="' + m.id + '">' + m.nome + "</option>"; }).join("");
-      sel.addEventListener("change", function () { mostrarVideos(sel.value); });
-      var busca = $("busca-video");
-      if (busca) busca.addEventListener("input", function () { mostrarVideos(sel.value); });
-      mostrarVideos("todas");
-    }
-    function mostrarVideos(filtro) {
-      var termo = ($("busca-video") ? $("busca-video").value : "").toLowerCase().trim();
-      var lista = VIDEOAULAS.filter(function (v) {
-        if (filtro !== "todas" && v.s !== filtro) return false;
-        if (!termo) return true;
-        return (v.t + " " + v.tema + " " + v.c + " " + materia(v.s).nome).toLowerCase().indexOf(termo) !== -1;
-      });
-      var nPmba = lista.filter(function (v) { return v.pmba; }).length;
-      $("videos-status").textContent = lista.length + (lista.length === 1 ? " videoaula" : " videoaulas") + (filtro === "todas" ? " nas 12 matérias" : " de " + materia(filtro).nome) + " · " + nPmba + " específica" + (nPmba === 1 ? "" : "s") + " da PMBA · foco no edital SAEB/05/2022";
-      var html = lista.map(function (v, i) {
-        var thumb = v.pl ? "" : '<img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg" />';
-        var selo = v.pmba ? '<span class="tag alta">★ PMBA</span> ' : '<span class="tag">Edital PMBA</span> ';
-        var assistida = !!prog.videos[v.id + "|" + v.t];
-        return '<article class="video-card">' +
-          '<button class="video-fachada" data-video="' + i + '" aria-label="Assistir: ' + v.t.replace(/"/g, "") + '">' + thumb +
-          '<span class="play"><span class="bola">▶</span><span>Assistir aqui</span></span></button>' +
-          '<div class="video-info"><span class="tag tema">' + selo + v.tema + ' · ' + v.d + '</span>' +
-          '<h3>' + v.t + '</h3><div class="canal">' + materia(v.s).nome + ' · ' + v.c + '</div>' +
-          '<button class="btn fantasma btn-mini" data-assistida="' + i + '" style="align-self:flex-start">' + (assistida ? "✓ Assistida — salvo neste aparelho" : "Marcar como assistida") + '</button>' +
-          '<a class="yt-link" target="_blank" rel="noopener" href="https://www.youtube.com/' + (v.pl ? "playlist?list=" + v.id : "watch?v=" + v.id) + '">Abrir no YouTube ↗</a></div></article>';
-      }).join("");
-      if (filtro !== "todas" && VIDEO_NOTAS[filtro]) {
-        html += '<div class="aviso" style="grid-column:1/-1;margin:0">' + VIDEO_NOTAS[filtro] + '</div>';
-      }
-      var grade = $("videos-grade");
-      grade.innerHTML = html;
-      grade.querySelectorAll("[data-assistida]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          var v = lista[parseInt(btn.getAttribute("data-assistida"), 10)];
-          var chave = v.id + "|" + v.t;
-          if (prog.videos[chave]) delete prog.videos[chave]; else prog.videos[chave] = true;
-          salvarProg();
-          mostrarVideos(filtro);
-        });
-      });
-      grade.querySelectorAll("[data-video]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          var v = lista[parseInt(btn.getAttribute("data-video"), 10)];
-          prog.videos[v.id + "|" + v.t] = true;
-          salvarProg();
-          var src = v.pl
-            ? "https://www.youtube-nocookie.com/embed?listType=playlist&list=" + v.id + "&autoplay=1&rel=0"
-            : "https://www.youtube-nocookie.com/embed/" + v.id + "?autoplay=1&rel=0";
-          var div = document.createElement("div");
-          div.className = "video-player";
-          div.innerHTML = '<iframe title="' + v.t.replace(/"/g, "") + '" src="' + src + '" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
-          btn.replaceWith(div);
-        });
-      });
-    }
 
-    /* ---------- FLASHCARDS ---------- */
-    var flash = { ordem: [], atual: 0, virado: false, sabidos: {} };
-    function montarFlash() {
-      flash.ordem = FLASHCARDS.map(function (_, i) { return i; });
-      flash.sabidos = prog.flashSabidos;
-      flash.atual = 0; flash.virado = false;
-      mostrarFlash();
-    }
-    function mostrarFlash() {
-      var idx = flash.ordem[flash.atual];
-      var c = FLASHCARDS[idx];
-      var card = $("flash-card");
-      card.innerHTML = flash.virado
-        ? '<div class="verso">' + c[1] + '</div><div class="dica">' + c[0] + '</div>'
-        : '<div class="frente">' + c[0] + '</div><div class="dica">Toque para ver a resposta</div>';
-      var feitos = Object.keys(flash.sabidos).length;
-      $("flash-status").textContent = "Cartão " + (flash.atual + 1) + " de " + flash.ordem.length + " · " + feitos + " marcados como \"já sei\"";
-    }
-    $("flash-card").addEventListener("click", function () { flash.virado = !flash.virado; mostrarFlash(); });
-    $("flash-proximo").addEventListener("click", function () { flash.atual = (flash.atual + 1) % flash.ordem.length; flash.virado = false; mostrarFlash(); });
-    $("flash-anterior").addEventListener("click", function () { flash.atual = (flash.atual - 1 + flash.ordem.length) % flash.ordem.length; flash.virado = false; mostrarFlash(); });
-    $("flash-sei").addEventListener("click", function () {
-      flash.sabidos[flash.ordem[flash.atual]] = true;
-      salvarProg();
-      flash.atual = (flash.atual + 1) % flash.ordem.length; flash.virado = false; mostrarFlash();
-    });
-    $("flash-revisar").addEventListener("click", function () {
-      delete flash.sabidos[flash.ordem[flash.atual]];
-      salvarProg();
-      flash.atual = (flash.atual + 1) % flash.ordem.length; flash.virado = false; mostrarFlash();
-    });
-    $("flash-embaralhar").addEventListener("click", function () { flash.ordem = embaralhar(flash.ordem); flash.atual = 0; flash.virado = false; mostrarFlash(); });
-    $("flash-reiniciar").addEventListener("click", function () { prog.flashSabidos = {}; flash.sabidos = prog.flashSabidos; salvarProg(); mostrarFlash(); });
+    /* ============ MINI-AULAS (resumos completos por matéria) ============ */
+    var RESUMOS = {
+      port: "Português na FCC não é decoreba de gramática solta: quase tudo nasce de um texto. Comece sempre pelo enunciado da questão, volte ao texto e localize o trecho exato. Interpretação cobra ideia central, inferência (o que se conclui, não o que está escrito igual) e a diferença entre informação explícita e implícita. Nas questões de gramática aplicada, a banca troca uma palavra do trecho e pergunta o efeito: pronome que retoma um termo, conjunção que muda a relação lógica (causa × concessão × condição), vírgula que isola vocativo ou aposto.\nTrês temas decidem a matéria: crase (some a preposição 'a' com o artigo 'a(s)': há crase diante de palavra feminina determinada, em horas determinadas e em 'àquela'; nunca há crase antes de verbo, de pronome pessoal e de palavra masculina), voz passiva (objeto vira sujeito, verbo 'ser' no mesmo tempo do original + particípio: 'prenderam o suspeito' → 'o suspeito foi preso') e concordância com verbos impessoais (haver = existir e fazer de tempo ficam no singular). Na reescrita, só aceite a alternativa que preserva sentido E relação lógica: trocar 'embora' por 'porque' muda tudo.",
+      mat: "A prova de Matemática da PM-BA é de problema aplicado, sem calculadora: quem monta a conta certa, ganha. A espinha dorsal é razão, proporção, regra de três e porcentagem — aparecem sozinhas e dentro de outros temas. Depois vêm equações e sistemas 2×2 (problema de preços: monte as duas equações e resolva por substituição), sequências (identifique se é PA, razão constante somada, ou PG, razão multiplicada; use aₙ = a₁ + (n−1)r na PA) e análise combinatória (ordem importa? arranjo/permutação; não importa? combinação; código com repetição proibida multiplica as casas diminuindo).\nNa geometria, decore as fórmulas com compreensão: área do trapézio é média das bases vezes a altura; volume do cilindro é área da base (πr²) vezes a altura; no triângulo retângulo, seno = oposto/hipotenusa, cosseno = adjacente/hipotenusa, tangente = oposto/adjacente, e os ângulos notáveis 30°, 45° e 60° têm valores fixos (sen 30° = 1/2). Em probabilidade, conte casos favoráveis sobre casos possíveis, simplificando a fração no final. Treine cálculo mental todos os dias: 15 minutos de contas rápidas valem mais que uma fórmula nova.",
+      hist: "História na PM-BA se resolve por processo, não por data solta: causa, personagens, desfecho e consequência. No Brasil Colônia, entenda a lógica da exploração: capitanias (1534) privatizam a colonização, o açúcar enriquece o Nordeste com trabalho escravizado africano, e a resistência aparece em quilombos e revoltas. Na Bahia, três movimentos são obrigatórios: a Revolta dos Malês (1835, africanos muçulmanos escravizados em Salvador, a maior revolta escrava urbana do país), a Sabinada (1837–38, república provisória até a maioridade de D. Pedro II) e Canudos (1896–97, sertanejos de Antônio Conselheiro destruídos pela quarta expedição do Exército).\nComplete o mapa com a Conjuração Baiana (1798, popular, republicana e abolicionista, influenciada pela Revolução Francesa), a Independência da Bahia (2 de julho de 1823, expulsão definitiva dos portugueses — depois do 7 de setembro) e o arco do século XX: República Oligárquica e coronelismo, tenentismo e Coluna Prestes, Era Vargas (Estado Novo de 1937 e CLT de 1943) e a redemocratização que leva à Constituição de 1988. A FCC mistura os movimentos nas alternativas: diferencie sempre quem lutava, contra quem e com qual objetivo.",
+      geo: "Geografia da FCC é conceitual e comparativa. No relevo, o Brasil é país de planaltos e depressões de altitudes modestas, sem grandes cadeias montanhosas; planícies ocupam menor área. No clima, domine os fatores (latitude, altitude, maritimidade e continentalidade) e o semiárido do sertão: chuvas escassas e irregulares, caatinga como vegetação adaptada e o rio São Francisco como exceção perene — nasce na Serra da Canastra (MG), banha a Bahia com a represa de Sobradinho e deságua entre Alagoas e Sergipe.\nA pegadinha mais famosa é matriz energética × matriz elétrica: na energia total do país lidera o petróleo e derivados; na eletricidade, lidera a hidrelétrica, com eólica (Bahia entre os maiores produtores, graças aos ventos constantes do interior) e solar em crescimento. Na Bahia, feche o mapa: Paraguaçu é o maior rio totalmente baiano, a Chapada Diamantina viveu o ciclo do diamante no século XIX e hoje é ecoturismo, o oeste (Barreiras e Luís Eduardo Magalhães) produz soja e algodão no cerrado do MATOPIBA, e o sul mantém o cacau. Urbanização se concentra no Sudeste, e a população brasileira envelhece, como mostrou o Censo 2022.",
+      atual: "Atualidades não tem programa fechado de apostila: tem eixos. O edital cobra globalização, tecnologias de informação e comunicação, multiculturalidade, migrações, meio ambiente e os fatos recentes do Brasil e do mundo. Em globalização, guarde a ideia de interdependência: cadeias produtivas espalhadas pelo mundo e a China como maior parceiro comercial do Brasil desde 2009. Em tecnologia, os temas são exclusão digital, inteligência artificial generativa (regulação, desinformação e trabalho) e o Pix como mudança de hábito de pagamento criada pelo Banco Central em 2020.\nMigrações caíram nas três últimas provas: decore a Operação Acolhida (venezuelanos entrando por Roraima, com interiorização) e a acolhida humanitária a afegãos (2021), haitianos e ucranianos. Em meio ambiente, o eixo é o Acordo de Paris (limitar o aquecimento a bem abaixo de 2 °C, com esforço por 1,5 °C) e os eventos climáticos extremos. Método de estudo: acompanhe notícias toda semana e, perto da prova, revise os fatos dos últimos 12 meses — a FCC transforma manchete recente em questão conceitual.",
+      info: "Informática é a matéria de ponto rápido: o conteúdo é curto e se repete. O coração da prova são as suítes de escritório: Writer, Calc e Impress (LibreOffice) equivalem a Word, Excel e PowerPoint, e os formatos padrão do LibreOffice são .odt, .ods e .odp. Em planilhas, domine SOMA, MÉDIA, MÁXIMO e MÍNIMO, a diferença entre dois-pontos (intervalo A1:A5) e ponto e vírgula (células separadas) e a referência absoluta com cifrão ($A$1 não muda ao copiar a fórmula).\nO segundo bloco é sistema operacional e atalhos: Ctrl+Z desfaz, Alt+F4 fecha a janela ativa, Alt+Tab alterna janelas, Windows+L bloqueia, Ctrl+Shift+Esc abre o Gerenciador de Tarefas e o comando ipconfig mostra o endereço IP; no Linux, mkdir cria pasta, cd navega, ls lista e rm remove. Feche com internet e segurança: intranet é a rede restrita da organização usando a mesma tecnologia da internet, nuvem é acessar arquivos e programas em servidores remotos, Cco oculta destinatários do e-mail, e phishing é a fraude que imita páginas e mensagens para roubar senhas — desconfie de links urgentes e confira o remetente.",
+      const: "Direito Constitucional na PM-BA é letra da lei de poucos artigos: 1º ao 5º, 37, 42 e 144. Nos princípios, separe fundamentos (art. 1º: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político) de objetivos (art. 3º: construir sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e a marginalização e REDUZIR as desigualdades — a FCC troca 'reduzir' por 'erradicar as desigualdades' para te derrubar) e de princípios das relações internacionais (art. 4º).\nNo art. 5º, decore os incisos mais cobrados: III (ninguém será submetido a tortura), IV (livre manifestação, vedado o anonimato), XI (casa inviolável: exceções são flagrante, desastre, socorro ou, durante o dia, ordem judicial), XLII (racismo inafiançável e imprescritível), XLIII (tortura, tráfico, terrorismo e hediondos inafiançáveis e insuscetíveis de graça ou anistia) e LXVII (prisão civil só do devedor de alimentos e do depositário infiel). No art. 37, o LIMPE e a validade do concurso (até 2 anos, prorrogável uma vez). No art. 144, o rol de órgãos e o § 5º: às PMs cabem a polícia ostensiva e a preservação da ordem pública — caiu nas três últimas provas.",
+      dh: "Direitos Humanos tem o menor programa e o maior retorno por hora de estudo: são quatro documentos. A Declaração Universal (1948, 30 artigos) abre com 'todos os seres humanos nascem livres e iguais em dignidade e direitos' (art. 1º), garante vida, liberdade e segurança (art. 3º) e proíbe a tortura (art. 5º). A Convenção Americana, o Pacto de São José da Costa Rica (1969), é cobrada nos arts. 1º a 32: vida protegida em geral desde a concepção (art. 4º), integridade pessoal e proibição de tortura (art. 5º), garantias judiciais (art. 8º) e liberdade de circulação e residência (art. 22).\nO PIDESC cuida dos direitos econômicos, sociais e culturais: trabalho livremente escolhido (art. 6º), saúde (art. 12) e educação com ensino primário obrigatório e gratuito (art. 13). A Declaração de Pequim (1995) nasceu da Quarta Conferência Mundial sobre as Mulheres e amarra igualdade, desenvolvimento e paz. E não confunda as sedes: a Corte Interamericana fica em São José, na Costa Rica; Haia, nos Países Baixos, é a Corte Internacional de Justiça da ONU. Com esses quatro textos lidos duas vezes, a matéria costuma ser gabaritada.",
+      adm: "Direito Administrativo se organiza em três blocos. Primeiro, princípios e estrutura: administração direta (órgãos sem personalidade própria) e indireta (autarquias, fundações públicas, empresas públicas e sociedades de economia mista); princípios expressos do art. 37 (LIMPE) e implícitos (supremacia e indisponibilidade do interesse público). Segundo, poderes: hierárquico (delegação e avocação), disciplinar (apurar e punir servidores), regulamentar (decretos para fiel execução da lei) e de polícia — o mais cobrado, definido no art. 78 do CTN como a atividade que limita direito, interesse ou liberdade em razão do interesse público, com atributos de discricionariedade, autoexecutoriedade e coercibilidade.\nTerceiro, os vícios e o Estatuto baiano: abuso de poder é excesso (agir fora da competência) ou desvio de finalidade (agir com fim diverso do legal), e ambos anulam o ato; ato vinculado não tem margem de escolha, ato discricionário tem mérito dentro da lei. No Estatuto dos Policiais Militares da Bahia (Lei 7.990/2001), a base institucional é hierarquia e disciplina, e o art. 12 traz as formas de provimento (nomeação, reversão, reintegração, readaptação) — remoção é movimentação, não provimento, e essa troca já caiu em prova.",
+      penal: "Direito Penal cobra a parte geral aplicada a casos práticos e os pares de crimes que se confundem. Na teoria do crime, separe: tentativa (art. 14, II — execução iniciada e crime não consumado por circunstâncias alheias à vontade, pena reduzida de 1 a 2/3), desistência voluntária e arrependimento eficaz (art. 15 — só responde pelos atos já praticados), arrependimento posterior (art. 16 — crime sem violência ou grave ameaça, dano reparado até o recebimento da denúncia, redução de 1 a 2/3) e crime impossível (art. 17 — meio absolutamente ineficaz ou objeto absolutamente impróprio, não se pune a tentativa). Nas excludentes, legítima defesa é repelir injusta agressão atual ou iminente com meios necessários e uso moderado.\nNos crimes em espécie, decore os pares: furto (subtração simples) × roubo (violência ou grave ameaça); corrupção ativa (art. 333, o particular oferece) × passiva (art. 317, o funcionário solicita ou recebe — crime formal, consuma-se ao solicitar); concussão (art. 316, o funcionário exige, com o peso da função); importunação sexual (art. 215-A, ato libidinoso sem anuência) × assédio sexual (art. 216-A, exige hierarquia ou ascendência). Penas-âncora: homicídio simples, reclusão de 6 a 20 anos; tortura (Lei 9.455/97), reclusão de 2 a 8 anos com início em regime fechado; perseguição/stalking (art. 147-A), reclusão de 6 meses a 2 anos e multa.",
+      igual: "Igualdade Racial e de Gênero é lei seca de programa fechado — quem lê os textos, gabarita. Na Constituição, o art. 3º, IV manda promover o bem de todos sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação, e o art. 5º, XLII torna o racismo crime inafiançável e imprescritível. No Estatuto da Igualdade Racial (Lei 12.288/2010), população negra é o conjunto de autodeclarados pretos e pardos pelo critério do IBGE, e o art. 11 torna obrigatório o estudo da história geral da África e da história da população negra no Brasil no ensino fundamental e médio, público e privado.\nNa Lei Maria da Penha (Lei 11.340/2006), são três âmbitos (unidade doméstica, família e relação íntima de afeto, mesmo sem coabitação) e cinco formas de violência (física, psicológica, sexual, patrimonial e moral, art. 7º), com medidas protetivas como afastamento do lar e proibição de aproximação. Complete com: injúria racial equiparada ao racismo pela Lei 14.532/2023 (reclusão de 2 a 5 anos), Lei Caó (7.437/1985, contravenções por preconceito), Convenção contra a Discriminação Racial (Decreto 65.810/1969), CEDAW (Decreto 4.377/2002 — não troque os decretos!) e o Capítulo XXIII 'Do Negro' da Constituição da Bahia.",
+      pm: "Direito Penal Militar é a matéria da repetição: a FCC cobra os mesmos crimes, quase com as mesmas palavras. O campeão é o desacato a superior (art. 298): ofender a dignidade ou o decoro do superior diante de outro militar. Ao redor dele, organize os crimes contra a autoridade e a disciplina: violência contra superior (art. 157), desrespeito a superior, recusa de obediência (art. 163 — recusar ordem de serviço, sem violência), resistência (art. 177 — opor-se a ato legal com violência ou ameaça: é a violência que separa os dois), motim (art. 149 — reunião de militares contra ordem de superior) e revolta (motim com emprego de armamento).\nNos crimes contra o serviço, decore o prazo da deserção (art. 187): ausência sem licença por mais de 8 dias. Abandono de posto (art. 195) é largar o posto antes da rendição; embriaguez em serviço (art. 202) e dormir em serviço (art. 203) completam a vida de quartel. Contra a Administração Militar: peculato (art. 303, apropriar-se do que tem na posse pelo cargo), peculato culposo (§ 3º — concorreu culposamente para o crime de outrem; reparar o dano antes da sentença irrecorrível extingue a punibilidade), concussão (art. 305 — exigir vantagem) e prevaricação (art. 319 — retardar ou omitir ato de ofício por interesse ou sentimento pessoal). Método: para cada crime, decore conduta + verbo + artigo."
+    };
 
-    /* ---------- REDAÇÃO ---------- */
-    var TEMAS_REDACAO = [
-      "O papel das redes sociais na segurança pública brasileira",
-      "Violência urbana e sensação de insegurança nas cidades brasileiras",
-      "Câmeras corporais e tecnologia no policiamento: transparência ou vigilância?",
-      "Saúde mental dos profissionais de segurança pública",
-      "Desinformação nas redes e seus efeitos sobre a democracia",
-      "Inclusão digital como caminho para reduzir desigualdades",
-      "Eventos climáticos extremos e a preparação das cidades brasileiras",
-      "O envelhecimento da população brasileira e os desafios para o Estado",
-      "A importância da leitura na formação do cidadão",
-      "Trabalho por aplicativos: flexibilidade ou precarização?"
-    ];
-    var temaAtual = 0;
-    function mostrarTema() {
-      var el = $("tema-hoje");
-      if (el) el.textContent = "“" + TEMAS_REDACAO[temaAtual] + "” — Escreva uma dissertação argumentativa defendendo um ponto de vista sobre o tema, com introdução, desenvolvimento e conclusão.";
-    }
-    var btnTema = $("btn-sortear-tema");
-    if (btnTema) btnTema.addEventListener("click", function () {
-      var novo = Math.floor(Math.random() * TEMAS_REDACAO.length);
-      if (novo === temaAtual) novo = (novo + 1) % TEMAS_REDACAO.length;
-      temaAtual = novo; mostrarTema();
-    });
-    var btnZapTema = $("btn-zap-tema");
-    if (btnZapTema) btnZapTema.addEventListener("click", function () {
-      var texto = "Tema de redação para treinar hoje no Curso Preparatório PMBA: " + TEMAS_REDACAO[temaAtual] +
-        ". Bora escrever? A redação vale 100 pontos na prova de Soldado PM-BA, igual à objetiva inteira!";
-      window.open("https://wa.me/?text=" + encodeURIComponent(texto), "_blank");
-    });
-    mostrarTema();
+    /* ============ AULAS COMPLETAS — aprofundamento do zero ao avançado ============ */
+    var AULAS_EXTRA = {
+      port: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Comece pela leitura: todo dia, leia um texto de jornal ou crônica e resuma a ideia central em uma frase; quem não interpreta, não resolve nem a gramática, porque a FCC ancora as questões no texto. Avance para as classes gramaticais com função: pronome só cai bem quando você sabe o que ele retoma ou antecipa; conjunção, quando você percebe a relação que ela cria entre orações. Depois ataque a sintaxe aplicada: identifique sujeito, verbo e complementos em frases reais — é isso que destrava concordância, regência e pontuação de uma vez.\nNÍVEL DE PROVA. No nível avançado, o treino é de padrão de pegadinha: a banca troca o conectivo e muda a relação lógica, coloca crase onde há apenas preposição (antes de verbo, de pronome pessoal e de palavra masculina não há crase), e monta passiva com tempo verbal alterado. Regra prática para a véspera: revise os 15 verbos de regência mais cobrados (assistir, visar, preferir, obedecer, desobedecer, implicar, custar, lembrar/esquecer com e sem pronome), as vozes verbais e os casos de crase facultativa (antes de pronome possessivo feminino e de nome próprio feminino). Feche cada semana com 20 questões só de Português: é a matéria de maior peso e a base da sua redação.",
+      mat: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. A ordem certa importa: (1) operações e frações sem calculadora, até ficarem automáticas; (2) razão, proporção, regra de três e porcentagem, que sustentam metade da prova; (3) equações do 1º grau, sistemas 2×2 e equações do 2º grau por soma e produto; (4) sequências (PA e PG), funções e leitura de gráficos; (5) combinatória e probabilidade; (6) geometria plana, espacial e trigonometria do triângulo retângulo. Não pule etapas: erro em sistema de equações quase sempre é erro de montagem, não de conta.\nNÍVEL DE PROVA. Treine com relógio: na prova real você terá, em média, pouco mais de 3 minutos por questão contando a redação. Monte a equação antes de calcular, elimine alternativas absurdas por ordem de grandeza e confira a unidade pedida (metros × centímetros é pegadinha clássica). Nos problemas de figuras e palitos, escreva os três primeiros termos e ache a razão antes de usar a fórmula. Reserve os últimos 15 minutos do simulado só para revisar as questões de Matemática marcadas — é onde o ponto escapando costuma estar.",
+      hist: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Monte a linha do tempo antes dos detalhes: Colônia (1500–1822), Império (1822–1889), República Velha (1889–1930), Era Vargas (1930–1945), República Populista (1946–1964), Regime Militar (1964–1985) e Nova República (1985–hoje). Dentro de cada bloco, estude por processo: economia dominante, quem tinha poder, quem resistia e o que mudou. A Bahia entra como fio condutor permanente: açúcar e escravidão, Conjuração de 1798, guerra de independência até o 2 de Julho, Malês e Sabinada na Regência, Canudos na República Velha.\nNÍVEL DE PROVA. A FCC não pede a data isolada: pede a caracterização correta do movimento. Para cada revolta, decore o quarteto — quando, onde, quem liderou/participou e o que defendia — e, principalmente, o que ela NÃO foi: a Sabinada não foi separatista definitiva (era república provisória), os Malês não eram senhores de engenho, Canudos não era movimento monarquista organizado. Monte uma tabela comparativa das revoltas regenciais (Cabanagem, Balaiada, Sabinada, Farroupilha, Malês) e revise-a na véspera: a banca adora trocar os movimentos entre si nas alternativas.",
+      geo: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Estruture a matéria em três mapas mentais. Mapa físico: relevo (planaltos predominantes, depressões e planícies costeiras/fluviais), climas e massas de ar, biomas e bacias hidrográficas, com o São Francisco como eixo. Mapa humano e econômico: urbanização e metropolização, dinâmica populacional do IBGE, agropecuária, indústria e matriz energética. Mapa da Bahia: litoral, Recôncavo, sertão e oeste; Paraguaçu e São Francisco; Chapada Diamantina; MATOPIBA; polo de Camaçari.\nNÍVEL DE PROVA. As pegadinhas são de troca e de escala: matriz energética (petróleo lidera) × matriz elétrica (hidráulica lidera); rio mais extenso totalmente brasileiro × maior bacia; clima semiárido (sertão) × tropical de altitude. Em urbanização, saiba que a maior parte da população brasileira é urbana e que a Região Metropolitana de Salvador concentra a indústria baiana, enquanto o oeste concentra o agronegócio de grãos. Associe cada conceito a um exemplo baiano: a FCC regionaliza a questão sempre que pode.",
+      atual: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Atualidades se constrói em camadas: primeiro os conceitos permanentes (globalização, multiculturalidade, migrações, transição energética, era digital), depois os fatos estruturantes dos últimos anos (Pix e digitalização dos pagamentos, expansão da inteligência artificial, Operação Acolhida, Acordo de Paris e COPs, envelhecimento populacional confirmado pelo Censo 2022) e, por fim, a revisão mensal das notícias recentes do Brasil, da Bahia e do mundo.\nNÍVEL DE PROVA. A FCC transforma manchete em conceito: não pergunta 'em que dia', pergunta causas, efeitos e relações. Para cada notícia importante, responda em voz alta: o que aconteceu, por que aconteceu, quem é afetado e que conceito do edital isso ilustra. Mantenha um caderno de atualidades com uma página por eixo (economia, política, sociedade, meio ambiente, tecnologia, cultura e segurança) e revise-o toda sexta-feira. Nos 30 dias antes da prova, intensifique: as questões costumam nascer de fatos de 3 a 12 meses antes do exame.",
+      info: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Comece pelo uso real: abra o LibreOffice Writer e o Calc e reproduza cada comando estudado — memória de procedimento fixa mais que leitura. Camada 1: arquivos, pastas, extensões e formatos (.odt, .ods, .odp × .docx, .xlsx, .pptx). Camada 2: editores — formatação, localizar/substituir, mala direta e revisão. Camada 3: planilhas — SOMA, MÉDIA, MÁXIMO, MÍNIMO, SE, referências relativas/absolutas e os separadores : e ;. Camada 4: sistemas operacionais, atalhos e comandos de Linux. Camada 5: redes, internet, nuvem e segurança.\nNÍVEL DE PROVA. Decore os atalhos em blocos de uso: edição (Ctrl+C/X/V/Z/Y), janelas (Alt+Tab, Alt+F4, Windows+L, Windows+E), sistema (Ctrl+Shift+Esc) e navegador (Ctrl+T, Ctrl+Shift+T, Ctrl+N). Em segurança, o trio que sempre cai: phishing (fraude para roubar dados), malware/ransomware (programa malicioso e sequestro de arquivos) e engenharia social (manipulação da pessoa, não da máquina). A FCC mistura nomes parecidos — Calc × Excel, Writer × Word — para testar se você sabe em qual suíte está; sempre confira o programa citado no enunciado.",
+      const: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Leia a Constituição na ordem da prova: arts. 1º a 4º (fundamentos, objetivos e relações internacionais), art. 5º completo (o coração da matéria — leia três vezes, marcando os incisos com prazo, exceção ou número), arts. 6º a 11 (sociais e trabalhadores), art. 37 (administração), art. 42 (militares estaduais) e art. 144 (segurança pública). Depois, a Constituição da Bahia nos capítulos de princípios, direitos, servidores militares e segurança pública.\nNÍVEL DE PROVA. O método é o da palavra trocada: a FCC reescreve o inciso alterando um termo — 'reduzir' vira 'erradicar', 'durante o dia' some da exceção da casa inviolável, 'inafiançável' vira 'insuscetível de fiança e de liberdade provisória' em crime errado. Combata com leitura ativa: para cada inciso cobrado, escreva a versão 'errada' que a banca criaria. Incisos-âncora: art. 5º, III, IV, XI, XLII, XLIII, LXVII e LXVIII; art. 37, III (validade do concurso); art. 144, §§ 5º e 6º (PMs e CBMs como forças auxiliares e reserva do Exército).",
+      dh: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. São só quatro documentos: leia todos, na íntegra, duas vezes. Primeira leitura para o mapa: DUDH (1948, direitos universais em 30 artigos), PIDESC (direitos econômicos, sociais e culturais, arts. 1º a 15 do edital), Convenção Americana (1969, arts. 1º a 32, direitos civis e políticos com sistema de petições) e Declaração de Pequim (1995, mulheres, igualdade, desenvolvimento e paz). Segunda leitura para os detalhes cobráveis: números de artigo, exceções e sujeitos obrigados.\nNÍVEL DE PROVA. A banca troca documento, ano e sede: DUDH é declaração da ONU de 1948 (não é tratado); a Corte Interamericana fica em São José da Costa Rica; a Convenção é de 1969 e o Brasil a ratificou em 1992. Monte um quadro com documento × ano × tema central × artigo mais cobrado (DUDH art. 3º e 5º; Convenção arts. 4º, 5º e 22; PIDESC arts. 6º e 13; Pequim e as áreas críticas). Com esse quadro dominado, as 5 questões da matéria viram ponto garantido — o melhor custo-benefício de todo o edital.",
+      adm: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Ordem de estudo: (1) princípios expressos e implícitos e a estrutura direta × indireta; (2) ato administrativo — elementos (competência, finalidade, forma, motivo e objeto) e atributos; (3) poderes — hierárquico, disciplinar, regulamentar e de polícia, com o abuso de poder como fecho; (4) servidores — cargo, emprego e função, provimento e vacância; (5) o Estatuto dos Policiais Militares da Bahia (Lei 7.990/2001), arts. 1º a 59, lido como texto de lei, não como resumo.\nNÍVEL DE PROVA. As trocas clássicas: remoção não é provimento (é movimentação); reintegração volta com ressarcimento, readaptação é para cargo compatível com limitação física/mental; poder de polícia não se confunde com polícia judiciária; autoexecutoriedade não é absoluta (há atos que dependem de Judiciário). No Estatuto baiano, grife hierarquia e disciplina como base institucional, os círculos hierárquicos e as formas de provimento do art. 12 — a banca já cobrou esse artigo mais de uma vez e tende a repetir.",
+      penal: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. A parte geral se aprende em cadeia: fato típico (conduta, resultado, nexo e tipicidade) → ilicitude e suas excludentes → culpabilidade (imputabilidade, potencial consciência e exigibilidade). Sobre essa base, encaixe os institutos com número: tentativa (art. 14, II, redução de 1 a 2/3), desistência e arrependimento eficaz (art. 15), arrependimento posterior (art. 16, até o recebimento da denúncia) e crime impossível (art. 17). Só então entre nos crimes em espécie, sempre em pares contrastantes.\nNÍVEL DE PROVA. A FCC apresenta caso prático curto e pede o enquadramento: leia o caso procurando o verbo central da conduta (subtrair, exigir, solicitar, oferecer, apropriar-se) — o verbo entrega o crime. Penas-âncora que valem decorar: homicídio simples 6–20 anos, lesão seguida de morte, roubo, extorsão, estupro, tortura 2–8 com regime inicial fechado e stalking 6 meses–2 anos. Nos crimes funcionais, monte a tabela: corrupção passiva (solicitar/receber, 317), concussão (exigir, 316), corrupção ativa (oferecer, 333 — crime do particular) e peculato (apropriar/desviar, 312).",
+      igual: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Programa fechado e curto: leia os textos de lei na ordem do edital — CF arts. 1º, 3º, 4º e 5º (com XLII decorado), Estatuto da Igualdade Racial completo, Lei Maria da Penha completa, Lei 7.716/1989 com as alterações da Lei 9.459/1997, Lei Caó, Convenção contra a Discriminação Racial, CEDAW e os textos estaduais (Constituição da Bahia, Cap. XXIII, e Lei 10.549/2006). Cada lei rende um fichamento de uma página: definições, artigos-chave e penas.\nNÍVEL DE PROVA. Cuidado com os decretos de promulgação, que a banca troca entre si: Discriminação Racial = Decreto 65.810/1969; CEDAW = Decreto 4.377/2002. Na Maria da Penha, decore âmbitos (art. 5º) e formas de violência (art. 7º) e saiba que a lei se aplica também a relações sem coabitação. Atualização obrigatória: a Lei 14.532/2023 equiparou a injúria racial ao racismo (inafiançável, imprescritível, 2 a 5 anos) e a Lei 14.994/2024 tornou o feminicídio crime autônomo (art. 121-A do CP, 20 a 40 anos). Quem estuda a lei atualizada sai na frente: apostila velha ainda traz o texto antigo.",
+      pm: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. O CPM cobrado no edital é uma lista fechada de crimes: estude em três blocos. Bloco autoridade e disciplina: motim e revolta (149), violência contra superior (157), desrespeito, recusa de obediência (163) e resistência (177). Bloco serviço e função: deserção (187, prazo de 8 dias), abandono de posto (195), embriaguez (202) e dormir em serviço (203). Bloco administração militar: desacato (298), desobediência (301), peculato e peculato-furto (303), concussão (305) e prevaricação (319).\nNÍVEL DE PROVA. O método é ficha por crime: conduta, verbo, sujeito, pena e o crime vizinho com que ele se confunde (recusa × resistência: a violência decide; motim × revolta: o armamento decide; peculato × peculato-furto: a posse prévia decide). Desacato a superior é o crime mais repetido da matéria — caiu nas três últimas provas, quase literal: leia o art. 298 até saber de cor, incluindo a exigência de a ofensa ocorrer diante de outro militar. Na véspera, revise só as fichas: Penal Militar é a matéria em que revisão curta rende mais ponto por minuto."
+    };
 
-    /* ---------- PLANO DE ESTUDOS (planilha fechada) ---------- */
-    var DIAS_NOMES = ["Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado", "Domingo"];
-    var TIPOS_PLANO = { teoria: "Aula", questoes: "Questões", revisao: "Revisão espaçada", erros: "Caderno de erros", redacao: "Redação", simulado: "Simulado" };
-    var NOMES_BLOCO = { revisao: "Revisão espaçada + flashcards", erros: "Caderno de erros da semana", redacao: "Redação — tema da semana", simulado: "Simulado completo — 80 questões cronometrado", mista: "Simulado da matéria fraca + relâmpago" };
-    var PLANO = [
-      [["port","teoria",60],["port","questoes",60],["const","teoria",60],["const","questoes",60],["revisao","revisao",60]],
-      [["mat","teoria",60],["mat","questoes",60],["penal","teoria",60],["penal","questoes",60],["erros","erros",60]],
-      [["port","teoria",60],["port","questoes",60],["adm","teoria",60],["adm","questoes",60],["atual","teoria",60]],
-      [["mat","teoria",60],["pm","teoria",60],["pm","questoes",60],["dh","teoria",60],["dh","questoes",60]],
-      [["hist","teoria",60],["geo","teoria",60],["igual","teoria",60],["info","teoria",60],["redacao","redacao",60]],
-      [["simulado","simulado",240],["erros","erros",60]],
-      [["mista","simulado",120],["erros","erros",90]]
-    ];
-    var planoDiaSel = null;
-    function indiceHoje() { return (new Date().getDay() + 6) % 7; }
-    function dataDaSemana(idx) {
-      var h = new Date();
-      return new Date(h.getFullYear(), h.getMonth(), h.getDate() - ((h.getDay() + 6) % 7) + idx);
-    }
-    function nomeBloco(id) { var m = materia(id); return m ? m.nome : (NOMES_BLOCO[id] || id); }
-    function horaDe(minDoDia) {
-      var h = Math.floor(minDoDia / 60), m = minDoDia % 60;
-      return h + "h" + (m ? pad2(m) : "");
-    }
-    function feitosDoDia(idx) {
-      var chaveBase = chaveData(dataDaSemana(idx)) + "#";
-      var n = 0;
-      PLANO[idx].forEach(function (_, i) { if (prog.planoFeito[chaveBase + i]) n++; });
-      return n;
-    }
-    function renderPlano() {
-      if (planoDiaSel === null) planoDiaSel = indiceHoje();
-      var hj = indiceHoje();
-      var btns = "";
-      DIAS_NOMES.forEach(function (nome, i) {
-        var d = dataDaSemana(i);
-        btns += '<button data-dia="' + i + '"' + (i === planoDiaSel ? ' class="sel"' : "") + ">" + nome +
-          (i === hj ? '<span class="hj">hoje · ' + pad2(d.getDate()) + "/" + pad2(d.getMonth() + 1) + "</span>" : '<span class="hj">' + pad2(d.getDate()) + "/" + pad2(d.getMonth() + 1) + "</span>") + "</button>";
-      });
-      $("plano-dias").innerHTML = btns;
-      $("plano-dias").querySelectorAll("[data-dia]").forEach(function (b) {
-        b.addEventListener("click", function () { planoDiaSel = parseInt(b.getAttribute("data-dia"), 10); renderPlano(); });
-      });
-      var idx = planoDiaSel;
-      var blocos = PLANO[idx];
-      var feitos = feitosDoDia(idx);
-      var totalMin = blocos.reduce(function (s, b) { return s + b[2]; }, 0);
-      var fimDeSemana = idx >= 5;
-      $("plano-info").textContent = DIAS_NOMES[idx] + ", " + formatarDataBR(chaveData(dataDaSemana(idx))) +
-        (idx === hj ? " (hoje)" : "") + " — " + feitos + " de " + blocos.length + " blocos feitos · carga de " +
-        Math.floor(totalMin / 60) + "h" + (totalMin % 60 ? pad2(totalMin % 60) + "min" : "") +
-        (fimDeSemana ? " · sem conteúdo novo: só simulado e erros" : " · das 18h às 23h");
-      var html = "", minAtual = 18 * 60;
-      blocos.forEach(function (b, i) {
-        var chave = chaveData(dataDaSemana(idx)) + "#" + i;
-        var feito = !!prog.planoFeito[chave];
-        var hora = fimDeSemana ? "Horário livre" : horaDe(minAtual) + " – " + horaDe(minAtual + b[2]);
-        minAtual += b[2];
-        html += '<div class="bloco-plano' + (feito ? " feito" : "") + '"><span class="hora">' + hora + '</span>' +
-          '<span class="oque"><span class="nome">' + nomeBloco(b[0]) + '</span><br /><span class="det">' + TIPOS_PLANO[b[1]] + " · " + b[2] + " min</span></span>" +
-          '<button class="btn btn-mini' + (feito ? " feito" : " ouro") + '" data-bloco="' + i + '">' + (feito ? "✓ Feito" : "Marcar feito") + "</button></div>";
-      });
-      $("plano-blocos").innerHTML = html;
-      $("plano-blocos").querySelectorAll("[data-bloco]").forEach(function (b) {
-        b.addEventListener("click", function () {
-          var i = parseInt(b.getAttribute("data-bloco"), 10);
-          var chave = chaveData(dataDaSemana(planoDiaSel)) + "#" + i;
-          if (prog.planoFeito[chave]) delete prog.planoFeito[chave]; else prog.planoFeito[chave] = true;
-          salvarProg();
-          renderPlano();
-        });
-      });
-      var sem = "";
-      DIAS_NOMES.forEach(function (nome, i) {
-        var f = feitosDoDia(i), t = PLANO[i].length;
-        var mins = PLANO[i].reduce(function (s, b) { return s + b[2]; }, 0);
-        sem += "<tr><td>" + nome + (i === hj ? " (hoje)" : "") + '</td><td class="num">' + f + "/" + t + '</td><td class="num">' +
-          Math.floor(mins / 60) + "h" + (mins % 60 ? pad2(mins % 60) : "") + '</td><td class="num">' +
-          (f === t ? '<span class="ok-tx">Dia cumprido ✓</span>' : f > 0 ? "Em andamento" : "—") + "</td></tr>";
-      });
-      $("plano-semana").innerHTML = sem;
-    }
-
-    /* ---------- PAINEL DO DIA (página inicial) ---------- */
-    function atualizarPainelHoje() {
-      var el = $("painel-hoje-corpo");
-      if (!el) return;
-      var idx = indiceHoje();
-      var feitos = feitosDoDia(idx), total = PLANO[idx].length;
-      var venc = errosVencidos();
-      var pior = null;
-      MATERIAS.forEach(function (m) {
-        var d = prog.porMateria[m.id];
-        if (d && d.total >= 5) {
-          var p = d.acertos / d.total;
-          if (!pior || p < pior.p) pior = { nome: m.nome, p: p };
-        }
-      });
-      var nomesCompletos = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"];
-      el.innerHTML = "<p><strong>Hoje é " + nomesCompletos[idx] + ".</strong> " +
-        (idx >= 5 ? "Fim de semana é dia de simulado e revisão de erros — sem conteúdo novo. " : "Seu plano de hoje tem " + total + " blocos, das 18h às 23h. ") +
-        "Você já marcou <strong>" + feitos + " de " + total + "</strong> blocos como feitos.</p>" +
-        "<p>" + (venc > 0 ? "📕 <strong>Revisão do dia:</strong> " + venc + (venc === 1 ? " questão vencida" : " questões vencidas") + " no caderno de erros esperando revisão." : "📗 <strong>Revisão do dia:</strong> nenhuma questão vencida no caderno de erros. Continue assim!") + "</p>" +
-        (pior ? "<p>🎯 <strong>Matéria mais fraca até aqui:</strong> " + pior.nome + " (" + Math.round(pior.p * 100) + "% de acerto) — é ela que ganha o simulado de domingo.</p>" : "<p>🎯 Responda pelo menos 5 questões de uma matéria para a plataforma apontar sua matéria mais fraca.</p>");
-    }
-
-    /* ---------- MEU PROGRESSO ---------- */
-    function barraMeta(pct) {
-      return '<div class="barra-mini" style="margin-top:8px"><div style="width:' + Math.min(100, Math.max(0, Math.round(pct))) + '%"></div></div>';
-    }
-    function renderProgresso() {
-      var pctGeral = prog.respondidas ? Math.round(prog.acertos / prog.respondidas * 100) : 0;
-      var notaRed = prog.redacoes.ultimaNota;
-      $("prog-metas").innerHTML =
-        '<div class="card"><div class="num">' + prog.melhorSimulado + "/80</div><div class=\"rot\">melhor simulado completo — meta: 60+ acertos</div>" + barraMeta(prog.melhorSimulado / 60 * 100) +
-          '<p style="margin-top:8px">' + (prog.melhorSimulado >= 60 ? '<span class="ok-tx">Meta batida ✓</span>' : "Faltam " + (60 - prog.melhorSimulado) + " acertos para a meta.") + "</p></div>" +
-        '<div class="card"><div class="num">' + (prog.respondidas ? pctGeral + "%" : "—") + '</div><div class="rot">acerto geral — meta: acima de 75%</div>' + barraMeta(pctGeral / 75 * 100) +
-          '<p style="margin-top:8px">' + (!prog.respondidas ? "Faça um treino ou simulado para começar." : pctGeral > 75 ? '<span class="ok-tx">Meta batida ✓</span>' : "Treine as matérias abaixo de 75% para subir.") + "</p></div>" +
-        '<div class="card"><div class="num">' + (notaRed === null ? "—" : notaRed) + '</div><div class="rot">última nota de redação registrada — meta: 80+</div>' + barraMeta(notaRed === null ? 0 : notaRed / 80 * 100) +
-          '<p style="margin-top:8px">' + (notaRed === null ? "Registre sua primeira redação abaixo." : notaRed >= 80 ? '<span class="ok-tx">Meta batida ✓</span>' : "Reescreva os trechos fracos e tente de novo.") + "</p></div>";
-      var nVideos = Object.keys(prog.videos).length;
-      var nFlash = Object.keys(prog.flashSabidos).length;
-      var totalFlash = (typeof FLASHCARDS !== "undefined") ? FLASHCARDS.length : 0;
-      var totalVideos = (typeof VIDEOAULAS !== "undefined") ? VIDEOAULAS.length : 0;
-      $("prog-resumo").innerHTML =
-        '<div class="card"><div class="num">' + prog.simulados + '</div><div class="rot">simulados completos (80Q) feitos</div></div>' +
-        '<div class="card"><div class="num">' + prog.relampagos + '</div><div class="rot">simulados relâmpago (10Q) feitos</div></div>' +
-        '<div class="card"><div class="num">' + prog.treinos + '</div><div class="rot">treinos por matéria concluídos</div></div>' +
-        '<div class="card"><div class="num">' + prog.respondidas + '</div><div class="rot">questões respondidas no total</div></div>' +
-        '<div class="card"><div class="num">' + nVideos + (totalVideos ? "/" + totalVideos : "") + '</div><div class="rot">videoaulas marcadas como assistidas</div></div>' +
-        '<div class="card"><div class="num">' + nFlash + (totalFlash ? "/" + totalFlash : "") + '</div><div class="rot">flashcards marcados como "já sei"</div></div>';
-      /* Caderno de erros */
-      var chaves = Object.keys(prog.erros);
-      var hoje = hojeKey();
-      chaves.sort(function (a, b) { return prog.erros[a].proxima < prog.erros[b].proxima ? -1 : 1; });
-      if (!chaves.length) {
-        $("prog-erros").innerHTML = '<div class="card"><p style="margin:0">📗 <strong>Caderno vazio.</strong> Nenhuma questão esperando revisão. Faça um simulado ou treino — os erros entram aqui automaticamente.</p></div>';
-      } else {
-        var venc = errosVencidos();
-        var htmlE = '<p style="font-weight:600">' + chaves.length + (chaves.length === 1 ? " questão" : " questões") + " no caderno · " + venc + (venc === 1 ? " vencida para revisar hoje" : " vencidas para revisar hoje") + "</p>";
-        chaves.forEach(function (chave) {
-          var e = prog.erros[chave];
-          var vencida = e.proxima <= hoje;
-          htmlE += '<div class="revisao-item"><div class="qmeta" style="color:var(--muted);font-size:.88rem">' + materia(e.s).nome + " · " + e.t +
-            " · errada " + e.vezes + (e.vezes === 1 ? " vez" : " vezes") + " · " + (vencida ? '<span class="bad-tx">revisar hoje</span>' : "revisão em " + formatarDataBR(e.proxima)) + "</div>" +
-            '<div class="enunciado">' + e.q + '</div>' +
-            '<div class="resp">Resposta certa: <strong>' + e.letra + ") " + e.certa + "</strong></div>" +
-            '<div class="exp">' + e.exp + '</div>' +
-            '<div class="acoes"><button class="btn btn-mini" data-erro-treino="' + e.s + '">Treinar esta matéria</button>' +
-            '<button class="btn fantasma btn-mini" data-erro-remover="' + chave.replace(/"/g, "") + '">Já domino — remover</button></div></div>';
-        });
-        $("prog-erros").innerHTML = htmlE;
-        $("prog-erros").querySelectorAll("[data-erro-treino]").forEach(function (b) {
-          b.addEventListener("click", function () { irPara("treino"); iniciarTreino(b.getAttribute("data-erro-treino")); });
-        });
-        $("prog-erros").querySelectorAll("[data-erro-remover]").forEach(function (b) {
-          b.addEventListener("click", function () {
-            delete prog.erros[b.getAttribute("data-erro-remover")];
-            salvarProg();
-            renderProgresso();
-          });
-        });
-      }
-      /* Acerto por matéria */
-      var linhas = "";
-      MATERIAS.forEach(function (m) {
-        var d = prog.porMateria[m.id];
-        if (!d || !d.total) {
-          linhas += "<tr><td>" + m.nome + '</td><td class="num">0</td><td class="num">0</td><td class="num">—</td><td class="col-barra"><div class="barra-mini"><div style="width:0%"></div></div></td></tr>';
-        } else {
-          var p = Math.round(d.acertos / d.total * 100);
-          linhas += "<tr><td>" + m.nome + '</td><td class="num">' + d.total + '</td><td class="num">' + d.acertos + '</td><td class="num">' + p + '%</td><td class="col-barra"><div class="barra-mini"><div style="width:' + p + '%"></div></div></td></tr>';
-        }
-      });
-      $("prog-materias").innerHTML = linhas;
-      /* Redação */
-      $("red-total").textContent = prog.redacoes.total;
-      $("red-ultima").textContent = prog.redacoes.ultimaNota === null ? "—" : prog.redacoes.ultimaNota;
-      /* Histórico */
-      if (!prog.historico.length) {
-        $("prog-historico").innerHTML = '<p style="margin:0;color:var(--muted)">Nenhum simulado ou treino registrado ainda. Seu histórico aparece aqui assim que você concluir o primeiro.</p>';
-      } else {
-        $("prog-historico").innerHTML = prog.historico.map(function (h) {
-          var p = h.total ? Math.round(h.acertos / h.total * 100) : 0;
-          return '<div class="hist-item"><span><strong>' + h.tipo + '</strong><br /><span style="color:var(--muted);font-size:.9rem">' + formatarDataBR(h.data) + '</span></span><span class="num" style="font-weight:700">' + h.acertos + "/" + h.total + " · " + p + "%</span></div>";
-        }).join("");
-      }
-    }
-    var btnRedSalvar = $("btn-red-salvar");
-    if (btnRedSalvar) btnRedSalvar.addEventListener("click", function () {
-      var v = parseInt($("red-nota").value, 10);
-      if (isNaN(v) || v < 0 || v > 100) { $("red-msg").textContent = "Digite uma nota válida, de 0 a 100."; return; }
-      prog.redacoes.total++;
-      prog.redacoes.ultimaNota = v;
-      salvarProg();
-      $("red-msg").textContent = "Redação registrada com nota " + v + ". " + (v >= 80 ? "Meta de 80+ batida — mantenha o ritmo semanal!" : "Abaixo da meta de 80: releia com o olhar da banca e reescreva os trechos fracos.");
-      renderProgresso();
-    });
-    var btnApagar = $("btn-apagar-prog");
-    if (btnApagar) btnApagar.addEventListener("click", function () {
-      $("apagar-confirm").innerHTML = '<div class="acoes" style="align-items:center"><span style="font-weight:600">Tem certeza? Isso apaga tudo neste aparelho.</span>' +
-        '<button class="btn" id="btn-apagar-sim" style="background:var(--bad)">Sim, apagar tudo</button>' +
-        '<button class="btn fantasma" id="btn-apagar-nao">Cancelar</button></div>';
-      $("btn-apagar-sim").addEventListener("click", function () {
-        prog = progPadrao();
-        try { localStorage.removeItem(LS_KEY); } catch (e) {}
-        salvarProg();
-        flash.sabidos = prog.flashSabidos;
-        if (typeof mostrarFlash === "function") mostrarFlash();
-        planoDiaSel = null;
-        $("apagar-confirm").innerHTML = '<p class="ok-tx" style="margin-top:10px">Progresso apagado neste aparelho. Recomece quando quiser.</p>';
-        renderProgresso();
-      });
-      $("btn-apagar-nao").addEventListener("click", function () { $("apagar-confirm").innerHTML = ""; });
-    });
-
-    /* ---------- Inicialização ---------- */
-    montarCardsTreino();
-    montarEstudo();
-    montarVideos();
-    montarFlash();
-    atualizarStats();
-    atualizarPainelHoje();
-    </script>
-  </body>
-</html>
+    /* ============ AULAS POR TÓPICO — material completo (teoria + exemplo + quadro + pegadinhas) ============ */
+    /* Ordem idêntica à de ESTUDO[materia].topicos. As questões comentadas de cada aula vêm do banco QUESTOES da matéria. */
+    var AULAS_DETALHE = {
+      port: [
+        { te: "Toda questão de Português da FCC nasce de um texto — até a de gramática. Por isso, interpretação não é 'achismo': é técnica. Comece lendo o COMANDO da questão antes do texto: ele diz se a banca quer a ideia central, uma informação explícita, uma inferência ou a finalidade do trecho. Depois leia o texto marcando, parágrafo a parágrafo, o assunto de cada um em duas ou três palavras.\nIDEIA CENTRAL × DETALHE. A ideia central é aquilo de que o texto inteiro trata; tema é o assunto amplo (ex.: 'violência urbana'), tese é a posição do autor sobre o tema, e argumento é a razão usada para sustentar a tese. A alternativa correta de ideia central costuma ser uma PARÁFRASE — mesmas ideias, palavras diferentes. Desconfie de alternativa que copia palavras do texto mas inverte ou exagera o sentido ('sempre', 'nunca', 'apenas', 'totalmente' raramente estão no texto).\nEXPLÍCITO × IMPLÍCITO. Informação explícita está escrita; implícita (pressuposto e subentendido) se conclui do que está escrito. A FCC cobra muito a inferência VÁLIDA: aquela que o texto autoriza, nem mais, nem menos. Se a alternativa traz informação verdadeira no mundo, mas que o texto não diz nem permite concluir, ela está errada. Ao final, volte ao trecho: a resposta certa sempre tem lastro localizável no texto.",
+          ex: "Texto: 'Quem estuda um pouco por dia nem sempre percebe o próprio avanço. É como quem sobe uma escada longa olhando apenas para os pés.' Pergunta: o progresso, segundo o texto, é... Resolução: a comparação com a escada mostra avanço degrau a degrau, percebido só ao olhar para trás. Resposta: gradual e notado em retrospectiva. Erro comum: marcar 'ocorre em grandes saltos' — contradiz a imagem da escada.",
+          qu: ["Leia o comando ANTES do texto", "Tema = assunto · Tese = posição do autor · Argumento = razão", "Correta = paráfrase fiel, sem exagero (cuidado com sempre/nunca/apenas)", "Inferência válida = só o que o texto autoriza concluir"],
+          pe: ["Alternativa verdadeira no mundo, mas ausente do texto = errada", "Cópia literal de palavras do texto com sentido trocado = pegadinha clássica", "Detalhe de um parágrafo vendido como ideia central do texto inteiro"] },
+        { te: "TIPOLOGIA é o modo de organizar o texto; GÊNERO é a forma social que ele assume. São cinco tipos: NARRAÇÃO (fatos em sequência, verbos no passado, personagens — ex.: conto, notícia), DESCRIÇÃO (caracterização, verbos de estado, adjetivos — ex.: retrato, anúncio de imóvel), DISSERTAÇÃO/EXPOSIÇÃO (conceitos e informações — ex.: texto científico) e DISSERTAÇÃO/ARGUMENTAÇÃO (defesa de tese com argumentos — ex.: editorial, artigo de opinião, a sua redação da prova) e INJUNÇÃO (ordens e instruções — ex.: receita, manual, edital).\nA FCC pede o tipo predominante: um texto pode narrar um trecho e argumentar no resto — vale o que domina. Notícia narra/informa sem opinião do autor; editorial e artigo de opinião argumentam e assumem posição. Crônica mistura narração do cotidiano com reflexão. Carta argumentativa, requerimento e ofício aparecem como gêneros formais.\nNa prova, identificar o tipo ajuda na interpretação: em texto argumentativo, procure a tese; em narrativo, a sequência de fatos e o ponto de vista do narrador (1ª pessoa = personagem; 3ª pessoa = observador ou onisciente).",
+          ex: "Trecho: 'O governo deve investir em iluminação pública, pois ruas bem iluminadas inibem a criminalidade e devolvem o espaço ao cidadão.' Tipo? Há tese ('deve investir') + argumento ('pois...') = dissertação argumentativa. Se fosse 'Ontem, às 20h, a prefeitura inaugurou a nova iluminação da avenida', seria narração/informação (notícia).",
+          qu: ["Narração = fatos no tempo · Descrição = caracterização", "Dissertação argumentativa = tese + argumentos (editorial, artigo)", "Injunção = ordem/instrução (receita, manual)", "Vale o tipo PREDOMINANTE, não o trecho isolado"],
+          pe: ["Notícia NÃO tem opinião do autor; editorial tem", "Crônica não é só narração: mistura fato cotidiano + reflexão", "Texto com um trecho narrativo pode ser, no todo, argumentativo"] },
+        { te: "Classes de palavras são cobradas COM FUNÇÃO no texto, sobretudo pronomes e conjunções. PRONOMES: pessoais (eu, me, mim — atenção: 'para eu fazer' × 'para mim' sem verbo depois), possessivos (seu/sua podem gerar ambiguidade), demonstrativos (este/esse/aquele retomam e situam: 'esse' retoma o que já foi dito), relativos (que, o qual, onde, cujo — 'cujo' indica posse e nunca aceita artigo depois: 'cujo livro', nunca 'cujo o livro'), indefinidos e interrogativos.\nA função campeã é a RETOMADA (coesão referencial): o pronome substitui um termo já citado para evitar repetição. A questão pergunta 'o pronome X refere-se a...' — volte ao texto e teste cada candidato substituindo o pronome pelo termo: só um mantém o sentido e a concordância.\nCONJUNÇÕES ligam orações e criam a relação lógica: aditivas (e, nem), adversativas (mas, porém, contudo), alternativas (ou...ou), conclusivas (logo, portanto), explicativas (pois, porque), causais (porque, já que, como), concessivas (embora, apesar de), condicionais (se, caso), finais (para que), temporais, proporcionais e conformativas (conforme). Trocar a conjunção muda a relação — é o coração das questões de reescrita.\nVERBO: tempos e modos (indicativo = certeza; subjuntivo = hipótese/desejo; imperativo = ordem), correlação verbal e as vozes (ativa, passiva e reflexiva) completam o bloco.",
+          ex: "'Embora chovesse, o treinamento ocorreu, porque o instrutor julgou que os recrutas precisavam da prática.' Relações: embora = concessão; porque = causa/explicação; que = integrante (introduz o objeto de 'julgou'). Teste: trocar 'embora' por 'porque' destruiria o contraste — a chuva era obstáculo, não causa do treino.",
+          qu: ["Cujo = posse, sem artigo depois (cujo livro)", "Esse = retoma o já dito · Este = anuncia ou está perto de quem fala", "Mas = adversativa · Embora = concessiva · Se = condicional · Pois = explicativa/conclusiva conforme a posição", "Pronome se testa substituindo pelo termo retomado"],
+          pe: ["'Para mim fazer' está errado: sujeito do infinitivo pede 'para eu fazer'", "'Onde' só retoma lugar físico; para ideia usa-se 'em que'", "Pois antes do verbo = explicativo; depois, conclusivo — a posição muda a classificação"] },
+        { te: "ORTOGRAFIA oficial segue o Novo Acordo: caiu o trema (linguiça, frequente), caíram os acentos de ideia, voo, heroico e dos ditongos abertos éi/ói em paroxítonas (assembleia, jiboia) — mas PERMANECEM em oxítonas e monossílabos (herói, céu, dói). Permanecem os diferenciais: pôde/pode, pôr/por, têm/tem e vêm/vem (plural), além de dê, lê, vê.\nACENTUAÇÃO pela regra geral: oxítonas terminadas em a(s), e(s), o(s), em, ens (café, armazém); paroxítonas NÃO terminadas nessas letras (táxi, júri, caráter, fácil — e as terminadas em ditongo aberto perderam o acento); todas as proparoxítonas (médico, lâmpada). Monossílabos tônicos em a, e, o (pá, pé, pó). Hiato: i e u tônicos sozinhos na sílaba levam acento (saída, saúde), mas não após ditongo em paroxítona (feiura).\nHÍFEN: usa-se com prefixos diante de mesma letra (anti-inflamatório), com pan-, mal- diante de vogal/h, em palavras compostas consagradas (guarda-chuva, segunda-feira); perde-se em paraquedas, girassol, mandachuva. A FCC cobra poucas palavras, mas sempre as mesmas: decore a lista de exceções e os diferenciais.",
+          ex: "'Ele não pôde comparecer, mas pode vir amanhã.' Pôde = pretérito perfeito de poder (diferencial que ficou); pode = presente, sem acento. Já 'voo, ideia e assembleia' perderam o acento; 'herói' manteve, porque é oxítona de ditongo aberto.",
+          qu: ["Ficaram: pôde, pôr, têm, vêm · Caíram: voo, ideia, assembleia, linguiça (trema)", "Proparoxítona: TODAS acentuadas", "Hiato i/u tônico: saída, saúde (mas feiura, sem acento)", "Herói/céu mantêm acento: oxítonas de ditongo aberto"],
+          pe: ["'Análise' é com S; 'através' só no sentido de atravessar — 'por meio de' é outra coisa", "Sessão (tempo de reunião) × seção (parte) × cessão (ato de ceder)", "Mau (adjetivo) × mal (advérbio/substantivo): 'mau aluno', 'mal-estar', 'passou mal'"] },
+        { te: "PONTUAÇÃO é sintaxe visível: a vírgula marca deslocamentos e separações previstas, nunca 'pausa para respirar'. USOS OBRIGATÓRIOS da vírgula: separar vocativo ('Soldados, formem!'), aposto explicativo ('Salvador, capital da Bahia, ...'), termos deslocados (adjunto adverbial longo no início: 'Durante a madrugada, choveu'), orações coordenadas assindéticas e as ligadas por conjunção adversativa, enumerações e elipse do verbo ('Eu estudo Português; ele, Matemática').\nVÍRGULA PROIBIDA: entre sujeito e verbo, entre verbo e complemento, entre nome e complemento nominal, quando o adjunto curto está na ordem direta. PONTO E VÍRGULA separa itens de enumeração complexa e orações coordenadas extensas. DOIS-PONTOS introduzem explicação, enumeração e citação. ASPAS marcam citação e ironia; parênteses e travessão isolam intercalações.\nNa FCC, a questão típica reescreve o trecho trocando a pontuação e pergunta se o sentido e a correção se mantêm: retirar a vírgula do vocativo ou do aposto muda a função do termo e torna a alternativa errada.",
+          ex: "'Os candidatos, aprovados no exame, foram convocados.' As vírgulas isolam o aposto explicativo 'aprovados no exame'. Sem vírgulas — 'Os candidatos aprovados no exame foram convocados' — vira oração restritiva: só os aprovados (e não todos os candidatos) foram convocados. Sentido mudou: é essa a troca que a FCC cobra.",
+          qu: ["Vírgula: vocativo, aposto, termo deslocado, enumeração, elipse", "NUNCA vírgula entre sujeito e verbo nem verbo e complemento", "Explicativo (com vírgulas) × restritivo (sem vírgulas): o sentido muda", "Ponto e vírgula = enumeração complexa / coordenadas longas"],
+          pe: ["Adjunto adverbial CURTO e na ordem direta dispensa vírgula", "Aposto explicativo sem vírgulas vira restritivo — e a alternativa 'mantém o sentido' fica falsa", "Dois-pontos não é 'pausa': introduz explicação, lista ou fala"] },
+        { te: "SINTAXE é o mapa da frase: quem faz (sujeito), o que se diz dele (predicado) e como os termos se ligam. SUJEITO: simples (um núcleo), composto, oculto/elíptico ('Estudamos ontem' — nós), indeterminado (verbo na 3ª do plural sem referência, ou 'se' índice: 'Precisa-se de soldados') e INEXISTENTE/oracão sem sujeito (verbos impessoais: haver = existir, fazer de tempo, fenômenos da natureza — 'Choveu', 'Há vagas', 'Faz dois anos').\nPREDICADO: verbal (verbo de ação), nominal (verbo de ligação + predicativo: ser, estar, parecer, ficar, continuar) e verbo-nominal. TRANSITIVIDADE: intransitivo (sentido completo), transitivo direto (complemento sem preposição = objeto direto), transitivo indireto (com preposição = objeto indireto) e bitransitivo. O mesmo verbo muda de transitividade conforme o sentido ('assistir ao treino' TI; 'assistir o doente' = ajudar, TD na linguagem da banca tradicional).\nComplementos e termos acessórios: objeto direto/indireto, complemento nominal (completa um nome, com preposição), agente da passiva, adjunto adnominal (caracteriza o nome), adjunto adverbial (circunstância), aposto e vocativo. A FCC cobra função de termo destacado no texto — identifique primeiro o verbo e pergunte: quem? o quê? a quem? de quê?",
+          ex: "'Há muitos candidatos no pátio.' Verbo haver = existir: oração SEM sujeito; 'muitos candidatos' é objeto direto. Compare: 'Existem muitos candidatos' — aí 'muitos candidatos' é sujeito de 'existem'. A troca haver/existir muda a função: pegadinha pronta da FCC.",
+          qu: ["Sem sujeito: haver=existir, fazer (tempo), chover/nevar", "Indeterminado: 3ª plural sem referente ou 'se' índice", "Predicativo só existe com verbo de ligação", "Complemento nominal completa NOME · Objeto indireto completa VERBO"],
+          pe: ["'Precisa-se de soldados': sujeito indeterminado (se + verbo intransitivo/TI)", "Adjunto adnominal × complemento nominal: 'invasão da cidade' (CN: a cidade é invadida) × 'casa da cidade' (AA)", "'Bastante' advérbio é invariável; adjetivo varia ('bastantes alunos')"] },
+        { te: "CONCORDÂNCIA é o verbo e o nome obedecendo ao núcleo do sujeito e ao substantivo. VERBAL — regra: verbo concorda com o núcleo do sujeito, ignorando adjuntos ('O chefe dos soldados chegou', não 'chegaram'). Casos especiais: sujeito composto depois do verbo pode concordar com o mais próximo; coletivos com especificação admitem plural ('A maioria dos candidatos foi/foram'); expressões partitivas idem; 'um dos que' pede plural no verbo da relativa ('um dos alunos que mais estudaram'); porcentagens seguem o especificador ('10% dos alunos faltaram', '1% faltou').\nIMPERSONAIS ficam no singular: haver = existir ('Havia muitos inscritos'), fazer de tempo ('Faz três meses'), verbos de fenômeno. 'Ser' em horas, datas e distâncias concorda com o predicativo ('São duas horas', 'É meio-dia', 'Daqui ao quartel são 2 km').\nNOMINAL: artigo, adjetivo e numeral concordam com o substantivo; 'meio/meia' ('meio-dia e meia' × 'meia xícara'), 'bastante', 'anexo' e 'incluso' variam quando adjetivos; 'é proibido/é necessário' só variam com artigo definido ('É proibida a entrada' × 'É proibido entrada').",
+          ex: "'Haviam muitos candidatos' está ERRADO: haver impessoal fica no singular — 'Havia muitos candidatos'. Mas 'Existiam muitos candidatos' está certo, porque 'existir' tem sujeito ('muitos candidatos'). A FCC coloca os dois na mesma questão para testar a diferença.",
+          qu: ["Verbo concorda com o NÚCLEO, não com o adjunto ('o chefe dos soldados chegou')", "Havia (impessoal) × Existiam (com sujeito)", "São duas horas · É meio-dia · São 2 km daqui", "É proibido entrada × É proibida A entrada"],
+          pe: ["'Um dos que mais estudou' — a banca prefere o plural: 'estudaram'", "Coletivo especificado admite as duas concordâncias — não marque como erro sem ordem expressa", "'Fazem dois anos' é erro clássico: o certo é 'Faz dois anos'"] },
+        { te: "REGÊNCIA é a preposição (ou a ausência dela) que cada verbo e nome exige. A FCC tem uma lista favorita — domine-a: ASSISTIR: presenciar = TI ('assistiu AO treino'); ajudar = TD ('assistiu o ferido'); morar = 'assistir em' (raro). VISAR: mirar = TD ('visou o alvo'); objetivar = TI ('visa AO cargo'). PREFERIR é TD e TI ao mesmo tempo e NÃO aceita 'do que' nem intensidade: 'Prefiro café A chá' (nunca 'prefiro mais café do que chá').\nOBEDECER e DESOBEDECER são TI ('obedeceu À ordem'). IMPLICAR: acarretar = TD ('implica demissão'); ter implicância = TI com 'com'; envolver-se = TI com 'em'. CUSTAR: 'custou-me entender' (sujeito é a oração) × o erro 'custei a entender'. LEMBRAR/ESQUECER: sem pronome, TD ('esqueci o livro'); com pronome, TI ('esqueci-me DO livro'). QUERER (TD), NAMORAR (TD — 'namora com' é erro), SIMPATIZAR/ANTIPATIZAR (TI com 'com', não são pronominais), ASPIRAR (TD = respirar; TI = desejar: 'aspira AO cargo').\nREGÊNCIA NOMINAL segue a do verbo correspondente: obediência À ordem, aversão A, acesso A, capaz DE, apto A/para.",
+          ex: "'Prefiro o treinamento físico do que o teórico' — dois erros: preferir não aceita 'mais/muito' nem 'do que'. Correto: 'Prefiro o treinamento físico AO teórico.' A FCC adora essa frase em alternativa única: quem decora a estrutura acerta sem pensar.",
+          qu: ["Assistir AO (presenciar) · Assistir O (ajudar)", "Preferir X A Y — sem 'do que', sem 'mais'", "Obedecer/desobedecer/simpatizar: preposição A ou COM conforme o verbo — confira a lista", "Esqueci o livro × Esqueci-me DO livro"],
+          pe: ["'Namorar com alguém' é erro de regência: namorar é TD", "'Visar o passaporte' (carimbar, TD) × 'visar ao cargo' (objetivar, TI): o sentido manda", "Chegar é com A ('chegou ao quartel'); a banca tolera 'em' só em contextos específicos — em prova FCC, use A"] },
+        { te: "CRASE é a fusão da preposição A com o artigo A(S) ou com o A inicial de aquele/aquela/aquilo. Método infalível: troque a palavra feminina por uma masculina correspondente — se virar AO, há crase ('Vou à Bahia' → 'Vou ao Rio'); se virar apenas A, não há. Há crase: diante de palavra feminina determinada ('à cidade'), em horas determinadas ('à uma hora', 'às 14h'), em locuções (à noite, à vista, à medida que, à procura de), diante de aquela/aquele quando há preposição ('Refiro-me àquela ocorrência') e em 'casa/terra' determinadas ('Voltei à casa dos meus pais').\nNÃO há crase: antes de verbo ('a estudar'), de pronome pessoal e da maioria dos pronomes ('a ela', 'a esta'), de palavra masculina, de artigo indefinido ('a uma' — salvo hora), entre palavras repetidas ('cara a cara'), antes de nome de cidade sem artigo ('Vou a Salvador' — mas 'à Bahia', porque Bahia tem artigo) e quando o A é só preposição diante de substantivo usado em sentido genérico.\nFACULTATIVA: antes de pronome possessivo feminino ('a/à sua escolha') e de nome próprio feminino ('a/à Maria'). A FCC cobra crase em TODAS as provas: aplique o teste do masculino em cada lacuna, uma a uma.",
+          ex: "'Chegaremos à Bahia à uma hora e iremos à casa de um amigo.' Teste: Bahia → 'ao Rio' (crase ✓); hora determinada (crase ✓); casa determinada pelo adjunto 'de um amigo' (crase ✓). Sem determinação seria 'iremos a casa' (moradia própria, sem crase).",
+          qu: ["Teste do masculino: virou AO = crase · virou A = sem crase", "Horas determinadas: à 1h, às 14h · Hora com artigo indefinido genérico: a uma hora qualquer (sem crase)", "Casa/terra sem especificação: sem crase · determinadas: com crase", "Nunca crase antes de verbo, pronome pessoal e palavra masculina"],
+          pe: ["'A distância' × 'à distância de 2 metros': especificada, a banca aceita crase — atenção ao contexto", "Antes de 'esta/essa' NÃO há crase; antes de 'aquela', há", "'Vou a Salvador' (cidade sem artigo) × 'Vou à Bahia' (estado com artigo)"] },
+        { te: "SIGNIFICAÇÃO: sinônimos e antônimos valem NO CONTEXTO — a mesma palavra muda de sentido conforme o texto (polissemia). Denotação = sentido literal; conotação = sentido figurado. Homônimos (mesma forma, sentidos diversos), parônimos (formas parecidas, sentidos diferentes: eminente/iminente, flagrante/fragrante, ratificar/retificar) e os pares clássicos de prova: sessão/seção/cessão, mal/mau, onde/aonde, há/a, mas/mais, senão/se não, tampouco/tão pouco, acerca de/a cerca de/há cerca de.\nREESCRITA é o tipo de questão mais frequente junto com interpretação: a alternativa correta preserva SENTIDO, RELAÇÃO LÓGICA e CORREÇÃO. Estratégia: elimine primeiro as que mudam a relação lógica (causa ↔ concessão ↔ condição ↔ conclusão), depois as com erro gramatical (crase, concordância, regência, correlação verbal), e confira a voz e a ênfase. Trocar ativa por passiva mantendo o tempo verbal preserva o sentido; trocar 'embora' por 'porque' destrói.\nCORRELAÇÃO VERBAL na reescrita: 'Se eu estudasse (pret. imperf. subjuntivo), passaria (fut. pret. indicativo)' — a banca quebra a correlação em uma alternativa para eliminá-la.",
+          ex: "Original: 'Apesar de a prova ser difícil, muitos foram aprovados.' Reescrita fiel: 'Conquanto a prova fosse difícil, muitos foram aprovados.' (concessiva por concessiva). Infiel: 'Como a prova era difícil...' (virou causa) e 'A prova era tão difícil que...' (virou consequência).",
+          qu: ["Sinônimo vale no contexto, não no dicionário isolado", "Reescrita fiel mantém: sentido + relação lógica + correção + tempo verbal", "Eminente (ilustre) × iminente (prestes a ocorrer) · Ratificar (confirmar) × retificar (corrigir)", "Correlação: se + -sse (subjuntivo) combina com -ria (futuro do pretérito)"],
+          pe: ["Trocar a conjunção quase sempre muda a relação lógica — confira primeiro", "Passiva com tempo verbal alterado ('prendeu' → 'era preso') NÃO preserva o sentido", "'Senão' = caso contrário/defeito · 'Se não' = condição separada"] }
+      ],
+      mat: [
+        { te: "RAZÃO é a divisão entre duas grandezas (a/b); PROPORÇÃO é a igualdade de duas razões. Divisão proporcional: para repartir um total T em partes proporcionais a p1, p2, p3, calcule a constante k = T ÷ (p1+p2+p3) e multiplique. Proporcionalidade inversa usa os inversos dos números. REGRA DE TRÊS: monte a tabela alinhando as grandezas, verifique se a relação é direta (mais → mais) ou inversa (mais → menos: inverta uma coluna) e multiplique cruzado. Na composta, compare cada grandeza com a do resultado, uma a uma.\nPORCENTAGEM é razão de denominador 100: x% de V = V · x/100. Atalhos: 10% = ÷10; 25% = ÷4; 50% = ÷2. Aumento de x%: multiplique por (1 + x/100); desconto de x%: por (1 − x/100). Aumentos sucessivos NÃO se somam: +10% e +10% = ×1,1 ×1,1 = ×1,21 (+21%). Lucro sobre custo × sobre venda: confira a base pedida. A FCC mistura porcentagem com razão em problemas de batalhão, preços e efetivo — sempre identifique qual é a BASE (o 100%).",
+          ex: "240 questões repartidas em partes proporcionais a 2, 3 e 5: k = 240 ÷ 10 = 24; partes: 48, 72 e 120. Maior parte: 120. E um produto de R$ 250 com 20% de desconto: 250 × 0,8 = R$ 200 pagos.",
+          qu: ["Direta: mais→mais · Inversa: mais→menos (inverte a coluna)", "Aumento: ×(1+i) · Desconto: ×(1−i)", "Sucessivos multiplicam, não somam: +10% +10% = +21%", "Sempre pergunte: porcentagem DE QUÊ? (a base é o 100%)"],
+          pe: ["Regra de três composta: compare uma grandeza por vez com a do resultado", "Lucro calculado sobre a venda é menor que sobre o custo — a banca troca a base", "'20% de 250' = 50: não confunda o desconto com o valor final (200)"] },
+        { te: "CONJUNTOS NUMÉRICOS: naturais (N), inteiros (Z), racionais (Q — frações e decimais exatos/periódicos), irracionais (√2, π) e reais (R = Q ∪ irracionais). Dízima periódica é racional. Operações: respeite a ordem — parênteses, potências/raízes, multiplicações/divisões, somas/subtrações. Potenciação: a^m · a^n = a^(m+n); (a^m)^n = a^(mn); expoente negativo inverte a base; expoente zero = 1 (base ≠ 0). Radiciação é a operação inversa.\nProblemas de conjuntos (diagramas de Venn): total = soma das partes − interseções contadas duas vezes. Em questões de pesquisa ('gostam de A, de B, dos dois, de nenhum'), preencha SEMPRE começando pela interseção. MMC resolve encontros simultâneos (ônibus, sinais, ciclos); MDC resolve divisões em partes iguais maiores (cortar fitas, formar grupos).",
+          ex: "Dois sinais piscam a cada 12 s e 18 s. Juntos agora, juntos de novo em MMC(12,18) = 36 s. Já para cortar fitas de 12 m e 18 m em pedaços iguais do maior tamanho: MDC(12,18) = 6 m. Encontro = MMC; divisão igual máxima = MDC.",
+          qu: ["Dízima periódica = número racional", "Ordem: ( ) → potências → × ÷ → + −", "Venn: comece pela interseção", "Encontros/ciclos = MMC · Maior divisão igual = MDC"],
+          pe: ["Expoente negativo NÃO torna o resultado negativo: 2^(−2) = 1/4", "'Nem A nem B' fica FORA dos dois conjuntos no diagrama", "√2 e π são irracionais; 0,333... é racional"] },
+        { te: "PA (progressão aritmética): soma-se sempre a mesma RAZÃO r. Termo geral: aₙ = a₁ + (n−1)·r. Soma dos n primeiros: Sₙ = (a₁ + aₙ)·n/2. Termo central é a média dos extremos. PG (geométrica): multiplica-se pela razão q. Termo geral: aₙ = a₁ · q^(n−1). Soma finita: Sₙ = a₁·(qⁿ − 1)/(q − 1). Sequências de figuras: escreva os 3–4 primeiros termos, ache a diferença (ou o quociente) e só então aplique a fórmula — a FCC adora sequência de palitos/contagens.\nInterpolar meios: em PA, r = (aₙ − a₁)/(n−1) contando os intervalos, não os termos. Em problemas de treino ('corre 2 km no 1º dia e aumenta 300 m por dia'), traduza direto para a₁ e r. Cuidado com o índice: o 20º termo usa (20−1) = 19 passos, erro mais comum da matéria.",
+          ex: "Figuras com 4, 7, 10 palitos...: PA de a₁=4, r=3. 20ª figura: a₂₀ = 4 + 19·3 = 61 palitos. Se somar os palitos das 20 figuras: S₂₀ = (4+61)·20/2 = 650.",
+          qu: ["PA: aₙ = a₁ + (n−1)r · Sₙ = (a₁+aₙ)n/2", "PG: aₙ = a₁·q^(n−1)", "n-ésimo termo = (n−1) passos a partir do primeiro", "Sequência de figuras: liste os termos, ache r ou q, depois formule"],
+          pe: ["Somar a razão n vezes em vez de (n−1) é O erro da prova", "PG de razão entre 0 e 1 diminui — não confunda com PA negativa", "Interpolar: divida pelos INTERVALOS entre os extremos"] },
+        { te: "EQUAÇÃO DO 1º GRAU: isole a incógnita desfazendo as operações (o que soma passa subtraindo; o que multiplica passa dividindo). Em problemas, monte a equação a partir das frases: 'o dobro de um número somado a 5 é 17' → 2x + 5 = 17.\n2º GRAU (ax² + bx + c = 0): Δ = b² − 4ac. Δ > 0: duas raízes reais; Δ = 0: uma (dupla); Δ < 0: nenhuma real. Raízes: x = (−b ± √Δ)/2a. Atalho da FCC — SOMA E PRODUTO: S = −b/a, P = c/a. Muitas questões pedem só a soma ou o produto, sem resolver.\nSISTEMAS 2×2: substituição (isole uma incógnita e substitua) ou adição (multiplique para eliminar). Problema clássico de preços: duas compras diferentes viram duas equações. Confira a resposta substituindo nas DUAS equações. Inequações seguem as mesmas regras, mas multiplicar por negativo INVERTE o sinal da desigualdade.",
+          ex: "2 camisas + 1 calça = R$ 190; 1 camisa + 2 calças = R$ 230. Somando: 3c + 3p = 420 → c + p = 140. Com 2c + p = 190, subtraindo: c = 50; logo p = 90. Calça: R$ 90. E em x² − 5x + 6 = 0: soma = 5, produto = 6 → raízes 2 e 3, sem Bhaskara.",
+          qu: ["Soma das raízes = −b/a · Produto = c/a", "Δ<0: sem raízes reais · Δ=0: raiz dupla", "Sistema: monte a partir das frases e confira nas duas equações", "Inequação × número negativo inverte > <"],
+          pe: ["A questão pede a SOMA e o candidato perde tempo achando as raízes", "Sinal de −b/a: em x² −5x +6, a soma é +5, não −5", "Problema pede o preço da CALÇA e a alternativa traz o da camisa — leia o comando"] },
+        { te: "FUNÇÃO DO 1º GRAU f(x) = ax + b: gráfico é reta; a > 0 crescente, a < 0 decrescente; b é onde cruza o eixo y; raiz é onde cruza o eixo x (f(x) = 0 → x = −b/a). Problemas de tarifa (fixo + por km), salário (fixo + comissão) e custo são essa função disfarçada.\n2º GRAU f(x) = ax² + bx + c: parábola; a > 0 abre para cima (mínimo), a < 0 para baixo (máximo). VÉRTICE: xv = −b/2a; yv = −Δ/4a — é o ponto de máximo/mínimo dos problemas (altura máxima, lucro máximo, área máxima). Raízes = zeros da função. MODULAR: |x| é a distância até zero; |x| = a → x = a ou x = −a. EXPONENCIAL: cresce/decai por multiplicação constante (juros, população, meia-vida) — gráfico nunca toca o eixo x. LOGARÍTMICA é a inversa da exponencial: log é o expoente (log₁₀ 1000 = 3).\nLeitura de gráficos é metade das questões: identifique os eixos, os pontos de interseção e o que o enunciado pede ANTES de calcular.",
+          ex: "f(x) = 3x − 7. f(5) = 15 − 7 = 8. Raiz: 3x − 7 = 0 → x = 7/3. Para máximo: h(t) = −5t² + 20t (altura de um objeto): xv = −20/(2·−5) = 2 s; altura máxima h(2) = −20 + 40 = 20 m.",
+          qu: ["1º grau: raiz x = −b/a · b = intercepto em y", "Vértice: xv = −b/2a · yv = −Δ/4a", "a<0: parábola para baixo = problema de MÁXIMO", "|x| = a tem DUAS soluções: a e −a"],
+          pe: ["Confundir f(5) (valor da função) com a raiz (f(x)=0)", "Exponencial nunca cruza o eixo x — alternativa com cruzamento está errada", "No gráfico, trocar o que é x pelo que é y na leitura dos pontos"] },
+        { te: "CONTAGEM — princípio fundamental: se uma escolha tem m modos e outra n modos, juntas têm m·n modos. PERMUTAÇÃO (todos os elementos, ordem importa): Pₙ = n!. Com repetição, divida pelos fatoriais das repetições (anagramas de BANANA: 6!/(3!·1!...)). ARRANJO (parte dos elementos, ordem importa — pódio, senhas, códigos sem repetição): A = n!/(n−p)!. COMBINAÇÃO (ordem NÃO importa — comissões, equipes, grupos): C = n!/(p!·(n−p)!). Pergunta-chave: trocar a ordem muda o resultado? Sim → arranjo/permutação; não → combinação.\nPROBABILIDADE: P = casos favoráveis ÷ casos possíveis (espaço equiprovável). Complementar: P(não A) = 1 − P(A) — use quando 'pelo menos um' aparecer. Eventos independentes multiplicam; união soma e subtrai a interseção. Simplifique a fração no final: a FCC traz a resposta simplificada (4/10 vira 2/5).",
+          ex: "Código de 3 letras distintas entre 26: ordem importa e não repete → 26·25·24 = 15.600. Urna com 4 vermelhas e 6 azuis: P(vermelha) = 4/10 = 2/5. Comissão de 3 entre 8 alunos: ordem não importa → C(8,3) = 56.",
+          qu: ["Ordem muda o resultado? Sim = arranjo · Não = combinação", "Anagrama com repetição: divida pelas repetições", "P = favoráveis/possíveis · P(não A) = 1 − P(A)", "'Pelo menos um' → resolva pelo complementar"],
+          pe: ["Senha/código SEM repetição: as casas diminuem (26·25·24), não 26³", "Comissão/equipe nunca é arranjo: a ordem dos escolhidos não importa", "Esquecer de simplificar a fração e não achar a resposta entre as alternativas"] },
+        { te: "GEOMETRIA PLANA — áreas: quadrado l²; retângulo b·h; triângulo b·h/2; trapézio (B+b)·h/2 (média das bases × altura); losango D·d/2; círculo πr²; perímetro do círculo 2πr. Pitágoras: a² = b² + c² (hipotenusa ao quadrado = soma dos quadrados dos catetos) — terno 3-4-5 e seus múltiplos agilizam. Semelhança: razão k entre lados → razão k² entre áreas.\nGEOMETRIA ESPACIAL — volumes: cubo a³; paralelepípedo a·b·c; prisma = área da base × altura; cilindro πr²h; pirâmide = (área da base × altura)/3; cone = πr²h/3; esfera = 4πr³/3. Superfícies planificadas: a área lateral do cilindro é um retângulo 2πr × h. A FCC costuma dar π = 3 ou 3,14 no enunciado — use o valor DADO, não o da calculadora mental.\nUnidades: 1 m² = 10.000 cm²; 1 m³ = 1.000 litros. Conversão errada derruba questão certa.",
+          ex: "Trapézio de bases 8 e 12 e altura 5: A = (8+12)·5/2 = 50 m². Cilindro r=3, h=10, π=3: V = 3·9·10 = 270 m³ = 270.000 litros.",
+          qu: ["Trapézio: (B+b)·h/2 · Triângulo: b·h/2 · Círculo: πr²", "Pirâmide e cone têm /3 no volume; prisma e cilindro, não", "Semelhança: áreas variam com k², volumes com k³", "1 m³ = 1.000 L · Use o π que o enunciado mandar"],
+          pe: ["Raio × diâmetro: a fórmula usa o RAIO — a banca dá o diâmetro para testar", "Área lateral × área total do cilindro são coisas diferentes", "Pitágoras: a hipotenusa é o maior lado, oposta ao ângulo reto"] },
+        { te: "TRIGONOMETRIA no triângulo retângulo: em relação ao ângulo agudo θ — seno = cateto oposto/hipotenusa; cosseno = cateto adjacente/hipotenusa; tangente = oposto/adjacente (mnemônico: SOH-CAH-TOA). Ângulos notáveis: 30° (sen 1/2, cos √3/2, tg √3/3), 45° (sen = cos = √2/2, tg 1), 60° (sen √3/2, cos 1/2, tg √3). Decore a tabelinha inteira: ela resolve a maioria das questões.\nLEI DOS SENOS (a/sen A = b/sen B = c/sen C) para triângulos quaisquer com ângulo e lado oposto conhecidos; LEI DOS COSSENOS (a² = b² + c² − 2bc·cos A) quando há dois lados e o ângulo entre eles, ou os três lados. No ciclo trigonométrico, sen e cos repetem a cada 360° e mudam de sinal por quadrante — cobrado de forma simples.\nProblemas típicos: altura de prédio/mastro com ângulo de elevação e distância (use tangente), rampa e escada (seno), sombra projetada.",
+          ex: "Rampa de 10 m a 30° do solo: altura = 10 · sen 30° = 10 · 0,5 = 5 m. Observador a 20 m de um prédio, ângulo de 45°: altura = 20 · tg 45° = 20 · 1 = 20 m (some a altura dos olhos se o enunciado der).",
+          qu: ["SOH-CAH-TOA: sen=op/hip · cos=adj/hip · tg=op/adj", "30°: 1/2, √3/2, √3/3 · 45°: √2/2, √2/2, 1 · 60°: √3/2, 1/2, √3", "Altura com distância e ângulo → TANGENTE", "Lei dos cossenos: 2 lados + ângulo entre eles"],
+          pe: ["Oposto e adjacente dependem do ângulo escolhido — troque o ângulo, trocam os catetos", "Esquecer a altura do observador quando o enunciado a fornece", "Usar seno quando a relação dada é distância horizontal (pede tangente)"] },
+        { te: "POLINÔMIOS: grau = maior expoente. Operações seguem a álgebra usual; na divisão, o teorema do resto: o resto da divisão de P(x) por (x − a) é P(a). Se P(a) = 0, (x − a) é fator. Relações de Girard ligam coeficientes e raízes (para o 2º grau, são a soma e o produto já estudados). A FCC cobra o essencial: valor numérico, resto e fatoração simples.\nMATRIZES: ordem m×n (linhas × colunas). Soma exige mesma ordem; multiplicação exige colunas da 1ª = linhas da 2ª e NÃO é comutativa. Determinante 2×2: ad − bc (diagonal principal menos secundária). 3×3: regra de Sarrus. Matriz identidade e transposta completam o básico.\nNÚMEROS COMPLEXOS: i² = −1. Forma algébrica z = a + bi (a = parte real, b = imaginária). Igualdade: partes iguais separadamente. Conjugado de a + bi é a − bi; z · conjugado = a² + b² (sempre real). Potências de i ciclam de 4 em 4: i, −1, −i, 1.",
+          ex: "Resto de P(x) = x³ − 2x + 1 por (x − 2): P(2) = 8 − 4 + 1 = 5. Determinante de [[2,3],[1,4]] = 2·4 − 3·1 = 5. i²³ = i^(20)·i³ = 1·(−i) = −i (divida o expoente por 4 e use o resto).",
+          qu: ["Resto por (x−a) = P(a) · P(a)=0 → (x−a) é fator", "det 2×2 = principal − secundária", "i² = −1 · potências de i ciclam de 4 em 4", "Conjugado: z·z̄ = a² + b² (real)"],
+          pe: ["Multiplicação de matrizes não é elemento a elemento", "Parte imaginária de 3 + 2i é 2 (o coeficiente), não '2i'", "Esses temas caem POUCO: garanta o básico e priorize os demais tópicos"] }
+      ],
+      hist: [
+        { te: "A colonização portuguesa começou com o extrativismo do PAU-BRASIL (escambo com os indígenas), mas a ocupação efetiva veio com as CAPITANIAS HEREDITÁRIAS (1534): a Coroa dividiu a costa em faixas doadas a particulares (donatários), que deviam povoar e explorar por conta própria, recebendo direitos como fundar vilas e escravizar indígenas em 'guerra justa'. O fracasso da maioria (prosperaram Pernambuco e São Vicente) levou ao GOVERNO-GERAL (1549, Tomé de Sousa, capital Salvador).\nA economia estruturante foi o AÇÚCAR no Nordeste: engenhos com mão de obra escravizada — primeiro indígena, depois africana, em escala crescente a partir do fim do século XVI, pelo tráfico negreiro atlântico. A pecuária ocupou o sertão (couro, carne, transporte) e empurrou a ocupação para o interior, junto com as bandeiras paulistas (escravização de indígenas, busca de ouro) e as missões jesuíticas. Tratados como o de Tordesilhas (1494) e, depois, Madri (1750 — uti possidetis: vale a ocupação efetiva) desenharam o território.\nA União Ibérica (1580–1640) atraiu os holandeses, que ocuparam o Nordeste açucareiro (1630–1654, Maurício de Nassau em Pernambuco) até a Insurreição Pernambucana. No século XVIII, o OURO em Minas Gerais deslocou o eixo econômico para o Sudeste, com capital transferida para o Rio de Janeiro (1763) e forte tributação (quinto, derrama).",
+          ex: "Por que as capitanias 'deram errado' na maior parte? Porque a Coroa transferiu o custo da colonização a particulares sem recursos para defender e povoar faixas imensas. Exceções: Pernambuco (Duarte Coelho, açúcar) e São Vicente (Martim Afonso). A resposta institucional foi centralizar: Governo-Geral em 1549.",
+          qu: ["1534 capitanias · 1549 Governo-Geral (Salvador)", "Açúcar = Nordeste + escravidão africana em larga escala", "Madri (1750) = uti possidetis: fronteira pela ocupação", "Ouro (séc. XVIII) desloca o eixo para o Sudeste; capital vai ao Rio em 1763"],
+          pe: ["Tordesilhas é de 1494 (antes da chegada), não confunda com Madri", "Holandeses ocuparam o Nordeste açucareiro, não o Sul", "Capitania não era eleição nem venda: era DOAÇÃO hereditária com deveres"] },
+        { te: "A escravidão africana foi a base do trabalho colonial e imperial: milhões de africanos foram trazidos pelo tráfico atlântico entre os séculos XVI e XIX (a Bahia recebeu sobretudo povos da Costa da Mina e de Angola — nagôs/iorubás, jejes, bantos). O engenho combinava casa-grande, senzala e trabalho forçado em jornadas extenuantes; a resistência foi permanente: fugas, quilombos, revoltas, suicídio, preservação de línguas, religiões e culturas que moldaram a cultura brasileira e baiana.\nO maior símbolo é o QUILOMBO DOS PALMARES (Serra da Barriga, Alagoas), federação de mocambos que resistiu por quase um século e foi destruída em 1694–95; ZUMBI, seu último líder, morto em 20 de novembro de 1695 — hoje Dia da Consciência Negra. Na Bahia, a resistência urbana culminou na Revolta dos Malês (1835), estudada em tópico próprio.\nO fim do tráfico veio por pressão inglesa e leis em escada: Lei Feijó (1831, 'para inglês ver'), Lei Eusébio de Queirós (1850, fim efetivo do tráfico), Lei do Ventre Livre (1871), Lei dos Sexagenários (1885) e Lei Áurea (1888). A ordem e o sentido dessa escada caem em prova.",
+          ex: "Escada abolicionista em ordem: 1831 Feijó (proíbe no papel) → 1850 Eusébio de Queirós (acaba o tráfico) → 1871 Ventre Livre (filhos de escravizadas nascem livres) → 1885 Sexagenários (liberta maiores de 60) → 1888 Áurea (abole). Quem troca 1871 com 1885 erra a questão inteira.",
+          qu: ["Palmares: destruído em 1694–95 · Zumbi morto em 20/11/1695", "1831 Feijó · 1850 Eusébio de Queirós · 1871 Ventre Livre · 1885 Sexagenários · 1888 Áurea", "Tráfico ≠ escravidão: o tráfico acaba em 1850; a escravidão, só em 1888", "Bahia: forte presença nagô/jeje — base cultural do candomblé e dos Malês"],
+          pe: ["Lei Áurea não 'completou' o Ventre Livre: são leis diferentes, 17 anos apart", "Palmares ficava em Alagoas (Serra da Barriga), não na Bahia", "Feijó (1831) não acabou com o tráfico na prática — daí 'lei para inglês ver'"] },
+        { te: "A Independência foi processo, não um dia. Antecedentes: a vinda da Família Real (1808) abriu os portos, elevou o Brasil a Reino Unido (1815) e criou instituições; a Revolução do Porto (1820) exigiu o retorno do rei e a recolonização. D. João VI voltou em 1821 deixando D. Pedro como regente. Sob pressão das Cortes de Lisboa, que queriam o príncipe de volta, veio o DIA DO FICO (9 de janeiro de 1822): D. Pedro desobedeceu e ficou.\nEm 7 de setembro de 1822, às margens do Ipiranga, proclamou-se a Independência; a coroação foi em 1º de dezembro. Mas Portugal não reconheceu de imediato: houve GUERRAS DE INDEPENDÊNCIA onde tropas portuguesas resistiram — na Bahia (a mais longa, até 1823), no Piauí (Batalha do Jenipapo), no Maranhão, no Pará e na Cisplatina. O reconhecimento português veio em 1825, mediante indenização; EUA reconheceram em 1824.\nDiferencial baiano: na Bahia a independência só se consumou em 2 DE JULHO DE 1823, com a expulsão das tropas do general Madeira de Melo de Salvador, após batalhas como Pirajá e a resistência do Recôncavo (Cachoeira). É a maior festa cívica do estado.",
+          ex: "Pergunta clássica: 'A Independência do Brasil foi proclamada em 1822, mas na Bahia comemora-se em 2 de julho de 1823 porque...' Resposta: as tropas portuguesas permaneceram em Salvador e só foram expulsas nessa data. O 7 de Setembro não encerrou a guerra na Bahia.",
+          qu: ["1808 Família Real · 1820 Revolução do Porto · 9/1/1822 Fico · 7/9/1822 Ipiranga", "Bahia: 2 de julho de 1823 = expulsão definitiva dos portugueses", "Jenipapo = Piauí · Pirajá = Bahia", "Reconhecimento: EUA 1824 · Portugal 1825 (com indenização)"],
+          pe: ["2 de Julho não é a data da proclamação: é o fim da guerra NA BAHIA", "Fico é janeiro de 1822, antes do 7 de Setembro", "Independência brasileira foi monárquica — o Brasil virou Império, não república"] },
+        { te: "PRIMEIRO REINADO (1822–1831): D. Pedro I dissolveu a Assembleia Constituinte (Noite da Agonia, 1823) e OUTORGOU a Constituição de 1824: monarquia hereditária, voto censitário, religião católica oficial e quatro poderes — Executivo, Legislativo, Judiciário e o MODERADOR, exercido pelo imperador, que podia dissolver a Câmara, nomear senadores vitalícios e suspender magistrados. Perdas e conflitos (Confederação do Equador, 1824, em Pernambuco; Guerra da Cisplatina, 1825–28, que gerou o Uruguai) e o autoritarismo levaram à ABDICAÇÃO em 7 de abril de 1831.\nPERÍODO REGENCIAL (1831–1840): sem imperador maior, governaram regências (trina e depois una — Feijó e Araújo Lima). O Ato Adicional (1834) descentralizou: criou assembleias provinciais e extinguiu o Moderador na prática regencial. Foi a fase mais turbulenta do Império, com revoltas por todo o país (Cabanagem, Balaiada, Sabinada, Farroupilha) — combinação de disputas políticas, crise econômica e tensões sociais. A reação conservadora (Lei de Interpretação do Ato Adicional, 1840) e o Golpe da Maioridade encerraram o período: D. Pedro II coroado aos 14 anos (antecipação em 1840, coroação em 1841).",
+          ex: "Questão típica: 'A Constituição de 1824 instituiu um quarto poder...' Resposta: Poder Moderador, chave de todo o sistema, privativo do imperador. Se a alternativa disser 'Poder Constituinte' ou atribuir o Moderador ao Legislativo, está errada.",
+          qu: ["1824: Constituição OUTORGADA (não promulgada) · 4 poderes, com Moderador", "1831: abdicação de D. Pedro I (7 de abril)", "Ato Adicional (1834): descentralização regencial", "1840: Golpe da Maioridade antecipa D. Pedro II"],
+          pe: ["Constituição de 1824 foi outorgada — promulgada é a de 1988", "Confederação do Equador (1824) é do Primeiro Reinado, não da Regência", "Senador no Império era VITALÍCIO, escolhido pelo imperador de lista tríplice"] },
+        { te: "CONJURAÇÃO BAIANA (1798), também chamada Revolta dos Alfaiates ou dos Búzios: movimento popular em Salvador, influenciado pela Revolução Francesa e pela independência do Haiti, reunindo artesãos, soldados, alfaiates, negros livres e escravizados. Defendia INDEPENDÊNCIA, REPÚBLICA, fim da escravidão, igualdade racial e liberdade de comércio — o programa mais radical do período colonial. Denunciado após panfletos sediciosos, foi duramente reprimido: quatro líderes enforcados e esquartejados em 1799 (entre eles Manuel Faustino dos Santos Lira e João de Deus do Nascimento).\nINDEPENDÊNCIA DA BAHIA: após o 7 de Setembro, Salvador permaneceu ocupada pelos portugueses do general Madeira de Melo. O Recôncavo (Cachoeira, Santo Amaro, São Francisco do Conde) organizou a resistência; batalhas em Pirajá, Cabrito e Itaparica (heroína Maria Quitéria, soldado disfarçado; Joana Angélica, mártir no Convento da Lapa). Com o cerco e a derrota portuguesa, as tropas evacuaram Salvador em 2 de julho de 1823.\nA FCC trata os dois temas como identidade baiana: decore participantes, programa e desfecho de cada um, sem misturá-los.",
+          ex: "Diferença que decide a questão: a Conjuração (1798) foi CONSPIRAÇÃO reprimida antes de eclodir — ninguém proclamou república. Já 1822–23 foi GUERRA efetiva, com batalhas e expulsão dos portugueses. Alternativa que atribui batalhas à Conjuração está errada.",
+          qu: ["1798 Conjuração Baiana/Alfaiates: república, independência, abolição, igualdade", "Líderes executados em 1799 · Influência: Revolução Francesa e Haiti", "Maria Quitéria e Joana Angélica: heroínas da guerra de independência baiana", "Recôncavo = base da resistência · Salvador ocupada até 2/7/1823"],
+          pe: ["Conjuração Baiana ≠ Inconfidência Mineira (1789, MG, sem programa abolicionista)", "Conjuração foi popular e multirracial — diferente dos movimentos de elite", "Maria Quitéria lutou na guerra de 1822–23, não na Conjuração"] },
+        { te: "REVOLTA DOS MALÊS (Salvador, 25 de janeiro de 1835): a maior revolta urbana de escravizados do Brasil. 'Malê' vem de imalê (muçulmano, em iorubá): africanos nagôs islamizados, muitos alfabetizados em árabe, organizaram o levante para a noite do fim do Ramadã. Denunciado horas antes, o confronto ocorreu nas ruas; derrotados, os participantes sofreram repressão severíssima — execuções, açoites, deportações para a África. Consequência: endurecimento das leis sobre africanos e impulso ao fim do tráfico.\nSABINADA (1837–1838): revolta regencial liderada pelo médico e jornalista Francisco Sabino. Proclamou a REPÚBLICA BAIANA — mas PROVISÓRIA: duraria apenas até D. Pedro II atingir a maioridade. Participaram classes médias urbanas e militares; 
