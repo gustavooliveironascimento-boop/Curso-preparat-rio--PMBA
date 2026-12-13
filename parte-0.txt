@@ -442,6 +442,32 @@
         width: 110px; padding: 10px 12px; border-radius: 10px; border: 1.5px solid var(--line);
         background: var(--surface); color: var(--ink); font: inherit; min-height: 48px;
       }
+
+      /* ===== v6 AULAS COMPLETAS — material de verdade ===== */
+      .aula { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--olive); border-radius: var(--radius); margin-bottom: 14px; overflow: hidden; }
+      .aula > summary { padding: 16px; cursor: pointer; min-height: 52px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+      .aula > summary:hover { background: var(--surface-2); }
+      .aula .aula-titulo { font-weight: 700; font-size: 1.08rem; flex: 1 1 220px; }
+      .aula .aula-corpo { padding: 4px 16px 18px; border-top: 1px dashed var(--line); }
+      .aula .aula-corpo h4 { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .04em; font-size: 1.08rem; margin: 18px 0 6px; }
+      .aula .aula-corpo h4:first-child { margin-top: 10px; }
+      .aula .teoria p { margin: 0 0 .75rem; line-height: 1.65; }
+      .aula .teoria strong { color: var(--ink); }
+      .exemplo-box { background: var(--ok-bg); border-radius: 12px; padding: 14px 16px; margin: 8px 0; white-space: pre-line; line-height: 1.6; }
+      .quadro-box { background: var(--surface-2); border-radius: 12px; padding: 14px 16px; margin: 8px 0; }
+      .quadro-box ul { margin: 4px 0 0; padding-left: 20px; }
+      .quadro-box li { margin-bottom: 4px; line-height: 1.55; }
+      .pegadinha-box { background: var(--warn-bg); color: var(--warn-ink); border-radius: 12px; padding: 14px 16px; margin: 8px 0; }
+      .pegadinha-box ul { margin: 4px 0 0; padding-left: 20px; }
+      .pegadinha-box li { margin-bottom: 4px; line-height: 1.55; }
+      .aula-q { border: 1.5px solid var(--line); border-radius: 12px; padding: 14px 16px; margin: 10px 0; }
+      .aula-q .enunciado { font-weight: 500; margin-bottom: 10px; white-space: pre-line; }
+      .aula-q .alt { margin-bottom: 8px; }
+      .aula-q .comentario { white-space: pre-line; }
+      .aula-feita { border-top-color: var(--ok); }
+      .aula-feita > summary .aula-titulo::after { content: " ✓"; color: var(--ok); }
+      .estudo-prog { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 16px; margin-bottom: 14px; }
+      .estudo-prog .progresso { flex: 1 1 160px; }
     </style>
   </head>
   <body>
@@ -709,7 +735,7 @@
         <h3 class="mt">Zona de perigo</h3>
         <div class="card">
           <p>Quer começar do zero neste aparelho? Apagar o progresso remove simulados, acertos, caderno de erros, marcações do plano,
-             videoaulas assistidas e flashcards dominados <strong>somente deste navegador</strong>. Não dá para desfazer.</p>
+             aulas concluídas, videoaulas assistidas e flashcards dominados <strong>somente deste navegador</strong>. Não dá para desfazer.</p>
           <div class="acoes"><button class="btn fantasma" id="btn-apagar-prog">Apagar todo o meu progresso</button></div>
           <div id="apagar-confirm"></div>
         </div>
@@ -810,9 +836,15 @@
 
       <!-- ESTUDAR -->
       <section class="view" id="view-estudar">
-        <h2>Área de estudo — tópicos do edital</h2>
-        <p>Os tópicos abaixo são os do conteúdo programático do edital SAEB/05/2022, organizados do básico ao avançado,
-           com um resumo direto de cada um e o que a FCC mais cobrou na prova de 2023.</p>
+        <h2>Área de estudo — aulas completas do edital</h2>
+        <p><strong>Material de verdade, não resumo:</strong> cada aula abaixo é uma aula escrita completa, para você estudar
+           o conteúdo inteiro aqui dentro da plataforma — teoria do zero ao avançado, com exemplos resolvidos passo a passo,
+           quadro de memorização, as pegadinhas que a FCC usa e questões comentadas no fim de cada aula.
+           Escolha a matéria, abra a aula, leia com calma e marque <strong>“Concluí esta aula”</strong> — fica salvo neste aparelho.</p>
+        <p>Como estudar: leia a teoria grifando os trechos em negrito, refaça o exemplo resolvido sem olhar a solução,
+           decore o quadro de memorização e só então responda às questões da aula. Depois, feche o ciclo no
+           <strong>Treino por matéria</strong>. Uma aula por bloco de estudo (cerca de 40–60 minutos) fecha o edital com profundidade.</p>
+        <div class="estudo-prog" id="estudo-prog-geral"></div>
         <label class="rotulo" for="sel-materia-estudo">Matéria</label>
         <select class="sel" id="sel-materia-estudo"></select>
         <div id="estudo-conteudo" class="mt"></div>
@@ -1166,24 +1198,4 @@
       o:["as tropas portuguesas foram definitivamente expulsas de Salvador","D. Pedro I proclamou a independência às margens do Ipiranga","a Bahia aderiu formalmente ao Império espanhol","ocorreu a batalha do Jenipapo","foi assinado o tratado de reconhecimento por Portugal"], a:0,
       e:"Mesmo após o 7 de setembro de 1822, tropas portuguesas permaneceram em Salvador. A expulsão definitiva ocorreu em 2 de julho de 1823." },
     { s:"hist", t:"Tenentismo e Coluna Prestes", q:"A Coluna Prestes (1925–1927) foi:",
-      o:["a construção de uma ferrovia no sertão baiano","uma marcha militar rebelde que percorreu o interior do Brasil pregando reformas políticas","um movimento de fazendeiros paulistas pelo café","uma coluna de voluntários na Guerra do Paraguai","uma expedição científica ao rio São Francisco"], a:1,
-      e:"Ligada ao tenentismo, a coluna comandada por Luís Carlos Prestes marchou por cerca de 25 mil km pelo interior, denunciando o coronelismo e as oligarquias." },
-    { s:"hist", t:"Era Vargas", q:"Durante o Estado Novo (1937–1945), regime de Getúlio Vargas, ocorreu:",
-      o:["a promulgação da Constituição de 1946","a extinção dos sindicatos de trabalhadores","a outorga da Constituição de 1937 e a criação da CLT, em 1943","a abolição da censura à imprensa","o retorno imediato das eleições diretas para presidente"], a:2,
-      e:"O Estado Novo começou com a Constituição outorgada de 1937 (a \"Polaca\") e concentrou a legislação trabalhista na CLT, de 1943." },
-    { s:"hist", t:"Escravidão e abolição", q:"A abolição da escravidão no Brasil ocorreu em 13 de maio de 1888, por meio da:",
-      o:["Lei dos Sexagenários","Lei do Ventre Livre","Lei Eusébio de Queirós","Lei Áurea","Lei de Terras"], a:3,
-      e:"A Lei Áurea, assinada pela Princesa Isabel, declarou extinta a escravidão. Ventre Livre (1871) e Sexagenários (1885) foram etapas anteriores e parciais." },
-    { s:"hist", t:"Independência do Brasil", q:"O \"Dia do Fico\", em 9 de janeiro de 1822, refere-se à decisão de D. Pedro de:",
-      o:["proclamar a República","abdicar do trono em favor do filho","assinar a abertura dos portos","partir definitivamente para Portugal","permanecer no Brasil, desobedecendo às ordens das Cortes de Lisboa"], a:4,
-      e:"Pressionado a retornar a Portugal, D. Pedro declarou que ficaria no Brasil — episódio decisivo no caminho para a Independência, em setembro de 1822." },
-    { s:"hist", t:"Primeiro Reinado", q:"A Constituição de 1824, a primeira do Brasil, instituiu um quarto poder, exclusivo do Império brasileiro, denominado:",
-      o:["Poder Moderador","Poder Legislativo","Poder Judiciário","Poder Constituinte","Poder Executivo"], a:0,
-      e:"O Poder Moderador era exercido pelo imperador e estava \"acima\" dos demais, permitindo-lhe, por exemplo, dissolver a Câmara dos Deputados." },
-    { s:"hist", t:"Brasil pós-1964", q:"Após o fim do regime militar, o primeiro presidente civil eleito pelo voto direto popular foi:",
-      o:["José Sarney","Fernando Collor de Mello","Tancredo Neves","Fernando Henrique Cardoso","Itamar Franco"], a:1,
-      e:"Tancredo Neves (1985) foi eleito pelo Colégio Eleitoral e faleceu antes da posse, assumindo José Sarney. A primeira eleição direta foi a de 1989, vencida por Fernando Collor." },
-    /* ---------- GEOGRAFIA ---------- */
-    { s:"geo", t:"Relevo brasileiro", q:"Sobre as formas de relevo do Brasil, é correto afirmar que:",
-      o:["predominam planaltos e depressões, com planícies de menor extensão","as planícies ocupam a maior parte do território","não existem depressões no território brasileiro","o país possui cadeias montanhosas acima de 5.000 m","o relevo brasileiro é formado apenas por planícies costeiras"], a:0,
-      e:"O Brasil é um país
+      o:["a construção de uma ferrovia no sertão baiano","uma marcha militar rebelde que percorreu o interior do Brasil pregando reformas políticas","um movimento de fazendeiros paulistas pelo caf
