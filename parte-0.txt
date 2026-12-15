@@ -429,6 +429,9 @@
       .bloco-plano .oque .det { color: var(--muted); font-size: .9rem; }
       .bloco-plano.feito { opacity: .72; border-color: var(--ok); }
       .bloco-plano.feito .nome { text-decoration: line-through; }
+      .bloco-plano.pausa { opacity: .75; border-style: dashed; }
+      .dia-resumo { display: block; color: var(--muted); font-size: .85rem; font-weight: 400; }
+      .ciclo-nota { color: var(--muted); font-size: .92rem; margin: -6px 0 14px; }
       .btn-mini { min-height: 40px; padding: 6px 14px; font-size: .95rem; }
       .btn-mini.feito { background: var(--ok); }
       .salvo-aviso {
@@ -641,8 +644,8 @@
             <button class="btn bloco" data-ir="estudar">Abrir as aulas</button>
           </div>
           <div class="card">
-            <h3>3 · Redação toda semana</h3>
-            <p>Escreva sobre um tema provável por semana seguindo a estrutura da FCC. Redação forte é o que separa o aprovado do eliminado.</p>
+            <h3>3 · Redação a cada 2 domingos</h3>
+            <p>No domingo da Semana 2 do ciclo, escreva sobre um tema provável seguindo a estrutura da FCC. Redação forte é o que separa o aprovado do eliminado.</p>
             <button class="btn bloco" data-ir="redacao">Ver temas e estrutura</button>
           </div>
           <div class="card">
@@ -674,12 +677,19 @@
 
       <!-- PLANO DE ESTUDOS -->
       <section class="view" id="view-plano">
-        <h2>Plano de estudos — planilha fechada da semana</h2>
-        <p>Nada de estudo aleatório: cada dia já vem fechado, é só seguir os blocos na ordem. De <strong>segunda a sexta são 5 horas por dia,
-           das 18h às 23h</strong>, divididas pelo peso de cada matéria na prova real de 2023 (Português, com 10 questões, tem 2 dias;
-           o bloco jurídico soma o maior tempo; Matemática vem logo atrás). Cada dia útil combina aula, questões, revisão espaçada e
-           caderno de erros. <strong>Fim de semana sem conteúdo novo:</strong> sábado é só o simulado completo de 80 questões + correção dos erros;
-           domingo é só simulado da matéria fraca/relâmpago + revisão dos erros da semana.</p>
+        <h2>Plano de estudos — cronograma de 2 matérias por dia</h2>
+        <p>Nada de estudo aleatório: o cronograma gira em <strong>ciclo de 2 semanas</strong>. De <strong>segunda a sexta são
+           2 matérias por dia, das 18h às 23h</strong> — 1 matéria comum + 1 específica das mais cobradas (Português entra 2x por semana,
+           porque são 10 questões na prova). A estrutura do dia é fixa: <strong>18h–20h15 matéria 1</strong> (60 min de aula + 45 min de
+           questões cronometradas + 30 min de correção e caderno de erros), <strong>pausa 20h15–20h30</strong>,
+           <strong>20h30–22h30 matéria 2</strong> (55 min de aula/lei seca + 40 min de questões + 25 min de correção) e
+           <strong>22h30–23h fechamento</strong> com revisão de erros e flashcards das duas matérias.
+           <strong>Fim de semana sem conteúdo novo:</strong> sábado é o simulado completo de 80 questões + correção;
+           domingo é simulado leve das matérias fracas + revisão dos erros, com <strong>redação a cada 2 domingos</strong>
+           (no domingo da Semana 2). Alterne entre Semana 1 e Semana 2 abaixo: a escolha fica salva neste aparelho e o painel
+           “Seu dia de hoje” acompanha.</p>
+        <div class="dia-btns" id="plano-ciclo" role="group" aria-label="Semana do ciclo de estudos"></div>
+        <p class="ciclo-nota" id="plano-ciclo-nota"></p>
         <div class="salvo-aviso"><span aria-hidden="true">💾</span><span>Os blocos que você marcar como feitos ficam <strong>salvos neste aparelho e neste navegador</strong>.
           Se você trocar de celular, usar outro navegador ou limpar os dados de navegação, as marcações não acompanham você.</span></div>
         <div class="dia-btns" id="plano-dias"></div>
@@ -1135,6 +1145,4 @@
     { s:"port", t:"Reescrita de frases", q:"Assinale a alternativa que reescreve, mantendo o sentido original, a frase: \"Apesar de a prova ser difícil, muitos candidatos foram aprovados.\"",
       o:["A prova era tão difícil que muitos candidatos foram aprovados.","Muitos candidatos foram aprovados porque a prova era difícil.","Como a prova era difícil, muitos candidatos foram aprovados.","Se a prova fosse difícil, muitos candidatos seriam aprovados.","Conquanto a prova fosse difícil, muitos candidatos foram aprovados."], a:4,
       e:"\"Apesar de\" e \"conquanto\" são concessivas e mantêm a relação de contraste. As demais alternativas mudam a relação lógica (causa, consequência, condição)." },
-    { s:"port", t:"Acentuação e ortografia", q:"Segundo o Novo Acordo Ortográfico, está grafada corretamente a palavra:",
-      o:["pôde","análize","idéia","vôo","heróico"], a:0,
-   
+    { s

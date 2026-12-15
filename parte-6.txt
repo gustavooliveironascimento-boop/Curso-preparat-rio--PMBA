@@ -1,11 +1,4 @@
-, temporária e excepcionalmente, atribuição do subordinado — exige motivação e previsão legal). Da hierarquia nascem o dever de obediência (salvo ordem manifestamente ilegal) e o poder de correção.\nPODER DISCIPLINAR: apurar infrações e aplicar penalidades a servidores e a particulares sujeitos à disciplina administrativa (ex.: alunos, detentos, concessionários em certos casos). Exige processo administrativo com contraditório e ampla defesa para penas graves (Súmula Vinculante 5: a falta de defesa técnica por advogado no PAD não ofende a Constituição). Penalidades típicas: advertência, suspensão, demissão, cassação de aposentadoria — conforme o estatuto aplicável.\nDiferença de foco: hierárquico = organização interna e comandos; disciplinar = punição por infração funcional. Ambos convivem: a punição disciplinar é aplicada pela autoridade hierárquica.",
-          ex: "'Superior que chama para si, temporariamente, processo do subordinado' = AVOCAÇÃO. 'Superior que transfere atribuição ao subordinado' = DELEGAÇÃO. Os dois institutos são o par mais cobrado do poder hierárquico — e se invertem nas alternativas.",
-          qu: ["Delegar = desce · Avocar = sobe (temporário e motivado)", "Disciplinar: apura e pune com contraditório e ampla defesa", "Ordem manifestamente ilegal não deve ser cumprida", "SV 5: PAD sem advogado de defesa não é nulo por isso"],
-          pe: ["Avocação não é regra nem permanente: é exceção motivada", "Não se delega ato normativo nem competência exclusiva", "Poder disciplinar alcança também particulares sob disciplina especial (não só servidores)"] },
-        { te: "PODER DE POLÍCIA é a atividade da Administração que, nos termos do art. 78 do CTN, limita ou disciplina direito, interesse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de interesse público (segurança, higiene, ordem, costumes, economia, meio ambiente). Fundamento: supremacia do interesse público. ATRIBUTOS (tríade D-A-C): DISCRICIONARIEDADE (margem de escolha nos limites da lei — nem todo ato de polícia é discricionário), AUTOEXECUTORIEDADE (execução direta, sem ordem judicial prévia — com limites: medidas extremas e cobrança de multa exigem via própria) e COERCIBILIDADE (imposição coativa, com uso de força se necessário e legal).\nCiclo/fases: ordem de polícia (norma que limita), consentimento/licença (quando a lei exige anuência prévia), fiscalização e sanção de polícia (multa, interdição, apreensão, demolição). Limites: legalidade, proporcionalidade, finalidade pública e devido processo — o excesso é abuso de poder.\nNÃO confunda: poder de polícia (administrativo, preventivo/repressivo administrativo) × polícia judiciária (apuração de crimes, função das polícias civis/PF) × polícia ostensiva (PM, art. 144). E a delegação: o poder de polícia só é delegável a particulares em atividades materiais/fiscalizatórias restritas, nunca a sanção em sentido estrito na doutrina majoritária de prova.",
-          ex: "'Limitar liberdade e propriedade em nome do interesse público, com discricionariedade, autoexecutoriedade e coercibilidade' = poder de polícia, art. 78 do CTN. Se a alternativa trocar coercibilidade por 'consensualidade', elimine-a: polícia administrativa se impõe.",
-          qu: ["Art. 78 do CTN define poder de polícia", "Atributos: discricionariedade, autoexecutoriedade, coercibilidade", "Fases: ordem → consentimento → fiscalização → sanção", "Multa de polícia não se executa pela força direta: cobra-se pela via legal"],
-          pe: ["Nem todo ato de polícia é discricionário (licença é vinculada)", "Autoexecutoriedade tem limites — não é carta branca", "Poder de polícia não é função só da PM: é de toda a Administração (fiscais, vigilância sanitária etc.)"] },
+a branca", "Poder de polícia não é função só da PM: é de toda a Administração (fiscais, vigilância sanitária etc.)"] },
         { te: "USO é o exercício regular do poder dentro da lei. ABUSO DE PODER é o gênero, com duas espécies: EXCESSO DE PODER — o agente atua FORA dos limites de sua competência (ex.: autoridade aplica pena maior que a legal ou invade atribuição de outro órgão) — vício de COMPETÊNCIA; e DESVIO DE FINALIDADE (ou desvio de poder) — o agente atua dentro da competência, mas com finalidade DIVERSA da prevista em lei ou do interesse público (ex.: remove servidor para persegui-lo) — vício de FINALIDADE. Ambos tornam o ato INVÁLIDO (anulável), geram responsabilidade do agente e podem configurar crime de abuso de autoridade (Lei 13.869/2019) e improbidade (Lei 8.429/1992).\nDistinção prática: no excesso, o problema é o 'QUANTO/ONDE' (ultrapassou a competência); no desvio, é o 'PARA QUÊ' (usou o poder para fim estranho). Ato praticado com abuso é nulo/anulável — não é revogável, porque revogação pressupõe ato válido.\nA omissão também pode ser abusiva quando há dever legal de agir (a Lei de Abuso de Autoridade tipifica condutas omissivas e comissivas de autoridades, incluídos os militares, em situações como prisões ilegais, constrangimentos e uso indevido de algemas — Súmula Vinculante 11).",
           ex: "Chefe que, competente para punir, demite o subordinado por vingança pessoal: DESVIO de finalidade (competência ok, fim errado). Chefe que aplica pena que a lei reserva a outra autoridade: EXCESSO de poder. A pergunta 'qual o vício?' se resolve perguntando onde está o defeito.",
           qu: ["Excesso = fora da competência · Desvio = finalidade diversa da lei", "Abuso invalida o ato (anulação), não se revoga ato abusivo", "Abuso pode gerar: anulação + responsabilidade civil/penal/administrativa", "Lei 13.869/2019 = abuso de autoridade (crime)"],
@@ -230,6 +223,115 @@
     var LS_KEY = "pmba-progresso-v1";
     function progPadrao() {
       return { respondidas: 0, acertos: 0, porMateria: {}, historico: [], erros: {},
-               flashSabidos: {}, videos: {}, planoFeito: {}, estudoConcluido: {},
+               flashSabidos: {}, videos: {}, planoFeito: {}, estudoConcluido: {}, semanaCiclo: 1,
                redacoes: { total: 0, ultimaNota: null },
-               simulados: 0, relampagos: 0, treinos: 0, melho
+               simulados: 0, relampagos: 0, treinos: 0, melhorSimulado: 0 };
+    }
+    function carregarProg() {
+      try {
+        var raw = localStorage.getItem(LS_KEY);
+        if (raw) {
+          var p = JSON.parse(raw);
+          if (p && typeof p === "object") {
+            var base = progPadrao();
+            for (var k in base) if (p[k] === undefined) p[k] = base[k];
+            return p;
+          }
+        }
+      } catch (e) {}
+      return progPadrao();
+    }
+    var prog = carregarProg();
+    function salvarProg() {
+      try { localStorage.setItem(LS_KEY, JSON.stringify(prog)); } catch (e) {}
+      atualizarStats();
+      if (typeof atualizarPainelHoje === "function") atualizarPainelHoje();
+    }
+    function pad2(n) { return (n < 10 ? "0" : "") + n; }
+    function chaveData(d) { return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate()); }
+    function hojeKey() { return chaveData(new Date()); }
+    function somarDias(chave, dias) {
+      var p = chave.split("-");
+      var d = new Date(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10) + dias);
+      return chaveData(d);
+    }
+    function formatarDataBR(chave) {
+      if (!chave) return "—";
+      var p = chave.split("-");
+      return p[2] + "/" + p[1] + "/" + p[0];
+    }
+    function chaveQuestao(q) { return q.s + "|" + q.t + "|" + q.q.slice(0, 80); }
+    function adicionarErro(q) {
+      var chave = chaveQuestao(q);
+      var e = prog.erros[chave];
+      if (!e) {
+        e = { s: q.s, t: q.t, q: q.q, certa: q.o[q.a], letra: LETRAS[q.a], exp: q.e, vezes: 0, ciclo: 0 };
+        prog.erros[chave] = e;
+      }
+      e.vezes++;
+      e.ciclo = 0;
+      e.ultima = hojeKey();
+      var intervalos = [1, 3, 7, 14];
+      e.proxima = somarDias(hojeKey(), intervalos[Math.min(e.vezes - 1, 3)]);
+    }
+    function registrarResposta(q, acertou) {
+      prog.respondidas++;
+      if (acertou) prog.acertos++;
+      var pm = prog.porMateria[q.s];
+      if (!pm) { pm = { total: 0, acertos: 0 }; prog.porMateria[q.s] = pm; }
+      pm.total++;
+      if (acertou) pm.acertos++;
+      var chave = chaveQuestao(q);
+      if (!acertou) {
+        adicionarErro(q);
+      } else if (prog.erros[chave]) {
+        var e = prog.erros[chave];
+        e.ciclo = (e.ciclo || 0) + 1;
+        if (e.ciclo >= 2) delete prog.erros[chave];
+      }
+      salvarProg();
+    }
+    function registrarHistorico(tipo, acertos, total) {
+      prog.historico.unshift({ tipo: tipo, data: hojeKey(), acertos: acertos, total: total });
+      if (prog.historico.length > 40) prog.historico.length = 40;
+    }
+    function errosVencidos() {
+      var h = hojeKey(), n = 0;
+      for (var k in prog.erros) if (prog.erros[k].proxima <= h) n++;
+      return n;
+    }
+
+    function $(id) { return document.getElementById(id); }
+    function embaralhar(arr) {
+      var a = arr.slice();
+      for (var i = a.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = a[i]; a[i] = a[j]; a[j] = t;
+      }
+      return a;
+    }
+    function questoesDa(materiaId) {
+      return QUESTOES.filter(function (q) { return q.s === materiaId; });
+    }
+    function atualizarStats() {
+      $("stat-respondidas").textContent = prog.respondidas;
+      $("stat-acerto").textContent = prog.respondidas ? Math.round(prog.acertos / prog.respondidas * 100) + "%" : "—";
+      $("stat-banco").textContent = QUESTOES.length;
+      var sf = $("stat-flash");
+      if (sf && typeof FLASHCARDS !== "undefined") sf.textContent = FLASHCARDS.length;
+    }
+
+    /* ---------- Navegação ---------- */
+    function irPara(view) {
+      var botoes = document.querySelectorAll("#abas button");
+      botoes.forEach(function (b) { b.classList.toggle("ativa", b.getAttribute("data-view") === view); });
+      document.querySelectorAll(".view").forEach(function (v) { v.classList.toggle("ativa", v.id === "view-" + view); });
+      if (view === "plano" && typeof renderPlano === "function") renderPlano();
+      if (view === "progresso" && typeof renderProgresso === "function") renderProgresso();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+    document.querySelectorAll("#abas button").forEach(function (b) {
+      b.addEventListener("click", function () { irPara(b.getAttribute("data-view")); });
+    });
+    document.querySelectorAll("[data-ir]").forEach(function (b) {
+      b.addEventListener("click", function ()

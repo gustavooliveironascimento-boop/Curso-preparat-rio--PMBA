@@ -1,14 +1,4 @@
-a)"], a:4,
-      e:"SP e MG, os estados mais fortes, revezavam-se na indicação do presidente, sustentados pelo coronelismo e pela Política dos Governadores." },
-    { s:"hist", t:"Era Vargas — Constituição de 1946", q:"Após a queda de Getúlio Vargas em 1945, o Brasil promulgou em 1946 uma Constituição que:",
-      o:["restaurou o regime democrático, com eleições diretas e pluralidade partidária","instituiu o regime militar","manteve o Estado Novo por mais cinco anos","extinguiu o Congresso Nacional","outorgou poderes absolutos ao presidente"], a:0,
-      e:"A Constituição de 1946 marcou a redemocratização pós-Estado Novo: eleições diretas, partidos legalizados e direitos restaurados, vigorando até 1967." },
-    /* ---------- GEOGRAFIA ---------- */
-    { s:"geo", t:"Massas de ar", q:"A massa de ar que, no inverno, avança do sul e provoca queda de temperatura e geadas no Sul e Sudeste do Brasil é a:",
-      o:["Massa Equatorial Atlântica","Massa Tropical Atlântica","Massa Equatorial Continental","Massa Tropical Continental","Massa Polar Atlântica"], a:4,
-      e:"A Massa Polar Atlântica (mPa) é fria e úmida; no inverno alcança grandes áreas do país, causando friagens, inclusive na Amazônia ocidental." },
-    { s:"geo", t:"Caatinga", q:"A caatinga, bioma típico do sertão nordestino, caracteriza-se por:",
-      o:["vegetação adaptada à seca, com plantas que perdem as folhas na estação seca e presença de cactáceas","clima frio de altitude durante todo o ano","árvores de grande porte e chuvas abundantes o ano todo","solos permanentemente encharcados","vegetação de campos limpos sem árvores"], a:0,
+ adaptada à seca, com plantas que perdem as folhas na estação seca e presença de cactáceas","clima frio de altitude durante todo o ano","árvores de grande porte e chuvas abundantes o ano todo","solos permanentemente encharcados","vegetação de campos limpos sem árvores"], a:0,
       e:"A caatinga é adaptada ao semiárido: caducifólia (perde folhas na seca), xerófita, com cactos como o mandacaru e arbustos espinhosos." },
     { s:"geo", t:"Sub-regiões do Nordeste", q:"A faixa de transição entre a Zona da Mata úmida e o Sertão semiárido, no interior do Nordeste, é denominada:",
       o:["Meio-Norte","Agreste","Litoral oriental","Chapada","Recôncavo"], a:1,
@@ -437,4 +427,18 @@ a)"], a:4,
           ["Servidores públicos","Avançado","Cargo (estatutário), emprego (CLT) e função; formas de provimento e vacância."],
           ["Estatuto dos PMs da Bahia (Lei 7.990/2001)","Avançado","Arts. 1º ao 59: hierarquia e disciplina, ingresso, provimento (art. 12), direitos e deveres do militar estadual. Leitura obrigatória."]
         ]},
-      penal: { foco: "Parte geral em caso prático + pares de crimes que se confundem. Teoria do crime caiu nas três pro
+      penal: { foco: "Parte geral em caso prático + pares de crimes que se confundem. Teoria do crime caiu nas três provas; tortura e crimes sexuais repetem.",
+        topicos: [
+          ["Do crime: elementos e consumação","Básico","Fato típico, ilicitude e culpabilidade; consumação e tentativa (art. 14), com a redução de pena de 1 a 2/3 na tentativa."],
+          ["Desistência, arrependimentos e crime impossível","Básico","Desistência voluntária e arrependimento eficaz (art. 15), arrependimento posterior (art. 16 — até o RECEBIMENTO da denúncia) e crime impossível (art. 17)."],
+          ["Exclusão de ilicitude e culpabilidade","Intermediário","Legítima defesa, estado de necessidade, estrito cumprimento do dever legal e exercício regular de direito; inimputabilidade."],
+          ["Crimes contra a vida","Intermediário","Homicídio (simples: 6 a 20 anos), lesão corporal e rixa — condutas e penas."],
+          ["Crimes contra a liberdade pessoal","Intermediário","Constrangimento ilegal, ameaça, perseguição (stalking, art. 147-A), sequestro e cárcere privado."],
+          ["Crimes contra o patrimônio","Avançado","Furto × roubo (violência/grave ameaça), extorsão, apropriação indébita e receptação — os pares que a FCC troca."],
+          ["Crimes contra a dignidade sexual","Avançado","Estupro, importunação sexual (215-A) × assédio sexual (216-A, exige hierarquia/ascendência)."],
+          ["Corrupção ativa e passiva; tortura","Avançado","Ativa = particular oferece (333); passiva = funcionário solicita/recebe (317). Tortura (Lei 9.455/97): regime inicial fechado e aumento de 1/6 a 1/3."]
+        ]},
+      igual: { foco: "Lei seca pura, programa fechado: Estatuto da Igualdade Racial, Maria da Penha, CF arts. 3º/5º e CEDAW caem sempre. Aprenda os artigos-chave de cor.",
+        topicos: [
+          ["CF: arts. 1º, 3º, 4º e 5º","Básico","Igualdade sem distinção (art. 5º, caput), objetivo de promover o bem de todos sem preconceitos (art. 3º, IV) e racismo inafiançável e imprescritível (art. 5º, XLII)."],
+          ["Estatuto da Igualdade Racial (Lei 12.288/2010)","Básico","Definições (população negra = pretos e pardos autodeclarados), educação (art. 11), saúde, cultura e trabalho. Caiu nas 

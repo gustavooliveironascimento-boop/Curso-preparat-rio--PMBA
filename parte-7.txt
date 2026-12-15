@@ -1,113 +1,4 @@
-rSimulado: 0 };
-    }
-    function carregarProg() {
-      try {
-        var raw = localStorage.getItem(LS_KEY);
-        if (raw) {
-          var p = JSON.parse(raw);
-          if (p && typeof p === "object") {
-            var base = progPadrao();
-            for (var k in base) if (p[k] === undefined) p[k] = base[k];
-            return p;
-          }
-        }
-      } catch (e) {}
-      return progPadrao();
-    }
-    var prog = carregarProg();
-    function salvarProg() {
-      try { localStorage.setItem(LS_KEY, JSON.stringify(prog)); } catch (e) {}
-      atualizarStats();
-      if (typeof atualizarPainelHoje === "function") atualizarPainelHoje();
-    }
-    function pad2(n) { return (n < 10 ? "0" : "") + n; }
-    function chaveData(d) { return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate()); }
-    function hojeKey() { return chaveData(new Date()); }
-    function somarDias(chave, dias) {
-      var p = chave.split("-");
-      var d = new Date(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10) + dias);
-      return chaveData(d);
-    }
-    function formatarDataBR(chave) {
-      if (!chave) return "—";
-      var p = chave.split("-");
-      return p[2] + "/" + p[1] + "/" + p[0];
-    }
-    function chaveQuestao(q) { return q.s + "|" + q.t + "|" + q.q.slice(0, 80); }
-    function adicionarErro(q) {
-      var chave = chaveQuestao(q);
-      var e = prog.erros[chave];
-      if (!e) {
-        e = { s: q.s, t: q.t, q: q.q, certa: q.o[q.a], letra: LETRAS[q.a], exp: q.e, vezes: 0, ciclo: 0 };
-        prog.erros[chave] = e;
-      }
-      e.vezes++;
-      e.ciclo = 0;
-      e.ultima = hojeKey();
-      var intervalos = [1, 3, 7, 14];
-      e.proxima = somarDias(hojeKey(), intervalos[Math.min(e.vezes - 1, 3)]);
-    }
-    function registrarResposta(q, acertou) {
-      prog.respondidas++;
-      if (acertou) prog.acertos++;
-      var pm = prog.porMateria[q.s];
-      if (!pm) { pm = { total: 0, acertos: 0 }; prog.porMateria[q.s] = pm; }
-      pm.total++;
-      if (acertou) pm.acertos++;
-      var chave = chaveQuestao(q);
-      if (!acertou) {
-        adicionarErro(q);
-      } else if (prog.erros[chave]) {
-        var e = prog.erros[chave];
-        e.ciclo = (e.ciclo || 0) + 1;
-        if (e.ciclo >= 2) delete prog.erros[chave];
-      }
-      salvarProg();
-    }
-    function registrarHistorico(tipo, acertos, total) {
-      prog.historico.unshift({ tipo: tipo, data: hojeKey(), acertos: acertos, total: total });
-      if (prog.historico.length > 40) prog.historico.length = 40;
-    }
-    function errosVencidos() {
-      var h = hojeKey(), n = 0;
-      for (var k in prog.erros) if (prog.erros[k].proxima <= h) n++;
-      return n;
-    }
-
-    function $(id) { return document.getElementById(id); }
-    function embaralhar(arr) {
-      var a = arr.slice();
-      for (var i = a.length - 1; i > 0; i--) {
-        var j = Math.floor(Math.random() * (i + 1));
-        var t = a[i]; a[i] = a[j]; a[j] = t;
-      }
-      return a;
-    }
-    function questoesDa(materiaId) {
-      return QUESTOES.filter(function (q) { return q.s === materiaId; });
-    }
-    function atualizarStats() {
-      $("stat-respondidas").textContent = prog.respondidas;
-      $("stat-acerto").textContent = prog.respondidas ? Math.round(prog.acertos / prog.respondidas * 100) + "%" : "—";
-      $("stat-banco").textContent = QUESTOES.length;
-      var sf = $("stat-flash");
-      if (sf && typeof FLASHCARDS !== "undefined") sf.textContent = FLASHCARDS.length;
-    }
-
-    /* ---------- Navegação ---------- */
-    function irPara(view) {
-      var botoes = document.querySelectorAll("#abas button");
-      botoes.forEach(function (b) { b.classList.toggle("ativa", b.getAttribute("data-view") === view); });
-      document.querySelectorAll(".view").forEach(function (v) { v.classList.toggle("ativa", v.id === "view-" + view); });
-      if (view === "plano" && typeof renderPlano === "function") renderPlano();
-      if (view === "progresso" && typeof renderProgresso === "function") renderProgresso();
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-    document.querySelectorAll("#abas button").forEach(function (b) {
-      b.addEventListener("click", function () { irPara(b.getAttribute("data-view")); });
-    });
-    document.querySelectorAll("[data-ir]").forEach(function (b) {
-      b.addEventListener("click", function () { irPara(b.getAttribute("data-ir")); });
+ { irPara(b.getAttribute("data-ir")); });
     });
 
     /* ---------- Render de uma questão ---------- */
@@ -782,39 +673,102 @@ rSimulado: 0 };
     });
     mostrarTema();
 
-    /* ---------- PLANO DE ESTUDOS (planilha fechada) ---------- */
+    /* ---------- PLANO DE ESTUDOS (cronograma 2 matérias/dia, ciclo de 2 semanas) ---------- */
     var DIAS_NOMES = ["Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado", "Domingo"];
-    var TIPOS_PLANO = { teoria: "Aula", questoes: "Questões", revisao: "Revisão espaçada", erros: "Caderno de erros", redacao: "Redação", simulado: "Simulado" };
-    var NOMES_BLOCO = { revisao: "Revisão espaçada + flashcards", erros: "Caderno de erros da semana", redacao: "Redação — tema da semana", simulado: "Simulado completo — 80 questões cronometrado", mista: "Simulado da matéria fraca + relâmpago" };
-    var PLANO = [
-      [["port","teoria",60],["port","questoes",60],["const","teoria",60],["const","questoes",60],["revisao","revisao",60]],
-      [["mat","teoria",60],["mat","questoes",60],["penal","teoria",60],["penal","questoes",60],["erros","erros",60]],
-      [["port","teoria",60],["port","questoes",60],["adm","teoria",60],["adm","questoes",60],["atual","teoria",60]],
-      [["mat","teoria",60],["pm","teoria",60],["pm","questoes",60],["dh","teoria",60],["dh","questoes",60]],
-      [["hist","teoria",60],["geo","teoria",60],["igual","teoria",60],["info","teoria",60],["redacao","redacao",60]],
-      [["simulado","simulado",240],["erros","erros",60]],
-      [["mista","simulado",120],["erros","erros",90]]
+    /* [semana][dia seg-sex] = [[id matéria 1 (comum), foco], [id matéria 2 (específica), foco]] */
+    var CRONOGRAMA = [
+      [ /* Semana 1 */
+        [["port", "Interpretação de texto + concordância"], ["const", "Arts. 1º–5º, 37 e 144 da CF"]],
+        [["mat", "Razão, proporção e porcentagem"], ["penal", "Teoria do crime e legítima defesa"]],
+        [["port", "Crase, vozes verbais e pontuação"], ["adm", "Princípios LIMPE e Estatuto PMBA (Lei 7.990/2001)"]],
+        [["hist", "Sabinada, Revolta dos Malês, Canudos e Conjuração Baiana"], ["pm", "Desacato, resistência, prevaricação e peculato"]],
+        [["info", "LibreOffice/Excel, Windows e segurança da informação"], ["dh", "DUDH e Pacto de São José da Costa Rica"]]
+      ],
+      [ /* Semana 2 */
+        [["port", "Morfologia e sintaxe"], ["const", "Direitos e garantias fundamentais e organização do Estado"]],
+        [["mat", "Equações, sistemas e PA/PG"], ["penal", "Arrependimento posterior, corrupção ativa × passiva e Lei de Tortura"]],
+        [["port", "Reescrita de frases, regência e acentuação"], ["adm", "Atos administrativos, poder de polícia e abuso de poder"]],
+        [["geo", "Biomas, urbanização, semiárido e Bahia"], ["pm", "Violência contra superior e crimes em espécie"]],
+        [["atual", "Atualidades — temas do momento"], ["igual", "Estatuto da Igualdade Racial, Lei Maria da Penha e CEDAW"]]
+      ]
     ];
     var planoDiaSel = null;
     function indiceHoje() { return (new Date().getDay() + 6) % 7; }
+    function semanaAtual() { return prog.semanaCiclo === 2 ? 2 : 1; }
     function dataDaSemana(idx) {
       var h = new Date();
       return new Date(h.getFullYear(), h.getMonth(), h.getDate() - ((h.getDay() + 6) % 7) + idx);
     }
-    function nomeBloco(id) { var m = materia(id); return m ? m.nome : (NOMES_BLOCO[id] || id); }
-    function horaDe(minDoDia) {
-      var h = Math.floor(minDoDia / 60), m = minDoDia % 60;
-      return h + "h" + (m ? pad2(m) : "");
+    function nomeBloco(id) { var m = materia(id); return m ? m.nome : id; }
+    function materiasDoDia(idx, semana) { return idx < 5 ? CRONOGRAMA[semana - 1][idx] : null; }
+    function resumoDia(idx, semana) {
+      if (idx === 5) return "Simulado completo — 80 questões + correção";
+      if (idx === 6) return "Simulado leve das fracas + erros" + (semana === 2 ? " + redação" : "");
+      var m = materiasDoDia(idx, semana);
+      return nomeBloco(m[0][0]) + " + " + nomeBloco(m[1][0]);
     }
+    /* Blocos do dia: {hora, nome, det, min, pausa?} — pausa não é marcável */
+    function blocosDoDia(idx, semana) {
+      if (idx === 5) return [
+        { hora: "Horário livre", nome: "Simulado completo — 80 questões cronometrado", det: "Simulado · no ritmo da prova real, sem pausa · 240 min", min: 240 },
+        { hora: "Depois", nome: "Correção + caderno de erros", det: "Caderno de erros · gabarito comentado de cada erro do simulado · 60 min", min: 60 }
+      ];
+      if (idx === 6) {
+        var dom = [
+          { hora: "Horário livre", nome: "Simulado leve das matérias fracas", det: "Simulado · foco nas matérias com menor acerto · 120 min", min: 120 },
+          { hora: "Depois", nome: "Revisão dos erros", det: "Caderno de erros · erros de sábado e da semana · 60 min", min: 60 }
+        ];
+        if (semana === 2) dom.push({ hora: "Depois", nome: "Redação — tema da semana", det: "Redação · a cada 2 domingos: neste domingo do ciclo, sim · 60 min", min: 60 });
+        return dom;
+      }
+      var m = materiasDoDia(idx, semana), n1 = nomeBloco(m[0][0]), n2 = nomeBloco(m[1][0]);
+      return [
+        { hora: "18h – 19h", nome: n1, det: "Matéria 1 (comum) · Aula · Foco: " + m[0][1] + " · 60 min", min: 60 },
+        { hora: "19h – 19h45", nome: n1, det: "Matéria 1 (comum) · Questões cronometradas · 45 min", min: 45 },
+        { hora: "19h45 – 20h15", nome: n1, det: "Matéria 1 (comum) · Correção + caderno de erros · 30 min", min: 30 },
+        { hora: "20h15 – 20h30", nome: "Pausa", det: "Levante, tome água, longe do celular · 15 min", min: 0, pausa: true },
+        { hora: "20h30 – 21h25", nome: n2, det: "Matéria 2 (específica) · Aula/lei seca · Foco: " + m[1][1] + " · 55 min", min: 55 },
+        { hora: "21h25 – 22h05", nome: n2, det: "Matéria 2 (específica) · Questões cronometradas · 40 min", min: 40 },
+        { hora: "22h05 – 22h30", nome: n2, det: "Matéria 2 (específica) · Correção + caderno de erros · 25 min", min: 25 },
+        { hora: "22h30 – 23h", nome: "Fechamento do dia", det: "Revisão de erros + flashcards das duas matérias · 30 min", min: 30 }
+      ];
+    }
+    function chaveBloco(idx, semana, pos) { return chaveData(dataDaSemana(idx)) + "#s" + semana + "#" + pos; }
     function feitosDoDia(idx) {
-      var chaveBase = chaveData(dataDaSemana(idx)) + "#";
-      var n = 0;
-      PLANO[idx].forEach(function (_, i) { if (prog.planoFeito[chaveBase + i]) n++; });
+      var semana = semanaAtual(), n = 0, pos = 0;
+      blocosDoDia(idx, semana).forEach(function (b) {
+        if (b.pausa) return;
+        if (prog.planoFeito[chaveBloco(idx, semana, pos)]) n++;
+        pos++;
+      });
       return n;
+    }
+    function totalBlocos(idx) {
+      return blocosDoDia(idx, semanaAtual()).filter(function (b) { return !b.pausa; }).length;
+    }
+    function cargaDia(idx) {
+      var mins = blocosDoDia(idx, semanaAtual()).reduce(function (s, b) { return s + b.min; }, 0);
+      return Math.floor(mins / 60) + "h" + (mins % 60 ? pad2(mins % 60) : "");
     }
     function renderPlano() {
       if (planoDiaSel === null) planoDiaSel = indiceHoje();
-      var hj = indiceHoje();
+      var hj = indiceHoje(), semana = semanaAtual();
+      /* Alternar Semana 1 / Semana 2 (escolha salva neste aparelho) */
+      var ciclo = "";
+      [1, 2].forEach(function (s) {
+        ciclo += '<button data-semana="' + s + '"' + (s === semana ? ' class="sel"' : "") + ">Semana " + s + " do ciclo</button>";
+      });
+      $("plano-ciclo").innerHTML = ciclo;
+      $("plano-ciclo").querySelectorAll("[data-semana]").forEach(function (b) {
+        b.addEventListener("click", function () {
+          prog.semanaCiclo = parseInt(b.getAttribute("data-semana"), 10);
+          salvarProg();
+          renderPlano();
+        });
+      });
+      $("plano-ciclo-nota").textContent = semana === 1
+        ? "Semana 1: História na quinta, Informática + Direitos Humanos na sexta, domingo sem redação."
+        : "Semana 2: Geografia na quinta, Atualidades + Igualdade Racial e de Gênero na sexta, domingo com redação.";
       var btns = "";
       DIAS_NOMES.forEach(function (nome, i) {
         var d = dataDaSemana(i);
@@ -826,29 +780,29 @@ rSimulado: 0 };
         b.addEventListener("click", function () { planoDiaSel = parseInt(b.getAttribute("data-dia"), 10); renderPlano(); });
       });
       var idx = planoDiaSel;
-      var blocos = PLANO[idx];
-      var feitos = feitosDoDia(idx);
-      var totalMin = blocos.reduce(function (s, b) { return s + b[2]; }, 0);
-      var fimDeSemana = idx >= 5;
-      $("plano-info").textContent = DIAS_NOMES[idx] + ", " + formatarDataBR(chaveData(dataDaSemana(idx))) +
-        (idx === hj ? " (hoje)" : "") + " — " + feitos + " de " + blocos.length + " blocos feitos · carga de " +
-        Math.floor(totalMin / 60) + "h" + (totalMin % 60 ? pad2(totalMin % 60) + "min" : "") +
-        (fimDeSemana ? " · sem conteúdo novo: só simulado e erros" : " · das 18h às 23h");
-      var html = "", minAtual = 18 * 60;
-      blocos.forEach(function (b, i) {
-        var chave = chaveData(dataDaSemana(idx)) + "#" + i;
-        var feito = !!prog.planoFeito[chave];
-        var hora = fimDeSemana ? "Horário livre" : horaDe(minAtual) + " – " + horaDe(minAtual + b[2]);
-        minAtual += b[2];
-        html += '<div class="bloco-plano' + (feito ? " feito" : "") + '"><span class="hora">' + hora + '</span>' +
-          '<span class="oque"><span class="nome">' + nomeBloco(b[0]) + '</span><br /><span class="det">' + TIPOS_PLANO[b[1]] + " · " + b[2] + " min</span></span>" +
-          '<button class="btn btn-mini' + (feito ? " feito" : " ouro") + '" data-bloco="' + i + '">' + (feito ? "✓ Feito" : "Marcar feito") + "</button></div>";
+      var blocos = blocosDoDia(idx, semana);
+      var feitos = feitosDoDia(idx), total = totalBlocos(idx);
+      $("plano-info").textContent = "Semana " + semana + " do ciclo · " + DIAS_NOMES[idx] + ", " +
+        formatarDataBR(chaveData(dataDaSemana(idx))) + (idx === hj ? " (hoje)" : "") + " — " + resumoDia(idx, semana) +
+        " · " + feitos + " de " + total + " blocos feitos · carga de " + cargaDia(idx) +
+        (idx >= 5 ? " · sem conteúdo novo: só simulado e erros" : " de estudo + pausa · das 18h às 23h");
+      var html = "", pos = 0;
+      blocos.forEach(function (b) {
+        if (b.pausa) {
+          html += '<div class="bloco-plano pausa"><span class="hora">' + b.hora + '</span>' +
+            '<span class="oque"><span class="nome">' + b.nome + '</span><br /><span class="det">' + b.det + "</span></span></div>";
+          return;
+        }
+        var feito = !!prog.planoFeito[chaveBloco(idx, semana, pos)];
+        html += '<div class="bloco-plano' + (feito ? " feito" : "") + '"><span class="hora">' + b.hora + '</span>' +
+          '<span class="oque"><span class="nome">' + b.nome + '</span><br /><span class="det">' + b.det + "</span></span>" +
+          '<button class="btn btn-mini' + (feito ? " feito" : " ouro") + '" data-bloco="' + pos + '">' + (feito ? "✓ Feito" : "Marcar feito") + "</button></div>";
+        pos++;
       });
       $("plano-blocos").innerHTML = html;
       $("plano-blocos").querySelectorAll("[data-bloco]").forEach(function (b) {
         b.addEventListener("click", function () {
-          var i = parseInt(b.getAttribute("data-bloco"), 10);
-          var chave = chaveData(dataDaSemana(planoDiaSel)) + "#" + i;
+          var chave = chaveBloco(planoDiaSel, semanaAtual(), parseInt(b.getAttribute("data-bloco"), 10));
           if (prog.planoFeito[chave]) delete prog.planoFeito[chave]; else prog.planoFeito[chave] = true;
           salvarProg();
           renderPlano();
@@ -856,10 +810,9 @@ rSimulado: 0 };
       });
       var sem = "";
       DIAS_NOMES.forEach(function (nome, i) {
-        var f = feitosDoDia(i), t = PLANO[i].length;
-        var mins = PLANO[i].reduce(function (s, b) { return s + b[2]; }, 0);
-        sem += "<tr><td>" + nome + (i === hj ? " (hoje)" : "") + '</td><td class="num">' + f + "/" + t + '</td><td class="num">' +
-          Math.floor(mins / 60) + "h" + (mins % 60 ? pad2(mins % 60) : "") + '</td><td class="num">' +
+        var f = feitosDoDia(i), t = totalBlocos(i);
+        sem += "<tr><td>" + nome + (i === hj ? " (hoje)" : "") + '<span class="dia-resumo">' + resumoDia(i, semana) + '</span></td><td class="num">' + f + "/" + t + '</td><td class="num">' +
+          cargaDia(i) + '</td><td class="num">' +
           (f === t ? '<span class="ok-tx">Dia cumprido ✓</span>' : f > 0 ? "Em andamento" : "—") + "</td></tr>";
       });
       $("plano-semana").innerHTML = sem;
@@ -869,8 +822,8 @@ rSimulado: 0 };
     function atualizarPainelHoje() {
       var el = $("painel-hoje-corpo");
       if (!el) return;
-      var idx = indiceHoje();
-      var feitos = feitosDoDia(idx), total = PLANO[idx].length;
+      var idx = indiceHoje(), semana = semanaAtual();
+      var feitos = feitosDoDia(idx), total = totalBlocos(idx);
       var venc = errosVencidos();
       var pior = null;
       MATERIAS.forEach(function (m) {
@@ -881,8 +834,23 @@ rSimulado: 0 };
         }
       });
       var nomesCompletos = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"];
-      el.innerHTML = "<p><strong>Hoje é " + nomesCompletos[idx] + ".</strong> " +
-        (idx >= 5 ? "Fim de semana é dia de simulado e revisão de erros — sem conteúdo novo. " : "Seu plano de hoje tem " + total + " blocos, das 18h às 23h. ") +
+      var textoDia;
+      if (idx < 5) {
+        var m = materiasDoDia(idx, semana);
+        textoDia = "Você está na <strong>Semana " + semana + "</strong> do ciclo. Hoje são <strong>2 matérias, das 18h às 23h</strong>: " +
+          "<strong>18h–20h15 " + nomeBloco(m[0][0]) + "</strong> (foco: " + m[0][1] + ") e " +
+          "<strong>20h30–22h30 " + nomeBloco(m[1][0]) + "</strong> (foco: " + m[1][1] + "), " +
+          "com pausa das 20h15 às 20h30 e fechamento das 22h30 às 23h (revisão de erros + flashcards das duas). ";
+      } else if (idx === 5) {
+        textoDia = "Você está na <strong>Semana " + semana + "</strong> do ciclo. Sábado é dia de <strong>simulado completo: " +
+          "80 questões cronometrado + correção e caderno de erros</strong> — sem conteúdo novo. ";
+      } else {
+        textoDia = "Você está na <strong>Semana " + semana + "</strong> do ciclo. Domingo é <strong>simulado leve das matérias " +
+          "fracas + revisão dos erros</strong>" +
+          (semana === 2 ? " + <strong>redação</strong> (ela entra a cada 2 domingos — neste, sim). "
+                        : " — sem redação neste domingo; ela entra no domingo da Semana 2. ");
+      }
+      el.innerHTML = "<p><strong>Hoje é " + nomesCompletos[idx] + ".</strong> " + textoDia +
         "Você já marcou <strong>" + feitos + " de " + total + "</strong> blocos como feitos.</p>" +
         "<p>" + (venc > 0 ? "📕 <strong>Revisão do dia:</strong> " + venc + (venc === 1 ? " questão vencida" : " questões vencidas") + " no caderno de erros esperando revisão." : "📗 <strong>Revisão do dia:</strong> nenhuma questão vencida no caderno de erros. Continue assim!") + "</p>" +
         (pior ? "<p>🎯 <strong>Matéria mais fraca até aqui:</strong> " + pior.nome + " (" + Math.round(pior.p * 100) + "% de acerto) — é ela que ganha o simulado de domingo.</p>" : "<p>🎯 Responda pelo menos 5 questões de uma matéria para a plataforma apontar sua matéria mais fraca.</p>");

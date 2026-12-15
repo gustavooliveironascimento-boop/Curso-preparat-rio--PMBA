@@ -1,4 +1,6 @@
-   e:"\"Pôde\" mantém o acento diferencial (pretérito de \"poder\" × presente \"pode\"). Perderam o acento: voo, ideia, heroico; \"análise\" é com s." },
+:"port", t:"Acentuação e ortografia", q:"Segundo o Novo Acordo Ortográfico, está grafada corretamente a palavra:",
+      o:["pôde","análize","idéia","vôo","heróico"], a:0,
+      e:"\"Pôde\" mantém o acento diferencial (pretérito de \"poder\" × presente \"pode\"). Perderam o acento: voo, ideia, heroico; \"análise\" é com s." },
     { s:"port", t:"Significação das palavras", q:"Assinale a alternativa que preenche corretamente a lacuna:\n\"A ___ de treinamento dos novos soldados começará às 8 horas.\"",
       o:["censsão","sessão","cessão de direitos","cessão","seção"], a:1,
       e:"\"Sessão\" é o intervalo de tempo de uma reunião ou atividade. \"Seção\" é divisão/repartição; \"cessão\" é ato de ceder." },
@@ -493,4 +495,9 @@
     { s:"hist", t:"Segundo Reinado", q:"Durante o Segundo Reinado, o principal produto de exportação do Brasil, cultivado inicialmente no Vale do Paraíba, foi:",
       o:["o cacau","o açúcar","o algodão","a borracha","o café"], a:4,
       e:"O café tornou-se o motor da economia imperial no século XIX, primeiro no Vale do Paraíba (RJ/SP) e depois no oeste paulista." },
-    { s:"hist", t:"Guerra do Paraguai", q:"A Guerra do Paraguai (1864–1870), maior conflito armado da América do Sul no século XIX, opôs o Paraguai à Tríp
+    { s:"hist", t:"Guerra do Paraguai", q:"A Guerra do Paraguai (1864–1870), maior conflito armado da América do Sul no século XIX, opôs o Paraguai à Tríplice Aliança formada por:",
+      o:["Brasil, Argentina e Uruguai","Brasil, Bolívia e Peru","Brasil, Chile e Argentina","Brasil, Portugal e Espanha","Argentina, Uruguai e Chile"], a:0,
+      e:"A Tríplice Aliança (1865) reuniu Brasil, Argentina e Uruguai contra o Paraguai de Solano López." },
+    { s:"hist", t:"Proclamação da República", q:"A Proclamação da República no Brasil ocorreu em 15 de novembro de 1889, sendo o primeiro chefe de governo republicano:",
+      o:["Campos Sales","Deodoro da Fonseca","Prudente de Morais","Floriano Peixoto","Rodrigues Alves"], a:1,
+      e:"O
