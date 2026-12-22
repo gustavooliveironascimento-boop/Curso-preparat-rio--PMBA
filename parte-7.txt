@@ -1,100 +1,4 @@
- { irPara(b.getAttribute("data-ir")); });
-    });
-
-    /* ---------- Render de uma questão ---------- */
-    function htmlQuestao(q, selecionada, corrigida) {
-      var html = '<div class="qmeta"><span>' + materia(q.s).nome + ' · ' + q.t + '</span></div>';
-      html += '<div class="enunciado">' + q.q + '</div>';
-      q.o.forEach(function (op, i) {
-        var cls = "alt";
-        if (corrigida) {
-          if (i === q.a) cls += " certa";
-          else if (i === selecionada) cls += " errada";
-        } else if (i === selecionada) cls += " escolhida";
-        html += '<button class="' + cls + '" data-alt="' + i + '"' + (corrigida ? " disabled" : "") + '>' +
-          '<span class="letra">' + LETRAS[i] + '</span><span>' + op + '</span></button>';
-      });
-      if (corrigida) {
-        var acertou = selecionada === q.a;
-        html += '<div class="comentario visivel ' + (acertou ? "ok" : "bad") + '">' +
-          '<strong>' + (acertou ? "✓ Você acertou!" : "✗ Resposta certa: letra " + LETRAS[q.a] + ".") + '</strong><br />' + q.e + '</div>';
-      }
-      return html;
-    }
-
-    /* ---------- SIMULADO COMPLETO ---------- */
-    var sim = null;
-    function montarSimulado() {
-      var lista = [];
-      MATERIAS.forEach(function (m) {
-        var qs = embaralhar(questoesDa(m.id)).slice(0, m.qtdProva);
-        lista = lista.concat(qs);
-      });
-      return embaralhar(lista);
-    }
-    function formatarTempo(seg) {
-      var h = Math.floor(seg / 3600), m = Math.floor((seg % 3600) / 60), s = seg % 60;
-      function p(n) { return (n < 10 ? "0" : "") + n; }
-      return h + ":" + p(m) + ":" + p(s);
-    }
-    function iniciarSimulado() {
-      sim = { questoes: montarSimulado(), respostas: {}, atual: 0, tempo: 4 * 3600 + 30 * 60, timer: null, entregue: false };
-      sim.questoes.forEach(function (_, i) { sim.respostas[i] = null; });
-      $("sim-inicio").classList.add("escondido");
-      $("sim-resultado").classList.add("escondido");
-      $("sim-prova").classList.remove("escondido");
-      clearInterval(sim.timer);
-      sim.timer = setInterval(function () {
-        sim.tempo--;
-        atualizarBarraSim();
-        if (sim.tempo <= 0) entregarSimulado();
-      }, 1000);
-      mostrarQuestaoSim();
-    }
-    function atualizarBarraSim() {
-      var resp = Object.keys(sim.respostas).filter(function (k) { return sim.respostas[k] !== null; }).length;
-      $("sim-tempo").textContent = formatarTempo(Math.max(sim.tempo, 0));
-      $("sim-tempo").classList.toggle("urgente", sim.tempo <= 600);
-      $("sim-progresso").style.width = (resp / sim.questoes.length * 100) + "%";
-      $("sim-contagem").textContent = resp + "/" + sim.questoes.length + " respondidas";
-    }
-    function mostrarQuestaoSim() {
-      var q = sim.questoes[sim.atual];
-      $("sim-questao").innerHTML = '<div class="qmeta"><span>Questão ' + (sim.atual + 1) + ' de ' + sim.questoes.length + '</span></div>' +
-        htmlQuestao(q, sim.respostas[sim.atual], false).replace(/^<div class="qmeta">.*?<\/div>/, "");
-      $("sim-questao").querySelectorAll("[data-alt]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          sim.respostas[sim.atual] = parseInt(btn.getAttribute("data-alt"), 10);
-          mostrarQuestaoSim();
-        });
-      });
-      var mapa = "";
-      sim.questoes.forEach(function (_, i) {
-        mapa += '<button data-ir-q="' + i + '" class="' + (sim.respostas[i] !== null ? "respondida" : "") + (i === sim.atual ? " atual" : "") + '">' + (i + 1) + "</button>";
-      });
-      $("sim-mapa").innerHTML = mapa;
-      $("sim-mapa").querySelectorAll("[data-ir-q]").forEach(function (btn) {
-        btn.addEventListener("click", function () { sim.atual = parseInt(btn.getAttribute("data-ir-q"), 10); mostrarQuestaoSim(); });
-      });
-      $("sim-anterior").disabled = sim.atual === 0;
-      $("sim-proxima").disabled = sim.atual === sim.questoes.length - 1;
-      atualizarBarraSim();
-    }
-    function entregarSimulado() {
-      if (!sim || sim.entregue) return;
-      sim.entregue = true;
-      clearInterval(sim.timer);
-      var acertos = 0, porMateria = {};
-      sim.questoes.forEach(function (q, i) {
-        if (!porMateria[q.s]) porMateria[q.s] = { total: 0, acertos: 0 };
-        porMateria[q.s].total++;
-        if (sim.respostas[i] === q.a) { acertos++; porMateria[q.s].acertos++; }
-        if (sim.respostas[i] !== null) registrarResposta(q, sim.respostas[i] === q.a);
-        else adicionarErro(q);
-      });
-      prog.simulados++;
-      if (acertos > prog.melhorSimulado) prog.melhorSimulado = acertos;
-      registrarHistorico("Simulado completo (80 questões)", acertos, sim.questoes.length);
+Simulado completo (80 questões)", acertos, sim.questoes.length);
       salvarProg();
       var pontos = (acertos * 1.25).toFixed(2).replace(".", ",");
       var pct = Math.round(acertos / sim.questoes.length * 100);
@@ -625,21 +529,21 @@
       var feitos = Object.keys(flash.sabidos).length;
       $("flash-status").textContent = "Cartão " + (flash.atual + 1) + " de " + flash.ordem.length + " · " + feitos + " marcados como \"já sei\"";
     }
-    $("flash-card").addEventListener("click", function () { flash.virado = !flash.virado; mostrarFlash(); });
-    $("flash-proximo").addEventListener("click", function () { flash.atual = (flash.atual + 1) % flash.ordem.length; flash.virado = false; mostrarFlash(); });
-    $("flash-anterior").addEventListener("click", function () { flash.atual = (flash.atual - 1 + flash.ordem.length) % flash.ordem.length; flash.virado = false; mostrarFlash(); });
-    $("flash-sei").addEventListener("click", function () {
+    if ($("flash-card")) $("flash-card").addEventListener("click", function () { flash.virado = !flash.virado; mostrarFlash(); });
+    if ($("flash-proximo")) $("flash-proximo").addEventListener("click", function () { flash.atual = (flash.atual + 1) % flash.ordem.length; flash.virado = false; mostrarFlash(); });
+    if ($("flash-anterior")) $("flash-anterior").addEventListener("click", function () { flash.atual = (flash.atual - 1 + flash.ordem.length) % flash.ordem.length; flash.virado = false; mostrarFlash(); });
+    if ($("flash-sei")) $("flash-sei").addEventListener("click", function () {
       flash.sabidos[flash.ordem[flash.atual]] = true;
       salvarProg();
       flash.atual = (flash.atual + 1) % flash.ordem.length; flash.virado = false; mostrarFlash();
     });
-    $("flash-revisar").addEventListener("click", function () {
+    if ($("flash-revisar")) $("flash-revisar").addEventListener("click", function () {
       delete flash.sabidos[flash.ordem[flash.atual]];
       salvarProg();
       flash.atual = (flash.atual + 1) % flash.ordem.length; flash.virado = false; mostrarFlash();
     });
-    $("flash-embaralhar").addEventListener("click", function () { flash.ordem = embaralhar(flash.ordem); flash.atual = 0; flash.virado = false; mostrarFlash(); });
-    $("flash-reiniciar").addEventListener("click", function () { prog.flashSabidos = {}; flash.sabidos = prog.flashSabidos; salvarProg(); mostrarFlash(); });
+    if ($("flash-embaralhar")) $("flash-embaralhar").addEventListener("click", function () { flash.ordem = embaralhar(flash.ordem); flash.atual = 0; flash.virado = false; mostrarFlash(); });
+    if ($("flash-reiniciar")) $("flash-reiniciar").addEventListener("click", function () { prog.flashSabidos = {}; flash.sabidos = prog.flashSabidos; salvarProg(); mostrarFlash(); });
 
     /* ---------- REDAÇÃO ---------- */
     var TEMAS_REDACAO = [
@@ -969,11 +873,7 @@
 
     /* ---------- Inicialização ---------- */
     montarCardsTreino();
-    montarEstudo();
-    montarVideos();
-    montarFlash();
     atualizarStats();
-    atualizarPainelHoje();
     </script>
   </body>
 </html>

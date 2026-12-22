@@ -1,23 +1,4 @@
-a branca", "Poder de polícia não é função só da PM: é de toda a Administração (fiscais, vigilância sanitária etc.)"] },
-        { te: "USO é o exercício regular do poder dentro da lei. ABUSO DE PODER é o gênero, com duas espécies: EXCESSO DE PODER — o agente atua FORA dos limites de sua competência (ex.: autoridade aplica pena maior que a legal ou invade atribuição de outro órgão) — vício de COMPETÊNCIA; e DESVIO DE FINALIDADE (ou desvio de poder) — o agente atua dentro da competência, mas com finalidade DIVERSA da prevista em lei ou do interesse público (ex.: remove servidor para persegui-lo) — vício de FINALIDADE. Ambos tornam o ato INVÁLIDO (anulável), geram responsabilidade do agente e podem configurar crime de abuso de autoridade (Lei 13.869/2019) e improbidade (Lei 8.429/1992).\nDistinção prática: no excesso, o problema é o 'QUANTO/ONDE' (ultrapassou a competência); no desvio, é o 'PARA QUÊ' (usou o poder para fim estranho). Ato praticado com abuso é nulo/anulável — não é revogável, porque revogação pressupõe ato válido.\nA omissão também pode ser abusiva quando há dever legal de agir (a Lei de Abuso de Autoridade tipifica condutas omissivas e comissivas de autoridades, incluídos os militares, em situações como prisões ilegais, constrangimentos e uso indevido de algemas — Súmula Vinculante 11).",
-          ex: "Chefe que, competente para punir, demite o subordinado por vingança pessoal: DESVIO de finalidade (competência ok, fim errado). Chefe que aplica pena que a lei reserva a outra autoridade: EXCESSO de poder. A pergunta 'qual o vício?' se resolve perguntando onde está o defeito.",
-          qu: ["Excesso = fora da competência · Desvio = finalidade diversa da lei", "Abuso invalida o ato (anulação), não se revoga ato abusivo", "Abuso pode gerar: anulação + responsabilidade civil/penal/administrativa", "Lei 13.869/2019 = abuso de autoridade (crime)"],
-          pe: ["Desvio de finalidade não exige sair da competência — é justamente o contrário", "Excesso de poder não é 'punição severa demais dentro da lei': é atuar além dos limites legais", "SV 11: algemas só em casos excepcionais, com justificativa escrita"] },
-        { te: "REGIME JURÍDICO dos agentes públicos: CARGO público (regime ESTATUTÁRIO, lei própria — ex.: Lei 8.112/1990 federal; na Bahia, o Estatuto estadual e, para PMs, a Lei 7.990/2001), EMPREGO público (regime CELETISTA, em empresas públicas e sociedades de economia mista) e FUNÇÃO (atribuição sem cargo — ex.: função de confiança e cargos em comissão, de livre nomeação e exoneração).\nPROVIMENTO é o preenchimento do cargo: originário = NOMEAÇÃO (primeira investidura, por concurso ou em comissão). Derivados: PROMOÇÃO, READAPTAÇÃO (cargo compatível com limitação física/mental), REVERSÃO (retorno do aposentado), REINTEGRAÇÃO (retorno do demitido invalidado, com ressarcimento de todas as vantagens) e RECONDUÇÃO (retorno ao cargo anterior por inabilitação em estágio probatório ou reintegração do anterior ocupante). VACÂNCIA (o cargo fica vago): exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento.\nREMOÇÃO é deslocamento do servidor dentro do quadro, com ou sem mudança de sede — NÃO é provimento nem vacância (é a troca que a FCC já cobrou duas vezes). REDISTRIBUIÇÃO é o deslocamento do CARGO. Estágio probatório (3 anos, acompanhando a estabilidade) e avaliação de desempenho completam o bloco.",
-          ex: "'Remoção é forma de provimento' — ERRADA, e já caiu assim. Provimento preenche cargo vago; remoção movimenta servidor entre lotações. Outro par: reintegração volta COM ressarcimento; recondução volta SEM (retorno ao cargo de origem).",
-          qu: ["Provimento: nomeação, promoção, readaptação, reversão, reintegração, recondução", "Remoção NÃO é provimento nem vacância", "Reintegração = demissão invalidada + ressarcimento integral", "Cargo = estatutário · Emprego = CLT · Comissão = livre nomeação"],
-          pe: ["Promoção é provimento E vacância ao mesmo tempo (sai de um cargo e entra em outro)", "Readaptação é por limitação de capacidade, não é punição", "Reversão é do APOSENTADO que retorna (por interesse da Administração ou cessada a invalidez)"] },
-        { te: "O ESTATUTO DOS POLICIAIS MILITARES DA BAHIA (Lei estadual 7.990/2001) rege a PMBA e o CBM-BA. O edital cobra os arts. 1º a 59: disposições preliminares, hierarquia e disciplina, ingresso, provimento e a parte inicial de direitos e deveres. Base institucional (art. 2º e seguintes): a Polícia Militar é instituição permanente, força auxiliar e reserva do Exército, organizada com base na HIERARQUIA e na DISCIPLINA, destinada à polícia ostensiva e à preservação da ordem pública.\nHIERARQUIA: ordenação da autoridade em níveis (postos para oficiais — de aspirante a coronel; graduações para praças — de soldado a subtenente), com círculos hierárquicos e precedência pela antiguidade. DISCIPLINA: observância rigorosa das leis, regulamentos e ordens. Ingresso: concurso público, com requisitos de idade, escolaridade, altura, CNH e idoneidade, seguido de curso de formação (o aluno é praça especial). O ART. 12 traz as formas de provimento no âmbito militar estadual — ponto de repetição em prova: leia o artigo na íntegra e compare com as formas civis (a lógica é a mesma: nomeação como provimento originário).\nMétodo: leia os arts. 1º a 59 duas vezes — uma corrida, outra grifando números, prazos e requisitos. O Estatuto é texto curto e de altíssimo retorno: questões literais saem dele.",
-          ex: "Como cai: a banca reproduz um dispositivo do Estatuto trocando um termo (idade, forma de provimento, conceito de hierarquia) e pede o julgamento. Quem leu o texto de lei reconhece a troca; quem só leu resumo, chuta. Por isso a leitura integral dos arts. 1º–59 é inegociável nesta matéria.",
-          qu: ["Lei 7.990/2001 = Estatuto dos PMs da Bahia (PMBA e CBM-BA)", "Base: hierarquia e disciplina · PM = força auxiliar e reserva do Exército", "Edital cobra os arts. 1º a 59 — com destaque ao art. 12 (provimento)", "Postos = oficiais · Graduações = praças"],
-          pe: ["Estatuto é lei ESTADUAL (7.990/2001), não federal", "Hierarquia não é 'respeito genérico': é ordenação legal de autoridade por postos/graduações", "Aluno do curso de formação já é militar (praça especial), com deveres do Estatuto"] }
-      ],
-      penal: [
-        { te: "CRIME, na teoria adotada pela FCC (conceito analítico), é FATO TÍPICO, ILÍCITO (antijurídico) e CULPÁVEL. Fato típico compõe-se de: CONDUTA (ação ou omissão voluntária), RESULTADO (nos crimes materiais), NEXO CAUSAL (ligação conduta–resultado, art. 13 do CP: causa é a ação sem a qual o resultado não teria ocorrido; a superveniência de causa relativamente independente pode romper o nexo) e TIPICIDADE (adequação ao tipo penal, incluída a tipicidade conglobante). Crimes formais consumam-se com a conduta, independentemente do resultado naturalístico; os de mera conduta não têm resultado.\nCONSUMAÇÃO (art. 14, I): quando se reúnem todos os elementos do tipo. TENTATIVA (art. 14, II): iniciada a execução, o crime não se consuma por circunstâncias ALHEIAS à vontade do agente — pena do crime consumado REDUZIDA DE 1 A 2/3. Iter criminis: cogitação (impunível) → preparação (em regra impunível) → execução → consumação → exaurimento. Crime doloso (quis ou assumiu o risco — dolo direto e eventual) × culposo (imprudência, negligência ou imperícia, só punível quando previsto em lei).\nTempo e lugar do crime: o CP adota a teoria da ATIVIDADE para o tempo (considera-se praticado quando da ação/omissão) e da UBIQUIDADE para o lugar (onde ocorreu a ação ou onde se produziu/deveria produzir-se o resultado). Lei penal no tempo: não retroage, salvo para beneficiar o réu (novatio legis in melius); lei excepcional/temporária é ultrativa.",
-          ex: "Agente dispara para matar, a vítima é socorrida e sobrevive: TENTATIVA de homicídio (execução iniciada, resultado impedido por circunstância alheia à vontade), com redução de 1 a 2/3. Se ele, podendo continuar, desiste por vontade própria, muda o instituto: é desistência voluntária (tópico seguinte).",
-          qu: ["Crime = fato típico + ilícito + culpável", "Tentativa: art. 14, II, redução de 1 a 2/3", "Tempo do crime = atividade · Lugar = ubiquidade", "Cogitação e (em regra) preparação não se punem"],
-          pe: ["Redução da tentativa é de 1 a 2/3 — não confunda com o arrependimento posterior (mesma fração, outro instituto)", "Dolo eventual = assumiu o risco; culpa consciente = previu, mas confiou que não ocorreria", "Crime formal se consuma sem resultado naturalístico (ex.: concussão ao exigir)"] },
-        { te: "DESISTÊNCIA VOLUNTÁRIA e ARREPENDIMENTO EFICAZ (art. 15): dentro da tentativa, o agente, VOLUNTARIAMENTE, desiste de prosseguir na execução (desistência) ou impede que o resultado se produza (arrependimento eficaz) — responde SOMENTE pelos atos já praticados (ex.: desistiu de matar após ferir: responde por lesão corporal). Não basta o medo momentâneo ou a impossibilidade: a desistência deve ser voluntária (não precisa ser espontânea/motivada por remorso — basta não ser coagida).\nARREPENDIMENTO POSTERIOR (art. 16): nos crimes cometidos SEM violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa ATÉ O RECEBIMENTO DA DENÚNCIA ou da queixa, por ato voluntário do agente, a pena é reduzida de 1 A 2/3. Requisitos cumulativos: crime sem violência/grave ameaça, reparação integral, prazo (recebimento — não oferecimento) e voluntariedade. É causa de diminuição, não exclui o crime.\nCRIME IMPOSSÍVEL (art. 17): não se pune a tentativa quando, por ineficácia ABSOLUTA do meio ou absoluta impropriedade do objeto, é impossível consumar-se o crime (ex.: tentar matar com água achando ser veneno inócuo; atirar em cadáver). Se a ineficácia é apenas RELATIVA (arma que falhou, dose insuficiente), há tentativa punível.",
+or remorso — basta não ser coagida).\nARREPENDIMENTO POSTERIOR (art. 16): nos crimes cometidos SEM violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa ATÉ O RECEBIMENTO DA DENÚNCIA ou da queixa, por ato voluntário do agente, a pena é reduzida de 1 A 2/3. Requisitos cumulativos: crime sem violência/grave ameaça, reparação integral, prazo (recebimento — não oferecimento) e voluntariedade. É causa de diminuição, não exclui o crime.\nCRIME IMPOSSÍVEL (art. 17): não se pune a tentativa quando, por ineficácia ABSOLUTA do meio ou absoluta impropriedade do objeto, é impossível consumar-se o crime (ex.: tentar matar com água achando ser veneno inócuo; atirar em cadáver). Se a ineficácia é apenas RELATIVA (arma que falhou, dose insuficiente), há tentativa punível.",
           ex: "Três casos, três institutos: (a) atirou, errou e, podendo atirar de novo, foi embora por decisão própria → desistência voluntária (responde pela lesão, se houve). (b) Furtou e devolveu o bem antes do recebimento da denúncia → arrependimento posterior (redução de 1 a 2/3). (c) 'Envenenou' com açúcar → crime impossível (não pune a tentativa).",
           qu: ["Art. 15: responde só pelos atos já praticados", "Art. 16: sem violência/grave ameaça + reparação até o RECEBIMENTO da denúncia → −1 a 2/3", "Art. 17: meio/objeto ABSOLUTAMENTE impróprio = crime impossível", "Desistência voluntária interrompe a tentativa por vontade do agente"],
           pe: ["Arrependimento posterior é até o RECEBIMENTO da denúncia, não até a sentença", "Fuga por chegada da polícia NÃO é desistência voluntária", "Ineficácia relativa (arma falhou) = tentativa punível, não crime impossível"] },
@@ -314,24 +295,120 @@ a branca", "Poder de polícia não é função só da PM: é de toda a Administr
       return QUESTOES.filter(function (q) { return q.s === materiaId; });
     }
     function atualizarStats() {
-      $("stat-respondidas").textContent = prog.respondidas;
-      $("stat-acerto").textContent = prog.respondidas ? Math.round(prog.acertos / prog.respondidas * 100) + "%" : "—";
-      $("stat-banco").textContent = QUESTOES.length;
+      var sr = $("stat-respondidas"), sa = $("stat-acerto"), sb = $("stat-banco");
+      if (sr) sr.textContent = prog.respondidas;
+      if (sa) sa.textContent = prog.respondidas ? Math.round(prog.acertos / prog.respondidas * 100) + "%" : "—";
+      if (sb) sb.textContent = QUESTOES.length;
       var sf = $("stat-flash");
       if (sf && typeof FLASHCARDS !== "undefined") sf.textContent = FLASHCARDS.length;
     }
 
     /* ---------- Navegação ---------- */
     function irPara(view) {
+      if (["simulado", "relampago", "treino"].indexOf(view) === -1) view = "simulado";
       var botoes = document.querySelectorAll("#abas button");
       botoes.forEach(function (b) { b.classList.toggle("ativa", b.getAttribute("data-view") === view); });
       document.querySelectorAll(".view").forEach(function (v) { v.classList.toggle("ativa", v.id === "view-" + view); });
-      if (view === "plano" && typeof renderPlano === "function") renderPlano();
-      if (view === "progresso" && typeof renderProgresso === "function") renderProgresso();
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
     document.querySelectorAll("#abas button").forEach(function (b) {
       b.addEventListener("click", function () { irPara(b.getAttribute("data-view")); });
     });
     document.querySelectorAll("[data-ir]").forEach(function (b) {
-      b.addEventListener("click", function ()
+      b.addEventListener("click", function () { irPara(b.getAttribute("data-ir")); });
+    });
+
+    /* ---------- Render de uma questão ---------- */
+    function htmlQuestao(q, selecionada, corrigida) {
+      var html = '<div class="qmeta"><span>' + materia(q.s).nome + ' · ' + q.t + '</span></div>';
+      html += '<div class="enunciado">' + q.q + '</div>';
+      q.o.forEach(function (op, i) {
+        var cls = "alt";
+        if (corrigida) {
+          if (i === q.a) cls += " certa";
+          else if (i === selecionada) cls += " errada";
+        } else if (i === selecionada) cls += " escolhida";
+        html += '<button class="' + cls + '" data-alt="' + i + '"' + (corrigida ? " disabled" : "") + '>' +
+          '<span class="letra">' + LETRAS[i] + '</span><span>' + op + '</span></button>';
+      });
+      if (corrigida) {
+        var acertou = selecionada === q.a;
+        html += '<div class="comentario visivel ' + (acertou ? "ok" : "bad") + '">' +
+          '<strong>' + (acertou ? "✓ Você acertou!" : "✗ Resposta certa: letra " + LETRAS[q.a] + ".") + '</strong><br />' + q.e + '</div>';
+      }
+      return html;
+    }
+
+    /* ---------- SIMULADO COMPLETO ---------- */
+    var sim = null;
+    function montarSimulado() {
+      var lista = [];
+      MATERIAS.forEach(function (m) {
+        var qs = embaralhar(questoesDa(m.id)).slice(0, m.qtdProva);
+        lista = lista.concat(qs);
+      });
+      return embaralhar(lista);
+    }
+    function formatarTempo(seg) {
+      var h = Math.floor(seg / 3600), m = Math.floor((seg % 3600) / 60), s = seg % 60;
+      function p(n) { return (n < 10 ? "0" : "") + n; }
+      return h + ":" + p(m) + ":" + p(s);
+    }
+    function iniciarSimulado() {
+      sim = { questoes: montarSimulado(), respostas: {}, atual: 0, tempo: 4 * 3600 + 30 * 60, timer: null, entregue: false };
+      sim.questoes.forEach(function (_, i) { sim.respostas[i] = null; });
+      $("sim-inicio").classList.add("escondido");
+      $("sim-resultado").classList.add("escondido");
+      $("sim-prova").classList.remove("escondido");
+      clearInterval(sim.timer);
+      sim.timer = setInterval(function () {
+        sim.tempo--;
+        atualizarBarraSim();
+        if (sim.tempo <= 0) entregarSimulado();
+      }, 1000);
+      mostrarQuestaoSim();
+    }
+    function atualizarBarraSim() {
+      var resp = Object.keys(sim.respostas).filter(function (k) { return sim.respostas[k] !== null; }).length;
+      $("sim-tempo").textContent = formatarTempo(Math.max(sim.tempo, 0));
+      $("sim-tempo").classList.toggle("urgente", sim.tempo <= 600);
+      $("sim-progresso").style.width = (resp / sim.questoes.length * 100) + "%";
+      $("sim-contagem").textContent = resp + "/" + sim.questoes.length + " respondidas";
+    }
+    function mostrarQuestaoSim() {
+      var q = sim.questoes[sim.atual];
+      $("sim-questao").innerHTML = '<div class="qmeta"><span>Questão ' + (sim.atual + 1) + ' de ' + sim.questoes.length + '</span></div>' +
+        htmlQuestao(q, sim.respostas[sim.atual], false).replace(/^<div class="qmeta">.*?<\/div>/, "");
+      $("sim-questao").querySelectorAll("[data-alt]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          sim.respostas[sim.atual] = parseInt(btn.getAttribute("data-alt"), 10);
+          mostrarQuestaoSim();
+        });
+      });
+      var mapa = "";
+      sim.questoes.forEach(function (_, i) {
+        mapa += '<button data-ir-q="' + i + '" class="' + (sim.respostas[i] !== null ? "respondida" : "") + (i === sim.atual ? " atual" : "") + '">' + (i + 1) + "</button>";
+      });
+      $("sim-mapa").innerHTML = mapa;
+      $("sim-mapa").querySelectorAll("[data-ir-q]").forEach(function (btn) {
+        btn.addEventListener("click", function () { sim.atual = parseInt(btn.getAttribute("data-ir-q"), 10); mostrarQuestaoSim(); });
+      });
+      $("sim-anterior").disabled = sim.atual === 0;
+      $("sim-proxima").disabled = sim.atual === sim.questoes.length - 1;
+      atualizarBarraSim();
+    }
+    function entregarSimulado() {
+      if (!sim || sim.entregue) return;
+      sim.entregue = true;
+      clearInterval(sim.timer);
+      var acertos = 0, porMateria = {};
+      sim.questoes.forEach(function (q, i) {
+        if (!porMateria[q.s]) porMateria[q.s] = { total: 0, acertos: 0 };
+        porMateria[q.s].total++;
+        if (sim.respostas[i] === q.a) { acertos++; porMateria[q.s].acertos++; }
+        if (sim.respostas[i] !== null) registrarResposta(q, sim.respostas[i] === q.a);
+        else adicionarErro(q);
+      });
+      prog.simulados++;
+      if (acertos > prog.melhorSimulado) prog.melhorSimulado = acertos;
+      registrarHistorico("
