@@ -1,879 +1,111 @@
-Simulado completo (80 questões)", acertos, sim.questoes.length);
-      salvarProg();
-      var pontos = (acertos * 1.25).toFixed(2).replace(".", ",");
-      var pct = Math.round(acertos / sim.questoes.length * 100);
-      var situacao = acertos >= 60 ? "Acima da meta de treino (60+ acertos). Continue subindo!" :
-                     acertos >= 48 ? "Você passou do mínimo do edital (48 acertos), mas o corte real de 2023 foi bem maior. Bora treinar!" :
-                     "Abaixo do mínimo do edital (48 acertos). Use o treino por matéria e a área de estudo para fechar os buracos.";
-      var html = '<div class="card placar"><div class="rot">Seu resultado no simulado completo</div>' +
-        '<div class="pct">' + pct + '%</div>' +
-        '<div class="situacao">' + acertos + ' acertos de ' + sim.questoes.length + ' · ' + pontos + ' pontos de 100</div>' +
-        '<p style="color:var(--muted);max-width:560px;margin:10px auto 0">' + situacao + '</p>' +
-        '<div class="acoes" style="justify-content:center"><button class="btn ouro" id="btn-novo-sim">Fazer outro simulado</button>' +
-        '<button class="btn zap" id="btn-zap-sim">Compartilhar no WhatsApp</button>' +
-        '<button class="btn fantasma" id="btn-ir-treino">Treinar matérias fracas</button></div></div>';
-      html += '<div class="card mt"><h3>Acerto por matéria</h3><table><thead><tr><th>Matéria</th><th class="num">Acertos</th><th class="num">Acerto</th><th class="col-barra"></th></tr></thead><tbody>';
-      MATERIAS.forEach(function (m) {
-        var d = porMateria[m.id]; if (!d) return;
-        var p = Math.round(d.acertos / d.total * 100);
-        html += '<tr><td>' + m.nome + '</td><td class="num">' + d.acertos + '/' + d.total + '</td><td class="num">' + p + '%</td>' +
-          '<td class="col-barra"><div class="barra-mini"><div style="width:' + p + '%"></div></div></td></tr>';
-      });
-      html += '</tbody></table></div>';
-      html += '<h2 class="mt">Gabarito comentado</h2>';
-      sim.questoes.forEach(function (q, i) {
-        var r = sim.respostas[i];
-        var status = r === null ? '<span class="bad-tx">Não respondida</span>' : (r === q.a ? '<span class="ok-tx">✓ Você acertou</span>' : '<span class="bad-tx">✗ Você marcou ' + LETRAS[r] + '</span>');
-        html += '<div class="revisao-item"><div class="qmeta" style="color:var(--muted);font-size:.88rem">Questão ' + (i + 1) + ' · ' + materia(q.s).nome + ' · ' + q.t + '</div>' +
-          '<div class="enunciado">' + q.q + '</div>' +
-          '<div class="resp">' + status + ' · Resposta certa: <strong>' + LETRAS[q.a] + ') ' + q.o[q.a] + '</strong></div>' +
-          '<div class="exp">' + q.e + '</div></div>';
-      });
-      $("sim-prova").classList.add("escondido");
-      var res = $("sim-resultado");
-      res.innerHTML = html;
-      res.classList.remove("escondido");
-      $("btn-novo-sim").addEventListener("click", iniciarSimulado);
-      $("btn-ir-treino").addEventListener("click", function () { irPara("treino"); });
-      $("btn-zap-sim").addEventListener("click", function () {
-        var texto = "Fiz o simulado completo de Soldado PM-BA (80 questões, estilo FCC) e acertei " + pct + "% — " +
-          acertos + " de " + sim.questoes.length + " questões (" + pontos + " pontos de 100). " +
-          "A meta de aprovação é 60+ acertos. Treine também no Curso Preparatório PMBA e me conta seu resultado!";
-        window.open("https://wa.me/?text=" + encodeURIComponent(texto), "_blank");
-      });
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-    $("btn-iniciar-sim").addEventListener("click", iniciarSimulado);
-    $("btn-entregar-sim").addEventListener("click", entregarSimulado);
-    $("sim-anterior").addEventListener("click", function () { if (sim.atual > 0) { sim.atual--; mostrarQuestaoSim(); } });
-    $("sim-proxima").addEventListener("click", function () { if (sim.atual < sim.questoes.length - 1) { sim.atual++; mostrarQuestaoSim(); } });
-
-    /* ---------- SIMULADO RELÂMPAGO ---------- */
-    var rel = null;
-    function formatarTempoCurto(seg) {
-      var m = Math.floor(seg / 60), s = seg % 60;
-      return m + ":" + (s < 10 ? "0" : "") + s;
-    }
-    function iniciarRelampago() {
-      var pool = embaralhar(QUESTOES.slice()).slice(0, 10);
-      rel = { questoes: pool, respostas: {}, atual: 0, tempo: 15 * 60, timer: null, entregue: false };
-      rel.questoes.forEach(function (_, i) { rel.respostas[i] = null; });
-      $("rel-inicio").classList.add("escondido");
-      $("rel-resultado").classList.add("escondido");
-      $("rel-prova").classList.remove("escondido");
-      clearInterval(rel.timer);
-      rel.timer = setInterval(function () {
-        rel.tempo--;
-        atualizarBarraRel();
-        if (rel.tempo <= 0) entregarRelampago();
-      }, 1000);
-      mostrarQuestaoRel();
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-    function atualizarBarraRel() {
-      if (!rel) return;
-      var resp = Object.keys(rel.respostas).filter(function (k) { return rel.respostas[k] !== null; }).length;
-      $("rel-tempo").textContent = formatarTempoCurto(Math.max(rel.tempo, 0));
-      $("rel-tempo").classList.toggle("urgente", rel.tempo <= 120);
-      $("rel-progresso").style.width = (resp / rel.questoes.length * 100) + "%";
-      $("rel-contagem").textContent = resp + "/" + rel.questoes.length + " respondidas";
-    }
-    function mostrarQuestaoRel() {
-      var q = rel.questoes[rel.atual];
-      $("rel-questao").innerHTML = '<div class="qmeta"><span>Questão ' + (rel.atual + 1) + ' de ' + rel.questoes.length + '</span></div>' +
-        htmlQuestao(q, rel.respostas[rel.atual], false).replace(/^<div class="qmeta">.*?<\/div>/, "");
-      $("rel-questao").querySelectorAll("[data-alt]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          rel.respostas[rel.atual] = parseInt(btn.getAttribute("data-alt"), 10);
-          mostrarQuestaoRel();
-        });
-      });
-      var mapa = "";
-      rel.questoes.forEach(function (_, i) {
-        mapa += '<button data-rel-q="' + i + '" class="' + (rel.respostas[i] !== null ? "respondida" : "") + (i === rel.atual ? " atual" : "") + '">' + (i + 1) + "</button>";
-      });
-      $("rel-mapa").innerHTML = mapa;
-      $("rel-mapa").querySelectorAll("[data-rel-q]").forEach(function (btn) {
-        btn.addEventListener("click", function () { rel.atual = parseInt(btn.getAttribute("data-rel-q"), 10); mostrarQuestaoRel(); });
-      });
-      $("rel-anterior").disabled = rel.atual === 0;
-      $("rel-proxima").disabled = rel.atual === rel.questoes.length - 1;
-      atualizarBarraRel();
-    }
-    function entregarRelampago() {
-      if (!rel || rel.entregue) return;
-      rel.entregue = true;
-      clearInterval(rel.timer);
-      var acertos = 0;
-      rel.questoes.forEach(function (q, i) {
-        if (rel.respostas[i] === q.a) acertos++;
-        if (rel.respostas[i] !== null) registrarResposta(q, rel.respostas[i] === q.a);
-        else adicionarErro(q);
-      });
-      prog.relampagos++;
-      registrarHistorico("Simulado relâmpago (10 questões)", acertos, rel.questoes.length);
-      salvarProg();
-      var pct = Math.round(acertos / rel.questoes.length * 100);
-      var msg = acertos >= 8 ? "Ritmo de aprovado! Se mantiver isso nas 80 questões, a farda vem." :
-                acertos >= 5 ? "Bom aquecimento. Corrija as erradas abaixo e treine as matérias delas." :
-                "Relâmpago serve para isso: achar os buracos. Leia o gabarito comentado e passe na área de estudo.";
-      var html = '<div class="card placar"><div class="rot">Seu resultado no simulado relâmpago</div>' +
-        '<div class="pct">' + pct + '%</div>' +
-        '<div class="situacao">' + acertos + ' acertos de ' + rel.questoes.length + '</div>' +
-        '<p style="color:var(--muted);max-width:520px;margin:10px auto 0">' + msg + '</p>' +
-        '<div class="acoes" style="justify-content:center"><button class="btn ouro" id="btn-novo-rel">Outro relâmpago</button>' +
-        '<button class="btn zap" id="btn-zap-rel">Compartilhar no WhatsApp</button>' +
-        '<button class="btn fantasma" id="btn-rel-sim">Fazer o completo (80Q)</button></div></div>';
-      html += '<h2 class="mt">Gabarito comentado</h2>';
-      rel.questoes.forEach(function (q, i) {
-        var r = rel.respostas[i];
-        var status = r === null ? '<span class="bad-tx">Não respondida</span>' : (r === q.a ? '<span class="ok-tx">✓ Você acertou</span>' : '<span class="bad-tx">✗ Você marcou ' + LETRAS[r] + '</span>');
-        html += '<div class="revisao-item"><div class="qmeta" style="color:var(--muted);font-size:.88rem">Questão ' + (i + 1) + ' · ' + materia(q.s).nome + ' · ' + q.t + '</div>' +
-          '<div class="enunciado">' + q.q + '</div>' +
-          '<div class="resp">' + status + ' · Resposta certa: <strong>' + LETRAS[q.a] + ') ' + q.o[q.a] + '</strong></div>' +
-          '<div class="exp">' + q.e + '</div></div>';
-      });
-      $("rel-prova").classList.add("escondido");
-      var res = $("rel-resultado");
-      res.innerHTML = html;
-      res.classList.remove("escondido");
-      $("btn-novo-rel").addEventListener("click", iniciarRelampago);
-      $("btn-rel-sim").addEventListener("click", function () { irPara("simulado"); });
-      $("btn-zap-rel").addEventListener("click", function () {
-        var texto = "Fiz o simulado relâmpago de Soldado PM-BA (10 questões, estilo FCC) e acertei " + pct + "% — " +
-          acertos + " de " + rel.questoes.length + ". Desafio você a fazer melhor no Curso Preparatório PMBA!";
-        window.open("https://wa.me/?text=" + encodeURIComponent(texto), "_blank");
-      });
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-    $("btn-iniciar-rel").addEventListener("click", iniciarRelampago);
-    $("btn-entregar-rel").addEventListener("click", entregarRelampago);
-    $("rel-anterior").addEventListener("click", function () { if (rel && rel.atual > 0) { rel.atual--; mostrarQuestaoRel(); } });
-    $("rel-proxima").addEventListener("click", function () { if (rel && rel.atual < rel.questoes.length - 1) { rel.atual++; mostrarQuestaoRel(); } });
-
-    /* ---------- TREINO POR MATÉRIA ---------- */
-    var treino = null;
-    function montarCardsTreino() {
-      $("treino-materias").innerHTML = MATERIAS.map(function (m) {
-        var tagCls = m.prioridade === "Alta" ? "alta" : (m.prioridade.indexOf("Média") === 0 ? "media" : "");
-        return '<button class="card materia-card" data-treino="' + m.id + '"><h3>' + m.nome + '</h3>' +
-          '<p class="qtd">' + questoesDa(m.id).length + ' questões no banco · ' + m.qtdProva + ' na prova</p>' +
-          '<span class="tag ' + tagCls + '">Prioridade ' + m.prioridade + '</span></button>';
-      }).join("");
-      document.querySelectorAll("[data-treino]").forEach(function (b) {
-        b.addEventListener("click", function () { iniciarTreino(b.getAttribute("data-treino")); });
-      });
-    }
-    function iniciarTreino(materiaId) {
-      treino = { materia: materiaId, questoes: embaralhar(questoesDa(materiaId)).slice(0, 10), atual: 0, acertos: 0, respondeu: false };
-      $("treino-inicio").classList.add("escondido");
-      $("treino-resultado").classList.add("escondido");
-      $("treino-prova").classList.remove("escondido");
-      $("treino-titulo").textContent = materia(materiaId).nome;
-      mostrarQuestaoTreino();
-    }
-    function mostrarQuestaoTreino() {
-      var q = treino.questoes[treino.atual];
-      treino.respondeu = false;
-      $("treino-questao").innerHTML = '<div class="qmeta"><span>Questão ' + (treino.atual + 1) + ' de ' + treino.questoes.length + '</span><span>Acertos: ' + treino.acertos + '</span></div>' +
-        htmlQuestao(q, null, false).replace(/^<div class="qmeta">.*?<\/div>/, "");
-      $("treino-progresso").style.width = (treino.atual / treino.questoes.length * 100) + "%";
-      $("treino-contagem").textContent = (treino.atual + 1) + "/" + treino.questoes.length;
-      $("treino-proxima").classList.add("escondido");
-      $("treino-questao").querySelectorAll("[data-alt]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          if (treino.respondeu) return;
-          treino.respondeu = true;
-          var esc = parseInt(btn.getAttribute("data-alt"), 10);
-          if (esc === q.a) treino.acertos++;
-          registrarResposta(q, esc === q.a);
-          $("treino-questao").innerHTML = '<div class="qmeta"><span>Questão ' + (treino.atual + 1) + ' de ' + treino.questoes.length + '</span><span>Acertos: ' + treino.acertos + '</span></div>' +
-            htmlQuestao(q, esc, true).replace(/^<div class="qmeta">.*?<\/div>/, "");
-          var prox = $("treino-proxima");
-          prox.textContent = treino.atual === treino.questoes.length - 1 ? "Ver resultado →" : "Próxima questão →";
-          prox.classList.remove("escondido");
-        });
-      });
-    }
-    $("treino-proxima").addEventListener("click", function () {
-      if (treino.atual < treino.questoes.length - 1) { treino.atual++; mostrarQuestaoTreino(); }
-      else {
-        prog.treinos++;
-        registrarHistorico("Treino — " + materia(treino.materia).nome, treino.acertos, treino.questoes.length);
-        salvarProg();
-        var pct = Math.round(treino.acertos / treino.questoes.length * 100);
-        $("treino-prova").classList.add("escondido");
-        var res = $("treino-resultado");
-        res.innerHTML = '<div class="card placar"><div class="rot">Treino de ' + materia(treino.materia).nome + '</div>' +
-          '<div class="pct">' + pct + '%</div>' +
-          '<div class="situacao">' + treino.acertos + ' acertos de ' + treino.questoes.length + '</div>' +
-          '<p style="color:var(--muted)">' + (pct >= 75 ? "Nível de aprovação! Mantenha o ritmo e revise os comentários." : pct >= 50 ? "Bom começo. Refaça o treino e leia os resumos da área de estudo." : "Matéria em construção: passe na área de estudo, revise os tópicos e tente de novo.") + '</p>' +
-          '<div class="acoes" style="justify-content:center"><button class="btn ouro" id="btn-refazer-treino">Refazer treino</button>' +
-          '<button class="btn fantasma" id="btn-outra-materia">Outra matéria</button></div></div>';
-        res.classList.remove("escondido");
-        $("btn-refazer-treino").addEventListener("click", function () { iniciarTreino(treino.materia); });
-        $("btn-outra-materia").addEventListener("click", function () {
-          res.classList.add("escondido");
-          $("treino-inicio").classList.remove("escondido");
-        });
+); entregar(true); }
+          }, 1000);
+        }
+        window.scrollTo(0, 0);
       }
+      function entregar(automatico) {
+        if (!estado.numeros.length) return;
+        var emBranco = estado.numeros.filter(function (n) { return !estado.respostas[n] && GABARITO.charAt(n - 1) !== "T"; }).length;
+        if (!automatico && emBranco > 0 && !window.confirm(emBranco + " questão(ões) em branco. Entregar e corrigir assim mesmo?")) return;
+        pararTimer();
+        var acertos = 0;
+        var porMateria = {};
+        var linhas = "";
+        estado.numeros.forEach(function (n) {
+          var gab = GABARITO.charAt(n - 1);
+          var sua = estado.respostas[n] || "—";
+          var mat = materiaDaQuestao(n);
+          var nomeMat = mat ? mat.nome : "";
+          if (!porMateria[nomeMat]) porMateria[nomeMat] = { acertos: 0, total: 0 };
+          porMateria[nomeMat].total++;
+          var anulada = gab === "T";
+          var certa = anulada || sua === gab;
+          if (certa) { acertos++; porMateria[nomeMat].acertos++; }
+          linhas += '<div class="revisao-linha ' + (anulada ? "anulada" : certa ? "ok" : "") + '">' +
+            "<strong>Q" + n + "</strong><span>" + nomeMat + "</span>" +
+            "<span>Sua resposta: <strong>" + sua + "</strong></span>" +
+            "<span>Gabarito oficial: <strong>" + (anulada ? "T (anulada)" : gab) + "</strong></span>" +
+            (anulada ? '<span class="selo-anulada">ponto para todos ✓</span>'
+                     : certa ? '<span class="ok-tx">Acertou ✓</span>' : '<span class="bad-tx">Errou ✗</span>') +
+            "</div>";
+        });
+        var total = estado.numeros.length;
+        var pct = Math.round((acertos / total) * 100);
+        var tabela = '<table class="por-materia"><tr><th>Matéria</th><th>Acertos</th><th>%</th></tr>';
+        MATERIAS.forEach(function (m) {
+          var pm = porMateria[m.nome];
+          if (!pm) return;
+          tabela += "<tr><td>" + m.nome + "</td><td>" + pm.acertos + "/" + pm.total + "</td><td>" +
+            Math.round((pm.acertos / pm.total) * 100) + "%</td></tr>";
+        });
+        tabela += "</table>";
+        var pontos = cfg.pontos ? "<p><strong>" + (acertos * 1.25).toFixed(2).replace(".", ",") + " pontos</strong> de 100 (1,25 por questão) · mínimo do edital: 60 pontos (48 acertos)</p>" : "";
+        $(cfg.prova).classList.add("escondido");
+        var res = $(cfg.resultado);
+        res.innerHTML =
+          '<div class="card placar"><div class="pct">' + pct + '%</div>' +
+          '<div class="situacao">' + acertos + " de " + total + " acertos — " + cfg.tituloResultado + "</div>" + pontos +
+          "<p>Correção pelo gabarito oficial da FCC (prova real 2023, caderno PMM Tipo 001). Questão 55 anulada conta ponto para todos.</p></div>" +
+          "<h3>Acerto por matéria</h3>" + tabela +
+          "<h3>Revisão questão a questão</h3>" + linhas +
+          '<div class="acoes"><button class="btn ouro" id="' + cfg.prefixo + '-refazer">Fazer de novo</button></div>';
+        res.classList.remove("escondido");
+        $(cfg.prefixo + "-refazer").addEventListener("click", function () {
+          res.classList.add("escondido");
+          $(cfg.inicio).classList.remove("escondido");
+          window.scrollTo(0, 0);
+        });
+        window.scrollTo(0, 0);
+      }
+      return { iniciar: iniciar, entregar: entregar, pararTimer: pararTimer };
+    }
+
+    var sim = criarFolha({ prefixo: "sim", inicio: "sim-inicio", prova: "sim-prova", resultado: "sim-resultado",
+                           agrupar: true, pontos: true, tituloResultado: "simulado completo da prova real 2023" });
+    $("btn-iniciar-sim").addEventListener("click", function () {
+      var nums = []; for (var i = 1; i <= 80; i++) nums.push(i);
+      sim.iniciar(nums, 4 * 3600 + 30 * 60);
     });
+    $("btn-entregar-sim").addEventListener("click", function () { sim.entregar(false); });
+    $("btn-entregar-sim-2").addEventListener("click", function () { sim.entregar(false); });
+
+    var rel = criarFolha({ prefixo: "rel", inicio: "rel-inicio", prova: "rel-prova", resultado: "rel-resultado",
+                           agrupar: false, pontos: false, tituloResultado: "relâmpago da prova real 2023" });
+    $("btn-iniciar-rel").addEventListener("click", function () {
+      var pool = []; for (var i = 1; i <= 80; i++) pool.push(i);
+      for (var j = pool.length - 1; j > 0; j--) {
+        var k = Math.floor(Math.random() * (j + 1));
+        var tmp = pool[j]; pool[j] = pool[k]; pool[k] = tmp;
+      }
+      rel.iniciar(pool.slice(0, 10).sort(function (a, b) { return a - b; }), 15 * 60);
+    });
+    $("btn-entregar-rel").addEventListener("click", function () { rel.entregar(false); });
+    $("btn-entregar-rel-2").addEventListener("click", function () { rel.entregar(false); });
+
+    var treino = criarFolha({ prefixo: "treino", inicio: "treino-inicio", prova: "treino-prova", resultado: "treino-resultado",
+                              agrupar: false, pontos: false, tituloResultado: "treino por matéria da prova real 2023" });
+    var gradeTreino = $("treino-materias");
+    MATERIAS.forEach(function (m) {
+      var qtd = m.ate - m.de + 1;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "card materia-card";
+      b.innerHTML = "<h3>" + m.nome + '</h3><div class="qtd">Questões ' + m.de + " a " + m.ate + " · " + qtd + " questões reais</div>";
+      b.addEventListener("click", function () {
+        $("treino-titulo").textContent = m.nome + " — Q" + m.de + " a Q" + m.ate;
+        var nums = []; for (var i = m.de; i <= m.ate; i++) nums.push(i);
+        treino.iniciar(nums, null);
+      });
+      gradeTreino.appendChild(b);
+    });
+    $("btn-entregar-treino").addEventListener("click", function () { treino.entregar(false); });
+    $("btn-entregar-treino-2").addEventListener("click", function () { treino.entregar(false); });
     $("btn-sair-treino").addEventListener("click", function () {
+      treino.pararTimer();
       $("treino-prova").classList.add("escondido");
       $("treino-resultado").classList.add("escondido");
       $("treino-inicio").classList.remove("escondido");
     });
-
-    /* ---------- ESTUDAR ---------- */
-    function montarEstudo() {
-      var sel = $("sel-materia-estudo");
-      sel.innerHTML = MATERIAS.map(function (m) { return '<option value="' + m.id + '">' + m.nome + "</option>"; }).join("");
-      sel.addEventListener("change", function () { mostrarEstudo(sel.value); });
-      mostrarEstudo("port");
-    }
-    function totalAulas() {
-      var n = 0;
-      for (var k in AULAS_DETALHE) n += AULAS_DETALHE[k].length;
-      return n;
-    }
-    function atualizarProgEstudo() {
-      var el = $("estudo-prog-geral");
-      if (!el) return;
-      var total = totalAulas();
-      var feitas = Object.keys(prog.estudoConcluido || {}).length;
-      var pct = total ? Math.round(feitas / total * 100) : 0;
-      el.innerHTML = "<strong>Aulas concluídas: " + feitas + " de " + total + " (" + pct + "%)</strong>" +
-        '<div class="progresso"><div style="width:' + pct + '%"></div></div>' +
-        "<span style=\"color:var(--muted)\">Salvo neste aparelho. Feche cada matéria marcando as aulas como concluídas.</span>";
-    }
-    function mostrarEstudo(materiaId) {
-      var d = ESTUDO[materiaId], m = materia(materiaId);
-      var aulas = (typeof AULAS_DETALHE !== "undefined" && AULAS_DETALHE[materiaId]) || [];
-      var qsMateria = questoesDa(materiaId);
-      if (!prog.estudoConcluido) prog.estudoConcluido = {};
-      var feitasMat = aulas.filter(function (_, i) { return prog.estudoConcluido[materiaId + "-" + i]; }).length;
-      var html = '<div class="card" style="margin-bottom:14px"><h3>' + m.nome + ' — onde a FCC aperta</h3><p style="color:var(--muted);margin:0 0 8px">' + d.foco + '</p>' +
-        '<p style="margin:0"><strong>' + aulas.length + ' aulas completas</strong> nesta matéria · ' + feitasMat + ' concluída' + (feitasMat === 1 ? "" : "s") + ' · todos os tópicos do edital SAEB/05/2022, na ordem da trilha.</p></div>';
-      var resumoTxt = (typeof RESUMOS !== "undefined" ? RESUMOS[materiaId] : null);
-      if (resumoTxt) {
-        html += '<details class="aula"><summary><span class="aula-titulo">Panorama da matéria — leia antes das aulas</span><span class="tag">Visão geral</span></summary><div class="aula-corpo"><div class="teoria">' +
-          resumoTxt.split("\n").map(function (par) { return "<p>" + par + "</p>"; }).join("") + "</div></div></details>";
-      }
-      aulas.forEach(function (aula, i) {
-        var t = d.topicos[i] || ["Aula " + (i + 1), "", ""];
-        var chave = materiaId + "-" + i;
-        var feita = !!prog.estudoConcluido[chave];
-        html += '<details class="aula' + (feita ? " aula-feita" : "") + '"' + (i === 0 && !feita ? " open" : "") + '><summary>' +
-          '<span class="aula-titulo">Aula ' + (i + 1) + " — " + t[0] + '</span>' +
-          '<span class="tag">' + t[1] + '</span>' + (feita ? '<span class="tag" style="background:var(--ok-bg);color:var(--ok)">✓ Concluída</span>' : "") +
-          "</summary>" +
-          '<div class="aula-corpo">' +
-          "<h4>Teoria completa — do zero ao avançado</h4>" +
-          '<div class="teoria">' + aula.te.split("\n").map(function (par) { return "<p>" + par + "</p>"; }).join("") + "</div>" +
-          "<h4>Exemplo resolvido</h4>" +
-          '<div class="exemplo-box">' + aula.ex + "</div>" +
-          "<h4>Quadro de memorização</h4>" +
-          '<div class="quadro-box"><ul>' + aula.qu.map(function (item) { return "<li>" + item + "</li>"; }).join("") + "</ul></div>" +
-          "<h4>Pegadinhas da FCC neste tópico</h4>" +
-          '<div class="pegadinha-box"><ul>' + aula.pe.map(function (item) { return "<li>" + item + "</li>"; }).join("") + "</ul></div>";
-        /* Questões comentadas da aula: 2 questões do banco da matéria, em rotação pelos tópicos */
-        if (qsMateria.length) {
-          html += "<h4>Questões comentadas — treine agora</h4>";
-          for (var k = 0; k < 2; k++) {
-            var q = qsMateria[(i * 2 + k) % qsMateria.length];
-            var qid = materiaId + "-" + i + "-" + k;
-            html += '<div class="aula-q" data-aula-q="' + qid + '"><div class="qmeta" style="color:var(--muted);font-size:.88rem">' + q.t + '</div>' +
-              '<div class="enunciado">' + q.q + "</div>" +
-              q.o.map(function (op, oi) {
-                return '<button class="alt" data-aula-alt="' + oi + '"><span class="letra">' + LETRAS[oi] + "</span><span>" + op + "</span></button>";
-              }).join("") +
-              '<div class="comentario" data-aula-coment></div></div>';
-            /* guarda a questão para o handler */
-            html += "";
-            aulaQMap[qid] = q;
-          }
-        }
-        html += '<div class="acoes">' +
-          '<button class="btn ' + (feita ? "fantasma" : "ouro") + '" data-aula-concluir="' + chave + '">' + (feita ? "Desmarcar conclusão" : "✓ Concluí esta aula") + "</button>" +
-          '<button class="btn fantasma" data-estudo-treino="' + materiaId + '">Treinar esta matéria (10 questões)</button>' +
-          "</div>" +
-          "</div></details>";
-      });
-      var extraTxt = (typeof AULAS_EXTRA !== "undefined" ? AULAS_EXTRA[materiaId] : null);
-      if (extraTxt) {
-        html += '<details class="aula"><summary><span class="aula-titulo">Aprofundamento — nível de prova e revisão de véspera</span><span class="tag">Avançado</span></summary><div class="aula-corpo"><div class="teoria">' +
-          extraTxt.split("\n").map(function (par) { return "<p>" + par + "</p>"; }).join("") + "</div></div></details>";
-      }
-      $("estudo-conteudo").innerHTML = html;
-      atualizarProgEstudo();
-      document.querySelectorAll("[data-estudo-treino]").forEach(function (b) {
-        b.addEventListener("click", function () { irPara("treino"); iniciarTreino(b.getAttribute("data-estudo-treino")); });
-      });
-      document.querySelectorAll("[data-aula-concluir]").forEach(function (b) {
-        b.addEventListener("click", function () {
-          var chave = b.getAttribute("data-aula-concluir");
-          if (prog.estudoConcluido[chave]) delete prog.estudoConcluido[chave]; else prog.estudoConcluido[chave] = true;
-          salvarProg();
-          mostrarEstudo(materiaId);
-        });
-      });
-      document.querySelectorAll("[data-aula-q]").forEach(function (box) {
-        var q = aulaQMap[box.getAttribute("data-aula-q")];
-        if (!q) return;
-        box.querySelectorAll("[data-aula-alt]").forEach(function (btn) {
-          btn.addEventListener("click", function () {
-            var esc = parseInt(btn.getAttribute("data-aula-alt"), 10);
-            box.querySelectorAll("[data-aula-alt]").forEach(function (b2, oi) {
-              b2.disabled = true;
-              if (oi === q.a) b2.classList.add("certa");
-              else if (oi === esc) b2.classList.add("errada");
-            });
-            var com = box.querySelector("[data-aula-coment]");
-            var acertou = esc === q.a;
-            com.className = "comentario visivel " + (acertou ? "ok" : "bad");
-            com.innerHTML = "<strong>" + (acertou ? "✓ Você acertou!" : "✗ Resposta certa: letra " + LETRAS[q.a] + ".") + "</strong>\n" + q.e;
-            registrarResposta(q, acertou);
-          });
-        });
-      });
-    }
-    var aulaQMap = {};
-
-    /* ---------- VIDEOAULAS (YouTube público e gratuito) ---------- */
-    /* Correção 12/12/2026 (pedido do usuário): foco 100% PM Bahia. pmba:true = aula específica
-       de PMBA/PM-BA (aulão, reta final, prova FCC 2023, Estatuto Lei 7.990/2001). pmba:false =
-       aula fiel ao tópico do edital SAEB/05/2022, sem marca de outro concurso/ENEM, 30min–1h.
-       Removidas todas as aulas de outros concursos, outros estados e ENEM. */
-    var VIDEOAULAS = [
-      { s:"port", id:"fvs58XKgdX8", t:"PMBA | Questões Comentadas de Português", c:"Gramatique · Prof. Pedro Lima", tema:"Questões comentadas PMBA", d:"Aula completa", pmba:true },
-      { s:"port", id:"zVpbyfq915I", t:"Concurso PMBA | Flexões Verbais", c:"Prof. Anderson Campos", tema:"Verbos — flexões verbais", d:"Aula completa", pmba:true },
-      { s:"port", id:"BmPeTb0y4kw", t:"PMBA | Concordância Verbal — Tópicos Especiais", c:"Prof. Anderson Campos", tema:"Concordância verbal", d:"Aula completa", pmba:true },
-      { s:"port", id:"OdPGq7qpyFc", t:"Projeto Gênesis PM BA — Português #25", c:"Monster Concursos", tema:"Português para PMBA", d:"Aula completa", pmba:true },
-      { s:"mat", id:"7EBUrQzXoXQ", t:"Concurso PM BA 2022 — Intensivo de Matemática (Edital Aberto)", c:"AlfaCon · Prof. Daniel Lustosa", tema:"Matemática — intensivo do edital", d:"Aula completa", pmba:true },
-      { s:"mat", id:"cGwpMk_ZAQQ", t:"Aulão PMBA — Razão e Proporção", c:"Nuce Concursos", tema:"Razão e proporção", d:"Aula completa", pmba:true },
-      { s:"mat", id:"viMwytaYBZw", t:"Concurso PM BA — Análise Combinatória: Arranjos, Permutações e Combinações", c:"Monster Concursos", tema:"Análise combinatória", d:"Aula completa", pmba:true },
-      { s:"mat", id:"MWkPB8dQsEA", t:"Principais Assuntos de Matemática para PM-BA — Banca FCC", c:"Matemática Pra Passar · Prof. Marcão", tema:"Raio-x da matéria na FCC", d:"15 min", pmba:true },
-      { s:"mat", id:"3x-WFitc2ls", t:"Soldado PM BA 2019 — Questão 13 Resolvida (Probabilidade)", c:"YouTube", tema:"Probabilidade — questão da prova PMBA", d:"Questão da prova de 2019", pmba:true },
-      { s:"geo", id:"e_TDtmunC3U", t:"Concurso PM BA 2022 — Intensivo de Geografia da Bahia (Edital Aberto)", c:"AlfaCon", tema:"Geografia da Bahia", d:"Aula completa", pmba:true },
-      { s:"geo", id:"Q-p6v2dsrFw", t:"PM-BA — Geografia do Brasil em Flashcards", c:"Destruindo Flashcards", tema:"Geografia do Brasil — revisão ativa", d:"Revisão em flashcards", pmba:true },
-      { s:"atual", id:"PLZIcuMePV18wqc_OfofXGHyMR8fu-cIxx", t:"Concurso PM e Bombeiros BA — Revisão Dose Dupla: Atualidades", c:"Gran Cursos Online · Profª. Rebecca Guimarães", tema:"Atualidades — vídeo 9 da playlist Segurança Pública BA", d:"50 min", pmba:true, pl:true },
-      { s:"info", id:"PLZIcuMePV18wqc_OfofXGHyMR8fu-cIxx", t:"Concurso PM e Bombeiros BA — Revisão Dose Dupla: Informática", c:"Gran Cursos Online · Prof. Jeferson Bogo", tema:"Informática — vídeo 7 da playlist Segurança Pública BA", d:"58 min", pmba:true, pl:true },
-      { s:"const", id:"olsrrX0I0BQ", t:"PM BA Soldado — Direito Constitucional: Da Organização do Estado", c:"AlfaCon · Prof. André Adriano", tema:"Organização do Estado", d:"Aula completa", pmba:true },
-      { s:"const", id:"PLZIcuMePV18wqc_OfofXGHyMR8fu-cIxx", t:"Concurso PM e Bombeiros BA — Revisão Dose Dupla: Direito Constitucional", c:"Gran Cursos Online · Prof. Gustavo Brígido", tema:"Revisão — vídeo 2 da playlist Segurança Pública BA", d:"49 min", pmba:true, pl:true },
-      { s:"const", id:"TZelCCvf6Xg", t:"Correção da Prova de Direito Constitucional — PMBA 2020", c:"YouTube", tema:"Correção da prova PMBA 2020", d:"Correção de prova", pmba:true },
-      { s:"dh", id:"jswzPCQzPfg", t:"Concurso PM BA — Soldado — Aula de Direitos Humanos", c:"AlfaCon · Prof. Nilton Matos", tema:"Direitos Humanos para Soldado PM-BA", d:"Aula completa", pmba:true },
-      { s:"dh", id:"PLZIcuMePV18wqc_OfofXGHyMR8fu-cIxx", t:"Concurso PM e Bombeiros BA — Revisão Dose Dupla: Direitos Humanos", c:"Gran Cursos Online · Profª. Alice Rocha", tema:"Revisão — vídeo 5 da playlist Segurança Pública BA", d:"1h03", pmba:true, pl:true },
-      { s:"adm", id:"ZoroxHdMYm4", t:"Estudando para PMBA #8 — Direito Administrativo (Questões Comentadas)", c:"Rumo Concursos", tema:"Questões comentadas PMBA", d:"Aula completa", pmba:true },
-      { s:"adm", id:"pM2VC4QNeEs", t:"Concurso PM BA Soldado — Tópicos Especiais de Direito", c:"Gran Cursos Online · Profª. Ana Paula Blazute", tema:"Tópicos especiais — Administrativo (abertura da live, 19h)", d:"1h49", pmba:true },
-      { s:"adm", id:"7i7jtJnF_-4", t:"Concurso PM BA — Direito Administrativo: Resumão", c:"Monster Concursos", tema:"Resumão da matéria", d:"Aula completa", pmba:true },
-      { s:"adm", id:"IrXVH_bgWo8", t:"Concurso PMBA | Direito Administrativo (Aulão)", c:"Monster Concursos", tema:"Aulão da matéria", d:"Aula completa", pmba:true },
-      { s:"adm", id:"RQ3JMOSovxM", t:"Concurso PMBA | Estatuto PMBA Completo Atualizado — Parte 1 (Lei 7.990/2001)", c:"Manual do Mike · Prof. Gabriel Ferreira", tema:"Estatuto dos PMs da Bahia", d:"Aula completa", pmba:true },
-      { s:"adm", id:"tFiETtXwDKc", t:"Na Mira da Questão — Estatuto PMBA: Diferença de Gratificação e Indenização", c:"Curso Impacto", tema:"Estatuto PMBA — questões", d:"Questões comentadas", pmba:true },
-      { s:"penal", id:"53XRZ63hai4", t:"Concurso PM BA 2022 — Intensivo de Direito Penal Geral (Edital Aberto)", c:"AlfaCon", tema:"Direito Penal — parte geral", d:"Aula completa", pmba:true },
-      { s:"penal", id:"fzY7HQOnRbc", t:"Operação Soldado PMBA — Dia 07: Direito Penal e Redação", c:"Rumo Concursos", tema:"Direito Penal + Redação", d:"Aula completa", pmba:true },
-      { s:"pm", id:"FqUWd0uuknU", t:"Concurso PM BA — Direito Penal Militar: Crimes contra a Autoridade e a Disciplina Militar", c:"Monster Concursos", tema:"Crimes em espécie — CPM", d:"42 min", pmba:true },
-      { s:"pm", id:"tsdZsz0DZiQ", t:"Polícia Militar da Bahia | Penal Militar: Crimes em Espécie", c:"Prof. Willamy Cunha", tema:"Crimes em espécie — CPM", d:"Aula completa", pmba:true },
-      { s:"port", id:"nWQVPQmxWTk", t:"ACENTUAÇÃO para CONCURSO: Oxítona, Paroxítona, Proparoxítona, etc", c:"Prof. Álvaro Ferreira", tema:"Acentuação gráfica", d:"40 min", pmba:false },
-      { s:"port", id:"IsVOh0ve8gg", t:"COMO ACERTAR 90% DAS QUESTÕES DE REESCRITURA DE FRASES - Sidney Martins", c:"Português com SIDOKA - Sidney Martins", tema:"Reescrita de frases", d:"38 min", pmba:false },
-      { s:"port", id:"DqQVqMFmyaY", t:"CONCORDÂNCIA VERBAL - TEORIA COMPLETA PARA PROVAS - Profa. Pamba", c:"Professora Pamba", tema:"Concordância verbal", d:"44 min", pmba:false },
-      { s:"port", id:"yuhzTbBdXaA", t:"CONCORDÂNCIA VERBAL: Os 10 Verbos que Mais Reprovam em Concursos (Aula Completa)", c:"Curso Preparatório Passei", tema:"Concordância verbal", d:"57 min", pmba:false },
-      { s:"port", id:"5uMooAjtVis", t:"CRASE - As 6 regras mais cobradas em CONCURSO (Teoria + Questões)", c:"Prof. Álvaro Ferreira", tema:"Crase", d:"36 min", pmba:false },
-      { s:"port", id:"22iA3PPjr7c", t:"INTERPRETAÇÃO de TEXTOS para CONCURSO - Nunca mais erre!", c:"Prof. Álvaro Ferreira", tema:"Interpretação de textos", d:"46 min", pmba:false },
-      { s:"port", id:"lZJBfZW98SU", t:"PUNCTUATION FOR COMPETITIVE EXAMS: Complete Guide to Acing the Questions", c:"Português sem Enrolação - Professora Lis", tema:"Pontuação", d:"42 min", pmba:false },
-      { s:"port", id:"2sX6NPK4xfU", t:"CONJUNCTION QUESTIONS for COMPETITIONS | Portuguese with PEDRÃO!", c:"Gramatique com PEDRO LIMA!", tema:"Conjunções — questões", d:"42 min", pmba:false },
-      { s:"mat", id:"OjNJlpo1Gr0", t:"Aprenda a interpretar e Resolver problemas com SISTEMA DE EQUAÇÕES DE CONCURSOS - Prof Robson Liers", c:"Prof. Robson Liers - Mathematicamente", tema:"Sistemas de equações", d:"36 min", pmba:false },
-      { s:"mat", id:"IxFblgd8Atc", t:"Equações do 1º grau PARA CONCURSO - Curso completo - aula 1", c:"Felippe Loureiro", tema:"Equações do 1º grau", d:"31 min", pmba:false },
-      { s:"mat", id:"S0nPZnq7ApM", t:"Math for Competitive Exams: How to Learn Percentages Step by Step", c:"Felippe Loureiro", tema:"Porcentagem", d:"57 min", pmba:false },
-      { s:"mat", id:"I-fPlExG5y4", t:"PROPORCIONALIDADE - Razão e Proporção (Parte 1) | MAB #57", c:"Matemática Rio com Prof. Rafael Procopio", tema:"Razão e proporção", d:"57 min", pmba:false },
-      { s:"mat", id:"bM9v6Bgp8qM", t:"RAZÃO E PROPORÇÃO | FÁCIL e RÁPIDO", c:"Dicasdemat Sandro Curió", tema:"Razão e proporção", d:"38 min", pmba:false },
-      { s:"mat", id:"oDjTjNt6D7w", t:"Probability - Learn it the Easy and Simple Way!", c:"Felippe Loureiro", tema:"Probabilidade", d:"34 min", pmba:false },
-      { s:"mat", id:"_RHPAEIx1Ts", t:"Combinatorial Analysis and Probability | Learn it once and for all!", c:"Matemática com Douglas de Souza", tema:"Análise combinatória e probabilidade", d:"50 min", pmba:false },
-      { s:"hist", id:"Fwx7oZkmhLY", t:"Guerra dos Farrapos e as REVOLTAS REGENCIAIS - História do Brasil pelo Brasil ep. 12 (Débora Aladim)", c:"Débora Aladim", tema:"Revoltas regenciais — Sabinada e Malês no período", d:"38 min", pmba:false },
-      { s:"hist", id:"AIXgV7K7_Y8", t:"THE REGENCY PERIOD", c:"Parabólica", tema:"Período Regencial", d:"44 min", pmba:false },
-      { s:"hist", id:"9dS3ppEEUV8", t:"FIRST REIGN COMPLETE | UNDERSTAND ONCE AND FOR ALL - SOS History {Prof. Pedro Riccioppo}", c:"SOS História l SOS TV - Prof. Pedro Riccioppo", tema:"Primeiro Reinado (1822–1831)", d:"37 min", pmba:false },
-      { s:"hist", id:"AlMauso-WS4", t:"História do Brasil: SEGUNDO REINADO", c:"Profa Anelize", tema:"Segundo Reinado", d:"40 min", pmba:false },
-      { s:"hist", id:"ZgojfvtwQKI", t:"BRASIL REPÚBLICA 3 - GUERRA, DITADURA E POPULISMO. TUDO sobre a ERA VARGAS", c:"A máquina do tempo CB37", tema:"Era Vargas", d:"44 min", pmba:false },
-      { s:"geo", id:"bEQz0HijQpA", t:"Clima do Brasil (Aula completa) | Ricardo Marcílio", c:"Professor Ricardo Marcílio", tema:"Clima do Brasil", d:"54 min", pmba:false },
-      { s:"geo", id:"jPZyKuMrAj4", t:"Geografia Urbana (Urbanização) | AULA COMPLETA | Ricardo Marcílio", c:"Professor Ricardo Marcílio", tema:"Urbanização brasileira", d:"45 min", pmba:false },
-      { s:"atual", id:"1Bpcc33GdUc", t:"AULA DE ATUALIDADES 2025: MIGRAÇÕES E REFUGIADOS", c:"História e Atualidades com Sérgio Henrique", tema:"Migrações e refugiados", d:"50 min", pmba:false },
-      { s:"atual", id:"GdeNGYSvFiE", t:"Atualidades – Novembro de 2026", c:"Prof. Márcio Gomes | Atualidades e Geografia", tema:"Retrospectiva do mês", d:"35 min", pmba:false },
-      { s:"info", id:"Rp_T73uIW_8", t:"Computer Science in Practice: LibreOffice Calc on your computer! with Jeferson Bogo", c:"Gran Cursos Online", tema:"LibreOffice Calc na prática", d:"57 min", pmba:false },
-      { s:"info", id:"mw8yUyO4CVM", t:"Maratona LibreOffice: Aula 01", c:"Léo Matos", tema:"LibreOffice — Writer e Calc", d:"45 min", pmba:false },
-      { s:"info", id:"ZePjbOrYAcg", t:"COMPUTER SCIENCE FOR COMPETITIVE EXAMS: Windows and Linux Operating Systems | With Professor Dani...", c:"Cursos do Portal", tema:"Windows e Linux", d:"41 min", pmba:false },
-      { s:"info", id:"I_PD77OX_Lc", t:"Computer Science for Public Exams | Linux Questions | What Most Commonly Appears on the Test | Pr...", c:"Professor Danilo Vilanova | Informática Concursos", tema:"Linux — questões", d:"50 min", pmba:false },
-      { s:"info", id:"SdgTMUWRuO0", t:"LESSON - WINDOWS OPERATING SYSTEM | COMPUTER SCIENCE FOR CIVIL SERVICE EXAMS", c:"Prof. Marcelo Narciso", tema:"Sistema operacional Windows", d:"47 min", pmba:false },
-      { s:"info", id:"On8DGqg28B0", t:"AULA 1 - FÓRMULAS E FUNÇÕES DO EXCEL 365: CONCEITOS BÁSICOS", c:"Prof. Alan Souza", tema:"Excel — fórmulas e funções", d:"37 min", pmba:false },
-      { s:"const", id:"4mKqj5G_MEo", t:"Article 37 of the Constitution: Principles of Public Administration (LIMPE Mnemonic)", c:"Constitucional Sem Complicação", tema:"Art. 37 — princípios (LIMPE)", d:"39 min", pmba:false },
-      { s:"const", id:"nCDGLy8oFDc", t:"CONSTITUTIONAL LAW | ARTICLE 5: INDIVIDUAL AND COLLECTIVE RIGHTS AND DUTIES | UPDATED 2026", c:"FZ Concursos", tema:"Art. 5º — direitos e deveres", d:"34 min", pmba:false },
-      { s:"const", id:"LoAGKCtsc8k", t:"Aula 1 sobre DIREITOS e GARANTIAS FUNDAMENTAIS - Direito Constitucional", c:"JUS POLIS", tema:"Direitos e garantias fundamentais", d:"54 min", pmba:false },
-      { s:"const", id:"1zWiQ4YqKw0", t:"Constituição Federal (Arts. 37 ao 41): Administração Pública Esquematizada + Questões | Concursos", c:"Leis e regimentos BR", tema:"Administração Pública — arts. 37 a 41", d:"40 min", pmba:false },
-      { s:"const", id:"U7wsEC-kuYY", t:"DIREITO CONSTITUCIONAL para Polícia: 24 Questões de Princípios Fundamentais (Arts. 1º a 4º)", c:"Aula pública no YouTube", tema:"Princípios fundamentais — arts. 1º a 4º", d:"48 min", pmba:false },
-      { s:"const", id:"F-rTeC3AuDw", t:"Estado de Defesa, Estado de Sítio e Segurança Pública", c:"Delta Concurso", tema:"Defesa do Estado e segurança pública", d:"47 min", pmba:false },
-      { s:"const", id:"-QD3w6jdzeY", t:"Free Class: General Theory of Fundamental Rights for Competitive Exams", c:"Adriane Fauth", tema:"Teoria dos direitos fundamentais", d:"35 min", pmba:false },
-      { s:"dh", id:"ZKMcthDdSh0", t:"CURSO COMPLETO DE DIREITOS HUMANOS | Declaração Universal dos Direitos Humanos de 1948 - Prof. Jean.", c:"Tribo Concursos", tema:"Declaração Universal (DUDH)", d:"57 min", pmba:false },
-      { s:"dh", id:"E_VDfBh85-k", t:"DECLARAÇÃO UNIVERSAL DOS DIREITOS HUMANOS PARA CONCURSOS PÚBLICOS | Profª. Elisa Moreira", c:"Curso EMDELTA", tema:"Declaração Universal (DUDH)", d:"48 min", pmba:false },
-      { s:"dh", id:"5RIC2pHTQsI", t:"14 Convenção Americana de Direitos Humanos Paco de São José da Costa Rica – Parte I", c:"Acaz Priviat", tema:"Convenção Americana — Pacto de São José", d:"37 min", pmba:false },
-      { s:"dh", id:"dX3vE6DaL74", t:"12 International Covenant on Civil and Political Rights", c:"Acaz Priviat", tema:"Pacto Internacional dos Direitos Civis e Políticos", d:"30 min", pmba:false },
-      { s:"dh", id:"jd_sZqkBg2Q", t:"International Covenant on Economic, Social and Cultural Rights IN AUDIO - Decree 591/1992", c:"Legislação em áudio", tema:"PIDESC — Decreto 591/1992", d:"37 min", pmba:false },
-      { s:"dh", id:"9_upxjZg_9M", t:"50-Questões comentadas de Direitos Humanos (DUDH) para gabaritar em qualquer prova - Part 01", c:"Aula pública no YouTube", tema:"DUDH — questões comentadas", d:"32 min", pmba:false },
-      { s:"adm", id:"QmgXyhZdzvI", t:"ADMINISTRATIVE ACTS: COMPLETE SUMMARY + QUESTIONS | PROFESSOR JOÃO ISAQUE", c:"Prof. João isaac", tema:"Atos administrativos", d:"50 min", pmba:false },
-      { s:"adm", id:"u_0dPgvHxR0", t:"05/04. Police Power Lesson (Administrative Law) - Part 1", c:"TecConcursos", tema:"Poder de polícia", d:"31 min", pmba:false },
-      { s:"adm", id:"eAVIZ6LWg4U", t:"Os Principais Princípios do Direito Administrativo", c:"Monster Concursos", tema:"Princípios da Administração", d:"48 min", pmba:false },
-      { s:"adm", id:"tRaMAOv4gyk", t:"LAW ON ABUSE OF AUTHORITY - Law 13.869/2019 (main points) | with Free Material", c:"Prof. Diego Pureza", tema:"Lei de Abuso de Autoridade — Lei 13.869/2019", d:"59 min", pmba:false },
-      { s:"adm", id:"xolq1y5OJBc", t:"Convalidação e Revogação | Direito Administrativo para Concursos | Aula 11", c:"Escola de Concursados do Mario Tossan", tema:"Atos — convalidação e revogação", d:"41 min", pmba:false },
-      { s:"adm", id:"hDRIv5modxY", t:"ADMINISTRATIVE LAW FOR COMPETITIVE EXAMS - Lesson 1/2 - AlfaCon", c:"AlfaCon", tema:"Direito Administrativo — aula 1", d:"54 min", pmba:false },
-      { s:"penal", id:"uDNVIC55F2M", t:"08.01. Lesson on Crimes Against Property - Theft (Criminal Law) Part 1", c:"TecConcursos", tema:"Crimes contra o patrimônio — furto", d:"30 min", pmba:false },
-      { s:"penal", id:"5B9AL0xdCas", t:"08.02. Class on Crimes Against Property - Robbery (Criminal Law) Part 1", c:"TecConcursos", tema:"Crimes contra o patrimônio — roubo", d:"31 min", pmba:false },
-      { s:"penal", id:"71GcmUxqbCA", t:"CRIMINAL LAW - SELF-DEFENSE", c:"Paulo Henrique Helene", tema:"Legítima defesa", d:"56 min", pmba:false },
-      { s:"penal", id:"1iWc9dajQCw", t:"Crimes Against Property | Theft (Art. 155) | Updated 2026", c:"FZ Concursos", tema:"Furto — art. 155 do CP", d:"48 min", pmba:false },
-      { s:"penal", id:"lPV7JYl9L_4", t:"ROBBERY (Article 157 of the Penal Code) - UPDATED 2026", c:"Prof. Diego Pureza", tema:"Roubo — art. 157 do CP", d:"41 min", pmba:false },
-      { s:"igual", id:"tr07hedTn9c", t:"Extravagant Friday #10: Racial Equality Statute with Prof. Diego Fontes", c:"Gran Cursos Online", tema:"Estatuto da Igualdade Racial — Lei 12.288/2010", d:"59 min", pmba:false },
-      { s:"igual", id:"_HS2KpWjS-c", t:"Law 12.288-10: Racial Equality Statute | Prof. Núbia de Paula", c:"Supremo", tema:"Estatuto da Igualdade Racial — Lei 12.288/2010", d:"33 min", pmba:false },
-      { s:"igual", id:"LEDuoKPOaJc", t:"CONVENTION ON THE ELIMINATION OF ALL FORMS OF RACIAL DISCRIMINATION - DECREE NO. 65.810 OF 1969", c:"Direito Estratégico", tema:"Convenção contra a Discriminação Racial — Decreto 65.810/1969", d:"50 min", pmba:false },
-      { s:"igual", id:"_552u6BB72E", t:"CONVENÇÃO INTERAMERICANA CONTRA O RACISMO | Prof.ª Elisa Moreira", c:"Supremo", tema:"Convenção Interamericana contra o Racismo", d:"33 min", pmba:false },
-      { s:"igual", id:"zOX-vefl7wE", t:"Lei 7.716 - Lei de Racismo | Prof. Fraga", c:"VALE CONCURSOS", tema:"Lei 7.716/1989 — crimes de racismo", d:"49 min", pmba:false },
-      { s:"igual", id:"KiJ9ZtNYRUA", t:"Maria da Penha Law - Law No. 11,340 of 2006 - Strategic Review", c:"Concursos Públicos", tema:"Lei Maria da Penha — Lei 11.340/2006", d:"49 min", pmba:false },
-      { s:"pm", id:"454S98n-XQ0", t:"01.01. Class on Application of Military Criminal Law (Military Criminal Law) Part 6 - Prof. Maico...", c:"TecConcursos", tema:"Aplicação da lei penal militar — CPM", d:"37 min", pmba:false },
-      { s:"pm", id:"OfOBuvslSmY", t:"02.01.02.01. Class on Mutiny and Revolt (Military Criminal Law) - Prof. Maicol Coelho", c:"TecConcursos", tema:"Motim e revolta — CPM", d:"31 min", pmba:false },
-      { s:"pm", id:"MFfgLwoVEXU", t:"Crime de deserção", c:"PREPARATÓRIOS MILITARES", tema:"Deserção — CPM", d:"36 min", pmba:false },
-      { s:"pm", id:"Uw35tJ1bIkE", t:"Aula 07 – Procedimentos de Deserção e Insubmissão | Noções de Direito Processual Penal Militar", c:"Yuri Jurubeba", tema:"Deserção e insubmissão", d:"40 min", pmba:false }
-    ];
-    var VIDEO_NOTAS = {
-      port: "Português tem 4 aulas ★ PMBA verificadas (questões comentadas, flexões verbais, concordância e Projeto Gênesis). Os complementos são só dos tópicos do edital — interpretação, concordância, crase, pontuação e reescrita, os mais cobrados pela FCC — sem marca de nenhum outro concurso.",
-      mat: "Matemática tem 5 aulas ★ PMBA verificadas (intensivo AlfaCon, razão e proporção, análise combinatória e questão real da prova de 2019). Atenção: a aula de raio-x do Método MPP tem 15 min — é revisão rápida, não aula completa. Os complementos cobrem equações, sistemas, porcentagem e probabilidade do edital.",
-      hist: "ATENÇÃO — História: a pesquisa de 12/12/2026 NÃO encontrou nenhuma videoaula pública específica de Soldado PMBA com link verificável. Por isso não há nenhum selo ★ PMBA nesta matéria: ficaram só aulas dos tópicos exatos do edital (Período Regencial — onde entram Sabinada e Revolta dos Malês —, Primeiro e Segundo Reinado e Era Vargas), sem marca de outro concurso. Complete com a aula escrita da aba Estudar.",
-      geo: "Geografia tem só 2 vídeos ★ PMBA verificados (intensivo de Geografia da Bahia do AlfaCon e revisão de Geografia do Brasil em flashcards) — material específico de PMBA nesta matéria é escasso. Os complementos são dos tópicos do edital: clima e urbanização.",
-      atual: "Atualidades tem 1 aula ★ PMBA verificada: a Revisão Dose Dupla do Gran (vídeo 9 da playlist Segurança Pública BA, 50 min). O complemento é do tópico do edital migrações e refugiados, tema de questão real de 2023.",
-      info: "Informática tem 1 aula ★ PMBA verificada: a Revisão Dose Dupla do Gran com o Prof. Jeferson Bogo (vídeo 7 da playlist Segurança Pública BA, 58 min). Os complementos são dos tópicos do edital — LibreOffice (o assunto nº 1 de 2023), Excel, Windows e Linux — sem marca de outro concurso.",
-      const: "Constitucional tem 3 aulas ★ PMBA verificadas, incluindo a correção da prova PMBA 2020 da matéria. Os complementos são só dos artigos do edital: arts. 1º a 4º, art. 5º, art. 37 (LIMPE) e segurança pública (art. 144).",
-      dh: "Direitos Humanos tem 2 aulas ★ PMBA verificadas (AlfaCon e Gran). Os complementos são dos documentos do edital: DUDH, Convenção Americana (Pacto de São José), PIDCP e PIDESC.",
-      adm: "Administrativo é a matéria com mais material ★ PMBA verificado: 6 aulas, incluindo o Estatuto dos Policiais Militares da Bahia (Lei 7.990/2001) e questões do Estatuto. Os complementos cobrem atos, poder de polícia, princípios e Lei de Abuso de Autoridade.",
-      penal: "Penal tem 2 aulas ★ PMBA verificadas (intensivo de Penal Geral do AlfaCon e Operação Soldado do Rumo). Os complementos são dos crimes e institutos do edital: furto, roubo e legítima defesa.",
-      igual: "ATENÇÃO — Igualdade Racial e de Gênero: a pesquisa de 12/12/2026 NÃO encontrou nenhuma videoaula pública específica de PMBA com link verificável. Por isso não há nenhum selo ★ PMBA nesta matéria: ficaram só aulas das leis exatas do edital — Estatuto da Igualdade Racial (Lei 12.288/2010), Lei Maria da Penha (Lei 11.340/2006), Lei 7.716/1989 e as convenções contra o racismo — sem marca de outro concurso nem de outro estado.",
-      pm: "Penal Militar tem 2 aulas ★ PMBA verificadas, de crimes em espécie do CPM. Os complementos são dos tópicos do edital: aplicação da lei penal militar, motim e revolta e deserção. Desacato, peculato e resistência estão dentro das aulas de crimes em espécie."
-    };
-    function montarVideos() {
-      var sel = $("sel-materia-video");
-      sel.innerHTML = '<option value="todas">Todas as matérias</option>' + MATERIAS.map(function (m) { return '<option value="' + m.id + '">' + m.nome + "</option>"; }).join("");
-      sel.addEventListener("change", function () { mostrarVideos(sel.value); });
-      var busca = $("busca-video");
-      if (busca) busca.addEventListener("input", function () { mostrarVideos(sel.value); });
-      mostrarVideos("todas");
-    }
-    function mostrarVideos(filtro) {
-      var termo = ($("busca-video") ? $("busca-video").value : "").toLowerCase().trim();
-      var lista = VIDEOAULAS.filter(function (v) {
-        if (filtro !== "todas" && v.s !== filtro) return false;
-        if (!termo) return true;
-        return (v.t + " " + v.tema + " " + v.c + " " + materia(v.s).nome).toLowerCase().indexOf(termo) !== -1;
-      });
-      var nPmba = lista.filter(function (v) { return v.pmba; }).length;
-      $("videos-status").textContent = lista.length + (lista.length === 1 ? " videoaula" : " videoaulas") + (filtro === "todas" ? " nas 12 matérias" : " de " + materia(filtro).nome) + " · " + nPmba + " específica" + (nPmba === 1 ? "" : "s") + " da PMBA · foco no edital SAEB/05/2022";
-      var html = lista.map(function (v, i) {
-        var thumb = v.pl ? "" : '<img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg" />';
-        var selo = v.pmba ? '<span class="tag alta">★ PMBA</span> ' : '<span class="tag">Edital PMBA</span> ';
-        var assistida = !!prog.videos[v.id + "|" + v.t];
-        return '<article class="video-card">' +
-          '<button class="video-fachada" data-video="' + i + '" aria-label="Assistir: ' + v.t.replace(/"/g, "") + '">' + thumb +
-          '<span class="play"><span class="bola">▶</span><span>Assistir aqui</span></span></button>' +
-          '<div class="video-info"><span class="tag tema">' + selo + v.tema + ' · ' + v.d + '</span>' +
-          '<h3>' + v.t + '</h3><div class="canal">' + materia(v.s).nome + ' · ' + v.c + '</div>' +
-          '<button class="btn fantasma btn-mini" data-assistida="' + i + '" style="align-self:flex-start">' + (assistida ? "✓ Assistida — salvo neste aparelho" : "Marcar como assistida") + '</button>' +
-          '<a class="yt-link" target="_blank" rel="noopener" href="https://www.youtube.com/' + (v.pl ? "playlist?list=" + v.id : "watch?v=" + v.id) + '">Abrir no YouTube ↗</a></div></article>';
-      }).join("");
-      if (filtro !== "todas" && VIDEO_NOTAS[filtro]) {
-        html += '<div class="aviso" style="grid-column:1/-1;margin:0">' + VIDEO_NOTAS[filtro] + '</div>';
-      }
-      var grade = $("videos-grade");
-      grade.innerHTML = html;
-      grade.querySelectorAll("[data-assistida]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          var v = lista[parseInt(btn.getAttribute("data-assistida"), 10)];
-          var chave = v.id + "|" + v.t;
-          if (prog.videos[chave]) delete prog.videos[chave]; else prog.videos[chave] = true;
-          salvarProg();
-          mostrarVideos(filtro);
-        });
-      });
-      grade.querySelectorAll("[data-video]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          var v = lista[parseInt(btn.getAttribute("data-video"), 10)];
-          prog.videos[v.id + "|" + v.t] = true;
-          salvarProg();
-          var src = v.pl
-            ? "https://www.youtube-nocookie.com/embed?listType=playlist&list=" + v.id + "&autoplay=1&rel=0"
-            : "https://www.youtube-nocookie.com/embed/" + v.id + "?autoplay=1&rel=0";
-          var div = document.createElement("div");
-          div.className = "video-player";
-          div.innerHTML = '<iframe title="' + v.t.replace(/"/g, "") + '" src="' + src + '" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
-          btn.replaceWith(div);
-        });
-      });
-    }
-
-    /* ---------- FLASHCARDS ---------- */
-    var flash = { ordem: [], atual: 0, virado: false, sabidos: {} };
-    function montarFlash() {
-      flash.ordem = FLASHCARDS.map(function (_, i) { return i; });
-      flash.sabidos = prog.flashSabidos;
-      flash.atual = 0; flash.virado = false;
-      mostrarFlash();
-    }
-    function mostrarFlash() {
-      var idx = flash.ordem[flash.atual];
-      var c = FLASHCARDS[idx];
-      var card = $("flash-card");
-      card.innerHTML = flash.virado
-        ? '<div class="verso">' + c[1] + '</div><div class="dica">' + c[0] + '</div>'
-        : '<div class="frente">' + c[0] + '</div><div class="dica">Toque para ver a resposta</div>';
-      var feitos = Object.keys(flash.sabidos).length;
-      $("flash-status").textContent = "Cartão " + (flash.atual + 1) + " de " + flash.ordem.length + " · " + feitos + " marcados como \"já sei\"";
-    }
-    if ($("flash-card")) $("flash-card").addEventListener("click", function () { flash.virado = !flash.virado; mostrarFlash(); });
-    if ($("flash-proximo")) $("flash-proximo").addEventListener("click", function () { flash.atual = (flash.atual + 1) % flash.ordem.length; flash.virado = false; mostrarFlash(); });
-    if ($("flash-anterior")) $("flash-anterior").addEventListener("click", function () { flash.atual = (flash.atual - 1 + flash.ordem.length) % flash.ordem.length; flash.virado = false; mostrarFlash(); });
-    if ($("flash-sei")) $("flash-sei").addEventListener("click", function () {
-      flash.sabidos[flash.ordem[flash.atual]] = true;
-      salvarProg();
-      flash.atual = (flash.atual + 1) % flash.ordem.length; flash.virado = false; mostrarFlash();
-    });
-    if ($("flash-revisar")) $("flash-revisar").addEventListener("click", function () {
-      delete flash.sabidos[flash.ordem[flash.atual]];
-      salvarProg();
-      flash.atual = (flash.atual + 1) % flash.ordem.length; flash.virado = false; mostrarFlash();
-    });
-    if ($("flash-embaralhar")) $("flash-embaralhar").addEventListener("click", function () { flash.ordem = embaralhar(flash.ordem); flash.atual = 0; flash.virado = false; mostrarFlash(); });
-    if ($("flash-reiniciar")) $("flash-reiniciar").addEventListener("click", function () { prog.flashSabidos = {}; flash.sabidos = prog.flashSabidos; salvarProg(); mostrarFlash(); });
-
-    /* ---------- REDAÇÃO ---------- */
-    var TEMAS_REDACAO = [
-      "O papel das redes sociais na segurança pública brasileira",
-      "Violência urbana e sensação de insegurança nas cidades brasileiras",
-      "Câmeras corporais e tecnologia no policiamento: transparência ou vigilância?",
-      "Saúde mental dos profissionais de segurança pública",
-      "Desinformação nas redes e seus efeitos sobre a democracia",
-      "Inclusão digital como caminho para reduzir desigualdades",
-      "Eventos climáticos extremos e a preparação das cidades brasileiras",
-      "O envelhecimento da população brasileira e os desafios para o Estado",
-      "A importância da leitura na formação do cidadão",
-      "Trabalho por aplicativos: flexibilidade ou precarização?"
-    ];
-    var temaAtual = 0;
-    function mostrarTema() {
-      var el = $("tema-hoje");
-      if (el) el.textContent = "“" + TEMAS_REDACAO[temaAtual] + "” — Escreva uma dissertação argumentativa defendendo um ponto de vista sobre o tema, com introdução, desenvolvimento e conclusão.";
-    }
-    var btnTema = $("btn-sortear-tema");
-    if (btnTema) btnTema.addEventListener("click", function () {
-      var novo = Math.floor(Math.random() * TEMAS_REDACAO.length);
-      if (novo === temaAtual) novo = (novo + 1) % TEMAS_REDACAO.length;
-      temaAtual = novo; mostrarTema();
-    });
-    var btnZapTema = $("btn-zap-tema");
-    if (btnZapTema) btnZapTema.addEventListener("click", function () {
-      var texto = "Tema de redação para treinar hoje no Curso Preparatório PMBA: " + TEMAS_REDACAO[temaAtual] +
-        ". Bora escrever? A redação vale 100 pontos na prova de Soldado PM-BA, igual à objetiva inteira!";
-      window.open("https://wa.me/?text=" + encodeURIComponent(texto), "_blank");
-    });
-    mostrarTema();
-
-    /* ---------- PLANO DE ESTUDOS (cronograma 2 matérias/dia, ciclo de 2 semanas) ---------- */
-    var DIAS_NOMES = ["Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado", "Domingo"];
-    /* [semana][dia seg-sex] = [[id matéria 1 (comum), foco], [id matéria 2 (específica), foco]] */
-    var CRONOGRAMA = [
-      [ /* Semana 1 */
-        [["port", "Interpretação de texto + concordância"], ["const", "Arts. 1º–5º, 37 e 144 da CF"]],
-        [["mat", "Razão, proporção e porcentagem"], ["penal", "Teoria do crime e legítima defesa"]],
-        [["port", "Crase, vozes verbais e pontuação"], ["adm", "Princípios LIMPE e Estatuto PMBA (Lei 7.990/2001)"]],
-        [["hist", "Sabinada, Revolta dos Malês, Canudos e Conjuração Baiana"], ["pm", "Desacato, resistência, prevaricação e peculato"]],
-        [["info", "LibreOffice/Excel, Windows e segurança da informação"], ["dh", "DUDH e Pacto de São José da Costa Rica"]]
-      ],
-      [ /* Semana 2 */
-        [["port", "Morfologia e sintaxe"], ["const", "Direitos e garantias fundamentais e organização do Estado"]],
-        [["mat", "Equações, sistemas e PA/PG"], ["penal", "Arrependimento posterior, corrupção ativa × passiva e Lei de Tortura"]],
-        [["port", "Reescrita de frases, regência e acentuação"], ["adm", "Atos administrativos, poder de polícia e abuso de poder"]],
-        [["geo", "Biomas, urbanização, semiárido e Bahia"], ["pm", "Violência contra superior e crimes em espécie"]],
-        [["atual", "Atualidades — temas do momento"], ["igual", "Estatuto da Igualdade Racial, Lei Maria da Penha e CEDAW"]]
-      ]
-    ];
-    var planoDiaSel = null;
-    function indiceHoje() { return (new Date().getDay() + 6) % 7; }
-    function semanaAtual() { return prog.semanaCiclo === 2 ? 2 : 1; }
-    function dataDaSemana(idx) {
-      var h = new Date();
-      return new Date(h.getFullYear(), h.getMonth(), h.getDate() - ((h.getDay() + 6) % 7) + idx);
-    }
-    function nomeBloco(id) { var m = materia(id); return m ? m.nome : id; }
-    function materiasDoDia(idx, semana) { return idx < 5 ? CRONOGRAMA[semana - 1][idx] : null; }
-    function resumoDia(idx, semana) {
-      if (idx === 5) return "Simulado completo — 80 questões + correção";
-      if (idx === 6) return "Simulado leve das fracas + erros" + (semana === 2 ? " + redação" : "");
-      var m = materiasDoDia(idx, semana);
-      return nomeBloco(m[0][0]) + " + " + nomeBloco(m[1][0]);
-    }
-    /* Blocos do dia: {hora, nome, det, min, pausa?} — pausa não é marcável */
-    function blocosDoDia(idx, semana) {
-      if (idx === 5) return [
-        { hora: "Horário livre", nome: "Simulado completo — 80 questões cronometrado", det: "Simulado · no ritmo da prova real, sem pausa · 240 min", min: 240 },
-        { hora: "Depois", nome: "Correção + caderno de erros", det: "Caderno de erros · gabarito comentado de cada erro do simulado · 60 min", min: 60 }
-      ];
-      if (idx === 6) {
-        var dom = [
-          { hora: "Horário livre", nome: "Simulado leve das matérias fracas", det: "Simulado · foco nas matérias com menor acerto · 120 min", min: 120 },
-          { hora: "Depois", nome: "Revisão dos erros", det: "Caderno de erros · erros de sábado e da semana · 60 min", min: 60 }
-        ];
-        if (semana === 2) dom.push({ hora: "Depois", nome: "Redação — tema da semana", det: "Redação · a cada 2 domingos: neste domingo do ciclo, sim · 60 min", min: 60 });
-        return dom;
-      }
-      var m = materiasDoDia(idx, semana), n1 = nomeBloco(m[0][0]), n2 = nomeBloco(m[1][0]);
-      return [
-        { hora: "18h – 19h", nome: n1, det: "Matéria 1 (comum) · Aula · Foco: " + m[0][1] + " · 60 min", min: 60 },
-        { hora: "19h – 19h45", nome: n1, det: "Matéria 1 (comum) · Questões cronometradas · 45 min", min: 45 },
-        { hora: "19h45 – 20h15", nome: n1, det: "Matéria 1 (comum) · Correção + caderno de erros · 30 min", min: 30 },
-        { hora: "20h15 – 20h30", nome: "Pausa", det: "Levante, tome água, longe do celular · 15 min", min: 0, pausa: true },
-        { hora: "20h30 – 21h25", nome: n2, det: "Matéria 2 (específica) · Aula/lei seca · Foco: " + m[1][1] + " · 55 min", min: 55 },
-        { hora: "21h25 – 22h05", nome: n2, det: "Matéria 2 (específica) · Questões cronometradas · 40 min", min: 40 },
-        { hora: "22h05 – 22h30", nome: n2, det: "Matéria 2 (específica) · Correção + caderno de erros · 25 min", min: 25 },
-        { hora: "22h30 – 23h", nome: "Fechamento do dia", det: "Revisão de erros + flashcards das duas matérias · 30 min", min: 30 }
-      ];
-    }
-    function chaveBloco(idx, semana, pos) { return chaveData(dataDaSemana(idx)) + "#s" + semana + "#" + pos; }
-    function feitosDoDia(idx) {
-      var semana = semanaAtual(), n = 0, pos = 0;
-      blocosDoDia(idx, semana).forEach(function (b) {
-        if (b.pausa) return;
-        if (prog.planoFeito[chaveBloco(idx, semana, pos)]) n++;
-        pos++;
-      });
-      return n;
-    }
-    function totalBlocos(idx) {
-      return blocosDoDia(idx, semanaAtual()).filter(function (b) { return !b.pausa; }).length;
-    }
-    function cargaDia(idx) {
-      var mins = blocosDoDia(idx, semanaAtual()).reduce(function (s, b) { return s + b.min; }, 0);
-      return Math.floor(mins / 60) + "h" + (mins % 60 ? pad2(mins % 60) : "");
-    }
-    function renderPlano() {
-      if (planoDiaSel === null) planoDiaSel = indiceHoje();
-      var hj = indiceHoje(), semana = semanaAtual();
-      /* Alternar Semana 1 / Semana 2 (escolha salva neste aparelho) */
-      var ciclo = "";
-      [1, 2].forEach(function (s) {
-        ciclo += '<button data-semana="' + s + '"' + (s === semana ? ' class="sel"' : "") + ">Semana " + s + " do ciclo</button>";
-      });
-      $("plano-ciclo").innerHTML = ciclo;
-      $("plano-ciclo").querySelectorAll("[data-semana]").forEach(function (b) {
-        b.addEventListener("click", function () {
-          prog.semanaCiclo = parseInt(b.getAttribute("data-semana"), 10);
-          salvarProg();
-          renderPlano();
-        });
-      });
-      $("plano-ciclo-nota").textContent = semana === 1
-        ? "Semana 1: História na quinta, Informática + Direitos Humanos na sexta, domingo sem redação."
-        : "Semana 2: Geografia na quinta, Atualidades + Igualdade Racial e de Gênero na sexta, domingo com redação.";
-      var btns = "";
-      DIAS_NOMES.forEach(function (nome, i) {
-        var d = dataDaSemana(i);
-        btns += '<button data-dia="' + i + '"' + (i === planoDiaSel ? ' class="sel"' : "") + ">" + nome +
-          (i === hj ? '<span class="hj">hoje · ' + pad2(d.getDate()) + "/" + pad2(d.getMonth() + 1) + "</span>" : '<span class="hj">' + pad2(d.getDate()) + "/" + pad2(d.getMonth() + 1) + "</span>") + "</button>";
-      });
-      $("plano-dias").innerHTML = btns;
-      $("plano-dias").querySelectorAll("[data-dia]").forEach(function (b) {
-        b.addEventListener("click", function () { planoDiaSel = parseInt(b.getAttribute("data-dia"), 10); renderPlano(); });
-      });
-      var idx = planoDiaSel;
-      var blocos = blocosDoDia(idx, semana);
-      var feitos = feitosDoDia(idx), total = totalBlocos(idx);
-      $("plano-info").textContent = "Semana " + semana + " do ciclo · " + DIAS_NOMES[idx] + ", " +
-        formatarDataBR(chaveData(dataDaSemana(idx))) + (idx === hj ? " (hoje)" : "") + " — " + resumoDia(idx, semana) +
-        " · " + feitos + " de " + total + " blocos feitos · carga de " + cargaDia(idx) +
-        (idx >= 5 ? " · sem conteúdo novo: só simulado e erros" : " de estudo + pausa · das 18h às 23h");
-      var html = "", pos = 0;
-      blocos.forEach(function (b) {
-        if (b.pausa) {
-          html += '<div class="bloco-plano pausa"><span class="hora">' + b.hora + '</span>' +
-            '<span class="oque"><span class="nome">' + b.nome + '</span><br /><span class="det">' + b.det + "</span></span></div>";
-          return;
-        }
-        var feito = !!prog.planoFeito[chaveBloco(idx, semana, pos)];
-        html += '<div class="bloco-plano' + (feito ? " feito" : "") + '"><span class="hora">' + b.hora + '</span>' +
-          '<span class="oque"><span class="nome">' + b.nome + '</span><br /><span class="det">' + b.det + "</span></span>" +
-          '<button class="btn btn-mini' + (feito ? " feito" : " ouro") + '" data-bloco="' + pos + '">' + (feito ? "✓ Feito" : "Marcar feito") + "</button></div>";
-        pos++;
-      });
-      $("plano-blocos").innerHTML = html;
-      $("plano-blocos").querySelectorAll("[data-bloco]").forEach(function (b) {
-        b.addEventListener("click", function () {
-          var chave = chaveBloco(planoDiaSel, semanaAtual(), parseInt(b.getAttribute("data-bloco"), 10));
-          if (prog.planoFeito[chave]) delete prog.planoFeito[chave]; else prog.planoFeito[chave] = true;
-          salvarProg();
-          renderPlano();
-        });
-      });
-      var sem = "";
-      DIAS_NOMES.forEach(function (nome, i) {
-        var f = feitosDoDia(i), t = totalBlocos(i);
-        sem += "<tr><td>" + nome + (i === hj ? " (hoje)" : "") + '<span class="dia-resumo">' + resumoDia(i, semana) + '</span></td><td class="num">' + f + "/" + t + '</td><td class="num">' +
-          cargaDia(i) + '</td><td class="num">' +
-          (f === t ? '<span class="ok-tx">Dia cumprido ✓</span>' : f > 0 ? "Em andamento" : "—") + "</td></tr>";
-      });
-      $("plano-semana").innerHTML = sem;
-    }
-
-    /* ---------- PAINEL DO DIA (página inicial) ---------- */
-    function atualizarPainelHoje() {
-      var el = $("painel-hoje-corpo");
-      if (!el) return;
-      var idx = indiceHoje(), semana = semanaAtual();
-      var feitos = feitosDoDia(idx), total = totalBlocos(idx);
-      var venc = errosVencidos();
-      var pior = null;
-      MATERIAS.forEach(function (m) {
-        var d = prog.porMateria[m.id];
-        if (d && d.total >= 5) {
-          var p = d.acertos / d.total;
-          if (!pior || p < pior.p) pior = { nome: m.nome, p: p };
-        }
-      });
-      var nomesCompletos = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"];
-      var textoDia;
-      if (idx < 5) {
-        var m = materiasDoDia(idx, semana);
-        textoDia = "Você está na <strong>Semana " + semana + "</strong> do ciclo. Hoje são <strong>2 matérias, das 18h às 23h</strong>: " +
-          "<strong>18h–20h15 " + nomeBloco(m[0][0]) + "</strong> (foco: " + m[0][1] + ") e " +
-          "<strong>20h30–22h30 " + nomeBloco(m[1][0]) + "</strong> (foco: " + m[1][1] + "), " +
-          "com pausa das 20h15 às 20h30 e fechamento das 22h30 às 23h (revisão de erros + flashcards das duas). ";
-      } else if (idx === 5) {
-        textoDia = "Você está na <strong>Semana " + semana + "</strong> do ciclo. Sábado é dia de <strong>simulado completo: " +
-          "80 questões cronometrado + correção e caderno de erros</strong> — sem conteúdo novo. ";
-      } else {
-        textoDia = "Você está na <strong>Semana " + semana + "</strong> do ciclo. Domingo é <strong>simulado leve das matérias " +
-          "fracas + revisão dos erros</strong>" +
-          (semana === 2 ? " + <strong>redação</strong> (ela entra a cada 2 domingos — neste, sim). "
-                        : " — sem redação neste domingo; ela entra no domingo da Semana 2. ");
-      }
-      el.innerHTML = "<p><strong>Hoje é " + nomesCompletos[idx] + ".</strong> " + textoDia +
-        "Você já marcou <strong>" + feitos + " de " + total + "</strong> blocos como feitos.</p>" +
-        "<p>" + (venc > 0 ? "📕 <strong>Revisão do dia:</strong> " + venc + (venc === 1 ? " questão vencida" : " questões vencidas") + " no caderno de erros esperando revisão." : "📗 <strong>Revisão do dia:</strong> nenhuma questão vencida no caderno de erros. Continue assim!") + "</p>" +
-        (pior ? "<p>🎯 <strong>Matéria mais fraca até aqui:</strong> " + pior.nome + " (" + Math.round(pior.p * 100) + "% de acerto) — é ela que ganha o simulado de domingo.</p>" : "<p>🎯 Responda pelo menos 5 questões de uma matéria para a plataforma apontar sua matéria mais fraca.</p>");
-    }
-
-    /* ---------- MEU PROGRESSO ---------- */
-    function barraMeta(pct) {
-      return '<div class="barra-mini" style="margin-top:8px"><div style="width:' + Math.min(100, Math.max(0, Math.round(pct))) + '%"></div></div>';
-    }
-    function renderProgresso() {
-      var pctGeral = prog.respondidas ? Math.round(prog.acertos / prog.respondidas * 100) : 0;
-      var notaRed = prog.redacoes.ultimaNota;
-      $("prog-metas").innerHTML =
-        '<div class="card"><div class="num">' + prog.melhorSimulado + "/80</div><div class=\"rot\">melhor simulado completo — meta: 60+ acertos</div>" + barraMeta(prog.melhorSimulado / 60 * 100) +
-          '<p style="margin-top:8px">' + (prog.melhorSimulado >= 60 ? '<span class="ok-tx">Meta batida ✓</span>' : "Faltam " + (60 - prog.melhorSimulado) + " acertos para a meta.") + "</p></div>" +
-        '<div class="card"><div class="num">' + (prog.respondidas ? pctGeral + "%" : "—") + '</div><div class="rot">acerto geral — meta: acima de 75%</div>' + barraMeta(pctGeral / 75 * 100) +
-          '<p style="margin-top:8px">' + (!prog.respondidas ? "Faça um treino ou simulado para começar." : pctGeral > 75 ? '<span class="ok-tx">Meta batida ✓</span>' : "Treine as matérias abaixo de 75% para subir.") + "</p></div>" +
-        '<div class="card"><div class="num">' + (notaRed === null ? "—" : notaRed) + '</div><div class="rot">última nota de redação registrada — meta: 80+</div>' + barraMeta(notaRed === null ? 0 : notaRed / 80 * 100) +
-          '<p style="margin-top:8px">' + (notaRed === null ? "Registre sua primeira redação abaixo." : notaRed >= 80 ? '<span class="ok-tx">Meta batida ✓</span>' : "Reescreva os trechos fracos e tente de novo.") + "</p></div>";
-      var nVideos = Object.keys(prog.videos).length;
-      var nFlash = Object.keys(prog.flashSabidos).length;
-      var totalFlash = (typeof FLASHCARDS !== "undefined") ? FLASHCARDS.length : 0;
-      var totalVideos = (typeof VIDEOAULAS !== "undefined") ? VIDEOAULAS.length : 0;
-      $("prog-resumo").innerHTML =
-        '<div class="card"><div class="num">' + prog.simulados + '</div><div class="rot">simulados completos (80Q) feitos</div></div>' +
-        '<div class="card"><div class="num">' + prog.relampagos + '</div><div class="rot">simulados relâmpago (10Q) feitos</div></div>' +
-        '<div class="card"><div class="num">' + prog.treinos + '</div><div class="rot">treinos por matéria concluídos</div></div>' +
-        '<div class="card"><div class="num">' + prog.respondidas + '</div><div class="rot">questões respondidas no total</div></div>' +
-        '<div class="card"><div class="num">' + nVideos + (totalVideos ? "/" + totalVideos : "") + '</div><div class="rot">videoaulas marcadas como assistidas</div></div>' +
-        '<div class="card"><div class="num">' + nFlash + (totalFlash ? "/" + totalFlash : "") + '</div><div class="rot">flashcards marcados como "já sei"</div></div>' +
-        '<div class="card"><div class="num">' + Object.keys(prog.estudoConcluido || {}).length + "/" + (typeof totalAulas === "function" ? totalAulas() : 90) + '</div><div class="rot">aulas escritas concluídas na área de estudo</div></div>';
-      /* Caderno de erros */
-      var chaves = Object.keys(prog.erros);
-      var hoje = hojeKey();
-      chaves.sort(function (a, b) { return prog.erros[a].proxima < prog.erros[b].proxima ? -1 : 1; });
-      if (!chaves.length) {
-        $("prog-erros").innerHTML = '<div class="card"><p style="margin:0">📗 <strong>Caderno vazio.</strong> Nenhuma questão esperando revisão. Faça um simulado ou treino — os erros entram aqui automaticamente.</p></div>';
-      } else {
-        var venc = errosVencidos();
-        var htmlE = '<p style="font-weight:600">' + chaves.length + (chaves.length === 1 ? " questão" : " questões") + " no caderno · " + venc + (venc === 1 ? " vencida para revisar hoje" : " vencidas para revisar hoje") + "</p>";
-        chaves.forEach(function (chave) {
-          var e = prog.erros[chave];
-          var vencida = e.proxima <= hoje;
-          htmlE += '<div class="revisao-item"><div class="qmeta" style="color:var(--muted);font-size:.88rem">' + materia(e.s).nome + " · " + e.t +
-            " · errada " + e.vezes + (e.vezes === 1 ? " vez" : " vezes") + " · " + (vencida ? '<span class="bad-tx">revisar hoje</span>' : "revisão em " + formatarDataBR(e.proxima)) + "</div>" +
-            '<div class="enunciado">' + e.q + '</div>' +
-            '<div class="resp">Resposta certa: <strong>' + e.letra + ") " + e.certa + "</strong></div>" +
-            '<div class="exp">' + e.exp + '</div>' +
-            '<div class="acoes"><button class="btn btn-mini" data-erro-treino="' + e.s + '">Treinar esta matéria</button>' +
-            '<button class="btn fantasma btn-mini" data-erro-remover="' + chave.replace(/"/g, "") + '">Já domino — remover</button></div></div>';
-        });
-        $("prog-erros").innerHTML = htmlE;
-        $("prog-erros").querySelectorAll("[data-erro-treino]").forEach(function (b) {
-          b.addEventListener("click", function () { irPara("treino"); iniciarTreino(b.getAttribute("data-erro-treino")); });
-        });
-        $("prog-erros").querySelectorAll("[data-erro-remover]").forEach(function (b) {
-          b.addEventListener("click", function () {
-            delete prog.erros[b.getAttribute("data-erro-remover")];
-            salvarProg();
-            renderProgresso();
-          });
-        });
-      }
-      /* Acerto por matéria */
-      var linhas = "";
-      MATERIAS.forEach(function (m) {
-        var d = prog.porMateria[m.id];
-        if (!d || !d.total) {
-          linhas += "<tr><td>" + m.nome + '</td><td class="num">0</td><td class="num">0</td><td class="num">—</td><td class="col-barra"><div class="barra-mini"><div style="width:0%"></div></div></td></tr>';
-        } else {
-          var p = Math.round(d.acertos / d.total * 100);
-          linhas += "<tr><td>" + m.nome + '</td><td class="num">' + d.total + '</td><td class="num">' + d.acertos + '</td><td class="num">' + p + '%</td><td class="col-barra"><div class="barra-mini"><div style="width:' + p + '%"></div></div></td></tr>';
-        }
-      });
-      $("prog-materias").innerHTML = linhas;
-      /* Redação */
-      $("red-total").textContent = prog.redacoes.total;
-      $("red-ultima").textContent = prog.redacoes.ultimaNota === null ? "—" : prog.redacoes.ultimaNota;
-      /* Histórico */
-      if (!prog.historico.length) {
-        $("prog-historico").innerHTML = '<p style="margin:0;color:var(--muted)">Nenhum simulado ou treino registrado ainda. Seu histórico aparece aqui assim que você concluir o primeiro.</p>';
-      } else {
-        $("prog-historico").innerHTML = prog.historico.map(function (h) {
-          var p = h.total ? Math.round(h.acertos / h.total * 100) : 0;
-          return '<div class="hist-item"><span><strong>' + h.tipo + '</strong><br /><span style="color:var(--muted);font-size:.9rem">' + formatarDataBR(h.data) + '</span></span><span class="num" style="font-weight:700">' + h.acertos + "/" + h.total + " · " + p + "%</span></div>";
-        }).join("");
-      }
-    }
-    var btnRedSalvar = $("btn-red-salvar");
-    if (btnRedSalvar) btnRedSalvar.addEventListener("click", function () {
-      var v = parseInt($("red-nota").value, 10);
-      if (isNaN(v) || v < 0 || v > 100) { $("red-msg").textContent = "Digite uma nota válida, de 0 a 100."; return; }
-      prog.redacoes.total++;
-      prog.redacoes.ultimaNota = v;
-      salvarProg();
-      $("red-msg").textContent = "Redação registrada com nota " + v + ". " + (v >= 80 ? "Meta de 80+ batida — mantenha o ritmo semanal!" : "Abaixo da meta de 80: releia com o olhar da banca e reescreva os trechos fracos.");
-      renderProgresso();
-    });
-    var btnApagar = $("btn-apagar-prog");
-    if (btnApagar) btnApagar.addEventListener("click", function () {
-      $("apagar-confirm").innerHTML = '<div class="acoes" style="align-items:center"><span style="font-weight:600">Tem certeza? Isso apaga tudo neste aparelho.</span>' +
-        '<button class="btn" id="btn-apagar-sim" style="background:var(--bad)">Sim, apagar tudo</button>' +
-        '<button class="btn fantasma" id="btn-apagar-nao">Cancelar</button></div>';
-      $("btn-apagar-sim").addEventListener("click", function () {
-        prog = progPadrao();
-        try { localStorage.removeItem(LS_KEY); } catch (e) {}
-        salvarProg();
-        flash.sabidos = prog.flashSabidos;
-        if (typeof mostrarFlash === "function") mostrarFlash();
-        planoDiaSel = null;
-        $("apagar-confirm").innerHTML = '<p class="ok-tx" style="margin-top:10px">Progresso apagado neste aparelho. Recomece quando quiser.</p>';
-        renderProgresso();
-      });
-      $("btn-apagar-nao").addEventListener("click", function () { $("apagar-confirm").innerHTML = ""; });
-    });
-
-    /* ---------- Inicialização ---------- */
-    montarCardsTreino();
-    atualizarStats();
     </script>
   </body>
 </html>
