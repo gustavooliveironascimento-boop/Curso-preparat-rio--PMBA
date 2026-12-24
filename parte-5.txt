@@ -1,32 +1,29 @@
-           <path d="M24 27l-2.8 5h5.6z" fill="#eec53a"/>
-              <path d="M18 35.5h12M20.5 35v5M24 35v5M27.5 35v5" stroke="#eec53a" stroke-width="1.7" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <div>
-            <div class="nome">Curso Preparatório PMBA</div>
-            <div class="sub">Soldado PM-BA · Prova real 2023 (FCC) · Folha de respostas</div>
-          </div>
-        </div>
-        <nav class="abas" id="abas">
-          <button data-view="simulado" class="ativa">Simulado 80 questões</button>
-          <button data-view="relampago">Relâmpago 10Q</button>
-          <button data-view="treino">Treino por matéria</button>
-        </nav>
-      </div>
-    </header>
-
-    <main class="wrap">
-      <div class="banner-real">
-        <h2>Prova real 2023 — folha de respostas</h2>
-        <p>As questões são as <strong>reais da prova de Soldado PM-BA 2023</strong> (banca FCC, edital SAEB/05/2022,
-           caderno PMM Tipo 001). <strong>Leia cada questão no caderno oficial e marque a letra aqui</strong> —
            a correção é pelo <strong>gabarito oficial da FCC</strong>. Nenhuma questão autoral.</p>
         <div class="acoes">
-          <a class="btn pdf" href="https://dsoconcursos.com.br/wp-content/uploads/2024/02/Prova-PM-BA-2023.pdf" target="_blank" rel="noopener">📄 Abrir caderno da prova real 2023 (PDF)</a>
+          <a class="btn pdf" href="https://dsoconcursos.com.br/wp-content/uploads/2024/02/Prova-PM-BA-2023.pdf" target="_blank" rel="noopener">📄 Abrir caderno em nova aba</a>
           <a class="btn fantasma" style="color:#fff;border-color:rgba(255,255,255,.5)" href="https://dsoconcursos.com.br/wp-content/uploads/2024/02/Gabarito-prova-PM-BA.pdf" target="_blank" rel="noopener">Gabarito oficial (PDF)</a>
         </div>
         <p style="margin-top:12px;font-size:.92rem">Questão 55 foi anulada pela FCC (gabarito “T” — atribuída a todos): conta ponto pra você automaticamente.</p>
       </div>
+
+      <div class="alternar-tela" role="tablist" aria-label="Alternar entre questões e respostas">
+        <button type="button" id="tab-questoes" class="ativa">📄 Questões</button>
+        <button type="button" id="tab-responder">✏️ Responder</button>
+      </div>
+
+      <section class="caderno-panel" id="caderno-panel" aria-label="Caderno da prova real 2023">
+        <div class="caderno-head">
+          <h2>Caderno da prova real FCC 2023</h2>
+          <div class="acoes">
+            <button class="btn ouro" type="button" id="btn-tela-cheia">⛶ Tela cheia</button>
+            <a class="btn fantasma" style="color:#fff;border-color:rgba(255,255,255,.5)" href="https://dsoconcursos.com.br/wp-content/uploads/2024/02/Prova-PM-BA-2023.pdf" target="_blank" rel="noopener">Nova aba</a>
+          </div>
+        </div>
+        <div class="caderno-frame-wrap" id="caderno-frame-wrap">
+          <iframe id="caderno-iframe" src="https://dsoconcursos.com.br/wp-content/uploads/2024/02/Prova-PM-BA-2023.pdf" title="Caderno da prova real Soldado PM-BA 2023 (FCC, PMM Tipo 001)" loading="eager"></iframe>
+        </div>
+        <p class="caderno-fallback">Se o caderno não carregar aqui dentro no seu celular, toque em <strong>Nova aba</strong> ou <strong>Tela cheia</strong>. No celular, use os botões <strong>Questões / Responder</strong> pra alternar sem sair do app.</p>
+      </section>
 
       <!-- SIMULADO COMPLETO -->
       <section class="view ativa" id="view-simulado">
@@ -35,7 +32,7 @@
           <p>Folha de respostas das questões <strong>1 a 80 na ordem original da prova</strong>: 50 de Conhecimentos Gerais +
              30 de Específicos, 5 alternativas (A–E), 1,25 ponto por questão, total de 100 pontos.
              Cronômetro de <strong>4h30</strong> (tempo da prova com a redação); ao zerar, entrega automaticamente.
-             Abra o caderno no botão acima e marque aqui.</p>
+             Leia no caderno aqui na tela e marque na folha.</p>
           <div class="grade c3">
             <div class="card"><div class="num">80</div><div class="rot">questões reais de 2023</div></div>
             <div class="card"><div class="num">60 pts</div><div class="rot">mínimo do edital (48 acertos)</div></div>
@@ -63,7 +60,7 @@
         <div id="rel-inicio">
           <h2>Relâmpago — 10 questões reais</h2>
           <p><strong>10 números sorteados entre as 80 questões reais</strong> da prova 2023, em <strong>15 minutos</strong>.
-             Leia cada questão sorteada no caderno oficial (botão no topo) e marque a letra aqui.
+             Leia cada questão sorteada no caderno aqui na tela e marque a letra na folha.
              Correção pelo gabarito oficial da FCC.</p>
           <div class="grade c3">
             <div class="card"><div class="num">10</div><div class="rot">questões reais sorteadas</div></div>
@@ -92,7 +89,7 @@
         <div id="treino-inicio">
           <h2>Treino por matéria — questões reais</h2>
           <p>Escolha uma matéria e responda <strong>as questões reais dela na prova 2023</strong> (intervalo e quantidade verdadeiros do caderno).
-             Leia no caderno oficial e marque aqui; correção pelo gabarito oficial da FCC, sem cronômetro.</p>
+             Leia no caderno aqui na tela e marque na folha; correção pelo gabarito oficial da FCC, sem cronômetro.</p>
           <div class="grade c3" id="treino-materias"></div>
         </div>
         <div id="treino-prova" class="escondido">
@@ -103,4 +100,8 @@
             <button class="btn ouro" id="btn-entregar-treino">Entregar</button>
             <button class="btn fantasma" id="btn-sair-treino">Sair</button>
           </div>
-          <div class="fol
+          <div class="folha" id="treino-folha"></div>
+          <div class="acoes"><button class="btn ouro" id="btn-entregar-treino-2">Entregar e corrigir</button></div>
+        </div>
+        <div id="treino-resultado" class="escondido"></div>
+      </section>

@@ -1,13 +1,13 @@
 <!doctype html>
-<!-- versao: prova-real-folha1 (2026-12-22) -->
+<!-- versao: prova-real-tela1 (2026-12-23) -->
 <html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:," />
-    <title>Curso Preparatório PMBA — Prova real 2023 · Folha de respostas</title>
-    <meta name="description" content="Folha de respostas da prova real de Soldado PM-BA 2023 (FCC, edital SAEB/05/2022): leia as 80 questões no caderno oficial e marque aqui, com correção pelo gabarito oficial." />
+    <title>Curso Preparatório PMBA — Prova real 2023 na tela · Simulados</title>
+    <meta name="description" content="Prova real de Soldado PM-BA 2023 (FCC, edital SAEB/05/2022) na tela do app, com folha de respostas e correção pelo gabarito oficial." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -141,4 +141,15 @@
         background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
         padding: 18px;
       }
-      .card > .num { font-family: "Barlow Condensed", sa
+      .card > .num { font-family: "Barlow Condensed", sans-serif; font-size: 2rem; font-weight: 700; color: var(--navy-2); line-height: 1; }
+      @media (prefers-color-scheme: dark) { .card > .num { color: var(--gold); } }
+      @media (max-width: 560px) { .col-barra { display: none; } }
+      @media (max-width: 560px) {
+        table.taf th, table.taf td { padding: 8px 6px; font-size: .9rem; }
+        table.taf td.num, table.taf th.num { white-space: normal; }
+      }
+      .card .rot { color: var(--muted); font-size: .9rem; }
+
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        background: var(--navy-2); color: #fff; border: 0; border-radius: 10px;

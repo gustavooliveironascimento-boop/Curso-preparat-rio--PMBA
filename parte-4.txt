@@ -1,34 +1,3 @@
-rem; font-weight: 400; }
-      .ciclo-nota { color: var(--muted); font-size: .92rem; margin: -6px 0 14px; }
-      .btn-mini { min-height: 40px; padding: 6px 14px; font-size: .95rem; }
-      .btn-mini.feito { background: var(--ok); }
-      .salvo-aviso {
-        display: flex; gap: 10px; align-items: flex-start;
-        background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius);
-        padding: 12px 16px; font-size: .95rem; margin-bottom: 18px;
-      }
-      .hist-item { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 9px 0; border-bottom: 1px solid var(--line); }
-      .hist-item:last-child { border-bottom: 0; }
-      input.nota-in {
-        width: 110px; padding: 10px 12px; border-radius: 10px; border: 1.5px solid var(--line);
-        background: var(--surface); color: var(--ink); font: inherit; min-height: 48px;
-      }
-
-      /* ===== v6 AULAS COMPLETAS — material de verdade ===== */
-      .aula { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--olive); border-radius: var(--radius); margin-bottom: 14px; overflow: hidden; }
-      .aula > summary { padding: 16px; cursor: pointer; min-height: 52px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-      .aula > summary:hover { background: var(--surface-2); }
-      .aula .aula-titulo { font-weight: 700; font-size: 1.08rem; flex: 1 1 220px; }
-      .aula .aula-corpo { padding: 4px 16px 18px; border-top: 1px dashed var(--line); }
-      .aula .aula-corpo h4 { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .04em; font-size: 1.08rem; margin: 18px 0 6px; }
-      .aula .aula-corpo h4:first-child { margin-top: 10px; }
-      .aula .teoria p { margin: 0 0 .75rem; line-height: 1.65; }
-      .aula .teoria strong { color: var(--ink); }
-      .exemplo-box { background: var(--ok-bg); border-radius: 12px; padding: 14px 16px; margin: 8px 0; white-space: pre-line; line-height: 1.6; }
-      .quadro-box { background: var(--surface-2); border-radius: 12px; padding: 14px 16px; margin: 8px 0; }
-      .quadro-box ul { margin: 4px 0 0; padding-left: 20px; }
-      .quadro-box li { margin-bottom: 4px; line-height: 1.55; }
-      .pegadinha-box { background: var(--warn-bg); color: var(--warn-ink); border-radius: 12px; padding: 14px 16px; margin: 8px 0; }
       .pegadinha-box ul { margin: 4px 0 0; padding-left: 20px; }
       .pegadinha-box li { margin-bottom: 4px; line-height: 1.55; }
       .aula-q { border: 1.5px solid var(--line); border-radius: 12px; padding: 14px 16px; margin: 10px 0; }
@@ -45,6 +14,32 @@ rem; font-weight: 400; }
       .banner-real h2 { color:#fff; }
       .banner-real p { color:#d5e0f0; max-width: 760px; }
       .btn.pdf { background: var(--gold); color:#12233d; font-size:1.05rem; padding: 14px 20px; display:inline-flex; align-items:center; gap:8px; text-decoration:none; border-radius:12px; font-weight:700; }
+
+      /* Caderno embutido + folha */
+      .caderno-panel { background:var(--surface); border:2px solid var(--gold); border-radius:18px; overflow:hidden; margin-bottom:20px; }
+      .caderno-head { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; padding:12px 16px; background:linear-gradient(135deg,var(--navy),var(--navy-2)); color:#fff; }
+      .caderno-head h2 { margin:0; font-size:1.35rem; }
+      .caderno-head .acoes { margin:0; }
+      .caderno-frame-wrap { height:62vh; min-height:420px; background:#fff; }
+      .caderno-frame-wrap iframe, .caderno-frame-wrap object { width:100%; height:100%; border:0; display:block; }
+      .caderno-fallback { padding:10px 16px; font-size:.92rem; color:var(--muted); margin:0; }
+      .alternar-tela { display:none; gap:8px; margin-bottom:14px; }
+      .alternar-tela button { flex:1; min-height:48px; border-radius:12px; border:2px solid var(--olive); background:var(--surface); color:var(--ink); font:700 1.1rem "Barlow Condensed",sans-serif; text-transform:uppercase; cursor:pointer; }
+      .alternar-tela button.ativa { background:var(--olive); color:#fff; }
+      @media (max-width:979px) {
+        .alternar-tela { display:flex; position:sticky; top:118px; z-index:30; }
+        body.modo-responder .caderno-panel { display:none; }
+        body.modo-questoes .view, body.modo-questoes footer { display:none !important; }
+        .caderno-frame-wrap { height:calc(100dvh - 250px); min-height:380px; }
+      }
+      @media (min-width:980px) {
+        .wrap { max-width:1440px; display:grid; grid-template-columns:minmax(480px,1.15fr) minmax(420px,1fr); column-gap:20px; align-items:start; }
+        .banner-real { grid-column:1 / -1; }
+        .caderno-panel { position:sticky; top:128px; margin-bottom:0; }
+        .caderno-frame-wrap { height:calc(100dvh - 250px); min-height:520px; }
+        .view, footer { grid-column:2; min-width:0; }
+        .view { padding-top:0; }
+      }
       .folha { display:flex; flex-direction:column; gap:8px; margin-top:14px; }
       .folha h3 { margin: 16px 0 2px; color: var(--gold-ink); text-transform: uppercase; }
       .linha-q { display:flex; align-items:center; gap:10px; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:8px 12px; flex-wrap:wrap; }
@@ -72,4 +67,25 @@ rem; font-weight: 400; }
               <path fill="#171a0c" d="M24 3C14.5 3 8 10.6 8 20.2c0 5.3 2 9.3 5.2 11.7v6.6c0 2.4 1.9 4 4.2 4h13.6c2.3 0 4.2-1.6 4.2-4v-6.6C38 29.5 40 25.5 40 20.2 40 10.6 33.5 3 24 3z"/>
               <ellipse cx="17.2" cy="21.5" rx="4.4" ry="5" fill="#eec53a"/>
               <ellipse cx="30.8" cy="21.5" rx="4.4" ry="5" fill="#eec53a"/>
-   
+              <path d="M24 27l-2.8 5h5.6z" fill="#eec53a"/>
+              <path d="M18 35.5h12M20.5 35v5M24 35v5M27.5 35v5" stroke="#eec53a" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="nome">Curso Preparatório PMBA</div>
+            <div class="sub">Soldado PM-BA · Prova real 2023 (FCC) na tela</div>
+          </div>
+        </div>
+        <nav class="abas" id="abas">
+          <button data-view="simulado" class="ativa">Simulado 80 questões</button>
+          <button data-view="relampago">Relâmpago 10Q</button>
+          <button data-view="treino">Treino por matéria</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="banner-real">
+        <h2>Prova real 2023 na tela + folha de respostas</h2>
+        <p>As questões são as <strong>reais da prova de Soldado PM-BA 2023</strong> (banca FCC, edital SAEB/05/2022,
+           caderno PMM Tipo 001). <strong>Leia cada questão no caderno aqui na tela e marque a letra na folha</strong> — sem abrir e fechar PDF —

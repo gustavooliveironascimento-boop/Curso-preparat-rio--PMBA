@@ -1,13 +1,8 @@
-ha" id="treino-folha"></div>
-          <div class="acoes"><button class="btn ouro" id="btn-entregar-treino-2">Entregar e corrigir</button></div>
-        </div>
-        <div id="treino-resultado" class="escondido"></div>
-      </section>
 
       <footer>
         <strong>Curso Preparatório PMBA</strong> — área independente de simulados para o concurso de Soldado da Polícia Militar da Bahia,
         sem vínculo oficial com a PM-BA, o Governo do Estado da Bahia ou a FCC.<br />
-        Folha de respostas da prova real de 2023 (edital SAEB/05/2022): as questões ficam no caderno oficial linkado acima
+        Prova real de 2023 (edital SAEB/05/2022) exibida na tela a partir do caderno oficial
         e a correção usa o gabarito oficial da FCC. Nenhuma questão autoral.<br />
         Bons estudos — e até a farda!
       </footer>
@@ -123,4 +118,22 @@ ha" id="treino-folha"></div>
             estado.restante--;
             elTempo.textContent = fmtTempo(estado.restante);
             if (estado.restante <= 300) elTempo.classList.add("urgente");
-            if (estado.restante <= 0) { pararTimer(
+            if (estado.restante <= 0) { pararTimer(); entregar(true); }
+          }, 1000);
+        }
+        window.scrollTo(0, 0);
+      }
+      function entregar(automatico) {
+        if (!estado.numeros.length) return;
+        var emBranco = estado.numeros.filter(function (n) { return !estado.respostas[n] && GABARITO.charAt(n - 1) !== "T"; }).length;
+        if (!automatico && emBranco > 0 && !window.confirm(emBranco + " questão(ões) em branco. Entregar e corrigir assim mesmo?")) return;
+        pararTimer();
+        var acertos = 0;
+        var porMateria = {};
+        var linhas = "";
+        estado.numeros.forEach(function (n) {
+          var gab = GABARITO.charAt(n - 1);
+          var sua = estado.respostas[n] || "—";
+          var mat = materiaDaQuestao(n);
+          var nomeMat = mat ? mat.nome : "";
+          if (!porMateria[nomeMat]) porMateria[nomeMat] = { acertos: 0, total: 0 };

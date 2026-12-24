@@ -1,22 +1,3 @@
-); entregar(true); }
-          }, 1000);
-        }
-        window.scrollTo(0, 0);
-      }
-      function entregar(automatico) {
-        if (!estado.numeros.length) return;
-        var emBranco = estado.numeros.filter(function (n) { return !estado.respostas[n] && GABARITO.charAt(n - 1) !== "T"; }).length;
-        if (!automatico && emBranco > 0 && !window.confirm(emBranco + " questão(ões) em branco. Entregar e corrigir assim mesmo?")) return;
-        pararTimer();
-        var acertos = 0;
-        var porMateria = {};
-        var linhas = "";
-        estado.numeros.forEach(function (n) {
-          var gab = GABARITO.charAt(n - 1);
-          var sua = estado.respostas[n] || "—";
-          var mat = materiaDaQuestao(n);
-          var nomeMat = mat ? mat.nome : "";
-          if (!porMateria[nomeMat]) porMateria[nomeMat] = { acertos: 0, total: 0 };
           porMateria[nomeMat].total++;
           var anulada = gab === "T";
           var certa = anulada || sua === gab;
@@ -106,6 +87,26 @@
       $("treino-resultado").classList.add("escondido");
       $("treino-inicio").classList.remove("escondido");
     });
-    </script>
+    
+    /* Alternar questões/responder no celular + tela cheia do caderno */
+    (function () {
+      var bq = document.getElementById("tab-questoes");
+      var br = document.getElementById("tab-responder");
+      function modo(m) {
+        document.body.classList.toggle("modo-questoes", m === "questoes");
+        document.body.classList.toggle("modo-responder", m === "responder");
+        if (bq) bq.classList.toggle("ativa", m === "questoes");
+        if (br) br.classList.toggle("ativa", m === "responder");
+      }
+      if (bq) bq.addEventListener("click", function () { modo("questoes"); });
+      if (br) br.addEventListener("click", function () { modo("responder"); });
+      var bf = document.getElementById("btn-tela-cheia");
+      if (bf) bf.addEventListener("click", function () {
+        var el = document.getElementById("caderno-frame-wrap");
+        if (el && el.requestFullscreen) { el.requestFullscreen(); }
+        else { window.open("https://dsoconcursos.com.br/wp-content/uploads/2024/02/Prova-PM-BA-2023.pdf", "_blank", "noopener"); }
+      });
+    })();
+</script>
   </body>
 </html>
