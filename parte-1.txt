@@ -1,97 +1,454 @@
-        font: 600 1.05rem "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .04em;
-        padding: 10px 20px; min-height: 48px; cursor: pointer; text-decoration: none;
-      }
-      .btn.ouro { background: var(--gold); color: #12233d; }
-      .btn.fantasma { background: transparent; color: var(--ink); border: 1.5px solid var(--line); }
-      .btn:disabled { opacity: .45; cursor: not-allowed; }
-      .btn.bloco { width: 100%; }
-      .acoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
-
-      .materia-card { text-align: left; width: 100%; cursor: pointer; font: inherit; color: inherit; }
-      .materia-card:hover { border-color: var(--gold); }
-      .materia-card .qtd { color: var(--gold-ink); font-weight: 700; font-size: .9rem; }
-      .tag {
-        display: inline-block; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em;
-        padding: 2px 8px; border-radius: 999px; background: var(--surface-2); color: var(--muted);
-      }
-      .tag.alta { background: var(--bad-bg); color: var(--bad); }
-      .tag.media { background: var(--warn-bg); color: var(--warn-ink); }
-
-      /* Prova / treino */
-      .barra-prova {
-        display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
-        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
-        padding: 10px 14px; margin-bottom: 14px; position: sticky; top: 118px; z-index: 20;
-      }
-      .cronometro { font-family: "Barlow Condensed", sans-serif; font-size: 1.5rem; font-weight: 700; }
-      .cronometro.urgente { color: var(--bad); }
-      .progresso { height: 8px; background: var(--surface-2); border-radius: 99px; overflow: hidden; flex: 1 1 140px; }
-      .progresso > div { height: 100%; background: var(--gold); width: 0%; transition: width .3s; }
-      .questao { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
-      .questao .qmeta { display: flex; justify-content: space-between; gap: 8px; color: var(--muted); font-size: .88rem; margin-bottom: 8px; }
-      .questao .enunciado { font-size: 1.08rem; font-weight: 500; margin-bottom: 16px; white-space: pre-line; }
-      .alt {
-        display: flex; gap: 12px; width: 100%; text-align: left; align-items: flex-start;
-        background: var(--bg); border: 1.5px solid var(--line); border-radius: 12px;
-        padding: 12px 14px; margin-bottom: 10px; cursor: pointer; font: inherit; color: inherit; min-height: 52px;
-      }
-      .alt .letra {
-        flex: 0 0 30px; width: 30px; height: 30px; border-radius: 50%;
-        border: 2px solid var(--muted); color: var(--muted);
-        display: flex; align-items: center; justify-content: center; font-weight: 700; margin-top: 1px;
-      }
-      .alt.escolhida { border-color: var(--navy-2); background: var(--surface-2); }
-      .alt.escolhida .letra { background: var(--navy-2); border-color: var(--navy-2); color: #fff; }
-      .alt.certa { border-color: var(--ok); background: var(--ok-bg); }
-      .alt.certa .letra { background: var(--ok); border-color: var(--ok); color: #fff; }
-      .alt.errada { border-color: var(--bad); background: var(--bad-bg); }
-      .alt.errada .letra { background: var(--bad); border-color: var(--bad); color: #fff; }
-      .alt:disabled { cursor: default; opacity: 1; }
-      .comentario {
-        border-radius: 12px; padding: 14px 16px; margin-top: 6px; font-size: .98rem; display: none;
-      }
-      .comentario.visivel { display: block; }
-      .comentario.ok { background: var(--ok-bg); }
-      .comentario.bad { background: var(--bad-bg); }
-      .nav-questoes { display: flex; justify-content: space-between; gap: 10px; margin-top: 16px; }
-      .mapa { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
-      .mapa button {
-        width: 40px; height: 40px; border-radius: 9px; border: 1.5px solid var(--line);
-        background: var(--surface); color: var(--ink); font-weight: 600; cursor: pointer; padding: 0;
-      }
-      .mapa button.respondida { background: var(--navy-2); color: #fff; border-color: var(--navy-2); }
-      .mapa button.atual { outline: 3px solid var(--gold); outline-offset: 1px; }
-
-      /* Resultado */
-      .placar { text-align: center; padding: 28px 18px; }
-      .placar .pct { font-family: "Barlow Condensed", sans-serif; font-size: 4rem; font-weight: 700; line-height: 1; }
-      .placar .situacao { font-size: 1.15rem; font-weight: 600; margin-top: 6px; }
-      table { width: 100%; border-collapse: collapse; font-size: .98rem; }
-      th, td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
-      th { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .04em; font-size: .92rem; }
-      td.num, th.num { text-align: right; white-space: nowrap; }
-      .barra-mini { height: 7px; background: var(--surface-2); border-radius: 99px; overflow: hidden; min-width: 70px; }
-      .barra-mini > div { height: 100%; background: var(--gold); }
-      .revisao-item { border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; margin-bottom: 12px; background: var(--surface); }
-      .revisao-item .enunciado { font-weight: 500; margin-bottom: 8px; white-space: pre-line; }
-      .revisao-item .resp { font-size: .95rem; margin: 3px 0; }
-      .revisao-item .exp { color: var(--muted); font-size: .95rem; margin-top: 8px; }
-      .ok-tx { color: var(--ok); font-weight: 700; }
-      .bad-tx { color: var(--bad); font-weight: 700; }
-
-      /* Estudo */
-      details.topico { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 10px; }
-      details.topico summary { padding: 14px 16px; cursor: pointer; font-weight: 600; min-height: 48px; display: flex; align-items: center; }
-      details.topico .corpo { padding: 0 16px 16px; color: var(--ink); }
-      details.topico .corpo p { color: var(--muted); }
-      .nivel { font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--gold-ink); }
-
-      /* Flashcards */
-      .flash {
-        background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff;
-        border-radius: 18px; min-height: 240px; padding: 26px 22px; cursor: pointer;
-        display: flex; flex-direction: column; justify-content: center; text-align: center;
-        border-bottom: 5px solid var(--gold); width: 100%; font: inherit;
-      }
-      .flash .frente { font-family: "Barlow Condensed", sans-serif; font-size: 1.6rem; font-weight: 600; text-transform: uppercase; }
-      .flash .verso { font-size: 1.12rem; line-height: 1.55; }
+ pessoa humana, a defesa da paz e a prevalência dos direitos humanos"], a:0,
+      e:"O art. 1º traz os fundamentos. Independência nacional, não intervenção, defesa da paz e prevalência dos direitos humanos são princípios das relações internacionais (art. 4º) — pegadinha típica." },
+    { s:"const", t:"Direitos e garantias fundamentais", q:"De acordo com o art. 5º, XLIII, da Constituição Federal, são inafiançáveis e insuscetíveis de graça ou anistia:",
+      o:["a corrupção ativa e a corrupção passiva","a tortura, o tráfico ilícito de entorpecentes, o terrorismo e os crimes hediondos","o crime de racismo e o de tortura, apenas","o homicídio doloso e o latrocínio","o racismo e a ação de grupos armados contra a ordem constitucional"], a:1,
+      e:"É a letra do inciso XLIII. Já o racismo (XLII) é inafiançável e imprescritível — não confunda os dois incisos." },
+    { s:"const", t:"Segurança pública", q:"Nos termos do art. 144, § 5º, da Constituição Federal, às polícias militares cabem:",
+      o:["a polícia judiciária e a apuração de infrações penais","a execução penal e a guarda de presídios","a polícia ostensiva e a preservação da ordem pública","o policiamento das rodovias federais","as funções de polícia marítima e aeroportuária"], a:2,
+      e:"PM = polícia ostensiva e preservação da ordem pública. Polícia judiciária e investigação são, em regra, das polícias civis (e da PF no âmbito federal)." },
+    { s:"const", t:"Militares dos Estados", q:"Segundo o art. 42 da Constituição Federal, os membros das Polícias Militares e dos Corpos de Bombeiros Militares são:",
+      o:["servidores públicos civis dos Estados","agentes políticos dos governadores","empregados públicos estaduais","militares dos Estados, do Distrito Federal e dos Territórios","militares das Forças Armadas"], a:3,
+      e:"Art. 42, caput: os membros das PMs e CBMs, instituições organizadas com base na hierarquia e disciplina, são militares dos Estados, do DF e dos Territórios." },
+    { s:"const", t:"Direitos e garantias fundamentais", q:"A manifestação do pensamento é livre, nos termos do art. 5º, IV, da Constituição Federal, sendo:",
+      o:["permitido o anonimato em qualquer caso","livre, inclusive de forma anônima nas redes sociais","obrigatória a identificação apenas em jornais","dependente de autorização prévia do Poder Judiciário","vedado o anonimato"], a:4,
+      e:"\"É livre a manifestação do pensamento, sendo vedado o anonimato\" — inciso que a FCC cobra com frequência." },
+    { s:"const", t:"Direitos e garantias fundamentais", q:"De acordo com o art. 5º, III, da Constituição Federal:",
+      o:["ninguém será submetido a tortura nem a tratamento desumano ou degradante","a tortura é admitida em investigações de crimes hediondos","o tratamento degradante é permitido em presídios de segurança máxima","é livre o exercício de qualquer trabalho ou profissão","ninguém será preso senão em flagrante delito"], a:0,
+      e:"Letra do inciso III do art. 5º. A tortura é absolutamente proibida e, ainda, crime inafiançável (inciso XLIII)." },
+    { s:"const", t:"Administração Pública", q:"A investidura em cargo ou emprego público depende de aprovação prévia em concurso público, cujas provas terão validade de:",
+      o:["5 anos, improrrogáveis","até 2 anos, prorrogável uma única vez por igual período","até 4 anos, prorrogável por igual período","até 3 anos, sem prorrogação","até 1 ano, prorrogável uma vez"], a:1,
+      e:"Art. 37, III: validade de até dois anos, prorrogável uma vez, por igual período." },
+    /* ---------- DIREITOS HUMANOS ---------- */
+    { s:"dh", t:"Declaração Universal (DUDH)", q:"A Declaração Universal dos Direitos Humanos foi adotada pela Assembleia Geral da ONU em:",
+      o:["1948","1945","1969","1988","1919"], a:0,
+      e:"A DUDH foi proclamada em 10 de dezembro de 1948, em Paris, com 30 artigos. Caiu nas três últimas provas da PM-BA." },
+    { s:"dh", t:"Declaração Universal (DUDH)", q:"O art. 1º da Declaração Universal dos Direitos Humanos afirma que todos os seres humanos:",
+      o:["possuem direitos apenas em seus países de origem","nascem livres e iguais em dignidade e direitos","nascem desiguais e devem ser tratados conforme sua classe social","nascem sujeitos às leis de seus governantes","adquirem direitos somente após a maioridade civil"], a:1,
+      e:"\"Todos os seres humanos nascem livres e iguais em dignidade e direitos\" — é o artigo de abertura da DUDH." },
+    { s:"dh", t:"Convenção Americana", q:"A Convenção Americana sobre Direitos Humanos, de 1969, é também conhecida como:",
+      o:["Pacto de Varsóvia","Declaração de Pequim","Pacto de São José da Costa Rica","Convenção de Viena","Pacto Internacional dos Direitos Civis e Políticos"], a:2,
+      e:"Assinada em São José, na Costa Rica, em 1969. O edital cobra os arts. 1º ao 32 — em 2023, caíram duas questões dela." },
+    { s:"dh", t:"Convenção Americana", q:"De acordo com o art. 22 da Convenção Americana, a liberdade de circulação e de residência assegura que toda pessoa que se ache legalmente no território de um Estado:",
+      o:["não pode nele circular sem autorização judicial","deve residir obrigatoriamente na capital","pode ser expulsa a qualquer tempo, sem processo","tem direito de nele circular e de nele residir, observada a lei","não pode deixar o país em nenhuma hipótese"], a:3,
+      e:"Art. 22.1 da Convenção Americana. A expulsão só pode ocorrer mediante decisão legal, e ninguém pode ser expulso para país onde sua vida ou liberdade corra risco." },
+    { s:"dh", t:"PIDESC", q:"O Pacto Internacional dos Direitos Econômicos, Sociais e Culturais (PIDESC) reconhece, em seu art. 13, o direito de toda pessoa:",
+      o:["à propriedade de terras estrangeiras","ao voto secreto e universal","ao porte de armas","à greve ilimitada em serviços essenciais","à educação, devendo o ensino primário ser obrigatório e gratuito"], a:4,
+      e:"O PIDESC trata de trabalho, saúde, previdência, cultura e educação. O art. 13 prevê ensino primário obrigatório e acessível gratuitamente a todos." },
+    { s:"dh", t:"Declaração de Pequim", q:"A Declaração de Pequim foi adotada em 1995, no âmbito da:",
+      o:["Quarta Conferência Mundial sobre as Mulheres","Cúpula Mundial da Alimentação","Conferência Mundial contra o Racismo","Conferência das Nações Unidas sobre o Meio Ambiente","Assembleia Geral da ONU sobre desarmamento"], a:0,
+      e:"A Quarta Conferência Mundial sobre as Mulheres (Pequim, 1995) aprovou a Declaração e a Plataforma de Ação para igualdade, desenvolvimento e paz." },
+    { s:"dh", t:"Declaração Universal (DUDH)", q:"Segundo o art. 5º da Declaração Universal dos Direitos Humanos:",
+      o:["a proibição de tortura não se aplica a estrangeiros","ninguém será submetido a tortura nem a penas ou tratamentos cruéis, desumanos ou degradantes","a tortura é permitida contra condenados por crimes graves","penas degradantes podem ser aplicadas em estado de guerra","o tratamento desumano é admitido em prisões militares"], a:1,
+      e:"Proibição absoluta, repetida na Constituição Federal (art. 5º, III) e na Convenção Americana (art. 5º)." },
+    { s:"dh", t:"Convenção Americana", q:"Nos termos do art. 4º da Convenção Americana, o direito à vida deve ser protegido pela lei e, em geral:",
+      o:["a partir dos 18 anos de idade","a partir do nascimento com vida, apenas","desde o momento da concepção","a partir da maioridade penal","somente após o registro civil"], a:2,
+      e:"Art. 4.1: \"Toda pessoa tem o direito de que se respeite sua vida. Esse direito deve ser protegido pela lei e, em geral, desde o momento da concepção.\"" },
+    { s:"dh", t:"PIDESC", q:"O art. 6º do Pacto Internacional dos Direitos Econômicos, Sociais e Culturais reconhece o direito de toda pessoa:",
+      o:["de não trabalhar, recebendo salário do Estado","à aposentadoria aos 40 anos de idade","de ocupar qualquer cargo público sem concurso","de ganhar a vida mediante trabalho livremente escolhido ou aceito","ao lazer remunerado sem limite de horas"], a:3,
+      e:"O art. 6º do PIDESC trata do direito ao trabalho, incluindo a oportunidade de ganhar a vida com trabalho livremente escolhido ou aceito." },
+    { s:"dh", t:"Declaração Universal (DUDH)", q:"De acordo com o art. 3º da Declaração Universal dos Direitos Humanos, todo ser humano tem direito:",
+      o:["à nacionalidade, ao asilo e ao trabalho","à propriedade, ao voto e à aposentadoria","à educação, à saúde e à moradia","à liberdade de expressão e de reunião","à vida, à liberdade e à segurança pessoal"], a:4,
+      e:"Art. 3º da DUDH: vida, liberdade e segurança pessoal — um dos artigos mais cobrados em prova." },
+    { s:"dh", t:"Sistema interamericano", q:"A Corte Interamericana de Direitos Humanos, órgão do sistema regional de proteção, tem sede em:",
+      o:["São José, na Costa Rica","Washington, nos Estados Unidos","Buenos Aires, na Argentina","Haia, nos Países Baixos","Brasília, no Brasil"], a:0,
+      e:"A Corte IDH fica em São José (Costa Rica), mesma cidade do Pacto. Haia é a sede da Corte Internacional de Justiça (sistema global/ONU)." },
+    { s:"dh", t:"Convenção Americana", q:"Conforme o art. 5º da Convenção Americana sobre Direitos Humanos, é correto afirmar que:",
+      o:["as penas podem passar da pessoa do delinquente para sua família","ninguém deve ser submetido a tortura nem a penas ou tratos cruéis, desumanos ou degradantes","o preso perde todos os direitos fundamentais","a pena de morte é obrigatória para crimes hediondos","os processados podem ficar misturados aos condenados em qualquer caso"], a:1,
+      e:"Art. 5º da Convenção: direito à integridade pessoal; as penas não podem transcender a pessoa do delinquente e os processados devem ficar separados dos condenados." },
+    /* ---------- DIREITO ADMINISTRATIVO ---------- */
+    { s:"adm", t:"Poder de polícia", q:"A atividade da administração pública que, limitando ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou a abstenção de fato, em razão de interesse público, corresponde ao conceito de:",
+      o:["poder de polícia","poder regulamentar","poder hierárquico","poder disciplinar","poder vinculado"], a:0,
+      e:"É a definição clássica de poder de polícia (CTN, art. 78). Em 2023, a FCC cobrou exatamente o completar dessa definição." },
+    { s:"adm", t:"Princípios", q:"São princípios fundamentais que regem a Administração Pública, expressos no art. 37 da Constituição Federal:",
+      o:["razoabilidade, proporcionalidade e segurança jurídica","legalidade, impessoalidade, moralidade, publicidade e eficiência","supremacia do interesse público e indisponibilidade","continuidade do serviço público e presunção de legitimidade","legalidade, finalidade e motivação"], a:1,
+      e:"LIMPE. Supremacia do interesse público e indisponibilidade são princípios implícitos (doutrinários), não expressos no caput do art. 37." },
+    { s:"adm", t:"Abuso de poder", q:"O abuso de poder, que ocorre quando o agente público atua fora dos limites de sua competência ou se desvia da finalidade pública, apresenta-se nas modalidades de:",
+      o:["erro de fato e erro de direito","omissão e negligência administrativa","excesso de poder e desvio de finalidade (desvio de poder)","abuso de autoridade e prevaricação","ineficiência e desídia funcional"], a:2,
+      e:"Excesso de poder = agir além da competência; desvio de finalidade = agir dentro da competência, mas com fim diverso do previsto em lei. Ambos geram nulidade do ato." },
+    { s:"adm", t:"Poderes administrativos", q:"O poder que permite à Administração aplicar sanções e penalidades aos servidores e aos particulares sujeitos à sua disciplina é o:",
+      o:["poder de polícia","poder hierárquico","poder constituinte","poder disciplinar","poder regulamentar"], a:3,
+      e:"Poder disciplinar: apura infrações e aplica penalidades funcionais. Não confunda com o hierárquico, que organiza e escalona os órgãos." },
+    { s:"adm", t:"Poderes administrativos", q:"A avocação e a delegação de competências são manifestações do poder:",
+      o:["disciplinar","vinculado","de polícia","regulamentar","hierárquico"], a:4,
+      e:"Decorrem do escalonamento hierárquico: o superior pode delegar atribuições e, excepcional e temporariamente, avocar competências do subordinado." },
+    { s:"adm", t:"Estatuto dos PMs da Bahia", q:"Segundo o Estatuto dos Policiais Militares do Estado da Bahia (Lei estadual nº 7.990/2001), são formas de provimento de cargo público militar estadual, EXCETO:",
+      o:["remoção","nomeação","reversão","reintegração","readaptação"], a:0,
+      e:"O art. 12 do Estatuto lista as formas de provimento (nomeação, reversão, reintegração, readaptação etc.). Remoção e transferência são formas de movimentação, não de provimento — questão nesse estilo caiu em 2023." },
+    { s:"adm", t:"Atos administrativos", q:"Quando a lei estabelece todos os requisitos e condições para a prática do ato, sem margem de escolha para o administrador, diz-se que o ato é:",
+      o:["arbitrário","vinculado","regulamentar","complexo","discricionário"], a:1,
+      e:"Ato vinculado: a lei fixa objeto, motivo, forma e finalidade; ao administrador só cabe praticá-lo quando presentes os requisitos (ex.: aposentadoria compulsória)." },
+    { s:"adm", t:"Poderes administrativos", q:"O poder regulamentar consiste na atribuição de:",
+      o:["julgar os servidores em processo disciplinar","fiscalizar as atividades particulares","editar decretos e regulamentos para a fiel execução das leis","aplicar multas por infrações de trânsito","organizar a hierarquia dos órgãos públicos"], a:2,
+      e:"Poder regulamentar: expedir atos normativos secundários (decretos, instruções) que detalham a lei, sem poder inovar contra ela." },
+    { s:"adm", t:"Servidores públicos", q:"Sobre cargo, emprego e função públicos, é correto afirmar que:",
+      o:["não há diferença entre cargo e emprego públicos","função pública é sinônimo de emprego público","cargo público é criado por contrato de trabalho","cargo público é criado por lei e ocupado sob regime estatutário","emprego público é regido pelo regime estatutário"], a:3,
+      e:"Cargo = criado por lei, regime estatutário. Emprego = regido pela CLT. Função = atribuição ou conjunto de atribuições (ex.: função de confiança)." },
+    { s:"adm", t:"Deveres do administrador", q:"Entre os deveres dos administradores públicos, aquele que impõe a obrigação de responder pela gestão dos recursos públicos e de demonstrar a boa aplicação deles é o dever de:",
+      o:["eficiência","obediência hierárquica absoluta","probidade","agir","prestar contas"], a:4,
+      e:"Dever de prestar contas: quem administra bens e recursos públicos deve demonstrar sua correta aplicação, sob pena de responsabilização." },
+    { s:"adm", t:"Estatuto dos PMs da Bahia", q:"De acordo com a Lei estadual nº 7.990/2001 (Estatuto dos Policiais Militares da Bahia), a base institucional da Polícia Militar e do Corpo de Bombeiros Militar é formada por:",
+      o:["hierarquia e disciplina","moralidade e probidade","legalidade e impessoalidade","continuidade e supremacia","eficiência e publicidade"], a:0,
+      e:"A hierarquia e a disciplina são a base institucional das corporações militares estaduais — conceito repetido na CF (art. 42) e no Estatuto." },
+    { s:"adm", t:"Administração indireta", q:"Fazem parte da Administração Pública indireta:",
+      o:["empresas privadas concessionárias de serviços","autarquias, fundações públicas, empresas públicas e sociedades de economia mista","apenas as autarquias","ministérios e secretarias de Estado","tribunais e câmaras municipais"], a:1,
+      e:"A administração indireta é formada por entidades com personalidade jurídica própria: autarquias, fundações públicas, empresas públicas e sociedades de economia mista." },
+    /* ---------- DIREITO PENAL ---------- */
+    { s:"penal", t:"Arrependimento posterior", q:"Um homem furta um celular sem empregar violência ou grave ameaça. Antes do recebimento da denúncia, ele devolve o aparelho e repara integralmente o dano à vítima. Nos termos do art. 16 do Código Penal, ocorre a hipótese de:",
+      o:["arrependimento posterior, com redução de pena de um a dois terços","desistência voluntária","abolitio criminis","crime impossível","arrependimento eficaz"], a:0,
+      e:"Art. 16 do CP: nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa até o recebimento da denúncia ou da queixa, a pena é reduzida de 1 a 2/3. Questão nesse estilo caiu em 2023." },
+    { s:"penal", t:"Exclusão de ilicitude", q:"Um policial, ao ser atacado com uma faca por um agressor, usa moderadamente os meios necessários para repelir a agressão injusta e atual. Sua conduta é protegida pela excludente de ilicitude denominada:",
+      o:["estrito cumprimento do dever legal","legítima defesa","obediência hierárquica","exercício regular de direito","estado de necessidade"], a:1,
+      e:"Art. 25 do CP: legítima defesa é repelir, com meios necessários e uso moderado, injusta agressão atual ou iminente, a direito próprio ou alheio." },
+    { s:"penal", t:"Tentativa", q:"De acordo com o art. 14, II, do Código Penal, diz-se o crime tentado quando:",
+      o:["o crime é cometido por motivo fútil","o agente desiste voluntariamente de prosseguir na execução","iniciada a execução, o crime não se consuma por circunstâncias alheias à vontade do agente","o agente repara o dano antes da denúncia","o meio empregado é absolutamente ineficaz"], a:2,
+      e:"Tentativa exige início de execução e não consumação por circunstâncias alheias à vontade do agente. Se ele desiste por vontade própria, é desistência voluntária (art. 15)." },
+    { s:"penal", t:"Desistência voluntária", q:"Nos termos do art. 15 do Código Penal, o agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se produza:",
+      o:["responde apenas por contravenção penal","não responde por crime algum","tem a pena extinta automaticamente","só responde pelos atos já praticados","responde pelo crime tentado, com redução máxima"], a:3,
+      e:"Na desistência voluntária e no arrependimento eficaz, o agente só responde pelos atos já praticados (a chamada \"ponte de ouro\" ao arrependimento)." },
+    { s:"penal", t:"Corrupção ativa", q:"Oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar, omitir ou retardar ato de ofício, configura o crime de:",
+      o:["corrupção passiva","advocacia administrativa","prevaricação","concussão","corrupção ativa"], a:4,
+      e:"Art. 333 do CP: corrupção ativa é o crime do particular que oferece/promete a vantagem. Corrupção passiva (art. 317) é o crime do funcionário que solicita ou recebe — a FCC adora inverter os dois." },
+    { s:"penal", t:"Corrupção passiva", q:"O funcionário público que solicita, para si, vantagem indevida em razão da função, ainda que não chegue a recebê-la, comete o crime de:",
+      o:["corrupção passiva","excesso de exação","corrupção ativa","peculato","tráfico de influência"], a:0,
+      e:"Art. 317 do CP: solicitar ou receber vantagem indevida, ou aceitar promessa dela, em razão da função, é corrupção passiva — crime formal, consuma-se com a solicitação." },
+    { s:"penal", t:"Crimes contra a dignidade sexual", q:"Praticar contra alguém, sem a sua anuência, ato libidinoso com o objetivo de satisfazer a própria lascívia ou a de terceiro — como ocorreu com frequência em transportes coletivos — configura o crime de:",
+      o:["ato obsceno","importunação sexual","assédio sexual","violação sexual mediante fraude","estupro"], a:1,
+      e:"Art. 215-A do CP: importunação sexual, pena de reclusão de 1 a 5 anos. Assédio sexual (art. 216-A) exige superioridade hierárquica ou ascendência — diferença cobrada em 2023." },
+    { s:"penal", t:"Crimes contra o patrimônio", q:"A diferença essencial entre furto (art. 155) e roubo (art. 157) é que, no roubo, a subtração ocorre:",
+      o:["por meio de fraude eletrônica","durante o repouso noturno","mediante violência ou grave ameaça à pessoa, ou com redução da capacidade de resistência da vítima","com abuso de confiança","em concurso de pessoas"], a:2,
+      e:"Furto é subtração simples; havendo violência, grave ameaça ou meio que reduza a resistência da vítima, o crime é roubo." },
+    { s:"penal", t:"Lei de Tortura", q:"Sobre o crime de tortura (Lei nº 9.455/1997), é correto afirmar que a pena:",
+      o:["é cumprida inicialmente em regime aberto","é de detenção, de 6 meses a 2 anos","é substituída por multa em todos os casos","inicia-se obrigatoriamente em regime fechado","pode ser cumprida em regime semiaberto desde o início"], a:3,
+      e:"Art. 1º, § 7º, da Lei 9.455/97: o condenado por tortura inicia o cumprimento da pena em regime fechado. A pena-base é de reclusão de 2 a 8 anos." },
+    { s:"penal", t:"Crimes contra a vida", q:"O crime de homicídio simples, previsto no art. 121, caput, do Código Penal (\"matar alguém\"), é punido com pena de:",
+      o:["detenção, de 1 a 3 anos","reclusão, de 2 a 8 anos","detenção, de 3 a 6 anos","reclusão, de 12 a 30 anos","reclusão, de 6 a 20 anos"], a:4,
+      e:"Homicídio simples: reclusão de 6 a 20 anos. O qualificado tem pena de 12 a 30 anos." },
+    { s:"penal", t:"Crime impossível", q:"Não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime. Trata-se da hipótese do art. 17 do CP, conhecida como:",
+      o:["crime impossível","arrependimento posterior","crime falho","crime putativo por erro de proibição","desistência voluntária"], a:0,
+      e:"Art. 17 do CP: crime impossível (ou quase-crime). Ex.: tentar matar com arma de brinquedo (meio absolutamente ineficaz)." },
+    { s:"penal", t:"Crimes contra a liberdade pessoal", q:"Perseguir alguém, reiteradamente e por qualquer meio, ameaçando-lhe a integridade física ou psicológica ou restringindo-lhe a capacidade de locomoção, configura o crime de:",
+      o:["constrangimento ilegal","perseguição (stalking)","violação de domicílio","sequestro e cárcere privado","ameaça simples"], a:1,
+      e:"Art. 147-A do CP (incluído em 2021): perseguição, pena de reclusão de 6 meses a 2 anos e multa." },
+    /* ---------- IGUALDADE RACIAL E DE GÊNERO ---------- */
+    { s:"igual", t:"Estatuto da Igualdade Racial", q:"Nos termos do art. 11 da Lei nº 12.288/2010 (Estatuto da Igualdade Racial), nos estabelecimentos de ensino fundamental e médio, públicos e privados, é obrigatório o estudo:",
+      o:["da história geral da África e da história da população negra no Brasil","da história da Europa e da imigração europeia","apenas da história do Brasil colonial","da história das religiões de matriz africana, apenas","somente da cultura dos povos indígenas"], a:0,
+      e:"É a letra do art. 11 do Estatuto — caiu na prova de 2023 e nas anteriores. A FCC troca \"obrigatório\" por \"facultativo\" nas alternativas erradas." },
+    { s:"igual", t:"Lei Maria da Penha", q:"De acordo com o art. 7º da Lei nº 11.340/2006 (Lei Maria da Penha), são formas de violência doméstica e familiar contra a mulher, entre outras:",
+      o:["sexual e econômica, apenas","física, psicológica, sexual, patrimonial e moral","patrimonial e política, somente","apenas física e psicológica","física, moral e religiosa"], a:1,
+      e:"O art. 7º lista cinco formas: física, psicológica, sexual, patrimonial e moral. Decore a lista completa — a FCC retira ou troca um item." },
+    { s:"igual", t:"Lei Maria da Penha", q:"A Lei Maria da Penha (Lei nº 11.340/2006) aplica-se à violência doméstica e familiar contra a mulher praticada:",
+      o:["apenas pelo cônjuge ou companheiro","somente dentro da residência do casal","no âmbito da unidade doméstica, da família ou de qualquer relação íntima de afeto","exclusivamente por homens","apenas quando houver lesão corporal grave"], a:2,
+      e:"Art. 5º da Lei 11.340/06: três âmbitos — unidade doméstica, família e relação íntima de afeto (independentemente de coabitação)." },
+    { s:"igual", t:"Crimes de preconceito", q:"Segundo a Constituição Federal (art. 5º, XLII), a prática do racismo constitui crime:",
+      o:["afiançável e prescritível","inafiançável, mas prescritível em 20 anos","punido apenas com multa","inafiançável e imprescritível, sujeito à pena de reclusão","afiançável e imprescritível"], a:3,
+      e:"Racismo: inafiançável e imprescritível. A Lei nº 7.716/1989 define os crimes resultantes de preconceito de raça ou de cor." },
+    { s:"igual", t:"CEDAW", q:"A Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher (CEDAW), internalizada pelo Decreto nº 4.377/2002, obriga os Estados Partes, entre outras medidas, a:",
+      o:["manter legislações discriminatórias históricas","instituir penas diferentes para homens e mulheres","restringir o acesso da mulher à educação superior","proibir a participação política das mulheres","eliminar a discriminação contra a mulher em todas as suas formas, inclusive modificando leis e costumes discriminatórios"], a:4,
+      e:"A CEDAW (1979) é o principal tratado de direitos das mulheres: os Estados se comprometem a eliminar a discriminação na lei e na prática — questão dela caiu em 2023." },
+    { s:"igual", t:"Princípios fundamentais", q:"Conforme o art. 3º, IV, da Constituição Federal, é objetivo fundamental da República promover o bem de todos, sem preconceitos de:",
+      o:["origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação","sexo, cor e estado civil","idade, cor e condição econômica, somente","origem, religião e filiação partidária","raça e sexo, apenas"], a:0,
+      e:"Letra do art. 3º, IV — caiu na prova de 2023 dentro da matéria de Igualdade. A FCC costuma suprimir itens da lista nas alternativas erradas." },
+    { s:"igual", t:"Injúria racial", q:"Após a Lei nº 14.532/2023, a injúria praticada com elementos referentes a raça, cor, etnia ou procedência nacional (injúria racial) passou a ser:",
+      o:["simples contravenção penal","equiparada ao crime de racismo, inafiançável e imprescritível","crime de ação penal privada, sem exceção","punida apenas com pena de multa","descriminalizada no Brasil"], a:1,
+      e:"A Lei 14.532/2023 equiparou a injúria racial (CP, art. 140, § 3º) ao racismo: pena de reclusão de 2 a 5 anos, crime inafiançável e imprescritível." },
+    { s:"igual", t:"Lei Caó", q:"A Lei nº 7.437/1985, conhecida como Lei Caó, trata de:",
+      o:["definir o crime de tortura","criar a Secretaria de Promoção da Igualdade Racial","incluir entre as contravenções penais as práticas resultantes de preconceito de raça ou de cor, como recusar acesso a estabelecimentos comerciais","instituir o Estatuto da Igualdade Racial","regulamentar as cotas em concursos públicos"], a:2,
+      e:"A Lei Caó pune como contravenção, por exemplo, recusar ou impedir acesso a restaurantes, bares e estabelecimentos por preconceito de raça ou cor." },
+    { s:"igual", t:"Estatuto da Igualdade Racial", q:"Para os efeitos do Estatuto da Igualdade Racial (Lei nº 12.288/2010), considera-se população negra:",
+      o:["todas as pessoas de baixa renda","apenas quem possui ascendência africana comprovada por exame","somente os descendentes de quilombolas","o conjunto de pessoas que se autodeclaram pretas e pardas, conforme o quesito cor ou raça usado pelo IBGE","apenas as pessoas nascidas no continente africano"], a:3,
+      e:"Art. 1º, parágrafo único, IV, do Estatuto: população negra = autodeclarados pretos e pardos, segundo a classificação do IBGE." },
+    { s:"igual", t:"Constituição da Bahia", q:"A Constituição do Estado da Bahia dedica um capítulo específico à promoção da igualdade racial, denominado:",
+      o:["Capítulo \"Da Diversidade Cultural\"","Capítulo \"Da Igualdade\"","Capítulo \"Da Cidadania\"","Capítulo \"Dos Direitos Sociais\"","Capítulo XXIII — \"Do Negro\""], a:4,
+      e:"O Capítulo XXIII da Constituição baiana, intitulado \"Do Negro\", é item expresso do edital e singularidade da Bahia." },
+    { s:"igual", t:"Lei Maria da Penha", q:"Entre as medidas protetivas de urgência que o juiz pode aplicar em favor da mulher em situação de violência doméstica (Lei nº 11.340/2006), está:",
+      o:["o afastamento do agressor do lar e a proibição de aproximação da ofendida","a suspensão do CPF do agressor","a demissão do agressor do emprego público ou privado","a perda definitiva da guarda dos filhos pelo casal","a prisão obrigatória do agressor em todos os casos"], a:0,
+      e:"Arts. 18 a 24 da Lei Maria da Penha: afastamento do lar, proibição de aproximação e de contato, restrição de visitas aos filhos, entre outras medidas." },
+    { s:"igual", t:"Discriminação racial", q:"A Convenção Internacional sobre a Eliminação de Todas as Formas de Discriminação Racial foi internalizada no Brasil pelo:",
+      o:["Decreto-Lei nº 2.848/1940","Decreto nº 65.810/1969","Decreto nº 9.571/2018","Decreto nº 678/1992","Decreto nº 4.377/2002"], a:1,
+      e:"Decreto nº 65.810/1969. Cuidado com a troca clássica: o Decreto nº 4.377/2002 é o da CEDAW (discriminação contra a mulher)." },
+    /* ---------- DIREITO PENAL MILITAR ---------- */
+    { s:"pm", t:"Desacato a superior", q:"O militar que, diante de outro militar, ofende a dignidade e o decoro de seu superior hierárquico, procurando deprimir-lhe a autoridade, comete, em tese, o crime militar de:",
+      o:["desacato a superior","conspiração","desrespeito a superior","recusa de obediência","publicação ou crítica indevida"], a:0,
+      e:"CPM, art. 298: desacato a superior. É o crime que mais se repete nas provas da PM-BA — caiu em 2017, 2020 e 2023, quase literal." },
+    { s:"pm", t:"Resistência", q:"Nos termos do art. 177 do Código Penal Militar, o crime de resistência consiste em:",
+      o:["divulgar crítica indevida à instituição","opor-se à execução de ato legal, mediante ameaça ou violência contra quem o executa","dormir durante o serviço de guarda","faltar ao serviço sem justificativa","recusar-se a cumprir ordem verbal de superior"], a:1,
+      e:"Resistência (art. 177 do CPM) exige oposição a ato legal com violência ou ameaça. Recusar ordem, sem violência, é recusa de obediência (art. 163)." },
+    { s:"pm", t:"Prevaricação", q:"Um policial militar deixa, indevidamente, de autuar colegas de farda flagrados embriagados em serviço, por sentimento de amizade e espírito de corpo. Sua conduta configura, em tese, o crime militar de:",
+      o:["peculato","desobediência","prevaricação","concussão","condescendência criminosa comum"], a:2,
+      e:"CPM, art. 319: retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa em lei, para satisfazer interesse ou sentimento pessoal. Caso prático quase idêntico caiu em 2023." },
+    { s:"pm", t:"Peculato culposo", q:"Um policial militar, por descuido, deixa a viatura oficial destrancada e com a chave na ignição; um terceiro aproveita e furta o veículo. O policial concorreu culposamente para o crime de outrem, hipótese de:",
+      o:["concussão","peculato mediante erro de outrem","peculato-furto","peculato culposo","apropriação indébita comum"], a:3,
+      e:"CPM, art. 303, § 3º: peculato culposo. Se o policial reparar o dano antes da sentença irrecorrível, a punibilidade se extingue. Caso semelhante caiu em 2023." },
+    { s:"pm", t:"Deserção", q:"Configura o crime de deserção (art. 187 do CPM) o militar que se ausenta, sem licença, da unidade em que serve ou do lugar em que deve permanecer, por mais de:",
+      o:["15 dias","3 dias","5 dias","24 horas","8 dias"], a:4,
+      e:"Deserção exige ausência injustificada por mais de 8 dias. Prazo clássico de lei seca — decore: 8 dias." },
+    { s:"pm", t:"Abandono de posto", q:"O militar que abandona, sem ordem superior, o posto ou o lugar de serviço, antes de ser substituído, comete o crime de:",
+      o:["abandono de posto","descumprimento de missão","dormir em serviço","deserção","ausência sem licença simples"], a:0,
+      e:"CPM, art. 195: abandono de posto. Diferente da deserção (ausência prolongada), aqui o núcleo é largar o posto antes da rendição." },
+    { s:"pm", t:"Dormir em serviço", q:"O militar que, estando de serviço de guarda, é encontrado dormindo em seu posto comete o crime previsto no art. 203 do CPM, denominado:",
+      o:["descumprimento de missão","dormir em serviço","abandono de posto","reunião ilícita","embriaguez em serviço"], a:1,
+      e:"Art. 203 do CPM: \"Dormir o militar, estando de serviço ou em situação equivalente\" — pena de detenção de 3 meses a 1 ano." },
+    { s:"pm", t:"Embriaguez em serviço", q:"Embriagar-se o militar em serviço, ou apresentar-se embriagado para prestá-lo, configura crime contra o serviço militar previsto no:",
+      o:["art. 195 do CPM (abandono de posto)","art. 298 do CPM (desacato)","art. 202 do CPM (embriaguez em serviço)","art. 163 do CPM (recusa de obediência)","art. 187 do CPM (deserção)"], a:2,
+      e:"Art. 202 do CPM: embriaguez em serviço, pena de detenção de 6 meses a 2 anos." },
+    { s:"pm", t:"Recusa de obediência", q:"O militar que se recusa a obedecer à ordem de superior hierárquico sobre assunto ou matéria de serviço comete o crime de:",
+      o:["desrespeito a superior","insubordinação civil","desobediência","recusa de obediência","motim"], a:3,
+      e:"CPM, art. 163: recusa de obediência. Já a desobediência (art. 301) é descumprir ordem legal de autoridade militar sobre matéria de administração militar — a FCC troca os dois." },
+    { s:"pm", t:"Motim", q:"Reunirem-se militares agindo contra a ordem recebida de superior, ou recusando-lhe obediência, ou resistindo-lhe com violência, caracteriza, em tese, o crime de:",
+      o:["revolta","reunião ilícita","aliciação para motim","conspiração","motim"], a:4,
+      e:"CPM, art. 149: motim. Se houver uso de armamento, a conduta se agrava para revolta. Conspiração é o ajuste prévio para praticar motim ou revolta." },
+    { s:"pm", t:"Concussão", q:"O militar que exige, para si ou para outrem, direta ou indiretamente, em razão da função, vantagem indevida comete o crime militar de:",
+      o:["concussão","peculato","prevaricação","extorsão","corrupção passiva comum"], a:0,
+      e:"CPM, art. 305: concussão militar. O verbo é \"exigir\" — diferente do peculato, em que o agente se apropria do que já tem na posse pelo cargo." },
+    { s:"pm", t:"Violência contra superior", q:"Praticar violência contra superior hierárquico configura o crime previsto no art. 157 do Código Penal Militar, denominado:",
+      o:["desacato a superior","violência contra superior ou militar de serviço","lesão corporal comum","resistência","ameaça a superior"], a:1,
+      e:"Art. 157 do CPM: violência contra superior. Caiu em 2023 com cobrança das qualificadoras — se o superior é comandante da unidade ou oficial-general, a pena aumenta." },
+    /* ---------- PORTUGUÊS ---------- */
+    { s:"port", t:"Funções da linguagem", q:"Na frase de um cartaz de campanha — \"Candidato, não jogue seu futuro fora: vote com consciência!\" — predomina a função da linguagem voltada ao receptor, com uso do imperativo para influenciá-lo. Trata-se da função:",
+      o:["poética","emotiva","conativa (apelativa)","metalinguística","fática"], a:2,
+      e:"A função conativa/apelativa centra-se no destinatário e busca influenciar seu comportamento — típica de propagandas e campanhas, com verbos no imperativo." },
+    { s:"port", t:"Verbos", q:"Na frase \"Se o candidato estudasse todos os dias, seria aprovado\", os verbos destacados encontram-se, respectivamente, no:",
+      o:["pretérito perfeito do indicativo e futuro do presente","presente do subjuntivo e pretérito imperfeito do indicativo","futuro do subjuntivo e presente do indicativo","pretérito imperfeito do subjuntivo e futuro do pretérito do indicativo","pretérito mais-que-perfeito e futuro do subjuntivo"], a:3,
+      e:"\"Estudasse\" = pretérito imperfeito do subjuntivo (hipótese, após \"se\"); \"seria\" = futuro do pretérito do indicativo (consequência da hipótese)." },
+    { s:"port", t:"Orações subordinadas", q:"Em \"É importante que todos os candidatos leiam o edital\", a oração subordinada destacada (\"que todos os candidatos leiam o edital\") exerce a função de:",
+      o:["aposto","adjunto adverbial de causa","objeto direto","predicativo do sujeito","sujeito da oração principal"], a:4,
+      e:"A oração é o sujeito de \"é importante\" (oração subordinada substantiva subjetiva). Pergunte: \"o que é importante?\" — a resposta é a própria oração." },
+    { s:"port", t:"Hífen", q:"Segundo o Novo Acordo Ortográfico, o emprego do hífen está correto em:",
+      o:["super-homem","microondas","superhomem","bem vindo","antiinflamatório"], a:0,
+      e:"Usa-se hífen quando o segundo elemento começa com H ou com a mesma vogal do prefixo: super-homem, anti-inflamatório, micro-ondas. Também levam hífen: bem-vindo. \"Superhomem\", \"antiinflamatório\" e \"microondas\" estão errados." },
+    { s:"port", t:"Coesão textual", q:"Leia: \"O edital foi publicado em janeiro. Isso animou milhares de candidatos.\" O pronome \"isso\" retoma, no texto:",
+      o:["a palavra \"edital\"","a ideia de que o edital foi publicado","o mês de publicação, apenas","os milhares de candidatos","a palavra \"janeiro\""], a:1,
+      e:"\"Isso\" é pronome demonstrativo de coesão que retoma uma ideia ou fato inteiro já mencionado (a publicação do edital), não uma palavra isolada." },
+    { s:"port", t:"Interpretação de texto", q:"Leia o texto:\n\"A disciplina não nasce da motivação, que oscila conforme o dia. Nasce do compromisso: quem espera sentir vontade para estudar estuda pouco; quem cumpre o horário mesmo sem vontade constrói, semana após semana, o resultado.\"\nA ideia central do texto é que:",
+      o:["o resultado depende apenas de talento","a vontade deve substituir o horário fixo","o compromisso com a rotina supera a dependência da motivação","só estuda bem quem acorda motivado","a motivação é inútil para os estudos"], a:2,
+      e:"O texto contrapõe motivação (instável) e compromisso (rotina cumprida mesmo sem vontade), apontando o segundo como o que constrói o resultado." },
+    { s:"port", t:"Concordância verbal", q:"Assinale a alternativa que preenche corretamente a lacuna:\n\"Mais de um candidato ___ aprovado no último concurso.\"",
+      o:["são","seriam","foram","foi","eram"], a:3,
+      e:"Com a expressão \"mais de um\", o verbo concorda no singular: \"Mais de um candidato foi aprovado\"." },
+    { s:"port", t:"Regência verbal", q:"O verbo \"preferir\" é transitivo direto e indireto e não admite termos como \"do que\" nem intensificadores. Está correta, portanto, a frase:",
+      o:["Prefiro mais café do que chá.","Prefiro café em vez de chá ser melhor.","Prefiro café que chá.","Prefiro muito mais café a chá.","Prefiro café a chá."], a:4,
+      e:"Construção correta: preferir uma coisa A outra — \"Prefiro café a chá\". \"Preferir do que\" e \"prefiro mais\" são vícios clássicos cobrados pela FCC." },
+    { s:"port", t:"Crase", q:"Assinale a alternativa em que o acento grave (crase) está empregado corretamente:",
+      o:["Refiro-me àquela ocorrência registrada ontem.","Ele falou à todos os presentes.","Voltaremos à pé para o quartel.","Chegaremos à meia-noite em ponto, a uma da manhã saíremos.","Assistimos à uma aula inaugural."], a:0,
+      e:"Diante de \"aquela\" há crase (a + aquela). Não há crase antes de \"todos\" (pronome indefinido), em \"a pé\" (locução com palavra masculina) nem antes de artigo indefinido (\"a uma aula\" — aqui \"uma\" é artigo, sem crase; já em hora determinada, \"à uma hora\", há crase)." },
+    { s:"port", t:"Pontuação", q:"Na frase \"O instrutor avisou: o simulado começa às oito\", os dois-pontos foram usados para:",
+      o:["encerrar o período","introduzir uma explicação ou fala anunciada","separar o sujeito do verbo","indicar uma pausa longa","substituir a vírgula do vocativo"], a:1,
+      e:"Os dois-pontos introduzem explicação, esclarecimento ou a fala/anúncio que vem em seguida." },
+    { s:"port", t:"Significação das palavras", q:"Na frase \"Na prova, ele foi uma raposa: percebeu todas as pegadinhas\", a palavra \"raposa\" está empregada em sentido:",
+      o:["denotativo, pois designa o animal","técnico, pois é termo da biologia","conotativo, pois indica astúcia, esperteza","literal, pois compara tamanhos","próprio, pois houve caça na prova"], a:2,
+      e:"Sentido conotativo (figurado): \"raposa\" não é o animal, mas a qualidade associada a ele — a astúcia." },
+    { s:"port", t:"Classes de palavras", q:"Na frase \"Os soldados marcharam rapidamente pelo pátio\", a palavra \"rapidamente\" é um:",
+      o:["substantivo","adjetivo","pronome","advérbio de modo","verbo no gerúndio"], a:3,
+      e:"\"Rapidamente\" modifica o verbo \"marcharam\", indicando o modo da ação: é advérbio de modo (palavras em -mente, em geral, são advérbios)." },
+    /* ---------- MATEMÁTICA ---------- */
+    { s:"mat", t:"Regra de três", q:"Seis pedreiros constroem um muro em 12 dias, trabalhando no mesmo ritmo. Oito pedreiros, no mesmo ritmo, construirão o mesmo muro em:",
+      o:["10 dias","8 dias","9 dias","6 dias","16 dias"], a:2,
+      e:"Grandezas inversamente proporcionais (mais pedreiros, menos dias): 6 × 12 = 8 × x → x = 72 ÷ 8 = 9 dias." },
+    { s:"mat", t:"Juros simples", q:"Um capital de R$ 1.000,00 foi aplicado a juros simples de 2% ao mês, durante 5 meses. O montante ao final do período é de:",
+      o:["R$ 1.500,00","R$ 1.102,00","R$ 1.050,00","R$ 1.100,00","R$ 1.200,00"], a:3,
+      e:"J = C × i × t = 1.000 × 0,02 × 5 = R$ 100,00. Montante = 1.000 + 100 = R$ 1.100,00." },
+    { s:"mat", t:"MDC", q:"O máximo divisor comum (MDC) entre 36 e 48 é:",
+      o:["24","6","16","8","12"], a:4,
+      e:"Divisores comuns de 36 e 48: 1, 2, 3, 4, 6 e 12. O maior é 12." },
+    { s:"mat", t:"Frações", q:"O resultado da operação 3/4 + 1/6 é:",
+      o:["11/12","4/10","5/6","2/5","1"], a:0,
+      e:"MMC de 4 e 6 = 12. 3/4 = 9/12 e 1/6 = 2/12. Soma: 11/12." },
+    { s:"mat", t:"Progressão geométrica", q:"Em uma progressão geométrica de primeiro termo 2 e razão 3, o 5º termo é:",
+      o:["81","162","243","54","486"], a:1,
+      e:"a₅ = a₁ × q⁴ = 2 × 3⁴ = 2 × 81 = 162." },
+    { s:"mat", t:"Logaritmos", q:"O valor de log₂ 32 é:",
+      o:["4","8","5","16","32"], a:2,
+      e:"log₂ 32 = x significa 2ˣ = 32. Como 2⁵ = 32, x = 5." },
+    { s:"mat", t:"Matrizes e determinantes", q:"O determinante da matriz 2×2 formada pelos elementos a=2, b=3, c=1 e d=4 (linhas [2 3] e [1 4]) é igual a:",
+      o:["2","8","14","5","11"], a:3,
+      e:"det = a×d − b×c = 2×4 − 3×1 = 8 − 3 = 5." },
+    { s:"mat", t:"Geometria plana", q:"A área de um círculo de raio 5 cm é de:\n(Use π = 3)",
+      o:["50 cm²","30 cm²","150 cm²","100 cm²","75 cm²"], a:4,
+      e:"A = π × r² = 3 × 25 = 75 cm²." },
+    { s:"mat", t:"Geometria espacial", q:"Um cone tem raio da base de 3 cm e altura de 4 cm. Seu volume é de:\n(Use π = 3)",
+      o:["36 cm³","24 cm³","12 cm³","108 cm³","48 cm³"], a:0,
+      e:"V = (π × r² × h) ÷ 3 = (3 × 9 × 4) ÷ 3 = 36 cm³." },
+    { s:"mat", t:"Probabilidade", q:"Lançando-se dois dados comuns ao mesmo tempo, a probabilidade de a soma dos pontos ser igual a 7 é de:",
+      o:["1/12","1/6","7/36","5/36","1/4"], a:1,
+      e:"Há 36 resultados possíveis. Soma 7 ocorre em 6 casos: (1,6),(2,5),(3,4),(4,3),(5,2),(6,1). Probabilidade = 6/36 = 1/6." },
+    { s:"mat", t:"Média ponderada", q:"Um candidato obteve notas 6, 8 e 7 em três avaliações com pesos 2, 3 e 5, respectivamente. Sua média ponderada é:",
+      o:["7,5","6,8","7,1","7,0","7,3"], a:2,
+      e:"(6×2 + 8×3 + 7×5) ÷ (2+3+5) = (12 + 24 + 35) ÷ 10 = 71 ÷ 10 = 7,1." },
+    { s:"mat", t:"Funções", q:"A função f(x) = x² − 4x + 3 tem vértice cuja abscissa (x do vértice) é igual a:",
+      o:["−2","4","1","2","−1"], a:3,
+      e:"x do vértice = −b ÷ 2a = −(−4) ÷ 2 = 4 ÷ 2 = 2." },
+    /* ---------- HISTÓRIA ---------- */
+    { s:"hist", t:"Economia mineradora", q:"O ciclo do ouro no Brasil colonial (século XVIII) teve como principal região produtora:",
+      o:["o sertão do São Francisco, apenas","a Amazônia portuguesa","Minas Gerais, com cidades como Vila Rica (Ouro Preto)","o litoral de Pernambuco","o Recôncavo Baiano"], a:2,
+      e:"A mineração concentrou-se em Minas Gerais (e também em Goiás e Mato Grosso), deslocando o eixo econômico da colônia para o Sudeste." },
+    { s:"hist", t:"Revolução Pernambucana", q:"A Revolução Pernambucana de 1817 caracterizou-se por:",
+      o:["ser uma revolta de escravizados sem projeto político","defender a volta do domínio holandês","apoiar incondicionalmente a Coroa portuguesa","proclamar uma república em Pernambuco, influenciada por ideias liberais e iluministas","exigir apenas a redução do preço do açúcar"], a:3,
+      e:"Em 1817, Pernambuco proclamou uma república que durou cerca de 70 dias, com participação de comerciantes, padres e militares, contra o aumento de impostos e o centralismo da Coroa." },
+    { s:"hist", t:"Segundo Reinado", q:"Durante o Segundo Reinado, o principal produto de exportação do Brasil, cultivado inicialmente no Vale do Paraíba, foi:",
+      o:["o cacau","o açúcar","o algodão","a borracha","o café"], a:4,
+      e:"O café tornou-se o motor da economia imperial no século XIX, primeiro no Vale do Paraíba (RJ/SP) e depois no oeste paulista." },
+    { s:"hist", t:"Guerra do Paraguai", q:"A Guerra do Paraguai (1864–1870), maior conflito armado da América do Sul no século XIX, opôs o Paraguai à Tríplice Aliança formada por:",
+      o:["Brasil, Argentina e Uruguai","Brasil, Bolívia e Peru","Brasil, Chile e Argentina","Brasil, Portugal e Espanha","Argentina, Uruguai e Chile"], a:0,
+      e:"A Tríplice Aliança (1865) reuniu Brasil, Argentina e Uruguai contra o Paraguai de Solano López." },
+    { s:"hist", t:"Proclamação da República", q:"A Proclamação da República no Brasil ocorreu em 15 de novembro de 1889, sendo o primeiro chefe de governo republicano:",
+      o:["Campos Sales","Deodoro da Fonseca","Prudente de Morais","Floriano Peixoto","Rodrigues Alves"], a:1,
+      e:"O marechal Deodoro da Fonseca proclamou a República e chefiou o governo provisório. Floriano foi seu vice e sucessor; Prudente de Morais, o primeiro presidente civil." },
+    { s:"hist", t:"Revolta da Chibata", q:"A Revolta da Chibata (1910), liderada pelo marinheiro João Cândido, tinha como reivindicação central:",
+      o:["a redução da jornada dos estivadores","a volta da monarquia","o fim dos castigos físicos (chibatadas) na Marinha","o aumento do soldo dos oficiais","a independência do Rio de Janeiro"], a:2,
+      e:"Marinheiros, em sua maioria negros, revoltaram-se contra os castigos corporais que persistiam na Marinha mais de 20 anos após a abolição." },
+    { s:"hist", t:"Revolução de 1930", q:"A Revolução de 1930 pôs fim à República Velha (Oligárquica) e levou ao poder:",
+      o:["Jânio Quadros","Eurico Gaspar Dutra","Washington Luís","Getúlio Vargas","Juscelino Kubitschek"], a:3,
+      e:"Após a quebra do acordo da política do café com leite e a crise de 1929, o movimento de 1930 depôs Washington Luís e instalou Getúlio Vargas no governo provisório." },
+    { s:"hist", t:"Governo JK", q:"O governo de Juscelino Kubitschek (1956–1961), com o lema \"50 anos em 5\", ficou marcado pelo Plano de Metas e pela:",
+      o:["abolição da escravidão","proclamação da República","criação da CLT","promulgação da Constituição de 1824","inauguração de Brasília, em 1960"], a:4,
+      e:"JK acelerou a industrialização e a integração nacional; Brasília foi inaugurada em 21 de abril de 1960. A CLT é de 1943, do governo Vargas." },
+    { s:"hist", t:"Diretas Já", q:"O movimento Diretas Já (1983–1984) reivindicava:",
+      o:["a volta das eleições diretas para presidente da República","a privatização das universidades","o fim do voto feminino","a redução da maioridade penal","a criação de novos estados"], a:0,
+      e:"Multidões foram às ruas pela Emenda Dante de Oliveira, que restabeleceria eleições diretas. Rejeitada em 1984, a eleição direta só voltou em 1989." },
+    { s:"hist", t:"Constituição de 1988", q:"A Constituição Federal de 1988, promulgada após o regime militar, ficou conhecida como:",
+      o:["Carta Régia","Constituição Cidadã","Carta de 1937","Constituição Polaca","Constituição Outorgada"], a:1,
+      e:"Chamada de \"Constituição Cidadã\" por Ulysses Guimarães, ampliou direitos fundamentais, sociais e políticos. \"Polaca\" é o apelido da Constituição outorgada de 1937." },
+    { s:"hist", t:"Lei de Terras", q:"A Lei de Terras, de 1850, estabeleceu que as terras públicas no Brasil só poderiam ser adquiridas por:",
+      o:["concessão aos quilombos","herança exclusiva","compra, e não mais por posse ou ocupação","sorteio entre os colonos","doação do imperador"], a:2,
+      e:"A lei acabou com as sesmarias e com a aquisição por simples ocupação: terra pública, só comprando. No mesmo ano, a Lei Eusébio de Queirós proibiu o tráfico negreiro." },
+    { s:"hist", t:"Cabanagem", q:"A Cabanagem (1835–1840), revolta regencial ocorrida no Grão-Pará, destacou-se por:",
+      o:["defender a anexação ao Peru","ocorrer na Bahia, em Salvador","proclamar o Império do Pará","ter forte participação popular, com cabanos (índios, negros e mestiços pobres) chegando ao poder provincial","ser liderada apenas por grandes fazendeiros"], a:3,
+      e:"A Cabanagem foi uma das revoltas regenciais mais radicais: a população pobre de Belém tomou o poder provincial por um período, com repressão duríssima." },
+    /* ---------- GEOGRAFIA ---------- */
+    { s:"geo", t:"Domínios morfoclimáticos", q:"Os domínios morfoclimáticos brasileiros, conceito do geógrafo Aziz Ab'Sáber, combinam relevo, clima, vegetação, solos e hidrografia. O domínio característico do sertão nordestino, de depressões e caatinga, é o domínio:",
+      o:["do Cerrado","dos Mares de Morros","das Caatingas","das Araucárias","Amazônico"], a:2,
+      e:"O Domínio das Caatingas corresponde ao sertão semiárido: depressões interplanálticas, rios intermitentes e vegetação de caatinga." },
+    { s:"geo", t:"Hidrografia", q:"A maior bacia hidrográfica inteiramente localizada em território brasileiro é a bacia:",
+      o:["Amazônica","do Paraguai","do Paraná","do Tocantins-Araguaia","do São Francisco"], a:3,
+      e:"A bacia Amazônica é a maior do mundo, mas se estende por outros países. A do Tocantins-Araguaia é a maior totalmente brasileira." },
+    { s:"geo", t:"Águas subterrâneas", q:"Um dos maiores reservatórios de água subterrânea do mundo, localizado sob parte do Brasil (incluindo o Centro-Oeste e o Sudeste), do Paraguai, do Uruguai e da Argentina, é o Aquífero:",
+      o:["Bauru","Alter do Chão","Karst","Serra Geral","Guarani"], a:4,
+      e:"O Aquífero Guarani é um dos maiores sistemas aquíferos do planeta. O Alter do Chão, na Amazônia, também é gigantesco e fica só no Brasil." },
+    { s:"geo", t:"Industrialização", q:"A concentração industrial brasileira no Sudeste, especialmente em São Paulo, explica-se historicamente por fatores como:",
+      o:["capital acumulado pelo café, infraestrutura de transportes e mercado consumidor","clima frio semelhante ao europeu","isenção total de impostos desde o Império","proximidade com a Amazônia","ausência de mão de obra e de mercados"], a:0,
+      e:"O capital do café financiou ferrovias, energia e as primeiras indústrias; somaram-se mão de obra imigrante e o maior mercado consumidor do país." },
+    { s:"geo", t:"População", q:"A pirâmide etária brasileira vem mudando nas últimas décadas, com base mais estreita e topo mais largo. Esse formato indica:",
+      o:["explosão populacional sem controle","queda da fecundidade e envelhecimento da população","mortalidade infantil crescente","aumento da natalidade e população mais jovem","predominância de população rural"], a:1,
+      e:"Menos nascimentos (base estreita) e mais idosos (topo largo): é a transição demográfica, confirmada pelo Censo 2022." },
+    { s:"geo", t:"Migrações internas", q:"Entre as décadas de 1950 e 1980, o principal fluxo migratório interno brasileiro foi de nordestinos em direção:",
+      o:["ao exterior, para o Japão","ao Sul, para as plantações de café","ao Sudeste, em busca de empregos na indústria e na construção civil","ao Centro-Oeste, para o garimpo, apenas","ao Norte, para a Zona Franca de Manaus, exclusivamente"], a:2,
+      e:"A industrialização do Sudeste atraiu milhões de nordestinos fugindo da seca e em busca de trabalho — fluxo que moldou cidades como São Paulo." },
+    { s:"geo", t:"Recôncavo Baiano", q:"O Recôncavo Baiano, região ao redor da Baía de Todos-os-Santos, foi historicamente marcado:",
+      o:["pelos parques eólicos","pela pecuária de corte extensiva no semiárido","pela produção de soja mecanizada","pelos engenhos de cana-de-açúcar e pela cultura do fumo","pela mineração de diamantes"], a:3,
+      e:"O Recôncavo foi o coração açucareiro colonial, com cidades como Santo Amaro e Cachoeira, e também se destacou pelo fumo. Diamante é Chapada; soja é o oeste." },
+    { s:"geo", t:"Transposição do São Francisco", q:"O Projeto de Integração do Rio São Francisco (transposição) tem como objetivo principal:",
+      o:["gerar energia para o Sudeste","esvaziar a represa de Sobradinho","navegar entre Minas Gerais e o oceano","irrigar apenas plantações de exportação no litoral","levar água do rio para bacias do semiárido nordestino, ampliando a segurança hídrica de milhões de pessoas"], a:4,
+      e:"Os eixos Norte e Leste conduzem água do São Francisco para rios intermitentes de Pernambuco, Ceará, Paraíba e Rio Grande do Norte." },
+    { s:"geo", t:"Energia solar", q:"O Nordeste brasileiro, incluindo a Bahia, tem grande potencial de geração de energia solar principalmente porque:",
+      o:["apresenta alta incidência de radiação solar ao longo do ano","tem invernos rigorosos e longos","é a região mais chuvosa do país","possui as maiores reservas de carvão","fica na linha do Equador em toda sua extensão"], a:0,
+      e:"O sertão nordestino está entre as áreas de maior irradiação solar do Brasil, o que atrai grandes usinas fotovoltaicas." },
+    { s:"geo", t:"Fusos horários", q:"Em razão de sua grande extensão leste-oeste, o Brasil continental possui oficialmente:",
+      o:["três fusos horários","quatro fusos horários","dois fusos horários","um único fuso horário","seis fusos horários"], a:1,
+      e:"São 4 fusos no país: Fernando de Noronha (−2h), Brasília (−3h), Amazonas/Mato Grosso/Rondônia etc. (−4h) e Acre (−5h), em relação a Greenwich." },
+    { s:"geo", t:"Cerrado", q:"Sobre o Cerrado brasileiro, é correto afirmar que:",
+      o:["ocorre apenas no estado da Bahia","é uma vegetação de árvores altas e densas, igual à Amazônia","é considerado a savana mais biodiversa do mundo e berço de grandes bacias hidrográficas","não sofre qualquer desmatamento","é um bioma exclusivamente litorâneo"], a:2,
+      e:"O Cerrado é a savana brasileira, riquíssima em espécies, onde nascem rios de bacias como Paraná, Tocantins e São Francisco — e é fortemente pressionado pela agropecuária." },
+    { s:"geo", t:"Região Metropolitana de Salvador", q:"A Região Metropolitana de Salvador concentra atividades econômicas importantes da Bahia, entre elas o Polo Industrial de Camaçari, conhecido pela indústria:",
+      o:["de celulose de eucalipto, apenas","pesqueira de grande escala","têxtil artesanal","petroquímica e automotiva","de mineração de ouro"], a:3,
+      e:"Camaçari abriga um dos maiores polos petroquímicos do país e indústria automotiva, integrando a RMS com municípios como Lauro de Freitas e Simões Filho." },
+    /* ---------- ATUALIDADES ---------- */
+    { s:"atual", t:"Blocos econômicos", q:"O BRICS, bloco que reúne economias emergentes, foi originalmente formado por Brasil, Rússia, Índia, China e África do Sul. Nos últimos anos, o grupo:",
+      o:["passou a ser comandado pela União Europeia","tornou-se uma aliança militar","ampliou-se, incorporando novos países, como Egito, Etiópia, Irã e Emirados Árabes Unidos","expulsou o Brasil","foi extinto oficialmente"], a:2,
+      e:"O BRICS passou por expansão recente, com novos membros plenos e países parceiros, reforçando o peso do chamado Sul Global." },
+    { s:"atual", t:"Saúde pública", q:"O Sistema Único de Saúde (SUS) é frequentemente destacado em provas por ser:",
+      o:["um plano de saúde privado para servidores","um convênio entre estados, sem participação federal","um sistema que atende somente urgências","um dos maiores sistemas públicos de saúde do mundo, com vacinação gratuita em campanhas nacionais","um programa apenas de hospitais universitários"], a:3,
+      e:"Criado pela Constituição de 1988, o SUS garante acesso universal e gratuito, incluindo o Programa Nacional de Imunizações." },
+    { s:"atual", t:"Mundo do trabalho", q:"O termo \"uberização\" do trabalho refere-se:",
+      o:["à contratação formal com carteira assinada","ao trabalho exclusivo de motoristas estrangeiros","à automação total das fábricas","ao retorno do trabalho escravo legalizado","ao trabalho mediado por plataformas digitais, com autonomia formal, mas sem as garantias típicas do emprego formal"], a:4,
+      e:"Motoristas e entregadores de aplicativo são o exemplo clássico: a plataforma organiza o trabalho, mas o vínculo e as proteções são objeto de debate e regulação." },
+    { s:"atual", t:"Transição energética", q:"No debate sobre transição energética, os veículos elétricos e híbridos ganham espaço porque:",
+      o:["reduzem as emissões diretas de gases de efeito estufa no transporte, embora a produção de baterias também gere impactos","não utilizam nenhum tipo de energia","já substituíram todos os veículos a combustão no Brasil","não precisam de recarga","são movidos a diesel limpo"], a:0,
+      e:"A eletrificação do transporte reduz emissões no uso, mas levanta debates sobre mineração de lítio, descarte de baterias e a origem da eletricidade." },
+    { s:"atual", t:"Crise hídrica e clima", q:"Períodos prolongados de seca que afetam reservatórios, agricultura e geração hidrelétrica no Brasil estão associados, entre outros fatores:",
+      o:["à construção de poços artesianos","a fenômenos climáticos como El Niño e La Niña e ao avanço das mudanças climáticas","ao aumento da cobertura de gelo na Amazônia","à diminuição da população","ao excesso de chuvas no sertão"], a:1,
+      e:"El Niño e La Niña alteram o regime de chuvas do país, e eventos extremos mais frequentes são apontados como efeito das mudanças climáticas." },
+    { s:"atual", t:"Democracia e informação", q:"Em períodos eleitorais, o Tribunal Superior Eleitoral (TSE) atua contra a desinformação por meio de medidas como:",
+      o:["censurar todos os jornais do país","contar os votos manualmente em segredo","parcerias com plataformas digitais, checagem de fatos e regras para propaganda e uso de inteligência artificial nas campanhas","fechar redes sociais por um ano","proibir debates entre candidatos"], a:2,
+      e:"O TSE edita resoluções sobre propaganda eleitoral, exige rotulagem de conteúdo sintético e mantém programa de enfrentamento à desinformação." },
+    { s:"atual", t:"Cultura", q:"A economia criativa, setor que aparece em questões de atualidades, compreende atividades como:",
+      o:["mineração e siderurgia pesada","agricultura de subsistência, apenas","transporte de cargas","audiovisual, música, design, games, publicidade e outras baseadas em criatividade e propriedade intelectual","geração de energia nuclear"], a:3,
+      e:"São setores intensivos em conhecimento e criatividade, com peso crescente no emprego e nas exportações de serviços." },
+    { s:"atual", t:"Saúde mental", q:"Após a pandemia de covid-19, debates sobre saúde mental no trabalho e nas escolas ganharam força, resultando inclusive em normas sobre riscos psicossociais. O tema se relaciona a fenômenos como:",
+      o:["a proibição de psicólogos em empresas","a extinção das férias trabalhistas","o fim do atendimento no SUS","o aumento da jornada para 16 horas legais","ansiedade, depressão e síndrome de burnout (esgotamento profissional)"], a:4,
+      e:"O burnout foi reconhecido como fenômeno ocupacional na CID-11, e a saúde mental virou pauta de políticas públicas e de redação." },
+    { s:"atual", t:"Segurança pública", q:"Entre os debates atuais de segurança pública no Brasil, está o uso de câmeras corporais por policiais militares, defendido por seus apoiadores principalmente porque:",
+      o:["registra as abordagens, protegendo cidadãos e os próprios policiais e qualificando a prova em processos","dispensa o registro de boletins de ocorrência","substitui o treinamento dos policiais","permite transmissões ao vivo em redes sociais","elimina a necessidade de corregedorias"], a:0,
+      e:"Estudos e experiências em vários estados associam as câmeras à redução de mortes em intervenções e de denúncias de abuso — tema próximo da realidade da PM." },
+    { s:"atual", t:"Relações internacionais", q:"O Mercosul, bloco econômico do qual o Brasil faz parte, tem como membros plenos, além do Brasil:",
+      o:["Chile, Peru e Colômbia","Argentina, Paraguai, Uruguai e Bolívia","China, Índia e Rússia","México, Canadá e Estados Unidos","Portugal, Espanha e França"], a:1,
+      e:"Chile, Peru e Colômbia são associados. A Bolívia concluiu sua adesão como membro pleno recentemente; a Venezuela está suspensa do bloco." },
+    { s:"atual", t:"Tecnologia e privacidade", q:"A Lei Geral de Proteção de Dados (LGPD), em vigor no Brasil, estabelece regras sobre:",
+      o:["a censura de aplicativos de mensagem","o registro de domínios de sites","o tratamento de dados pessoais por empresas e órgãos públicos, com direitos para os titulares dos dados","o preço dos planos de internet","a velocidade mínima do 5G"], a:2,
+      e:"A LGPD (Lei 13.709/2018) criou direitos como acesso, correção e eliminação de dados pessoais e a Autoridade Nacional de Proteção de Dados (ANPD)." },
+    { s:"atual", t:"Fatos do Brasil", q:"O programa Bolsa Família, relançado em 2023, é uma política pública federal de:",
+      o:["isenção de impostos para importados","financiamento de imóveis de luxo","subsídio a grandes empresas","transferência de renda para famílias em situação de pobreza, com condicionalidades como frequência escolar e vacinação","empréstimo consignado para aposentados"], a:3,
+      e:"O programa paga benefício mínimo por família, com adicionais por criança, adolescente, gestante e nutriz, exigindo contrapartidas em saúde e educação." },
+    /* ---------- INFORMÁTICA ---------- */
+    { s:"info", t:"Segurança da informação", q:"O golpe em que criminosos criam páginas e mensagens falsas, imitando bancos ou empresas, para roubar senhas e dados da vítima chama-se:",
+      o:["criptografia","backup","phishing","spam","firewall"], a:2,
+      e:"Phishing é a \"pescaria\" de dados por meio de páginas e mensagens fraudulentas. Caiu em provas recentes e é tema expresso de segurança da informação." },
+    { s:"info", t:"Malware", q:"Um programa malicioso que sequestra os arquivos do computador, criptografando-os, e exige pagamento de resgate para liberá-los é conhecido como:",
+      o:["cookie","antivírus","driver","ransomware","spyware de teclado, apenas"], a:3,
+      e:"Ransomware = software de resgate. A melhor defesa é manter backup atualizado e separado do computador principal." },
+    { s:"info", t:"Senhas e autenticação", q:"A autenticação em dois fatores (2FA) aumenta a segurança de uma conta porque:",
+      o:["criptografa o nome do usuário","dispensa o uso de senha","torna a conta invisível na internet","impede qualquer acesso remoto ao aparelho","exige, além da senha, uma segunda confirmação, como um código no celular"], a:4,
+      e:"Mesmo que a senha vaze, o invasor precisa do segundo fator (código, aplicativo autenticador ou chave física) para entrar." },
+    { s:"info", t:"Backup", q:"Sobre cópias de segurança (backup), é correto afirmar que:",
+      o:["servem para recuperar arquivos em caso de perda, falha ou ataque, devendo ser mantidas também em local separado","apagam os arquivos originais automaticamente","só podem ser feitas em disquetes","são desnecessárias em computadores novos","devem ficar apenas na mesma pasta do arquivo original"], a:0,
+      e:"Backup no mesmo disco não protege contra falha do disco ou ransomware: a recomendação é ter cópia em outro dispositivo ou na nuvem." },
+    { s:"info", t:"Planilhas", q:"Em uma planilha, a fórmula =SE(A1>=60;\"Aprovado\";\"Reprovado\") tem a função de:",
+      o:["formatar o texto em negrito","testar uma condição e retornar um valor se ela for verdadeira e outro se for falsa","contar as células vazias","ordenar a coluna A","somar os valores aprovados"], a:1,
+      e:"A função SE avalia o teste lógico (A1>=60) e devolve um dos dois resultados. É das funções mais cobradas em Excel e Calc." },
+    { s:"info", t:"Planilhas", q:"Em uma fórmula do Calc ou do Excel, a referência $B$2, ao ser copiada para outras células:",
+      o:["transforma o valor em moeda","soma todos os valores da coluna B","permanece fixa, pois o cifrão trava linha e coluna (referência absoluta)","apaga o conteúdo da célula B2","muda a linha e a coluna automaticamente"], a:2,
+      e:"O $ torna a referência absoluta. Sem ele (B2), a referência é relativa e se desloca conforme a cópia." },
+    { s:"info", t:"Editores de texto", q:"No LibreOffice Writer e no Word, o recurso de \"Estilos\" serve principalmente para:",
+      o:["verificar a ortografia em outros idiomas","proteger o arquivo com senha","traduzir o documento inteiro","aplicar conjuntos de formatação (fonte, tamanho, espaçamento) de forma padronizada a títulos e parágrafos","inserir imagens da internet"], a:3,
+      e:"Estilos padronizam a formatação e ainda permitem gerar sumário automático a partir dos títulos." },
+    { s:"info", t:"Atalhos de teclado", q:"Em navegadores e na maioria dos programas, o atalho Ctrl + T é utilizado para:",
+      o:["fechar a janela atual","salvar o arquivo","imprimir a página","traduzir a página","abrir uma nova guia (aba)"], a:4,
+      e:"Ctrl+T = nova guia; Ctrl+W fecha a guia; Ctrl+Shift+T reabre a guia fechada — trio que a FCC adora trocar." },
+    { s:"info", t:"Navegadores", q:"Os \"cookies\" de um navegador de internet são:",
+      o:["pequenos arquivos que os sites guardam no navegador para lembrar preferências, login e itens de carrinho","vírus que formatam o computador","senhas salvas em papel","programas de edição de imagem","atalhos da área de trabalho"], a:0,
+      e:"Cookies armazenam informações da sessão e preferências. Limpar cookies costuma encerrar sessões abertas nos sites." },
+    { s:"info", t:"Compactação de arquivos", q:"Arquivos com extensão .zip são:",
+      o:["arquivos de áudio comprimido","arquivos compactados, que reúnem um ou mais arquivos em tamanho reduzido","executáveis do Linux","imagens de alta resolução","planilhas protegidas"], a:1,
+      e:"O .zip compacta e empacota arquivos, facilitando envio por e-mail e armazenamento. Áudio comprimido é .mp3; imagem, .jpg/.png." },
+    { s:"info", t:"Hardware", q:"A memória RAM de um computador diferencia-se do HD/SSD porque a RAM:",
+      o:["é sempre maior que o HD","funciona sem energia elétrica","é volátil: perde o conteúdo quando o computador é desligado e serve ao processamento imediato","substitui o processador","guarda os dados permanentemente, mesmo desligada"], a:2,
+      e:"RAM é memória de trabalho, rápida e volátil. HD e SSD são armazenamento permanente (não volátil)." },
+    { s:"info", t:"Correio eletrônico", q:"Um e-mail recebido com o assunto \"URGENTE: sua conta será bloqueada, clique e informe sua senha\" deve ser tratado como:",
+      o:["spam inofensivo que deve ser respondido","mensagem oficial do banco","vírus que já infectou o aparelho","provável tentativa de phishing, pois instituições não pedem senha por e-mail","confirmação de segurança obrigatória"], a:3,
+      e:"Urgência + link + pedido de senha é a fórmula clássica do phishing. O correto é não clicar e procurar o canal oficial da instituição." },
+    /* ---------- DIREITO CONSTITUCIONAL ---------- */
+    { s:"const", t:"Remédios constitucionais", q:"O remédio constitucional cabível quando alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder, é o:",
+      o:["mandado de segurança","mandado de injunção","habeas corpus","ação popular","habeas data"], a:2,
+      e:"Art. 5º, LXVIII: habeas corpus protege a liberdade de ir e vir. Habeas data é para conhecer/corrigir dados pessoais em registros públicos." },
+    { s:"const", t:"Remédios constitucionais", q:"Para assegurar o conhecimento de informações relativas à sua própria pessoa, constantes de registros de entidades governamentais ou de caráter público, o cidadão pode impetrar:",
+      o:["reclamação constitucional","mandado de segurança coletivo","ação direta de inconstitucionalidade","habeas data","habeas corpus"], a:3,
+      e:"Art. 5º, LXXII: habeas data — conhecer informações pessoais e retificar dados em registros públicos." },
+    { s:"const", t:"Direitos sociais", q:"São direitos sociais expressamente previstos no art. 6º da Constituição Federal:",
+      o:["apenas educação e saúde","voto, elegibilidade e filiação partidária","propriedade, herança e livre iniciativa","locomoção, reunião e associação, apenas","educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança e previdência social"], a:4,
+      e:"O rol do art. 6º inclui ainda proteção à maternidade e à infância e assistência aos desamparados. A FCC suprime itens nas alternativas erradas." },
+    { s:"const", t:"Nacionalidade", q:"De acordo com o art. 12 da Constituição Federal, são brasileiros natos, entre outros:",
+      o:["os nascidos na República Federativa do Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país","os que adquirirem outra nacionalidade por casamento","os naturalizados com 10 anos de residência","os estrangeiros residentes há mais de 15 anos","os nascidos no estrangeiro, filhos de estrangeiros"], a:0,
+      e:"É o critério do jus soli do art. 12, I, \"a\", com a exceção dos filhos de estrangeiros a serviço de seu país." },
+    { s:"const", t:"Direitos e garantias fundamentais", q:"Nos termos do art. 5º, VI, da Constituição Federal, é inviolável a liberdade de consciência e de crença, sendo assegurado:",
+      o:["a proibição de assistência religiosa em hospitais","o livre exercício dos cultos religiosos e garantida a proteção aos locais de culto e a suas liturgias","o ensino religioso obrigatório nas escolas públicas","o registro obrigatório de todas as crenças","o financiamento estatal de todas as religiões"], a:1,
+      e:"Letra do inciso VI. O ensino religioso nas escolas públicas é de matrícula facultativa (art. 210, § 1º) — não confunda." },
+    { s:"const", t:"Direitos e garantias fundamentais", q:"O art. 5º, caput, da Constituição Federal assegura a igualdade perante a lei, garantindo a brasileiros e estrangeiros residentes no país a inviolabilidade do direito:",
+      o:["à moradia e ao transporte, somente","ao voto e à elegibilidade","à vida, à liberdade, à igualdade, à segurança e à propriedade","apenas à vida e à liberdade","à saúde e à educação, apenas"], a:2,
+      e:"São os cinco direitos do caput do art. 5º — a FCC troca a lista por direitos sociais (art. 6º) ou políticos (art. 14)." },
+    { s:"const", t:"Administração Pública", q:"Segundo o art. 37, § 6º, da Constituição Federal, as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado:",
+      o:["a imunidade total do Estado","a responsabilidade exclusivamente subjetiva do ente público","o direito de regresso contra o responsável, apenas em caso de dolo","o direito de regresso contra o responsável nos casos de dolo ou culpa","o pagamento apenas em caso de condenação criminal do agente"], a:3,
+      e:"Responsabilidade objetiva do ente público (teoria do risco administrativo) + ação regressiva contra o agente em caso de dolo ou culpa." },
+    { s:"const", t:"Segurança pública", q:"Conforme o art. 144, § 6º, da Constituição Federal, as polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se:",
+      o:["aos prefeitos municipais","ao Congresso Nacional","ao Presidente da República","ao Ministro da Defesa","aos Governadores dos Estados, do Distrito Federal e dos Territórios"], a:4,
+      e:"Art. 144, § 6º: PMs e CBMs subordinam-se, com as polícias civis e penais estaduais, aos governadores." },
+    { s:"const", t:"Segurança pública", q:"Nos termos do art. 144, § 8º, da Constituição Federal, os Municípios poderão constituir guardas municipais destinadas:",
+      o:["à proteção de seus bens, serviços e instalações, conforme dispuser a lei","à polícia judiciária e à investigação criminal","ao policiamento ostensivo geral das vias urbanas","à execução de penas privativas de liberdade","
