@@ -1,461 +1,4 @@
-ico transatlântico. III. Lei dos Sexagenários. IV. Lei Áurea.",
-  "o": [
-   "II (1850), I (1871), III (1885), IV (1888).",
-   "I (1871), II (1850), IV (1888), III (1885).",
-   "III (1885), II (1850), I (1871), IV (1888).",
-   "II (1850), III (1885), I (1871), IV (1888).",
-   "IV (1888), III (1885), I (1871), II (1850)."
-  ],
-  "a": 0,
-  "e": "O tráfico foi proibido em 1850; filhos de escravizadas nasceram livres a partir de 1871; sexagenários foram libertados em 1885, com condições; a Lei Áurea aboliu a escravidão em 13/5/1888, sem indenização nem integração dos libertos."
- },
- {
-  "s": "hist",
-  "t": "Abolição e República",
-  "q": "A relação entre abolição (1888) e Proclamação da República (1889) pode ser descrita como:",
-  "o": [
-   "A Lei Áurea foi assinada pelo presidente Deodoro da Fonseca como primeiro ato da República, como parte da consolidação republicana e da separação entre Igreja e Estado.",
-   "Os fazendeiros apoiaram unanimemente a monarquia após 1888 por terem sido indenizados pelo Estado, pois a indenização estatal preservou seu patrimônio e sua lealdade política.",
-   "A abolição sem indenização afastou parte dos fazendeiros escravistas da monarquia, somando-se a crises militar, religiosa e política que enfraqueceram o Império.",
-   "A República foi proclamada por escravizados libertos que tomaram o poder em Salvador, que assumiram o governo provisório e convocaram uma assembleia constituinte.",
-   "A abolição ocorreu somente após a Constituição republicana de 1891, quando a primeira Constituição republicana extinguiu legalmente a escravidão."
-  ],
-  "a": 2,
-  "e": "A perda do apoio escravista foi um fator, não o único: Questão Militar, Questão Religiosa e republicanismo também pesaram. A armadilha cronológica coloca a abolição depois da República."
- },
- {
-  "s": "hist",
-  "t": "Segundo Reinado",
-  "q": "No Segundo Reinado, a expansão cafeeira no Sudeste relacionou-se a:",
-  "o": [
-   "Substituição imediata e total do trabalho escravizado por assalariados desde 1840, com contratação imediata de imigrantes europeus para todas as fazendas cafeicultoras do vale do Paraíba.",
-   "Declínio definitivo do porto de Santos e retorno da capital para Salvador, com retorno das rotas comerciais e da sede do governo para a antiga capital colonial baiana.",
-   "Proibição da imigração europeia e retorno ao monopólio comercial português, com fechamento dos portos ao comércio estrangeiro e restauração do monopólio metropolitano português.",
-   "Industrialização pesada com siderurgia estatal já na década de 1850, com usinas siderúrgicas estatais abastecendo ferrovias e fábricas do Rio de Janeiro e de São Paulo.",
-   "Uso inicial de mão de obra escravizada, pressão britânica contra o tráfico, imigração europeia crescente e deslocamento do eixo econômico para São Paulo e Rio de Janeiro."
-  ],
-  "a": 4,
-  "e": "O café financiou ferrovias, bancos e urbanização, primeiro com escravizados e, após 1850/1870, com imigrantes. A armadilha antecipa uma transição trabalhista que foi gradual e regionalmente desigual."
- },
- {
-  "s": "hist",
-  "t": "Guerra do Paraguai",
-  "q": "Uma consequência interna importante da Guerra do Paraguai (1864-1870) foi:",
-  "o": [
-   "Abolição imediata da escravidão em 1870 por exigência paraguaia, por imposição do governo paraguaio nas negociações de paz ao fim do conflito platino.",
-   "Fortalecimento político do Exército e de suas reivindicações corporativas, que mais tarde alimentariam a Questão Militar e o republicanismo entre oficiais.",
-   "Transferência da capital do Império para Salvador, em reconhecimento ao papel baiano no recrutamento de voluntários para a guerra platina.",
-   "Extinção do Exército brasileiro e criação da Guarda Nacional como força única, substituindo o Exército profissional por milícias provinciais comandadas por coronéis locais.",
-   "Instauração do Estado Novo por Getúlio Vargas, com fechamento do Congresso, censura à imprensa e propaganda oficial pelo DIP."
-  ],
-  "a": 1,
-  "e": "A guerra ampliou o prestígio e a organização militar; oficiais passaram a criticar a monarquia. Estado Novo é de 1937 e a abolição, de 1888 — armadilhas de cronologia."
- },
- {
-  "s": "hist",
-  "t": "República Velha e coronelismo",
-  "q": "Na República Velha, o coronelismo sustentava-se principalmente por:",
-  "o": [
-   "Sufrágio universal secreto fiscalizado por Justiça Eleitoral independente desde 1891, com fiscalização judicial das eleições e garantia de sigilo ao eleitor rural brasileiro.",
-   "Partidos nacionais de massa com programas ideológicos rígidos e alternância regular, com alternância regular entre partidos programáticos de alcance verdadeiramente nacional.",
-   "Intervenção permanente das Forças Armadas em todos os municípios, com ocupação militar permanente das câmaras municipais e das assembleias estaduais.",
-   "Controle local do voto por chefes políticos, fraude eleitoral, voto aberto e troca de favores entre coronéis, governadores e governo federal.",
-   "Voto feminino obrigatório e representação proporcional moderna, com participação feminina ampla e distribuição proporcional das cadeiras legislativas."
-  ],
-  "a": 3,
-  "e": "A política dos governadores articulava oligarquias estaduais e coronéis municipais, com 'voto de cabresto'. Justiça Eleitoral e voto secreto só vêm com o Código Eleitoral de 1932; voto feminino também é conquista desse período."
- },
- {
-  "s": "hist",
-  "t": "Era Vargas 1930-1937",
-  "q": "Considere: I. A Revolução de 1930 pôs fim à hegemonia da política café com leite. II. O Governo Provisório criou o Ministério do Trabalho e avançou na legislação trabalhista. III. A Constituição de 1934 previu voto feminino e Justiça Eleitoral. Está correto o que se afirma em:",
-  "o": [
-   "I, II e III.",
-   "I e II, apenas.",
-   "II e III, apenas.",
-   "I e III, apenas.",
-   "I, apenas."
-  ],
-  "a": 0,
-  "e": "1930 rompeu o arranjo oligárquico; Vargas criou o Ministério do Trabalho (1930) e a Carta de 1934 incorporou direitos sociais e políticos, embora a CLT só fosse consolidada em 1943, no Estado Novo."
- },
- {
-  "s": "hist",
-  "t": "Estado Novo",
-  "q": "O Estado Novo (1937-1945) caracterizou-se por:",
-  "o": [
-   "Democracia liberal plena, liberdade de imprensa e eleições diretas regulares para presidente, com liberdade de imprensa e eleições presidenciais diretas realizadas regularmente.",
-   "Federalismo radical com extinção do governo central e autonomia total dos estados, com autonomia estadual plena e extinção dos ministérios do governo central.",
-   "Autoritarismo, fechamento do Congresso, censura, propaganda oficial pelo DIP e, ao mesmo tempo, consolidação de direitos trabalhistas na CLT (1943).",
-   "Abolição da legislação trabalhista e retorno ao voto aberto coronelista, com retorno do voto aberto e do controle coronelista sobre eleitores rurais.",
-   "Implantação do parlamentarismo e deposição de Vargas em 1937, com deposição de Vargas e transferência do poder ao Congresso Nacional."
-  ],
-  "a": 2,
-  "e": "A Carta de 1937 ('Polaca') sustentou um regime autoritário e centralizador. A armadilha é negar a face social: direitos trabalhistas foram consolidados sob ditadura, como instrumento também de controle."
- },
- {
-  "s": "hist",
-  "t": "Intentona e Integralismo",
-  "q": "Distinguem-se corretamente a Intentona Comunista (1935) e o levante integralista (1938) porque:",
-  "o": [
-   "Ambas foram golpes monarquistas para restaurar D. Pedro II, para restaurar a monarquia e devolver o trono à família imperial brasileira.",
-   "A Intentona foi liderada por Plínio Salgado e o levante integralista, por Luís Carlos Prestes, com lideranças e programas ideológicos invertidos entre os dois movimentos.",
-   "As duas ocorreram em Salvador e proclamaram repúblicas baianas provisórias, proclamando governos provisórios baianos durante a menoridade de D. Pedro II.",
-   "A Intentona instaurou o Estado Novo e o levante integralista promulgou a Constituição de 1946, encerrando o regime autoritário e restaurando as liberdades democráticas no país.",
-   "A primeira foi uma insurreição ligada à Aliança Nacional Libertadora e a comunistas; o segundo foi uma tentativa de golpe da Ação Integralista Brasileira, de inspiração fascista, já sob o Estado Novo."
-  ],
-  "a": 4,
-  "e": "Prestes e a ANL estão ligados a 1935; Plínio Salgado liderava o integralismo, reprimido após o ataque ao Palácio Guanabara em 1938. A armadilha troca as lideranças e os campos ideológicos."
- },
- {
-  "s": "hist",
-  "t": "Tenentismo e Coluna Prestes",
-  "q": "O tenentismo dos anos 1920 expressava, sobretudo:",
-  "o": [
-   "Apoio irrestrito dos tenentes ao coronelismo e ao voto de cabresto, em defesa do voto de cabresto e da política dos governadores oligárquicos.",
-   "Insatisfação de jovens oficiais com a República oligárquica, defesa de moralização política e reformas, sem constituir um movimento de massas operárias.",
-   "Um programa de restauração monárquica liderado por fazendeiros de café, liderado por cafeicultores paulistas em aliança com a família imperial.",
-   "A luta de marinheiros contra castigos corporais, liderada por João Cândido em 1910, em protesto contra castigos corporais e baixos soldos na Marinha brasileira.",
-   "A campanha civilista de Rui Barbosa à presidência em 1910, sem participação militar, sem participação de oficiais e centrada na moralização das eleições presidenciais."
-  ],
-  "a": 1,
-  "e": "Revolta do Forte de Copacabana (1922) e Coluna Prestes (1925-27) criticavam as oligarquias. Não confundir com a Revolta da Chibata (1910), de marinheiros contra castigos físicos."
- },
- {
-  "s": "hist",
-  "t": "Petróleo na Bahia",
-  "q": "A descoberta de petróleo em Lobato, Salvador, em 1939, e a posterior Refinaria Landulpho Alves, em Mataripe (1950), indicam que:",
-  "o": [
-   "A Petrobras foi criada em 1939 e descobriu petróleo somente após 1970, com descoberta posterior à estatal petrolífera.",
-   "O petróleo baiano só foi explorado depois da Constituição de 1988, após a Constituição ampliar a exploração mineral.",
-   "Lobato foi um arraial sertanejo destruído na Guerra de Canudos, onde sertanejos resistiram a expedições republicanas.",
-   "A Bahia teve papel pioneiro na história petrolífera brasileira, anterior à criação da Petrobras (1953).",
-   "A refinaria de Mataripe foi construída no período colonial para processar açúcar, para processar cana dos engenhos do Recôncavo."
-  ],
-  "a": 3,
-  "e": "Lobato (1939) foi a primeira descoberta comercialmente relevante; Mataripe entrou em operação em 1950, antes da Petrobras (Lei 2.004/1953). A armadilha inverte a ordem entre descoberta, refino e estatal."
- },
- {
-  "s": "hist",
-  "t": "JK e desenvolvimentismo",
-  "q": "O governo Juscelino Kubitschek (1956-1961) associou-se a:",
-  "o": [
-   "Plano de Metas, industrialização com capital estrangeiro, construção de Brasília e crescimento acelerado acompanhado de inflação e endividamento.",
-   "Estatização total da economia e rompimento com o capital estrangeiro, com rompimento com empresas estrangeiras e controle estatal da produção industrial.",
-   "Retorno à economia exclusivamente agroexportadora e fechamento de indústrias automobilísticas, com fechamento das montadoras e retorno às exportações agrícolas.",
-   "Plano Real, privatizações amplas e controle da inflação nos anos 1990, com privatizações amplas e estabilização monetária após décadas de inflação alta.",
-   "Estado Novo, censura pelo DIP e Carta de 1937, com censura pelo DIP, fechamento do Congresso e Carta autoritária de 1937."
-  ],
-  "a": 0,
-  "e": "JK prometeu '50 anos em 5', atraiu montadoras e construiu Brasília (inaugurada em 1960). Plano Real é de 1994; Estado Novo é varguista — trocas cronológicas típicas de prova."
- },
- {
-  "s": "hist",
-  "t": "Jango e golpe de 1964",
-  "q": "As Reformas de Base propostas por João Goulart incluíam temas como reforma agrária, tributária e eleitoral, e sua crise culminou:",
-  "o": [
-   "Na proclamação da República e na Constituição de 1891, encerrando a monarquia e instalando um governo provisório republicano no Rio de Janeiro.",
-   "Na Revolução de 1930 e na ascensão de Getúlio Vargas, rompendo a política café com leite e levando Getúlio Vargas ao poder nacional.",
-   "No golpe civil-militar de 1964, em contexto de polarização, temor anticomunista de setores conservadores e apoio de parte das Forças Armadas e de elites civis.",
-   "Na redemocratização com a eleição indireta de Tancredo Neves em 1985, após a campanha das Diretas Já e a mobilização popular pela redemocratização do país.",
-   "Na abolição da escravidão e queda da monarquia, com libertação dos escravizados e perda de apoio dos fazendeiros à monarquia brasileira."
-  ],
-  "a": 2,
-  "e": "Jango foi deposto em 31/3-1/4/1964. A armadilha desloca o episódio para outros marcos de ruptura (1889, 1930, 1985), todos com atores e contextos distintos."
- },
- {
-  "s": "hist",
-  "t": "Ditadura e AI-5",
-  "q": "O Ato Institucional nº 5 (1968) representou:",
-  "o": [
-   "Abertura política ampla, anistia geral e eleições diretas para presidente, com anistia ampla e retorno imediato das eleições presidenciais diretas no país.",
-   "Criação da CLT e do Ministério do Trabalho, consolidando direitos trabalhistas urbanos e controle estatal sobre os sindicatos brasileiros.",
-   "Promulgação da Constituição cidadã de 1988, ampliando direitos civis, políticos e sociais após o fim do regime militar.",
-   "Fim da censura e legalização imediata de todos os partidos, com legalização imediata dos partidos e liberdade plena de imprensa e reunião.",
-   "Endurecimento do regime militar, com fechamento do Congresso, cassações, suspensão de garantias e ampliação da repressão."
-  ],
-  "a": 4,
-  "e": "O AI-5, no governo Costa e Silva, inaugurou os 'anos de chumbo'. Abertura lenta e gradual é do governo Geisel (a partir de 1974); anistia é de 1979."
- },
- {
-  "s": "hist",
-  "t": "Milagre econômico",
-  "q": "O chamado milagre econômico (1968-1973) combinou:",
-  "o": [
-   "Distribuição ampla de renda, reforma agrária nacional e queda da dívida externa, com reforma agrária nacional e redução consistente do endividamento externo brasileiro.",
-   "Crescimento elevado do PIB, expansão industrial e de obras, com arrocho salarial, concentração de renda e crescente endividamento externo.",
-   "Hiperinflação controlada pelo Plano Real e privatização da Petrobras, com estabilização monetária e venda de empresas estatais ao capital privado nacional.",
-   "Colapso imediato da indústria e retorno ao padrão-ouro, com retorno ao padrão-ouro e paralisação das grandes obras de infraestrutura.",
-   "Crescimento baseado apenas no açúcar do Recôncavo colonial, concentrado nos engenhos do Recôncavo e nas exportações baianas de açúcar."
-  ],
-  "a": 1,
-  "e": "O crescimento foi real, mas socialmente concentrador e financiado também por empréstimos externos, cuja conta pesou após os choques do petróleo. A armadilha confunde crescimento com desenvolvimento equitativo."
- },
- {
-  "s": "hist",
-  "t": "Redemocratização",
-  "q": "A transição democrática brasileira dos anos 1980 teve como marcos:",
-  "o": [
-   "AI-5, fechamento do Congresso e cassação de mandatos, com cassações de mandatos e suspensão de garantias constitucionais dos cidadãos brasileiros.",
-   "Revolução de 1930, Governo Provisório e Constituição de 1934, com Governo Provisório, Ministério do Trabalho e nova Constituição de direitos sociais.",
-   "Proclamação da República, Constituição de 1891 e política dos governadores, com federalismo, presidencialismo e política dos governadores das oligarquias estaduais.",
-   "Campanha das Diretas Já (1984), eleição indireta de Tancredo Neves (1985) e Constituição de 1988, que ampliou direitos civis, políticos e sociais.",
-   "Plano de Metas, Brasília e industrialização automobilística, com Plano de Metas, montadoras estrangeiras e inauguração da nova capital federal."
-  ],
-  "a": 3,
-  "e": "Apesar da derrota da emenda Dante de Oliveira, a mobilização pelas Diretas pressionou a abertura; Tancredo venceu no Colégio Eleitoral, mas morreu antes da posse, assumindo Sarney. A Carta de 1988 consolidou a redemocratização."
- },
- {
-  "s": "hist",
-  "t": "Quilombos e resistência negra",
-  "q": "Sobre a resistência de pessoas escravizadas no Brasil colonial e imperial, é correto afirmar que:",
-  "o": [
-   "Assumiu formas variadas — fugas, quilombos, revoltas, negociações, preservação cultural e religiosa —, e não apenas rebeliões armadas.",
-   "Limitou-se a pedidos formais ao imperador, sem fugas nem formações quilombolas, sem fugas, quilombos ou preservação de práticas culturais e religiosas africanas.",
-   "Ocorreu somente na Bahia, inexistindo quilombos em outras regiões, inexistindo quilombos, fugas e revoltas de escravizados nas demais províncias brasileiras.",
-   "Foi encerrada pela Lei Eusébio de Queirós, que libertou todos os escravizados em 1850, libertando todos os escravizados e encerrando legalmente o regime escravista brasileiro.",
-   "Contou sempre com apoio dos senhores de engenho contra a Coroa portuguesa, em aliança permanente com proprietários de engenho contra autoridades coloniais portuguesas."
-  ],
-  "a": 0,
-  "e": "Palmares é o exemplo mais conhecido, mas houve quilombos e resistências cotidianas em todo o país. A Lei de 1850 proibiu o tráfico transatlântico, não aboliu a escravidão — distinção clássica de prova."
- },
- {
-  "s": "hist",
-  "t": "Primeiro Reinado e abdicação",
-  "q": "A abdicação de D. Pedro I, em 1831, relaciona-se a:",
-  "o": [
-   "Assinatura da Lei Áurea e perda de apoio dos fazendeiros escravistas, com perda de apoio dos fazendeiros escravistas após a libertação sem indenização estatal.",
-   "Golpe militar que instaurou a ditadura em 1964, com fechamento do Congresso, cassações e ampliação da repressão aos opositores políticos.",
-   "Crise política com liberais, impopularidade após a Guerra da Cisplatina e a Noite das Garrafadas, e temor de restauração absolutista.",
-   "Campanha das Diretas Já e Constituição de 1988, com mobilização popular por eleições diretas e promulgação de nova Constituição democrática.",
-   "Descoberta de petróleo em Lobato e criação da Petrobras, com exploração petrolífera no Recôncavo e criação de estatal para o setor energético."
-  ],
-  "a": 2,
-  "e": "D. Pedro I abdicou em 7/4/1831 em favor do filho menor, abrindo a Regência. A armadilha atribui a abdicação a causas da queda da monarquia (1889) ou de períodos republicanos."
- },
- {
-  "s": "hist",
-  "t": "Conjuração Baiana: repressão",
-  "q": "A repressão à Conjuração Baiana (1798) evidenciou o caráter seletivo da justiça colonial porque:",
-  "o": [
-   "Todos os envolvidos, independentemente de cor e posição, receberam exatamente a mesma pena, independentemente de cor, origem social ou participação atribuída na conspiração baiana.",
-   "Nenhum participante foi punido, pois o movimento venceu e proclamou a independência da Bahia, pois o movimento venceu as autoridades coloniais e governou Salvador por anos.",
-   "Apenas senhores de engenho brancos foram executados, e os artesãos foram anistiados, enquanto artesãos e soldados pobres foram anistiados pelas autoridades coloniais portuguesas.",
-   "A repressão foi conduzida pela República, com base na Constituição de 1891, com base em garantias constitucionais republicanas e julgamento por tribunal do júri.",
-   "Quatro líderes populares negros e pardos foram enforcados e esquartejados, enquanto participantes de maior posição social receberam penas mais brandas ou foram absolvidos."
-  ],
-  "a": 4,
-  "e": "João de Deus, Lucas Dantas, Manuel Faustino e Luís Gonzaga das Virgens foram executados em 1799. A desigualdade das penas revela hierarquia racial e social da ordem escravista colonial."
- },
- {
-  "s": "hist",
-  "t": "Cronologia baiana",
-  "q": "Assinale a ordem cronológica correta de acontecimentos ligados à Bahia:",
-  "o": [
-   "Conjuração Baiana (1798) — fundação de Salvador (1549) — Canudos (1896-97) — Malês (1835) — 2 de Julho (1823), começando pela conspiração popular e terminando na independência baiana.",
-   "Fundação de Salvador (1549) — Conjuração Baiana (1798) — expulsão dos portugueses de Salvador (1823) — Revolta dos Malês (1835) — Canudos (1896-97).",
-   "Malês (1835) — Conjuração Baiana (1798) — fundação de Salvador (1549) — Canudos (1896-97) — 2 de Julho (1823), começando pela revolta africana e terminando na independência baiana.",
-   "2 de Julho (1823) — fundação de Salvador (1549) — Malês (1835) — Conjuração Baiana (1798) — Canudos (1896-97), começando pela independência e terminando na fundação de Salvador.",
-   "Canudos (1896-97) — Malês (1835) — 2 de Julho (1823) — Conjuração Baiana (1798) — fundação de Salvador (1549), começando pela guerra sertaneja e terminando na fundação de Salvador."
-  ],
-  "a": 1,
-  "e": "A sequência ancora cinco marcos baianos: capital colonial, conspiração popular, independência, revolta africana e guerra sertaneja republicana. As alternativas embaralham séculos para testar cronologia fina."
- },
- {
-  "s": "hist",
-  "t": "Era Vargas e Bahia / trabalho",
-  "q": "A legislação trabalhista da Era Vargas deve ser interpretada como:",
-  "o": [
-   "Universalização imediata de direitos a rurais, domésticos e informais desde 1930, incluindo rurais, domésticos e informais desde o início do governo Vargas.",
-   "Simples retorno ao coronelismo, sem nenhum direito trabalhista reconhecido, sem reconhecimento legal de férias, jornada limitada ou salário mínimo nacional.",
-   "Abolição do trabalho assalariado e implantação do socialismo, com estatização dos meios de produção e extinção do trabalho assalariado urbano.",
-   "Avanço de direitos para trabalhadores urbanos formais, mas com exclusão inicial de trabalhadores rurais e domésticos e com controle estatal sobre sindicatos.",
-   "Medida exclusiva da Bahia, sem validade nacional, restrita aos trabalhadores baianos e sem aplicação nas demais unidades federativas."
-  ],
-  "a": 3,
-  "e": "CLT (1943) protegeu sobretudo o trabalhador urbano com carteira; rurais só foram incluídos de forma ampla décadas depois. A armadilha é tratar direito trabalhista varguista como universal desde a origem."
- },
- {
-  "s": "hist",
-  "t": "República e federalismo",
-  "q": "A Constituição de 1891, primeira republicana, estabeleceu:",
-  "o": [
-   "Federalismo, presidencialismo, separação entre Igreja e Estado e voto masculino alfabetizado, mantendo exclusões como a das mulheres e dos analfabetos.",
-   "Monarquia constitucional com Poder Moderador e voto censitário, com Poder Moderador do imperador e voto censitário dos proprietários de terras.",
-   "Voto feminino obrigatório, Justiça Eleitoral e direitos trabalhistas consolidados, com Justiça Eleitoral, voto secreto e direitos trabalhistas consolidados em lei nacional.",
-   "Estado Novo autoritário com Congresso fechado, com Congresso fechado, censura à imprensa e propaganda oficial pelo DIP.",
-   "Parlamentarismo monárquico e religião oficial católica, com religião oficial católica e ministros responsáveis perante o Parlamento imperial."
-  ],
-  "a": 0,
-  "e": "1891 descentralizou poder para os estados e separou Igreja e Estado, mas a cidadania política permaneceu restrita. Voto feminino e Justiça Eleitoral são de 1932/1934."
- },
- {
-  "s": "hist",
-  "t": "Comparação Malês, Sabinada e Canudos",
-  "q": "Considere as afirmações: I. Malês e Sabinada ocorreram em Salvador na década de 1830, mas com bases sociais e objetivos distintos. II. Canudos ocorreu já na República e foi destruído por expedições do Exército. III. Os três movimentos venceram e impuseram seus projetos ao Estado brasileiro. Está correto o que se afirma em:",
-  "o": [
-   "I e III, apenas.",
-   "II e III, apenas.",
-   "I e II, apenas.",
-   "I, II e III.",
-   "II, apenas."
-  ],
-  "a": 2,
-  "e": "Malês (1835) e Sabinada (1837-38) são regenciais e urbanos, porém diferentes; Canudos (1896-97) é republicano e sertanejo. Todos foram derrotados militarmente — a afirmação III é a armadilha."
- },
- {
-  "s": "geo",
-  "t": "Semiárido e caatinga",
-  "q": "Sobre o semiárido nordestino e a caatinga, assinale a alternativa correta:",
-  "o": [
-   "Caatinga é uma floresta equatorial sempre verde, típica de chuvas abundantes o ano todo, com chuvas regulares durante todo o ano e rios perenes caudalosos em toda a região sertaneja.",
-   "O semiárido brasileiro corresponde exatamente a todo o território da Bahia, sem áreas úmidas no litoral, sem litoral úmido, cerrado ocidental ou áreas serranas de clima mais ameno no estado.",
-   "A caatinga ocorre naturalmente apenas no litoral baiano, enquanto o sertão é coberto por mata atlântica densa, enquanto o interior sertanejo mantém floresta densa e úmida durante todo o ano.",
-   "Semiárido significa ausência total de rios e impossibilidade de agricultura irrigada em qualquer ponto, inviabilizando reservatórios, poços e perímetros irrigados em qualquer município sertanejo.",
-   "A caatinga é vegetação adaptada à escassez e irregularidade das chuvas, com plantas caducifólias e xerófilas; o semiárido é definido por critérios climáticos e de risco de seca, não apenas pela presença de cactos."
-  ],
-  "a": 4,
-  "e": "No semiárido chove pouco e de forma irregular, com rios intermitentes em muitas áreas; a caatinga perde folhas na seca para economizar água. A Bahia também tem litoral úmido, cerrado no oeste e áreas de altitude mais frescas."
- },
- {
-  "s": "geo",
-  "t": "Massas de ar e climas da Bahia",
-  "q": "No litoral baiano, as chuvas mais frequentes no outono-inverno relacionam-se, em grande parte, a:",
-  "o": [
-   "Massa equatorial continental seca, que impede qualquer precipitação no litoral, impedindo a formação de nuvens e a ocorrência de chuvas no litoral baiano.",
-   "Avanço de frentes frias associadas à massa polar atlântica, que encontra ar quente e úmido tropical, favorecendo instabilidade e chuva.",
-   "Ausência permanente de massas de ar sobre o Atlântico Sul, sem circulação atmosférica capaz de transportar umidade do oceano para o continente.",
-   "Massa tropical continental, quente e seca, como única responsável por chuvas intensas e contínuas, produzindo chuvas contínuas e volumosas ao encontrar o ar úmido do litoral.",
-   "Corrente fria de Humboldt, que banha diretamente o litoral de Salvador, resfriando as águas costeiras e reduzindo a evaporação sobre o Atlântico tropical."
-  ],
-  "a": 1,
-  "e": "A mPa, ao avançar, forma frentes que atingem o litoral leste; já o interior semiárido depende sobretudo da Zona de Convergência Intertropical no verão-outono. Humboldt atua no Pacífico sul-americano, não na Bahia."
- },
- {
-  "s": "geo",
-  "t": "Rio São Francisco",
-  "q": "Sobre o rio São Francisco, é correto afirmar que:",
-  "o": [
-   "Nasce na Chapada Diamantina e deságua na Baía de Todos-os-Santos, em Salvador, atravessando o Recôncavo e servindo de via de escoamento para engenhos de açúcar coloniais.",
-   "É um rio totalmente intermitente, sem barragens nem aproveitamento hidrelétrico, secando completamente na estação seca e inviabilizando navegação, irrigação e geração hidrelétrica.",
-   "Corre apenas pelo litoral baiano, sem atravessar áreas de caatinga, banhando apenas municípios costeiros de mata atlântica e restingas do litoral baiano.",
-   "Nasce em Minas Gerais, na Serra da Canastra, atravessa a Bahia e deságua no Atlântico entre Alagoas e Sergipe, sendo estratégico para energia, irrigação e abastecimento no semiárido.",
-   "Sua foz fica no Pará, junto à foz do Amazonas, após atravessar a Amazônia e receber afluentes de regime equatorial e grande vazão."
-  ],
-  "a": 3,
-  "e": "O 'Velho Chico' é perene e atravessa o sertão; Sobradinho, Paulo Afonso e Xingó ilustram seu uso energético. A armadilha o confunde com rios baianos como Paraguaçu, que nasce na Chapada Diamantina."
- },
- {
-  "s": "geo",
-  "t": "Hidrelétricas do São Francisco",
-  "q": "Sobradinho, Itaparica (Luiz Gonzaga), Paulo Afonso e Xingó têm em comum:",
-  "o": [
-   "Serem aproveitamentos hidrelétricos do rio São Francisco, com impactos positivos de geração e regulação, mas também deslocamentos populacionais e alterações ambientais e na pesca.",
-   "Serem usinas nucleares instaladas no litoral baiano, instaladas para gerar energia a partir de fissão nuclear junto ao litoral de Salvador.",
-   "Localizarem-se todas no rio Paraguaçu, na Chapada Diamantina, represando nascentes da Chapada Diamantina para abastecer municípios do Recôncavo baiano.",
-   "Gerarem energia exclusivamente a partir de ventos do sertão baiano, aproveitando ventos constantes das serras sertanejas para girar turbinas eólicas de grande porte.",
-   "Terem sido construídas no período colonial para mover engenhos de açúcar, movendo moendas de engenhos de açúcar e trapiches do Recôncavo durante o período colonial."
-  ],
-  "a": 0,
-  "e": "As barragens do São Francisco geram energia e regulam vazões, mas inundaram áreas e afetaram comunidades ribeirinhas. Não são eólicas nem nucleares — matrizes distintas na Bahia e no Brasil."
- },
- {
-  "s": "geo",
-  "t": "Transposição do São Francisco",
-  "q": "A transposição do São Francisco deve ser compreendida como:",
-  "o": [
-   "Desvio completo do rio para o Sudeste, encerrando seu curso natural até o Atlântico, encerrando seu curso natural e deixando sem água municípios ribeirinhos do submédio São Francisco.",
-   "Projeto colonial português concluído no século XVIII, executado com mão de obra escravizada para abastecer engenhos e vilas do sertão nordestino.",
-   "Obra de transferência de águas para bacias do Nordeste setentrional, voltada ao abastecimento e à segurança hídrica, com debates sobre custos e impactos.",
-   "Obra que eliminou definitivamente a seca e a necessidade de gestão hídrica no semiárido, dispensando gestão, manutenção e distribuição local da água aos municípios beneficiados pelo projeto.",
-   "Canal que liga o São Francisco diretamente ao Amazonas por via navegável contínua, permitindo navegação contínua entre o Nordeste e a Amazônia por canais artificiais interligados."
-  ],
-  "a": 2,
-  "e": "Os eixos Norte e Leste levam parte da vazão a estados como Ceará, Pernambuco, Paraíba e Rio Grande do Norte. A armadilha exagera: não é desvio total nem solução mágica sem gestão, manutenção e distribuição local."
- },
- {
-  "s": "geo",
-  "t": "Recôncavo Baiano",
-  "q": "O Recôncavo Baiano caracteriza-se historicamente por:",
-  "o": [
-   "Região de cerrado do extremo oeste, dominada por soja e algodão mecanizados, com latossolos corrigidos por calagem e produção mecanizada de soja, milho e algodão.",
-   "Área serrana da Chapada Diamantina, voltada à mineração de diamantes no século XIX, com garimpos de diamantes, serras elevadas e nascentes de rios do interior baiano.",
-   "Trecho do semiárido cortado apenas por rios intermitentes, sem acesso ao mar, sem porto marítimo e dependente exclusivamente de rios temporários para abastecimento humano.",
-   "Zona de manguezal sem ocupação histórica nem importância portuária, sem engenhos, povoamento colonial ou função comercial na formação histórica da Bahia.",
-   "Área em torno da Baía de Todos-os-Santos, com solos de massapê, engenhos de açúcar, Salvador como porto e, depois, indústria e petróleo no entorno."
-  ],
-  "a": 4,
-  "e": "Recôncavo, massapê e açúcar formam o núcleo colonial baiano; no século XX somaram-se petróleo e indústria. Cerrado do oeste e Chapada são outras unidades regionais da Bahia."
- },
- {
-  "s": "geo",
-  "t": "Chapada Diamantina",
-  "q": "A Chapada Diamantina destaca-se por:",
-  "o": [
-   "Planície costeira de restinga, sem elevações, ocupada por manguezais, ocupada por manguezais e restingas, sem serras, cânions ou nascentes de rios interiores.",
-   "Relevo de planalto com serras, nascentes de rios como o Paraguaçu, histórico garimpo de diamantes em Lençóis e Mucugê e atual importância turística e de conservação.",
-   "Depressão abaixo do nível do mar, onde nasce o rio São Francisco, onde o São Francisco nasce e corre para o Atlântico entre Alagoas e Sergipe.",
-   "Área exclusivamente de caatinga plana, sem nascentes relevantes para a Bahia, sem campos rupestres, matas de altitude ou divisores de águas do interior baiano.",
-   "Região portuária da Baía de Todos-os-Santos, sede do Polo de Camaçari, concentrando indústria petroquímica, porto de Aratu e refinaria de petróleo do Recôncavo."
-  ],
-  "a": 1,
-  "e": "A Chapada é divisor de águas e área de nascentes; o diamante atraiu garimpeiros no século XIX. A armadilha a confunde com litoral e Recôncavo, ambientes opostos em relevo e função."
- },
- {
-  "s": "geo",
-  "t": "Clima de altitude",
-  "q": "Localidades baianas de maior altitude, como áreas da Chapada Diamantina, tendem a apresentar temperaturas mais amenas que o sertão baixo principalmente porque:",
-  "o": [
-   "A latitude da Chapada é polar, próxima ao Círculo Polar Antártico, recebendo radiação solar equivalente à das regiões polares durante todo o ano.",
-   "A corrente fria de Humboldt resfria diretamente o interior baiano, resfriando serras e planaltos do interior baiano a partir do oceano Pacífico.",
-   "A caatinga produz neve permanente nas serras baianas, mantendo neve permanente nos cumes mais elevados da Chapada Diamantina baiana.",
-   "A temperatura do ar diminui, em geral, com o aumento da altitude, devido à menor pressão e expansão do ar.",
-   "O fuso horário diferente reduz a incidência solar local, reduzindo as horas de insolação e a radiação recebida pelas áreas serranas."
-  ],
-  "a": 3,
-  "e": "É o efeito da altitude sobre a temperatura, somado a vegetação e umidade locais. Latitude tropical explica calor geral; altitude modera — distinção central para climas baianos."
- },
- {
-  "s": "geo",
-  "t": "Massas de ar no Brasil",
-  "q": "Associe corretamente massa de ar e característica predominante:",
-  "o": [
-   "mEc — quente e úmida, formada sobre a Amazônia; mPa — fria, originária de altas latitudes do Atlântico Sul; mTc — quente e seca, ligada ao interior do continente.",
-   "mEc — fria e seca, vinda do Polo Sul; mPa — quente e úmida, formada na Amazônia; mTc — fria e úmida, vinda do oceano, com origens invertidas entre as massas.",
-   "mTa — fria e seca, responsável pela friagem amazônica; mEa — quente e seca do Chaco, provocando friagem na Amazônia e chuvas intensas no Centro-Oeste durante o verão.",
-   "Todas as massas de ar que atuam no Brasil são frias e úmidas durante todo o ano, sem variação sazonal de temperatura, umidade ou origem geográfica sobre o território brasileiro.",
-   "mPa é quente e seca e explica as chuvas de verão no Centro-Oeste, transportando umidade amazônica para o Centro-Oeste e o Sudeste durante o verão brasileiro."
-  ],
-  "a": 0,
-  "e": "A mEc traz umidade amazônica; a mPa provoca queda de temperatura e frentes; a mTc é quente e seca. Trocar origem e umidade é a armadilha clássica de climatologia."
- },
- {
-  "s": "geo",
-  "t": "El Niño e Nordeste",
-  "q": "Em anos de El Niño forte, tende-se a observar no Nordeste setentrional e em parte do semiárido:",
-  "o": [
-   "Chuvas sempre acima da média e fim garantido da seca no sertão, com recarga garantida de reservatórios e rios intermitentes em todo o sertão nordestino.",
-   "Congelamento dos rios intermitentes da caatinga, com temperaturas negativas prolongadas sobre a caatinga e os reservatórios do semiárido.",
-   "Maior risco de chuvas abaixo da média e agravamento de secas, embora o fenômeno não explique sozinho toda variabilidade climática regional.",
-   "Aumento automático da vazão do São Francisco em todos os trechos, elevando vazões em todos os trechos e eliminando conflitos pelo uso da água.",
-   "Deslocamento do fuso horário baiano em uma hora, alterando a hora oficial baiana em relação aos demais estados do Nordeste brasileiro."
-  ],
-  "a": 2,
-  "e": "O El Niño altera a circulação atmosférica e frequentemente reduz chuvas no norte do Nordeste; La Niña tende ao efeito oposto, sem determinismo absoluto. A armadilha transforma tendência em certeza."
- },
- {
-  "s": "geo",
-  "t": "Vegetações da Bahia",
-  "q": "A distribuição vegetal baiana está corretamente descrita em:",
-  "o": [
-   "Caatinga em todo o litoral, mata atlântica em todo o sertão e cerrado apenas em Salvador, com domínios vegetais invertidos entre litoral úmido, sertão semiárido e capital baiana.",
-   "Floresta equatorial amazônica dominando o oeste baiano e caatinga na Baía de Todos-os-Santos, com floresta equatorial no oeste agrícola e caatinga nas margens da baía de Salvador.",
-   "Ausência de cerrado na Bahia, pois ele ocorre somente no Sul do Brasil, restrito ao Sul e ao Centro-Oeste, sem ocorrência nas áreas planas do oeste baiano.",
-   "Manguezal nas serras da Chapada e campos rupestres nas praias de Salvador, com formações costeiras nas serras interiores e vegetação de altitude nas praias soteropolitanas.",
-   "Mata atlântica e restinga/manguezal no litoral úmido; caatinga no sertão semiárido; cerrado no oeste; formações de altitude e campos rupestres na Chapada."
-  ],
-  "a": 4,
-  "e": "A Bahia é um mosaico: litoral úmido, sertão seco, oeste de cerrado agrícola e serras com campos rupestres. A armadilha embaralha domínios morfoclimáticos vizinhos."
+grícola e serras com campos rupestres. A armadilha embaralha domínios morfoclimáticos vizinhos."
  },
  {
   "s": "geo",
@@ -1255,3 +798,1410 @@ ico transatlântico. III. Lei dos Sexagenários. IV. Lei Áurea.",
   "a": 0,
   "e": "Confiança, escuta, transparência e acesso superam confronto e ocultação."
  },
+ {
+  "s": "atual",
+  "t": "Cidades e calor",
+  "q": "Ilhas de calor agravam-se onde há pouco verde e muita superfície impermeável. Medidas coerentes incluem:",
+  "o": [
+   "remover árvores para ampliar asfalto escuro, aumentando asfalto escuro e superfícies impermeáveis.",
+   "canalizar todos os córregos e impermeabilizar margens, impermeabilizando margens e removendo áreas verdes.",
+   "concentrar verde apenas em áreas já privilegiadas, mantendo periferias sem arborização ou parques.",
+   "ignorar calor como risco ocupacional, sem proteger trabalhadores expostos ao calor.",
+   "arborização adequada, parques, materiais refletivos, ventilação urbana e proteção de trabalhadores expostos."
+  ],
+  "a": 4,
+  "e": "Infraestrutura verde/azul e desenho urbano reduzem calor e enchentes."
+ },
+ {
+  "s": "atual",
+  "t": "Governança digital",
+  "q": "Governo digitaliza serviço, mas idosos e moradores sem internet ficam excluídos. Inclusão exige:",
+  "o": [
+   "obrigar todos a comprar smartphone como condição de cidadania, como condição para acessar benefícios, serviços públicos e direitos de cidadania.",
+   "canais alternativos assistidos, acessibilidade, linguagem simples e conectividade, sem tornar o digital barreira a direitos.",
+   "encerrar atendimento presencial em todos os casos, mesmo para idosos, pessoas sem internet ou com baixa escolaridade digital.",
+   "usar apenas termos técnicos para selecionar usuários, selecionando usuários por escolaridade e familiaridade com linguagem técnica administrativa.",
+   "considerar exclusão digital problema exclusivamente individual, sem relação com renda, idade, território, acessibilidade ou conectividade disponível."
+  ],
+  "a": 1,
+  "e": "Digitalização deve ampliar acesso, com acessibilidade e alternativas."
+ },
+ {
+  "s": "atual",
+  "t": "Segurança alimentar",
+  "q": "Preços de alimentos sobem e famílias reduzem qualidade da dieta, embora haja produção suficiente no país. O diagnóstico mais completo considera:",
+  "o": [
+   "apenas produção total, pois disponibilidade garante acesso de todos, garantindo acesso independentemente da renda familiar.",
+   "culpa exclusiva de consumidores por escolherem mal, sem influência de renda, preços ou transporte.",
+   "irrelevância de transporte e armazenamento, sem perdas de transporte ou armazenamento.",
+   "acesso, renda, logística, perdas, concentração de mercado e proteção social, não só volume produzido.",
+   "fim da agricultura familiar como solução automática, sem impacto sobre renda e abastecimento rural."
+  ],
+  "a": 3,
+  "e": "Segurança alimentar envolve disponibilidade, acesso, utilização e estabilidade."
+ },
+ {
+  "s": "atual",
+  "t": "Democracia e instituições",
+  "q": "Órgãos de controle, imprensa livre, eleições periódicas e Judiciário independente relacionam-se porque:",
+  "o": [
+   "são dispensáveis quando um governante se declara eficiente, dispensando controle, imprensa livre, eleições periódicas e Judiciário independente no país.",
+   "devem obedecer ao Executivo para garantir unidade, para garantir unidade política e impedir fiscalização de abusos governamentais.",
+   "formam freios e contrapesos que limitam abuso de poder e permitem correção de erros e alternância pacífica.",
+   "impedem qualquer decisão pública por definição, substituindo decisões públicas por veto permanente de órgãos de controle.",
+   "substituem participação cidadã e voto, sem necessidade de voto, participação cidadã ou alternância pacífica de governos."
+  ],
+  "a": 2,
+  "e": "Instituições de controle e liberdades sustentam accountability democrática."
+ },
+ {
+  "s": "info",
+  "t": "Windows e permissões",
+  "q": "No Windows, um usuário comum não consegue instalar programa que altera todo o sistema, mas usa aplicativos já instalados. Isso decorre principalmente de:",
+  "o": [
+   "antivírus que bloqueia qualquer execução de programas, bloqueando qualquer aplicativo do usuário.",
+   "falta de memória RAM, que impede instalações em qualquer PC, mesmo com privilégios administrativos no computador.",
+   "controle de contas e permissões administrativas, que limitam alterações sistêmicas por usuários padrão.",
+   "firewall que transforma usuário comum em administrador, concedendo privilégios administrativos ao usuário comum.",
+   "formatação automática do disco a cada login, apagando programas e arquivos a cada login."
+  ],
+  "a": 2,
+  "e": "UAC e contas padrão reduzem risco; instalação sistêmica exige elevação administrativa."
+ },
+ {
+  "s": "info",
+  "t": "Linux e permissões",
+  "q": "Em Linux, o arquivo com permissões -rw-r----- permite, respectivamente, a dono, grupo e outros:",
+  "o": [
+   "ler e escrever; apenas ler; nenhum acesso.",
+   "ler, escrever e executar; ler e escrever; apenas ler.",
+   "apenas ler; ler e escrever; nenhum acesso.",
+   "ler e escrever; nenhum acesso; apenas ler.",
+   "executar; ler; escrever."
+  ],
+  "a": 0,
+  "e": "rw- = leitura/escrita do dono; r-- = leitura do grupo; --- = outros sem acesso."
+ },
+ {
+  "s": "info",
+  "t": "Planilhas: fórmulas",
+  "q": "Em planilha, A1=8, A2=5, A3=3 e B1=2. O resultado de =A1+A2*B1-A3 é:",
+  "o": [
+   "23",
+   "13",
+   "20",
+   "10",
+   "15"
+  ],
+  "a": 4,
+  "e": "Multiplicação antes de soma/subtração: 8 + (5×2) − 3 = 15."
+ },
+ {
+  "s": "info",
+  "t": "Planilhas: função SE",
+  "q": "A fórmula =SE(MÉDIA(6;8;10)>=8;\"Aprovado\";\"Reprovado\") retorna:",
+  "o": [
+   "Reprovado",
+   "Aprovado",
+   "8",
+   "Erro, pois MÉDIA não aceita três números",
+   "AprovadoReprovado"
+  ],
+  "a": 1,
+  "e": "Média de 6, 8 e 10 é 8; 8>=8 é verdadeiro, logo retorna o primeiro valor."
+ },
+ {
+  "s": "info",
+  "t": "Redes e IP",
+  "q": "Uma rede IPv4 com máscara /26 (255.255.255.192) possui, por sub-rede, quantos endereços utilizáveis para hosts?",
+  "o": [
+   "64",
+   "30",
+   "126",
+   "62",
+   "254"
+  ],
+  "a": 3,
+  "e": "/26 deixa 6 bits de host: 2^6=64 endereços, menos rede e broadcast = 62 utilizáveis."
+ },
+ {
+  "s": "info",
+  "t": "Segurança e phishing",
+  "q": "Um e-mail urgente pede clicar em link e digitar senha do banco, com remetente parecido com o oficial. A conduta correta é:",
+  "o": [
+   "clicar e digitar rápido antes que a conta seja bloqueada, antes do suposto bloqueio da conta.",
+   "responder ao e-mail pedindo prova de autenticidade, usando links da própria mensagem suspeita.",
+   "não clicar; acessar o banco por canal oficial digitado/app e, se necessário, confirmar pelo telefone oficial.",
+   "baixar o anexo para verificar se é vírus, executando o arquivo para testar seu conteúdo.",
+   "encaminhar a colegas para testarem o link, para testarem o link com suas senhas."
+  ],
+  "a": 2,
+  "e": "Phishing explora urgência e imitação; verificação deve ser por canal independente e oficial."
+ },
+ {
+  "s": "info",
+  "t": "Backup 3-2-1",
+  "q": "A estratégia de backup 3-2-1 recomenda, em essência:",
+  "o": [
+   "3 cópias dos dados, em 2 tipos de mídia/suporte, com 1 cópia fora do local principal (ou isolada).",
+   "3 senhas, 2 usuários e 1 computador para todos, em um único equipamento compartilhado por todos.",
+   "backup a cada 3 meses, em 2 pastas do mesmo disco, 1 vez ao ano, concentrando cópias no mesmo disco rígido.",
+   "3 antivírus, 2 firewalls e 1 roteador, sem cópia fora do local principal.",
+   "apagar originais após 3 dias, manter 2 atalhos e 1 lixeira, mantendo apenas atalhos, sem cópias recuperáveis."
+  ],
+  "a": 0,
+  "e": "3-2-1 reduz perda por falha, roubo, incêndio e ransomware; cópia isolada/offline é crucial."
+ },
+ {
+  "s": "info",
+  "t": "Nuvem: modelos",
+  "q": "Um serviço de e-mail acessado pelo navegador, sem instalar servidor local, é exemplo típico de:",
+  "o": [
+   "IaaS, pois entrega apenas máquinas virtuais cruas.",
+   "PaaS, pois o usuário programa o sistema operacional.",
+   "rede local cabeada sem internet.",
+   "backup offline em fita magnética.",
+   "SaaS (Software como Serviço)."
+  ],
+  "a": 4,
+  "e": "No SaaS o provedor opera a aplicação; usuário consome o serviço pronto."
+ },
+ {
+  "s": "info",
+  "t": "Navegador e cookies",
+  "q": "Ao limpar cookies de um site, o efeito mais provável é:",
+  "o": [
+   "apagar o sistema operacional e os programas instalados, removendo programas, documentos e configurações do sistema.",
+   "ser desconectado e perder preferências salvas naquele site, sem apagar necessariamente arquivos baixados.",
+   "aumentar a velocidade contratada da internet, alterando o plano contratado com o provedor.",
+   "remover vírus de todos os dispositivos da rede, eliminando malware de todos os dispositivos conectados.",
+   "excluir contas criadas nos sites visitados, apagando contas e dados dos servidores visitados."
+  ],
+  "a": 1,
+  "e": "Cookies guardam sessão/preferências; limpeza afeta login e personalização."
+ },
+ {
+  "s": "info",
+  "t": "Hardware: armazenamento",
+  "q": "Trocar HD mecânico por SSD em computador antigo tende principalmente a:",
+  "o": [
+   "aumentar a resolução máxima do monitor, ampliando resolução e taxa de atualização do monitor.",
+   "transformar processador de 2 núcleos em 16 núcleos, multiplicando núcleos e cache do processador instalado.",
+   "eliminar necessidade de memória RAM, substituindo a memória usada pelos programas abertos.",
+   "reduzir tempos de inicialização e abertura de programas, por acesso muito mais rápido aos dados.",
+   "ampliar alcance do Wi-Fi da residência, ampliando alcance e estabilidade do sinal sem fio."
+  ],
+  "a": 3,
+  "e": "SSD melhora I/O e responsividade; não altera CPU, RAM ou rede."
+ },
+ {
+  "s": "info",
+  "t": "Windows: atalhos e tarefas",
+  "q": "Um programa travou e não responde. No Windows, a ferramenta adequada para encerrar seu processo é:",
+  "o": [
+   "Desfragmentador de disco, que fecha programas travados, fechando processos travados.",
+   "Painel de controle de fontes, que reinicia processos, reiniciando processos sem resposta.",
+   "Gerenciador de Tarefas (Ctrl+Shift+Esc), encerrando a tarefa problemática.",
+   "Lixeira, esvaziando-a para liberar o programa, liberando o programa travado.",
+   "Explorador de Arquivos, renomeando o executável em uso, encerrando o processo em uso."
+  ],
+  "a": 2,
+  "e": "Gerenciador de Tarefas monitora e encerra processos; Ctrl+Shift+Esc abre diretamente."
+ },
+ {
+  "s": "info",
+  "t": "Linux: comandos",
+  "q": "Em terminal Linux, para listar arquivos incluindo ocultos, com detalhes, usa-se:",
+  "o": [
+   "ls -la",
+   "cd -la",
+   "mkdir -la",
+   "rm -la",
+   "pwd -la"
+  ],
+  "a": 0,
+  "e": "ls lista; -l formato longo; -a inclui ocultos (iniciados por ponto)."
+ },
+ {
+  "s": "info",
+  "t": "Planilhas: referência absoluta",
+  "q": "Na célula C1 está =A1*$B$1. Ao copiar C1 para C2, a fórmula resultante é:",
+  "o": [
+   "=A1*$B$2",
+   "=A2*$B$2",
+   "=B2*$A$1",
+   "=A1*B1",
+   "=A2*$B$1"
+  ],
+  "a": 4,
+  "e": "A1 é relativa e desce para A2; $B$1 é absoluta e permanece."
+ },
+ {
+  "s": "info",
+  "t": "Planilhas: CONT.SE",
+  "q": "A1:A5 contém, nesta ordem: 7, 9, 7, 10, 7. A fórmula =CONT.SE(A1:A5;7) retorna:",
+  "o": [
+   "2",
+   "3",
+   "5",
+   "7",
+   "21"
+  ],
+  "a": 1,
+  "e": "Há três ocorrências do valor 7 no intervalo."
+ },
+ {
+  "s": "info",
+  "t": "Redes: DNS",
+  "q": "Ao digitar um nome de site, o DNS tem como função principal:",
+  "o": [
+   "criptografar todo o tráfego do navegador, protegendo dados do navegador.",
+   "atribuir endereço IP ao computador na rede local, distribuindo endereços aos dispositivos.",
+   "filtrar vírus de anexos de e-mail, bloqueando vírus de e-mail.",
+   "traduzir nomes de domínio em endereços IP para localizar o servidor.",
+   "armazenar cópias de segurança dos sites, guardando cópias de páginas e arquivos."
+  ],
+  "a": 3,
+  "e": "DNS é sistema de nomes; DHCP atribui IP local, HTTPS/TLS criptografa."
+ },
+ {
+  "s": "info",
+  "t": "Malware e ransomware",
+  "q": "Arquivos são criptografados e surge pedido de pagamento para liberar a chave. Trata-se de:",
+  "o": [
+   "spyware comum, resolvido apenas trocando o papel de parede, sem criptografia nem pedido de resgate.",
+   "worm inofensivo, que deve ser executado novamente, executando-o novamente para liberar os arquivos.",
+   "ransomware; resposta envolve isolar o equipamento, não pagar por impulso e restaurar de backup íntegro com apoio técnico.",
+   "phishing sem malware, pois criptografia é feita pelo usuário, sem malware nem sequestro dos dados.",
+   "atualização legítima do sistema operacional, liberando arquivos mediante pagamento ao invasor."
+  ],
+  "a": 2,
+  "e": "Ransomware sequestra dados por criptografia; isolamento e backup isolado são centrais."
+ },
+ {
+  "s": "info",
+  "t": "Autenticação em dois fatores",
+  "q": "A autenticação em dois fatores aumenta a segurança porque:",
+  "o": [
+   "exige, além da senha, outro fator (algo que se tem/é), reduzindo impacto de senha vazada.",
+   "torna a senha pública, mas muda o nome de usuário, mantendo só o usuário como barreira.",
+   "dispensa senhas fortes e atualizações, mesmo com senhas fracas e reutilizadas.",
+   "impede qualquer ataque de phishing em todas as situações, impedindo phishing, malware e roubo de sessão.",
+   "substitui backup e antivírus, dispensando backup, antivírus e atualizações de segurança."
+  ],
+  "a": 0,
+  "e": "2FA adiciona barreira; não elimina phishing sofisticado nem dispensa outras camadas."
+ },
+ {
+  "s": "info",
+  "t": "Planilhas: porcentagem",
+  "q": "O resultado de =200*(1-15%) em planilha é:",
+  "o": [
+   "185",
+   "30",
+   "215",
+   "150",
+   "170"
+  ],
+  "a": 4,
+  "e": "Desconto de 15% significa pagar 85% do valor: 200 × (1 − 0,15) = 200 × 0,85 = 170."
+ },
+ {
+  "s": "info",
+  "t": "Planilhas: PROCV",
+  "q": "Em =PROCV(102;A2:C10;3;FALSO), o argumento 3 indica:",
+  "o": [
+   "buscar apenas nas três primeiras linhas da planilha, ignorando demais linhas pesquisadas.",
+   "retornar valor da terceira coluna do intervalo A2:C10, com busca exata.",
+   "retornar a terceira linha, ignorando colunas, ignorando a coluna de retorno.",
+   "permitir correspondência aproximada obrigatória, mesmo com busca exata indicada.",
+   "multiplicar o resultado por 3, somando resultado ao número da coluna."
+  ],
+  "a": 1,
+  "e": "PROCV: valor, intervalo, nº da coluna de retorno, FALSO = exato."
+ },
+ {
+  "s": "info",
+  "t": "Redes: DHCP e gateway",
+  "q": "Um computador recebe IP automático, mas navega só na rede local e não acessa a internet. Uma causa plausível é:",
+  "o": [
+   "monitor com brilho baixo, que bloqueia sites externos, bloqueando sites ao reduzir o brilho.",
+   "teclado ABNT2, incompatível com protocolos de internet, incompatível com protocolos TCP/IP da internet.",
+   "excesso de atalhos na área de trabalho, impedindo roteamento de pacotes para fora.",
+   "gateway padrão incorreto/ausente ou falha de DNS, a verificar na configuração de rede.",
+   "impressora desligada, que interrompe o roteamento, interrompendo gateway e DNS da rede."
+  ],
+  "a": 3,
+  "e": "Sem gateway não há saída para outras redes; DNS falho impede resolver nomes."
+ },
+ {
+  "s": "info",
+  "t": "Segurança: senhas",
+  "q": "A prática mais segura para várias contas é:",
+  "o": [
+   "mesma senha curta em tudo, para não esquecer, reutilizada em bancos, e-mails e redes sociais.",
+   "anotar senhas em arquivo de texto na área de trabalho compartilhada, acessível a quem usa o computador.",
+   "senhas longas e únicas por serviço, gerenciadas por gerenciador de senhas, com 2FA quando disponível.",
+   "usar data de nascimento seguida do nome do time, previsível por informações pessoais públicas online.",
+   "trocar senha apenas após invasão confirmada, reutilizando a antiga, reutilizando a antiga após vazamento confirmado."
+  ],
+  "a": 2,
+  "e": "Unicidade limita vazamento em cascata; gerenciador e 2FA fortalecem."
+ },
+ {
+  "s": "info",
+  "t": "Hardware: memória RAM",
+  "q": "Com muitos programas abertos, o PC fica lento e o disco trabalha sem parar. Uma explicação técnica é:",
+  "o": [
+   "RAM insuficiente leva a uso intenso de memória virtual/paginação em disco, mais lenta.",
+   "RAM em excesso causa lentidão por sobra de espaço, por excesso de memória livre disponível.",
+   "processador ignora RAM e lê tudo do monitor, lendo dados diretamente da tela do computador.",
+   "SSD elimina paginação mesmo sem RAM livre, mesmo sem RAM livre para os programas.",
+   "fonte de alimentação armazena programas abertos, armazenando programas abertos no lugar da RAM."
+  ],
+  "a": 0,
+  "e": "Paginação excessiva (thrashing) degrada desempenho."
+ },
+ {
+  "s": "info",
+  "t": "Sistemas operacionais",
+  "q": "A principal função do sistema operacional é:",
+  "o": [
+   "criar documentos de texto automaticamente sem usuário, sem intervenção do usuário que escreve.",
+   "substituir processador e memória por software, sem processador, memória ou dispositivos físicos reais.",
+   "garantir internet gratuita em qualquer local, independentemente de provedor ou cobertura de rede.",
+   "impedir instalação de qualquer aplicativo de terceiros, bloqueando programas de terceiros já instalados.",
+   "gerenciar hardware, processos, memória, arquivos e interface para programas e usuários."
+  ],
+  "a": 4,
+  "e": "SO é camada de gerenciamento e abstração entre hardware e aplicações."
+ },
+ {
+  "s": "info",
+  "t": "Editores de texto",
+  "q": "Em editor de texto, aplicar estilo de título aos cabeçalhos, em vez de só aumentar fonte manualmente, permite sobretudo:",
+  "o": [
+   "criptografar o documento contra qualquer leitura, impedindo leitura, cópia e impressão do documento.",
+   "gerar sumário automático, navegar pela estrutura e manter formatação consistente.",
+   "transformar texto em planilha de cálculos, convertendo texto em células e fórmulas calculáveis.",
+   "aumentar memória RAM do computador, ampliando a memória física do computador.",
+   "impedir impressão do documento, bloqueando impressão e exportação em PDF."
+  ],
+  "a": 1,
+  "e": "Estilos estruturam o documento e alimentam sumário/navegação."
+ },
+ {
+  "s": "info",
+  "t": "Planilhas: MOD e INT",
+  "q": "Os resultados de =MOD(17;5) e =INT(17/5) são, respectivamente:",
+  "o": [
+   "3 e 2",
+   "2 e 2",
+   "5 e 3",
+   "2 e 3",
+   "12 e 3"
+  ],
+  "a": 3,
+  "e": "17 = 5×3 + 2; resto 2, parte inteira do quociente 3."
+ },
+ {
+  "s": "info",
+  "t": "Redes sem fio",
+  "q": "Para proteger Wi-Fi doméstico, a configuração mais adequada é:",
+  "o": [
+   "rede aberta sem senha para facilitar acesso de vizinhos, facilitando acesso sem senha.",
+   "WEP com senha '12345678' por ser padrão antigo, por ser protocolo antigo compatível.",
+   "WPA2/WPA3 com senha forte, firmware atualizado e desativar WPS quando possível.",
+   "ocultar o nome da rede como única proteção suficiente, sem senha forte nem criptografia.",
+   "compartilhar senha do roteador em rede social, divulgando credenciais a qualquer interessado."
+  ],
+  "a": 2,
+  "e": "WPA2/WPA3 e senha forte são base; ocultar SSID não é segurança real."
+ },
+ {
+  "s": "info",
+  "t": "Nuvem e sincronização",
+  "q": "Excluir arquivo sincronizado na nuvem pode propagar a exclusão a outros dispositivos. Para proteger contra perda e ransomware, o correto é:",
+  "o": [
+   "manter também backup versionado/isolado, pois sincronização não equivale a backup.",
+   "confiar só na sincronização, que impede qualquer exclusão, impedindo exclusões por ransomware.",
+   "desativar senhas para recuperar arquivos mais rápido, facilitando recuperação após invasão da conta.",
+   "guardar única cópia no mesmo disco sincronizado, sem cópia versionada ou isolada disponível.",
+   "renomear arquivos infectados para torná-los seguros, eliminando malware dos arquivos criptografados."
+  ],
+  "a": 0,
+  "e": "Sincronização replica alterações, inclusive exclusões/criptografia; backup versionado permite retorno."
+ },
+ {
+  "s": "info",
+  "t": "Navegador: HTTPS",
+  "q": "O cadeado/HTTPS em um site indica principalmente que:",
+  "o": [
+   "o site é verdadeiro e vende produtos legítimos, garantindo produtos autênticos e entrega dos pedidos.",
+   "nenhum dado pessoal pode ser coletado pela página, impedindo coleta de cookies e dados pessoais.",
+   "o computador está livre de malware, eliminando vírus e ransomware do computador.",
+   "preços exibidos são os menores do mercado, assegurando menor preço e qualidade do produto.",
+   "a comunicação com aquele domínio está criptografada e o certificado foi validado, sem garantir honestidade do conteúdo."
+  ],
+  "a": 4,
+  "e": "HTTPS protege transporte e identidade do domínio; não atesta idoneidade."
+ },
+ {
+  "s": "info",
+  "t": "Arquivos e extensões",
+  "q": "Um anexo chamado 'relatorio.pdf.exe' deve gerar suspeita porque:",
+  "o": [
+   "arquivos PDF nunca podem ser anexados a e-mails, incompatíveis com anexos de e-mail.",
+   "a extensão real é .exe (executável), disfarçada por '.pdf' no meio do nome.",
+   "toda extensão dupla é automaticamente segura, indicando documento livre de malware.",
+   ".exe é formato padrão de documento de texto, usado em relatórios e contratos.",
+   "nome longo indica certificado digital válido, comprovando origem confiável do anexo."
+  ],
+  "a": 1,
+  "e": "Extensão final define tipo; dupla extensão é truque clássico de malware."
+ },
+ {
+  "s": "info",
+  "t": "Linux: chmod",
+  "q": "Um administrador executa, em terminal Linux, o comando chmod 755 arquivo. As permissões resultantes são:",
+  "o": [
+   "todos: ler/escrever/executar, para dono, grupo e outros.",
+   "dono: apenas ler; grupo: escrever; outros: executar, sem leitura para grupo e outros.",
+   "dono: ler/escrever; grupo: ler; outros: nenhum acesso, sem execução para nenhum dos usuários.",
+   "dono: ler/escrever/executar; grupo e outros: ler/executar.",
+   "nenhum acesso a ninguém, para dono, grupo e outros."
+  ],
+  "a": 3,
+  "e": "Na notação octal, ler=4, escrever=2 e executar=1: 7=4+2+1 (rwx) para o dono e 5=4+1 (r-x) para grupo e outros."
+ },
+ {
+  "s": "info",
+  "t": "Planilhas: SOMA e média",
+  "q": "A1=4, A2=6, A3=10. =SOMA(A1:A3)/CONT.NÚM(A1:A3) equivale a:",
+  "o": [
+   "soma dos valores, igual a 20, sem dividir pela quantidade.",
+   "maior valor, igual a 10, ignorando os demais valores.",
+   "média aritmética dos três valores, igual a 20/3.",
+   "contagem de células, igual a 3, sem somar os valores.",
+   "produto dos valores dividido por 3, multiplicando antes de dividir."
+  ],
+  "a": 2,
+  "e": "Soma=20, contagem=3; razão é a média 20/3."
+ },
+ {
+  "s": "info",
+  "t": "Redes: IPv4 privado",
+  "q": "Qual endereço é tipicamente privado em rede local IPv4?",
+  "o": [
+   "192.168.1.20",
+   "8.8.8.8",
+   "200.160.2.3",
+   "1.1.1.1",
+   "203.0.113.10"
+  ],
+  "a": 0,
+  "e": "Faixas privadas: 10/8, 172.16/12 e 192.168/16. Os demais são públicos/reservados para documentação no último caso."
+ },
+ {
+  "s": "info",
+  "t": "Segurança: engenharia social",
+  "q": "Um suposto técnico liga pedindo código recebido por SMS para 'cancelar fraude'. A atitude correta é:",
+  "o": [
+   "informar apenas metade do código para confirmar identidade, sem revelar integralmente a credencial recebida.",
+   "passar código se o número exibido parecer do banco, pois chamada não pode ser falsificada.",
+   "enviar foto do cartão para provar titularidade, para comprovar titularidade da conta bancária.",
+   "instalar aplicativo de acesso remoto indicado pelo ligante, permitindo operar remotamente o celular da vítima.",
+   "não informar o código; encerrar e contatar a instituição por canal oficial, pois código é pessoal e intransferível."
+  ],
+  "a": 4,
+  "e": "Golpistas usam urgência e spoofing; códigos nunca devem ser compartilhados."
+ },
+ {
+  "s": "info",
+  "t": "Hardware: processador",
+  "q": "Comparar processadores apenas pela frequência (GHz) é insuficiente porque:",
+  "o": [
+   "GHz mede capacidade de armazenamento do disco, medindo armazenamento de arquivos.",
+   "arquitetura, núcleos, cache e instruções por ciclo afetam desempenho real.",
+   "frequência maior sempre reduz desempenho, reduzindo desempenho em qualquer tarefa.",
+   "núcleos não influenciam tarefas paralelas, sem influência sobre multitarefa e vídeo.",
+   "cache é memória do monitor, sem relação com CPU, armazenando imagens da tela."
+  ],
+  "a": 1,
+  "e": "Desempenho depende de IPC, núcleos/threads, cache e carga de trabalho."
+ },
+ {
+  "s": "info",
+  "t": "Apresentações e acessibilidade",
+  "q": "Para apresentação acessível e legível, a melhor prática é:",
+  "o": [
+   "texto pequeno em vermelho sobre verde para chamar atenção, mesmo com baixo contraste para daltônicos.",
+   "slides lotados lidos integralmente pelo apresentador, sem pausas ou recursos visuais de apoio.",
+   "imagens sem descrição como único meio de transmitir dados essenciais, sem descrição para pessoas com deficiência visual.",
+   "alto contraste, fonte legível, pouco texto por slide e descrição de imagens relevantes.",
+   "animações rápidas em todos os elementos para manter atenção, dificultando leitura de textos e gráficos."
+  ],
+  "a": 3,
+  "e": "Acessibilidade pede contraste, legibilidade, estrutura e alternativas textuais."
+ },
+ {
+  "s": "info",
+  "t": "Backup e restauração",
+  "q": "Uma repartição mantém cópias de segurança há meses, mas nunca testou uma restauração. Isso é um risco relevante porque:",
+  "o": [
+   "backup testado apaga automaticamente os dados originais, apagando originais em caso de falha.",
+   "restaurar é proibido após ransomware, mesmo após criptografia por ransomware bem-sucedido.",
+   "a restauração pode falhar por arquivo corrompido, mídia defeituosa ou procedimento desconhecido; testes periódicos validam a recuperação.",
+   "cópias íntegras dispensam qualquer verificação, dispensando testes e verificação de integridade.",
+   "teste de restauração transforma backup em sincronização, sincronizando exclusões entre dispositivos da conta."
+  ],
+  "a": 2,
+  "e": "Backup só é confiável se restauração é testada."
+ },
+ {
+  "s": "const",
+  "t": "Princípios fundamentais",
+  "q": "Lei estadual cria programa de policiamento comunitário e, para financiar-se, institui contribuição compulsória de moradores de bairros atendidos, sem lei complementar federal. O vício mais preciso, à luz dos fundamentos e objetivos da República, é:",
+  "o": [
+   "Incompatibilidade com a legalidade e com o sistema constitucional de competências tributárias, não sanável pela finalidade social",
+   "Nenhum, pois a dignidade humana autoriza tributo local para segurança",
+   "Afronta à cidadania, porque só a União pode legislar sobre segurança pública",
+   "Afronta ao pluralismo político, pois contribuição exige unanimidade legislativa, de modo que a falta de consenso absoluto vicia a cobrança",
+   "Não há vício se houver contrapartida, ainda que sem previsão constitucional tributária"
+  ],
+  "a": 0,
+  "e": "Art.1º, III e IV, e art.3º não criam competência tributária; tributos exigem previsão nos arts.145 a 156 e legalidade do art.150, I. Finalidade meritória não supre competência."
+ },
+ {
+  "s": "const",
+  "t": "Direitos fundamentais - eficácia",
+  "q": "Soldado, fora de serviço, publica em rede social crítica genérica ao comando, sem revelar operação. É punido disciplinarmente apenas pela crítica. Na ponderação constitucional, prevalece em regra:",
+  "o": [
+   "Liberdade de expressão apenas se anônima, vedado o anonimato pelo art.5º, IV, só protegida quando autorizada previamente pelo comando",
+   "Punição válida se prevista em regulamento, ainda que desproporcional",
+   "Liberdade de manifestação, pois crítica genérica não equivale a quebra de sigilo nem a incitação à indisciplina",
+   "Censura prévia das postagens futuras como sanção acessória automática",
+   "Hierarquia militar, que suprime integralmente a liberdade de expressão do militar, configurando a crítica, por si só, quebra de disciplina"
+  ],
+  "a": 2,
+  "e": "Art.5º, IV, veda anonimato e censura; hierarquia (art.42 e art.142) admite limites proporcionais ligados ao serviço, não supressão genérica da crítica sem dano concreto."
+ },
+ {
+  "s": "const",
+  "t": "Igualdade e ações afirmativas",
+  "q": "Edital reserva vagas a candidatos negros em concurso da PM, com heteroidentificação e ampla defesa. Um candidato excluído alega violação da igualdade formal. Segundo STF e CF, a reserva é:",
+  "o": [
+   "Válida somente se aprovada por plebiscito estadual, cabendo ao eleitorado estadual decidir sobre as cotas",
+   "Inconstitucional se houver heteroidentificação, ainda que com recurso, pois a autodeclaração não admite controle de fraude",
+   "Inconstitucional, pois igualdade exige tratamento idêntico sempre",
+   "Válida apenas para cargos civis, não para militares estaduais",
+   "Constitucional como igualdade material, se temporária, proporcional e com controle de fraudes"
+  ],
+  "a": 4,
+  "e": "Art.5º, caput, lido materialmente; STF validou cotas raciais (ADPF 186) e Lei 12.990/2014, admitindo heteroidentificação com devido processo."
+ },
+ {
+  "s": "const",
+  "t": "Inviolabilidade domiciliar",
+  "q": "Às 22h, policiais ouvem gritos de socorro e veem, pela janela, agressão em curso dentro de casa. Entram sem mandado, cessam a agressão e apreendem arma visível. A entrada é:",
+  "o": [
+   "Ilícita se a arma não era o objeto inicial da diligência, exigindo mandado para a arma",
+   "Lícita, por flagrante delito e socorro, exceções expressas ao consentimento e ao mandado",
+   "Ilícita, pois noite exige mandado judicial em qualquer hipótese, mesmo havendo socorro",
+   "Lícita apenas com consentimento posterior do morador",
+   "Lícita apenas se houver flagrante de crime hediondo"
+  ],
+  "a": 1,
+  "e": "Art.5º, XI: casa é asilo inviolável, salvo flagrante, desastre, socorro ou ordem judicial durante o dia. Agressão em curso configura flagrante/socorro."
+ },
+ {
+  "s": "const",
+  "t": "Busca domiciliar e prova ilícita",
+  "q": "Com mandado para buscar documentos em escritório durante o dia, policiais arrombam cofre e leem correspondência pessoal alheia ao objeto, encontrando prova de outro crime. A consequência principal é:",
+  "o": [
+   "Prova válida pela teoria do encontro fortuito, sem limites",
+   "Prova válida se o outro crime for mais grave",
+   "Nulidade apenas administrativa, sem efeito processual",
+   "Prova ilícita por excesso de execução e violação de sigilo, inadmissível no processo",
+   "Validade condicionada à ratificação do juiz em 24 horas, se o juiz convalidar o excesso de execução"
+  ],
+  "a": 3,
+  "e": "Art.5º, XI, XII e LVI: mandado não autoriza devassa genérica; prova obtida ilicitamente é inadmissível, ressalvadas hipóteses legais estritas."
+ },
+ {
+  "s": "const",
+  "t": "Prisão e audiência de custódia",
+  "q": "Preso em flagrante na sexta à noite, o autuado só é apresentado ao juiz na terça, sem justificativa, embora haja plantão. A prisão torna-se:",
+  "o": [
+   "Regular se o delegado comunicou a família, pois essa comunicação supre a apresentação pessoal do preso ao juiz de custódia",
+   "Ilegal apenas se houver tortura comprovada",
+   "Ilegal por excesso de prazo da custódia, devendo o juiz relaxar ou converter conforme fundamentos atuais",
+   "Regular, pois audiência de custódia é facultativa, podendo o delegado substituí-la por comunicação formal ao juízo durante o plantão",
+   "Regular, pois prazo é de 5 dias úteis"
+  ],
+  "a": 2,
+  "e": "Art.5º, LXII e LXV; CPP art.310 e Resolução CNJ 213/2015: apresentação em 24h. Atraso injustificado compromete legalidade, sem automatismo absolutório do mérito."
+ },
+ {
+  "s": "const",
+  "t": "Direitos do preso",
+  "q": "Durante abordagem, algema-se suspeito que não resiste, apenas para exibição à imprensa, com fotos vexatórias. A conduta viola principalmente:",
+  "o": [
+   "Presunção de inocência e dignidade, pois algema exige resistência, fundado receio de fuga ou perigo",
+   "Liberdade de imprensa, que deveria ser proibida de filmar, pois filmar abordagens depende de autorização da autoridade policial",
+   "Princípio da anterioridade penal",
+   "Apenas norma administrativa, sem repercussão constitucional, sendo a exposição vexatória mera irregularidade disciplinar do agente",
+   "Direito de reunião"
+  ],
+  "a": 0,
+  "e": "Art.5º, III, XLIX, LVII; Súmula Vinculante 11: algemas só em resistência, fuga ou perigo, com justificativa escrita; exposição vexatória afronta dignidade."
+ },
+ {
+  "s": "const",
+  "t": "Remédios constitucionais - habeas corpus",
+  "q": "Militar estadual sofre punição disciplinar de detenção. Impetra habeas corpus alegando apenas injustiça da punição, sem vício de competência, forma ou legalidade. O writ:",
+  "o": [
+   "É substituído automaticamente por mandado de segurança, que discutiria a conveniência da punição disciplinar",
+   "Deve ser concedido, pois liberdade sempre prevalece, ainda que o exame recaia só sobre o mérito da sanção disciplinar imposta",
+   "Cabe apenas perante o STF",
+   "É incabível para discutir mérito disciplinar; caberia se houvesse ilegalidade quanto a competência, forma ou legalidade da sanção",
+   "Cabe se a punição superar 10 dias"
+  ],
+  "a": 3,
+  "e": "Art.142, §2º, aplicável ao regime militar e art.42: não cabe HC contra punição disciplinar quanto ao mérito; STF admite controle de legalidade formal."
+ },
+ {
+  "s": "const",
+  "t": "Mandado de segurança",
+  "q": "Candidato aprovado dentro das vagas é preterido por nomeação de terceiro sem classificação, com prova documental pré-constituída. O remédio e prazo são:",
+  "o": [
+   "Habeas data, sem prazo",
+   "Mandado de segurança, em 120 dias da ciência do ato, para proteger direito líquido e certo não amparado por HC ou HD",
+   "Ação popular, em 5 anos",
+   "Mandado de injunção, em 30 dias, contado da homologação do concurso, para suprir a omissão administrativa na nomeação do candidato aprovado dentro das vagas",
+   "Reclamação, sem prazo, perante qualquer juiz"
+  ],
+  "a": 1,
+  "e": "Art.5º, LXIX; Lei 12.016/2009, art.23: MS em 120 dias, direito líquido e certo comprovável de plano."
+ },
+ {
+  "s": "const",
+  "t": "Habeas data e mandado de injunção",
+  "q": "Servidor pede acesso a anotações sigilosas sobre si em banco de dados público e, separadamente, exercício de direito inviabilizado por falta de norma regulamentadora. Os remédios, respectivamente:",
+  "o": [
+   "Habeas corpus e habeas data, para proteger a locomoção e dados pessoais",
+   "Mandado de injunção e habeas data, para suprir norma regulamentadora e conhecer dados pessoais",
+   "Ação civil pública e mandado de segurança",
+   "Mandado de segurança e ação popular",
+   "Habeas data e mandado de injunção"
+  ],
+  "a": 4,
+  "e": "Art.5º, LXXII (HD: conhecer/retificar informações pessoais) e LXXI (MI: falta de norma regulamentadora inviabiliza direito constitucional)."
+ },
+ {
+  "s": "const",
+  "t": "Ação popular",
+  "q": "Cidadão propõe ação popular contra contrato lesivo ao patrimônio público. Ao final, pede-se condenação do autor em custas apesar de boa-fé e sucumbência. A CF determina:",
+  "o": [
+   "Isenção de custas e ônus da sucumbência, salvo má-fé comprovada",
+   "Honorários de 20% automáticos",
+   "Extinção se não houver título de eleitor, ainda que haja cidadania comprovada por outro meio idôneo em juízo",
+   "Custas sempre devidas pelo vencido, pois a isenção alcança só a taxa inicial",
+   "Custas apenas se o réu for ente público, pois o ente público assume os ônus do autor"
+  ],
+  "a": 0,
+  "e": "Art.5º, LXXIII: qualquer cidadão é parte legítima; salvo má-fé, fica isento de custas judiciais e ônus da sucumbência."
+ },
+ {
+  "s": "const",
+  "t": "Nacionalidade",
+  "q": "Filha de brasileira a serviço da República Federativa do Brasil nasce no exterior. Outra criança, filha de brasileiros sem vínculo de serviço, nasce no exterior, é registrada em repartição brasileira competente e depois reside no Brasil. Ambas são:",
+  "o": [
+   "Naturalizadas extraordinárias após 15 anos",
+   "Naturalizadas, pois nasceram fora do território, ainda que registrada em repartição brasileira",
+   "Brasileiras natas, a primeira pelo art.12, I, b, e a segunda pelo registro previsto no art.12, I, c",
+   "Estrangeiras até opção após maioridade em ambos os casos, perante a Justiça Federal",
+   "Natas apenas se pai também for brasileiro nato"
+  ],
+  "a": 2,
+  "e": "Art.12, I, b: nato quem nasce no estrangeiro de pai ou mãe brasileiros a serviço do Brasil. Art.12, I, c: nato quem nasce no estrangeiro de pai/mãe brasileiros, registrado em repartição competente, ou reside no Brasil e opta após maioridade."
+ },
+ {
+  "s": "const",
+  "t": "Direitos políticos",
+  "q": "Soldado da PM com 2 anos de serviço quer candidatar-se a vereador. A regra constitucional é:",
+  "o": [
+   "Inelegível em qualquer hipótese por ser militar",
+   "Pode acumular mandato e serviço ativo sem afastamento, desde que haja compatibilidade entre mandato e escalas de serviço na corporação",
+   "Só pode candidatar-se a cargo federal",
+   "Precisa de autorização do governador para ser elegível, pois a elegibilidade militar depende de autorização discricionária do chefe do Executivo estadual",
+   "Se contar menos de 10 anos, afasta-se definitivamente; se mais de 10, agrega-se e, eleito, passa à inatividade"
+  ],
+  "a": 4,
+  "e": "Art.14, §8º: militar alistável é elegível; menos de 10 anos, afastamento definitivo; mais de 10, agregado e, se eleito, inatividade."
+ },
+ {
+  "s": "const",
+  "t": "Inelegibilidade e reeleição",
+  "q": "Governador reeleito uma vez pretende terceiro mandato consecutivo, renunciando 6 meses antes do pleito. A pretensão é:",
+  "o": [
+   "Válida apenas para vice-governador",
+   "Inválida: vedado terceiro mandato consecutivo para chefe do Executivo, e renúncia não burla a regra",
+   "Válida se mudar de partido",
+   "Inválida apenas se houver condenação eleitoral, sendo a vedação aplicável só após condenação por abuso de poder político",
+   "Válida, pois renúncia interrompe consecutividade, porque a renúncia seis meses antes do pleito restabelece a elegibilidade"
+  ],
+  "a": 1,
+  "e": "Art.14, §5º: presidente, governadores e prefeitos podem ser reeleitos para um único período subsequente. STF veda manobras para terceiro mandato consecutivo."
+ },
+ {
+  "s": "const",
+  "t": "Partidos políticos",
+  "q": "Partido que não atinge cláusula de desempenho quer manter acesso ao fundo partidário e tempo de rádio/TV gratuitos. Pela CF:",
+  "o": [
+   "Perde os mandatos dos eleitos",
+   "Só perde tempo de TV, mantendo fundo integral",
+   "Mantém integralmente, pois pluralismo é absoluto, porque o pluralismo impede condicionar financiamento e propaganda ao desempenho eleitoral",
+   "Perde acesso ao fundo e à propaganda gratuita, mas mantém mandato dos eleitos e funcionamento parlamentar nos termos constitucionais",
+   "É extinto automaticamente"
+  ],
+  "a": 3,
+  "e": "Art.17, §3º, com EC 97/2017: cláusula de barreira condiciona fundo e propaganda gratuita; não extingue partido nem mandatos."
+ },
+ {
+  "s": "const",
+  "t": "Administração pública - princípios",
+  "q": "Comandante nomeia parente para cargo em comissão de direção, alegando confiança. A nomeação é:",
+  "o": [
+   "Válida se publicada no diário oficial",
+   "Válida, pois cargo em comissão dispensa impessoalidade, porque a livre nomeação exclui a impessoalidade",
+   "Inválida se caracterizar nepotismo, vedado pela moralidade e impessoalidade, conforme Súmula Vinculante 13",
+   "Válida se o parente for aprovado em concurso para outro cargo, afastando a presunção de favorecimento",
+   "Inválida apenas se houver salário acima do teto"
+  ],
+  "a": 2,
+  "e": "Art.37, caput; SV 13 veda nepotismo em cargos em comissão/funções de confiança na administração direta e indireta, ressalvados cargos políticos conforme STF."
+ },
+ {
+  "s": "const",
+  "t": "Concurso público e validade",
+  "q": "Concurso homologado em 2024 com validade de 2 anos, prorrogável uma vez por igual período. Em 2029, administração quer prorrogar novamente para aproveitar cadastro. Isso é:",
+  "o": [
+   "Vedado: prazo máximo é 2 anos, prorrogável uma vez por igual período",
+   "Permitido se houver vagas, desde que existam cargos vagos e aprovados aguardando nomeação",
+   "Permitido por decreto",
+   "Permitido se candidatos concordarem, mediante anuência dos classificados, que podem renunciar ao prazo",
+   "Vedado apenas para cargos militares"
+  ],
+  "a": 0,
+  "e": "Art.37, III: validade até 2 anos, prorrogável uma vez, por igual período."
+ },
+ {
+  "s": "const",
+  "t": "Acumulação de cargos",
+  "q": "Soldado da PM, também professor efetivo municipal, pretende acumular os dois cargos com compatibilidade de horários. Em regra:",
+  "o": [
+   "Permitido se total não passar do teto, desde que a soma das remunerações não ultrapasse o teto constitucional, ainda que se trate de cargo militar estadual exercido em atividade",
+   "Vedado apenas se houver plantão noturno",
+   "Permitido com autorização do comandante",
+   "Vedado, salvo hipóteses constitucionais expressas; militar estadual só acumula nas hipóteses do art.37, XVI, com prevalência da atividade militar",
+   "Permitido, pois professor acumula com qualquer cargo, porque o magistério, por seu relevante interesse social, é acumulável com qualquer cargo público, inclusive o de militar estadual em atividade"
+  ],
+  "a": 3,
+  "e": "Art.37, XVI e XVII; art.42, §3º c/c art.142, §3º, II: militar em atividade só acumula hipóteses constitucionais, prevalecendo atividade militar. Professor + cargo técnico/científico não autoriza automaticamente cargo militar."
+ },
+ {
+  "s": "const",
+  "t": "Estabilidade e perda de cargo",
+  "q": "Servidor estável é demitido por insuficiência de desempenho sem lei complementar que discipline avaliação periódica. A demissão é:",
+  "o": [
+   "Inválida apenas se servidor for militar, pois a avaliação periódica só é exigida para militares estaduais estáveis",
+   "Inválida nessa hipótese, pois perda por insuficiência exige lei complementar e ampla defesa",
+   "Válida após 3 anos de estágio probatório",
+   "Válida por eficiência",
+   "Válida se houver relatório do chefe"
+  ],
+  "a": 1,
+  "e": "Art.41, §1º, III: perda de cargo por insuficiência mediante avaliação periódica na forma de lei complementar, assegurada ampla defesa."
+ },
+ {
+  "s": "const",
+  "t": "Remuneração e teto",
+  "q": "Oficial recebe subsídio e gratificação que somados superam subsídio de Ministro do STF. A parcela excedente deve:",
+  "o": [
+   "Ser mantida se aprovada por lei estadual, pois lei estadual pode fixar teto próprio",
+   "Ser mantida por direito adquirido absoluto, sem submissão a teto remuneratório",
+   "Ser convertida em licença",
+   "Ser paga no ano seguinte",
+   "Ser cortada pelo teto constitucional, ressalvadas verbas indenizatórias previstas em lei"
+  ],
+  "a": 4,
+  "e": "Art.37, XI: teto é subsídio de Ministro do STF; §11 exclui parcelas indenizatórias previstas em lei."
+ },
+ {
+  "s": "const",
+  "t": "Greve de servidores e militares",
+  "q": "Policiais militares decidem greve por reajuste. A CF:",
+  "o": [
+   "Veda sindicalização e greve ao militar; servidores civis têm greve nos termos de lei específica",
+   "Garante greve a todos os servidores, inclusive militares, cuja greve é assegurada nos mesmos termos dos civis",
+   "Permite greve militar se mantido efetivo mínimo",
+   "Veda greve apenas em guerra",
+   "Permite greve se autorizada por assembleia, desde que aprovada em assembleia da categoria e comunicada previamente ao comando da corporação"
+  ],
+  "a": 0,
+  "e": "Art.37, VII (greve civil conforme lei específica); art.142, §3º, IV, aplicável via art.42, §1º: ao militar são proibidas sindicalização e greve. STF estendeu vedação a policiais civis (ARE 654432)."
+ },
+ {
+  "s": "const",
+  "t": "Responsabilidade civil do Estado",
+  "q": "Viatura policial em perseguição regular atropela pedestre sem culpa do motorista, mas por risco da atividade. A responsabilidade estatal é:",
+  "o": [
+   "Inexistente se perseguição era lícita, pois a licitude da perseguição exclui o nexo causal do dano",
+   "Apenas do motorista, pessoalmente, cabendo à vítima demandar só o motorista, sem responsabilidade do Estado",
+   "Objetiva, com direito de regresso contra agente se houver dolo ou culpa",
+   "Limitada a danos morais",
+   "Subjetiva, exigindo dolo"
+  ],
+  "a": 2,
+  "e": "Art.37, §6º: responsabilidade objetiva das pessoas jurídicas de direito público por danos de agentes; regresso se dolo/culpa."
+ },
+ {
+  "s": "const",
+  "t": "Organização do Estado - competências",
+  "q": "Estado edita lei definindo crime de desobediência a ordem policial com pena própria. A lei é:",
+  "o": [
+   "Válida apenas em estado de defesa",
+   "Inconstitucional apenas se conflitar com lei municipal, prevalecendo a lei estadual sobre norma municipal sobre a mesma conduta",
+   "Válida por competência concorrente em segurança",
+   "Válida se pena for multa",
+   "Inconstitucional por invadir competência privativa da União para legislar sobre direito penal"
+  ],
+  "a": 4,
+  "e": "Art.22, I: compete privativamente à União legislar sobre direito penal e processual. Segurança pública estadual (art.144) não cria tipo penal."
+ },
+ {
+  "s": "const",
+  "t": "Intervenção federal",
+  "q": "União pretende intervir em Estado por grave comprometimento da ordem pública. Em regra, a decretação depende de:",
+  "o": [
+   "Solicitação do governador, sempre, pois a intervenção depende sempre de pedido formal do governador",
+   "Decreto presidencial, ouvido Conselho da República e de Defesa Nacional, com controle do Congresso, ressalvadas hipóteses que dispensam apreciação",
+   "Lei complementar aprovada por maioria absoluta, que definiria amplitude, prazo e condições da intervenção",
+   "Autorização do STF em todos os casos",
+   "Plebiscito estadual"
+  ],
+  "a": 1,
+  "e": "Arts.34, III, 84, X, 90, I e 91, §1º, II; art.36: decreto especifica amplitude/prazo e é submetido ao Congresso em 24h, salvo hipóteses do §3º."
+ },
+ {
+  "s": "const",
+  "t": "Poder Legislativo - quóruns",
+  "q": "Emenda constitucional é aprovada em dois turnos, em cada Casa, por 3/5 dos membros. Lei complementar exige maioria absoluta. Lei ordinária, em regra, maioria simples presente maioria absoluta. A sequência está:",
+  "o": [
+   "Errada: emenda exige 2/3",
+   "Errada: lei complementar exige 3/5",
+   "Errada: lei ordinária exige maioria absoluta sempre, em qualquer proposição legislativa",
+   "Correta",
+   "Correta apenas para matéria tributária, e para matéria de lei complementar"
+  ],
+  "a": 3,
+  "e": "Art.60, §2º (3/5, dois turnos, cada Casa); art.69 (maioria absoluta para LC); art.47 (maioria simples, salvo disposição diversa, presente maioria absoluta)."
+ },
+ {
+  "s": "const",
+  "t": "Cláusulas pétreas",
+  "q": "PEC propõe abolir voto direto, secreto, universal e periódico, mantendo eleições indiretas. Ela:",
+  "o": [
+   "Pode tramitar apenas em estado de sítio",
+   "Exige plebiscito para validar",
+   "Não pode ser objeto de deliberação tendente a abolir cláusula pétrea",
+   "É válida se preservar voto obrigatório, pois isso preserva o núcleo da cláusula pétrea",
+   "Pode tramitar se aprovada por 3/5, em dois turnos, por três quintos de cada Casa do Congresso"
+  ],
+  "a": 2,
+  "e": "Art.60, §4º, II: não será objeto de deliberação proposta tendente a abolir voto direto, secreto, universal e periódico."
+ },
+ {
+  "s": "const",
+  "t": "Processo legislativo - veto",
+  "q": "Presidente veta parcialmente projeto, atingindo apenas palavra isolada de artigo para mudar sentido. O veto parcial:",
+  "o": [
+   "Deve abranger texto integral de artigo, parágrafo, inciso ou alínea",
+   "Não pode ser derrubado pelo Congresso, produzindo efeitos definitivos e insuscetíveis de rejeição",
+   "Exige aprovação do STF",
+   "Pode atingir palavra isolada, desde que a supressão não altere o sentido normativo do dispositivo aprovado",
+   "Dispensa motivação"
+  ],
+  "a": 0,
+  "e": "Art.66, §§1º a 4º: veto em 15 dias úteis, motivado; veto parcial só texto integral de artigo/parágrafo/inciso/alínea; derrubada por maioria absoluta em sessão conjunta."
+ },
+ {
+  "s": "const",
+  "t": "Medida provisória",
+  "q": "MP editada sobre matéria penal incriminadora, com urgência alegada. Ela é:",
+  "o": [
+   "Vedada apenas se houver reedição na mesma sessão, sendo a matéria penal admitida em MP sem reedição",
+   "Válida se convertida em 60 dias, pois a conversão tempestiva convalida o vício de origem da MP penal",
+   "Válida apenas para crimes hediondos",
+   "Vedada: MP não pode tratar de direito penal, processual penal e processual civil, entre outras matérias",
+   "Válida se não criar pena privativa"
+  ],
+  "a": 3,
+  "e": "Art.62, §1º, I, b: vedada MP sobre direito penal, processual penal e processual civil. Prazo 60 dias prorrogável uma vez (§§3º e 7º)."
+ },
+ {
+  "s": "const",
+  "t": "Poder Executivo - responsabilidade",
+  "q": "Presidente é acusado de crime de responsabilidade. O processo exige:",
+  "o": [
+   "Julgamento pelo STF após autorização do Senado, cabendo ao Senado autorizar e ao STF julgar o mérito da acusação",
+   "Autorização de 2/3 da Câmara e julgamento pelo Senado, presidido pelo Presidente do STF",
+   "Autorização por maioria simples da Câmara",
+   "Julgamento pela Câmara e pena de prisão",
+   "Impeachment apenas por crime comum"
+  ],
+  "a": 1,
+  "e": "Art.51, I (Câmara autoriza por 2/3); art.52, I e parágrafo único (Senado julga, presidido pelo Presidente do STF; condenação por 2/3, perda do cargo e inabilitação por 8 anos)."
+ },
+ {
+  "s": "const",
+  "t": "Poder Judiciário - garantias",
+  "q": "Juiz é removido compulsoriamente por interesse público sem decisão de tribunal por maioria absoluta e sem ampla defesa. A remoção viola:",
+  "o": [
+   "Irredutibilidade de subsídio, pois a remoção compulsória sem ampla defesa equipara-se à redução indireta dos subsídios do magistrado removido de ofício",
+   "Publicidade dos julgamentos",
+   "Quinto constitucional, porque a remoção de ofício só poderia ocorrer para vaga do quinto constitucional destinada a advogados e membros do Ministério Público",
+   "Vitaliciedade apenas",
+   "Inamovibilidade, salvo interesse público por voto da maioria absoluta do tribunal ou CNJ, assegurada ampla defesa"
+  ],
+  "a": 4,
+  "e": "Art.95, II: inamovibilidade, salvo interesse público na forma do art.93, VIII (maioria absoluta, ampla defesa)."
+ },
+ {
+  "s": "const",
+  "t": "Controle de constitucionalidade",
+  "q": "Lei estadual anterior à CF de 1988 conflita com ela. O instrumento típico perante STF é:",
+  "o": [
+   "ADPF, pois ADI não cabe contra norma pré-constitucional; discute-se recepção",
+   "Reclamação constitucional, cabível ao STF para preservar a autoridade de suas decisões contra lei anterior",
+   "Habeas corpus preventivo",
+   "ADI, pois cabe contra lei anterior, pois a ADI alcança qualquer lei incompatível com a Constituição vigente",
+   "Mandado de injunção coletivo"
+  ],
+  "a": 0,
+  "e": "Art.102, §1º e Lei 9.882/1999: ADPF cabe para norma pré-constitucional e controvérsia relevante; ADI (art.102, I, a) não alcança lei anterior à CF vigente."
+ },
+ {
+  "s": "const",
+  "t": "Segurança pública art.144",
+  "q": "Município cria guarda municipal e atribui a ela investigação criminal e policiamento ostensivo geral idêntico ao da PM. Pela CF, guardas municipais destinam-se a:",
+  "o": [
+   "Segurança viária exclusivamente, vedada qualquer atuação preventiva, inclusive na proteção de bens",
+   "Polícia judiciária municipal, com atribuição para investigar infrações penais e lavrar inquéritos",
+   "Proteção de bens, serviços e instalações municipais, conforme lei, sem substituir PM e polícias civis",
+   "Policiamento de fronteiras",
+   "Apuração de infrações penais militares"
+  ],
+  "a": 2,
+  "e": "Art.144, §8º: guardas municipais protegem bens, serviços e instalações do Município. STF (Tema 656, 2025) admitiu policiamento ostensivo/comunitário municipal nos limites legais, sem polícia judiciária nem substituição das polícias estaduais."
+ },
+ {
+  "s": "const",
+  "t": "Segurança pública - atribuições",
+  "q": "Crime federal de tráfico internacional é investigado. A apuração cabe, em regra:",
+  "o": [
+   "Polícia Militar estadual",
+   "Polícia Civil estadual, sempre, pois tráfico de drogas é sempre atribuição da polícia judiciária estadual",
+   "Guarda municipal",
+   "Polícia Rodoviária Federal exclusivamente",
+   "Polícia Federal, sem prejuízo de outras atribuições legais e cooperação"
+  ],
+  "a": 4,
+  "e": "Art.144, §1º, I e II: PF apura infrações contra ordem política/social ou em detrimento de bens/serviços/interesses da União e tráfico internacional de drogas."
+ },
+ {
+  "s": "const",
+  "t": "Militares estaduais art.42",
+  "q": "Lei estadual fixa, para PM, idade de transferência para reserva e critérios de promoção divergentes de normas gerais federais sobre inatividade e pensões. A competência para normas gerais é:",
+  "o": [
+   "Dos Municípios",
+   "Da União, por lei, cabendo aos Estados legislar especificamente respeitadas as normas gerais",
+   "Do comando da PM por regulamento, podendo o comandante disciplinar idade de reserva e critérios de promoção da tropa",
+   "Do Congresso apenas por emenda constitucional",
+   "Exclusiva dos Estados, pois organização e inatividade de militares estaduais são reservadas a cada Estado"
+  ],
+  "a": 1,
+  "e": "Art.22, XXI e art.42, §1º c/c art.142, §3º, X: lei federal dispõe normas gerais sobre organização, garantias, convocação, inatividade etc. das PMs e CBMs; lei estadual específica as observa."
+ },
+ {
+  "s": "const",
+  "t": "Estado de defesa e sítio",
+  "q": "Durante estado de defesa decretado para preservar ordem pública ameaçada por calamidade, pretende-se restringir sigilo de correspondência e prender por crime contra o Estado sem comunicação ao juiz. A CF:",
+  "o": [
+   "Permite suspensão do habeas corpus, sendo o habeas corpus suspenso durante todo o período de vigência das medidas excepcionais decretadas pelo Presidente da República no estado de defesa",
+   "Dispensa Congresso de apreciar decreto, pois o decreto de estado de defesa produz efeitos imediatos e definitivos, sem apreciação posterior pelo Congresso Nacional nem controle de suas medidas",
+   "Permite ambas sem controle",
+   "Permite restrições expressas, mas prisão por crime contra o Estado deve ser comunicada imediatamente ao juiz, com exame de corpo de delito se requerido",
+   "Proíbe qualquer restrição a direitos"
+  ],
+  "a": 3,
+  "e": "Art.136, §1º, I e §3º: estado de defesa admite restrições taxativas; prisão deve ser comunicada ao juiz, que a relaxa se ilegal; vedada incomunicabilidade."
+ },
+ {
+  "s": "const",
+  "t": "Ordem social e direitos sociais",
+  "q": "Lei reduz, sem compensação, benefício previdenciário já incorporado e suprime salário mínimo capaz de atender necessidades vitais. O núcleo violado envolve:",
+  "o": [
+   "Autonomia municipal",
+   "Apenas reserva do possível, sem limite, pois a reserva do possível autoriza reduzir benefícios sem limite material",
+   "Dignidade, direitos sociais do art.6º e art.7º, IV, irredutibilidade de vencimentos/benefícios nos termos constitucionais e vedação de retrocesso social desproporcional",
+   "Livre iniciativa absoluta, porque a livre iniciativa prevalece sobre direitos sociais",
+   "Propriedade privada de empresas"
+  ],
+  "a": 2,
+  "e": "Arts.6º, 7º, IV e VI, 194 e 201: salário mínimo deve atender necessidades vitais; benefícios têm irredutibilidade nominal e proteção contra retrocesso arbitrário, ponderada sustentabilidade."
+ },
+ {
+  "s": "dh",
+  "t": "Conceito e características",
+  "q": "Autoridade afirma que direitos humanos podem ser renunciados definitivamente por contrato, vendidos e prescritos se não exercidos. A afirmação contraria características de:",
+  "o": [
+   "Inalienabilidade, irrenunciabilidade e imprescritibilidade",
+   "Universalidade apenas, única característica incompatível com renúncia contratual",
+   "Historicidade e relatividade absoluta",
+   "Indivisibilidade apenas",
+   "Efetividade programática"
+  ],
+  "a": 0,
+  "e": "Doutrina e DUDH: direitos humanos são universais, indivisíveis, interdependentes, inalienáveis, irrenunciáveis e imprescritíveis, sem prejuízo de limitações legítimas ao exercício."
+ },
+ {
+  "s": "dh",
+  "t": "Gerações/dimensões",
+  "q": "Classificar liberdade de expressão como 1ª dimensão, saúde como 2ª e meio ambiente como 3ª implica, corretamente:",
+  "o": [
+   "Superação histórica das anteriores",
+   "Que direitos sociais não são exigíveis",
+   "Ênfase histórica, mantidas indivisibilidade e interdependência entre direitos",
+   "Que direitos difusos pertencem só ao Estado, cabendo só ao Estado a titularidade do meio ambiente",
+   "Hierarquia, com prevalência absoluta da 1ª, prevalecendo a liberdade sobre direitos sociais e difusos sempre"
+  ],
+  "a": 2,
+  "e": "Teoria das gerações/dimensões é didática; Conferência de Viena (1993) reafirmou universalidade, indivisibilidade e interdependência."
+ },
+ {
+  "s": "dh",
+  "t": "DUDH - natureza jurídica",
+  "q": "A Declaração Universal dos Direitos Humanos, de 1948, é:",
+  "o": [
+   "Convenção regional americana",
+   "Documento revogado pelos Pactos de 1966, pois os Pactos de 1966 substituíram integralmente a Declaração e revogaram suas normas",
+   "Tratado com tribunal próprio e sanções automáticas, com competência para impor sanções automáticas aos Estados violadores de seus dispositivos",
+   "Lei interna brasileira desde 1948",
+   "Resolução da Assembleia Geral da ONU, sem força de tratado, mas referência normativa e costumeira central"
+  ],
+  "a": 4,
+  "e": "DUDH foi aprovada como Resolução 217 A (III) da AGNU em 10/12/1948; não é tratado, mas orienta interpretação e inspirou PIDCP e PIDESC."
+ },
+ {
+  "s": "dh",
+  "t": "DUDH - direitos",
+  "q": "Segundo a DUDH, ninguém será arbitrariamente preso, detido ou exilado, e toda pessoa acusada tem direito a julgamento justo e público por tribunal independente e imparcial. Esses direitos constam, respectivamente, dos artigos:",
+  "o": [
+   "1º e 2º, liberdade e vedação de distinção",
+   "9º e 10",
+   "3º e 5º",
+   "19 e 21",
+   "25 e 26"
+  ],
+  "a": 1,
+  "e": "DUDH art.9º veda prisão/detenção/exílio arbitrários; art.10 garante audiência justa e pública por tribunal independente e imparcial; art.11 trata presunção de inocência."
+ },
+ {
+  "s": "dh",
+  "t": "PIDCP vs PIDESC",
+  "q": "Estado ratifica PIDCP e PIDESC. Quanto à implementação, a distinção clássica é:",
+  "o": [
+   "PIDCP é programático; PIDESC é imediato em tudo, pois direitos civis dependem de realização progressiva, enquanto direitos sociais são exigíveis de imediato em sua integralidade pelos tribunais",
+   "Ambos dependem de lei interna para qualquer efeito, sendo necessária lei interna específica para que qualquer direito dos dois Pactos produza efeitos perante tribunais nacionais e órgãos administrativos",
+   "PIDESC só protege empresas",
+   "PIDCP impõe obrigações de respeito/garantia em regra imediatas; PIDESC prevê realização progressiva até máximo de recursos, sem esvaziar núcleo essencial",
+   "PIDCP trata apenas de direitos sociais"
+  ],
+  "a": 3,
+  "e": "PIDCP art.2º: respeitar e assegurar direitos. PIDESC art.2º, §1º: adotar medidas até máximo de recursos para realização progressiva, com não discriminação imediata."
+ },
+ {
+  "s": "dh",
+  "t": "PIDCP - direitos inderrogáveis",
+  "q": "Em emergência pública que ameace a vida da nação, Estado parte do PIDCP suspende direito à vida, proibição de tortura e liberdade de pensamento. A suspensão é:",
+  "o": [
+   "Válida por 30 dias",
+   "Válida se aprovada por parlamento, ainda que se trate de direito inderrogável",
+   "Inválida: são direitos não derrogáveis, mesmo em emergência",
+   "Inválida apenas quanto à vida",
+   "Válida se proclamada oficialmente, desde que a derrogação seja exigida pela emergência"
+  ],
+  "a": 2,
+  "e": "PIDCP art.4º, §2º: não admitem derrogação, entre outros, arts.6º (vida), 7º (tortura), 8º §§1-2, 11, 15, 16 e 18 (pensamento, consciência e religião)."
+ },
+ {
+  "s": "dh",
+  "t": "Convenção Americana - direitos",
+  "q": "Policial submete detido a sofrimento intencional para obter confissão. Além da CF, viola diretamente na Convenção Americana:",
+  "o": [
+   "Art.5º, integridade pessoal e proibição de tortura e penas cruéis, desumanas ou degradantes",
+   "Art.22, circulação",
+   "Art.26, desenvolvimento progressivo apenas, pois a tortura viola só o desenvolvimento progressivo de direitos sociais",
+   "Art.4º apenas",
+   "Art.13, liberdade de pensamento apenas"
+  ],
+  "a": 0,
+  "e": "Convenção Americana art.5º, §2º: ninguém deve ser submetido a tortura nem a penas ou tratos cruéis, desumanos ou degradantes."
+ },
+ {
+  "s": "dh",
+  "t": "Sistema interamericano - Comissão",
+  "q": "Vítima de violação no Brasil quer acionar sistema interamericano. Em regra, deve primeiro:",
+  "o": [
+   "Protocolar apenas no Tribunal Penal Internacional, órgão competente para julgar violações de Estados",
+   "Ir direto à Corte Interamericana, por petição individual direta, sem passar pela Comissão Interamericana",
+   "Pedir ao STF que remeta à ONU",
+   "Apresentar petição à Comissão Interamericana, esgotados recursos internos, em regra em 6 meses da decisão final",
+   "Aguardar denúncia de outro Estado"
+  ],
+  "a": 3,
+  "e": "Convenção Americana arts.44 a 46: petição à Comissão; admissibilidade exige esgotamento de recursos internos e prazo de 6 meses, com exceções do art.46, §2º."
+ },
+ {
+  "s": "dh",
+  "t": "Sistema interamericano - Corte",
+  "q": "Sobre a Corte Interamericana, é correto:",
+  "o": [
+   "Recebe petições individuais diretas de qualquer vítima, podendo qualquer vítima submeter seu caso diretamente, sem intermediação da Comissão",
+   "Só Estados-partes e Comissão podem submeter caso à Corte; sua jurisdição contenciosa depende de reconhecimento pelo Estado",
+   "Julga crimes de indivíduos como TPI",
+   "Suas sentenças são meras recomendações",
+   "Tem sede em Washington e Comissão em San José, pois a Comissão fica em San José da Costa Rica e a Corte funciona em Washington, nos Estados Unidos da América"
+  ],
+  "a": 1,
+  "e": "Convenção Americana arts.61 e 62: apenas Estados-partes e Comissão submetem casos; jurisdição contenciosa exige declaração de reconhecimento. Corte fica em San José; Comissão, em Washington."
+ },
+ {
+  "s": "dh",
+  "t": "Comissão vs Corte - medidas",
+  "q": "Risco grave e urgente de dano irreparável a defensor ameaçado exige proteção imediata antes de julgamento de mérito. O instrumento típico da Comissão é:",
+  "o": [
+   "Opinião consultiva vinculante, da Comissão Interamericana",
+   "Reparação definitiva, com condenação definitiva do Estado a reparar a vítima",
+   "Suspensão de direitos políticos",
+   "Sentença condenatória",
+   "Medida cautelar"
+  ],
+  "a": 4,
+  "e": "Regulamento da CIDH art.25: medidas cautelares em situações graves e urgentes de dano irreparável. Corte pode ordenar medidas provisórias (art.63, §2º da Convenção)."
+ },
+ {
+  "s": "dh",
+  "t": "Protocolo de San Salvador",
+  "q": "O Protocolo de San Salvador complementa a Convenção Americana em matéria de:",
+  "o": [
+   "Direitos econômicos, sociais e culturais, com petição individual limitada, em regra, a educação e liberdade sindical",
+   "Nacionalidade",
+   "Extradição",
+   "Direitos civis e políticos apenas, pois o Protocolo restringe-se aos direitos já previstos no texto original da Convenção Americana",
+   "Crimes de guerra, porque o Protocolo adicional disciplina a persecução de crimes de guerra no sistema interamericano de proteção aos direitos humanos"
+  ],
+  "a": 0,
+  "e": "Protocolo Adicional à Convenção Americana (1988) trata de DESC; art.19, §6º admite petições individuais quanto a educação (art.13) e direitos sindicais (art.8º, §1º, a)."
+ },
+ {
+  "s": "dh",
+  "t": "Declaração de Pequim",
+  "q": "A Declaração e Plataforma de Ação de Pequim (1995) é marco por:",
+  "o": [
+   "Ser tratado regional americano",
+   "Criar tribunal penal para mulheres, com competência para julgar e punir penalmente responsáveis por violência contra as mulheres",
+   "Consolidar direitos das mulheres como direitos humanos e agenda de igualdade de gênero, empoderamento e enfrentamento da violência",
+   "Substituir a CEDAW com sanções, criando sanções próprias para Estados discriminadores",
+   "Tratar apenas de saúde reprodutiva"
+  ],
+  "a": 2,
+  "e": "IV Conferência Mundial sobre a Mulher, Pequim 1995: igualdade de gênero, empoderamento feminino e áreas críticas como violência, pobreza, educação e poder/decisão."
+ },
+ {
+  "s": "dh",
+  "t": "CEDAW",
+  "q": "Estado mantém lei que impede mulheres de exercer determinada profissão sem justificativa. À luz da CEDAW, deve:",
+  "o": [
+   "Manter, por tradição cultural",
+   "Aguardar denúncia individual à Corte Interamericana, cabendo aguardar denúncia individual para revogar a lei discriminatória contra mulheres",
+   "Aplicar apenas igualdade formal sem políticas",
+   "Reservar profissão a homens se houver risco genérico",
+   "Adotar medidas para eliminar discriminação contra a mulher, inclusive modificar leis e práticas discriminatórias"
+  ],
+  "a": 4,
+  "e": "CEDAW arts.2º e 3º: Estados condenam discriminação e adotam medidas legislativas e outras para eliminá-la e assegurar pleno desenvolvimento e avanço das mulheres."
+ },
+ {
+  "s": "dh",
+  "t": "Convenção contra Tortura",
+  "q": "Agente público, com aquiescência de superior, inflige dor intensa para punir suspeito. Para Convenção contra a Tortura, há tortura quando dor/sofrimento agudo é infligido intencionalmente, entre outros fins, para obter informação, punir, intimidar ou discriminar, por agente público ou com seu consentimento/aquiescência. A definição exclui:",
+  "o": [
+   "Tortura por discriminação, pois dor por discriminação não integra o conceito de tortura",
+   "Dor decorrente de sanções legítimas, inerente ou incidental a elas",
+   "Aquiescência de agente público, porque tortura exige atuação direta, sendo irrelevante a aquiescência",
+   "Finalidade punitiva",
+   "Tortura psicológica"
+  ],
+  "a": 1,
+  "e": "Convenção contra Tortura art.1º: definição ampla; não inclui dores decorrentes unicamente de sanções legítimas, inerentes ou incidentais a elas."
+ },
+ {
+  "s": "dh",
+  "t": "Tortura - non-refoulement",
+  "q": "Estado pretende expulsar estrangeiro para país onde há motivos substanciais para crer que será torturado. A Convenção contra a Tortura:",
+  "o": [
+   "Proíbe apenas extradição de nacionais",
+   "Exige apenas aviso prévio",
+   "Permite se crime for grave, quando o estrangeiro tiver cometido crime grave no país",
+   "Proíbe expulsão, devolução ou extradição nessas condições",
+   "Permite com garantias diplomáticas genéricas sempre, de respeito à integridade física"
+  ],
+  "a": 3,
+  "e": "Convenção contra Tortura art.3º: nenhum Estado parte expulsará, devolverá ou extraditará pessoa para outro Estado onde haja motivos substanciais de risco de tortura."
+ },
+ {
+  "s": "dh",
+  "t": "Direitos da criança",
+  "q": "Adolescente apreendido é mantido com adultos e sem assistência jurídica. A Convenção sobre Direitos da Criança e a CF exigem:",
+  "o": [
+   "Trabalho forçado como medida socioeducativa",
+   "Separação apenas se houver vaga, podendo o adolescente permanecer com adultos sem vaga em unidade própria",
+   "Interesse superior da criança, proteção integral, devido processo e, em regra, separação de adultos em privação de liberdade",
+   "Julgamento como adulto se crime grave, sendo julgado como adulto se a infração for crime grave",
+   "Sigilo absoluto sem defesa"
+  ],
+  "a": 2,
+  "e": "CDC arts.3º, 37 e 40; CF art.227: prioridade absoluta, proteção integral, devido processo e separação de adultos salvo interesse superior em contrário."
+ },
+ {
+  "s": "dh",
+  "t": "Discriminação racial - CERD",
+  "q": "Política aparentemente neutra produz exclusão desproporcional de grupo racial no acesso a serviço público, sem justificativa. Pela CERD, discriminação racial inclui distinção com propósito ou efeito de prejudicar direitos. Logo:",
+  "o": [
+   "Pode haver discriminação indireta pelo efeito, devendo Estado revisar e corrigir a política",
+   "Só há discriminação se houver intenção racista declarada, pois discriminação exige prova de intenção racista do agente",
+   "Neutralidade formal sempre afasta violação",
+   "Apenas atos privados contam",
+   "Medidas especiais temporárias são sempre discriminatórias"
+  ],
+  "a": 0,
+  "e": "CERD art.1º: discriminação por propósito ou efeito; art.1º, §4º e art.2º, §2º admitem medidas especiais temporárias para assegurar progresso de grupos protegidos."
+ },
+ {
+  "s": "dh",
+  "t": "Pessoas com deficiência",
+  "q": "Prédio policial inacessível impede cadeirante de registrar ocorrência, oferecendo-se apenas atendimento por telefone sem equivalência. A Convenção sobre Direitos das Pessoas com Deficiência exige:",
+  "o": [
+   "Atendimento separado inferior",
+   "Laudo médico para exercício de cidadania, devendo apresentar laudo atualizado para exercer direitos perante a polícia",
+   "Acessibilidade só em prédios novos federais, exigível apenas em prédios federais construídos após a ratificação da Convenção",
+   "Acessibilidade e ajustes razoáveis, cuja recusa pode configurar discriminação",
+   "Apenas boa vontade administrativa"
+  ],
+  "a": 3,
+  "e": "CDPD arts.2º, 5º e 9º: acessibilidade, igualdade e ajustes razoáveis; recusa de ajuste razoável é forma de discriminação."
+ },
+ {
+  "s": "dh",
+  "t": "Refugiados",
+  "q": "Pessoa foge de perseguição por opinião política e pede refúgio. O princípio do non-refoulement impede, em regra:",
+  "o": [
+   "Trabalho no país de acolhida, pois a pessoa reconhecida como refugiada não pode exercer atividade laboral remunerada no território do Estado que a acolheu",
+   "Devolução a território onde vida ou liberdade estejam ameaçadas por raça, religião, nacionalidade, grupo social ou opinião política",
+   "Reunificação familiar em qualquer hipótese, pois o non-refoulement também impede, em qualquer hipótese, a reunificação familiar do refugiado no país de acolhida que o recebeu",
+   "Qualquer análise do pedido",
+   "Concessão de documento de identidade"
+  ],
+  "a": 1,
+  "e": "Convenção de 1951 art.33: proibida expulsão/devolução de refugiado a fronteiras onde vida/liberdade ameacem por motivos convencionais, com exceções restritas de segurança."
+ },
+ {
+  "s": "dh",
+  "t": "Pena de morte e extradição",
+  "q": "Brasil recebe pedido de extradição de país que aplica pena de morte ao fato. Pela CF e jurisprudência, extradição:",
+  "o": [
+   "É proibida apenas para brasileiro nato, sendo a extradição de estrangeiro sempre admitida sem compromisso",
+   "É sempre proibida de estrangeiro",
+   "É permitida sem compromisso por soberania estrangeira, impedindo a soberania estrangeira condicionar a extradição à comutação",
+   "Depende apenas de tratado bilateral",
+   "Só pode ocorrer com compromisso de comutação da pena de morte, salvo hipóteses constitucionais de guerra declarada para pena interna"
+  ],
+  "a": 4,
+  "e": "CF art.5º, XLVII, a veda pena de morte salvo guerra declarada; STF condiciona extradição a compromisso de não aplicação/comutação quando cabível no Estado requerente."
+ },
+ {
+  "s": "dh",
+  "t": "Liberdade de expressão e discurso de ódio",
+  "q": "Manifestante incita publicamente violência iminente contra minoria, com alvos identificados. A restrição estatal é compatível se:",
+  "o": [
+   "For prevista em lei, perseguir fim legítimo e for necessária/proporcional para proteger direitos alheios e ordem pública",
+   "Houver censura prévia de toda manifestação futura, podendo o Estado submeter previamente a exame todas as manifestações futuras do grupo do manifestante",
+   "Bastar ofensa a sentimento religioso",
+   "For aplicada só a opositores do governo",
+   "Proibir qualquer crítica a instituições"
+  ],
+  "a": 0,
+  "e": "PIDCP art.19, §3º e art.20, §2º; Convenção Americana art.13: restrições legais, legítimas e proporcionais; apologia ao ódio que incite violência/discriminação deve ser proibida por lei."
+ },
+ {
+  "s": "dh",
+  "t": "Privacidade e vigilância",
+  "q": "Estado implanta reconhecimento facial massivo sem lei específica, finalidade definida ou controle independente. O problema central em direitos humanos é:",
+  "o": [
+   "Apenas custo da tecnologia",
+   "Falta de publicidade comercial, porque o reconhecimento facial estatal exige apenas ampla divulgação comercial do sistema contratado",
+   "Interferência arbitrária na privacidade, sem legalidade, necessidade e proporcionalidade",
+   "Violação de propriedade intelectual",
+   "Nenhum, segurança prevalece sempre, pois a segurança pública dispensa lei específica para vigilância massiva da população em espaços públicos"
+  ],
+  "a": 2,
+  "e": "DUDH art.12; PIDCP art.17; Convenção Americana art.11: ninguém sofrerá interferências arbitrárias ou abusivas na vida privada; vigilância exige base legal e salvaguardas."
+ },
+ {
+  "s": "dh",
+  "t": "Devido processo e presunção de inocência",
+  "q": "Autoridade apresenta suspeito algemado à imprensa afirmando ser culpado antes de sentença. Violam-se:",
+  "o": [
+   "Direito ao silêncio apenas",
+   "Princípio da publicidade processual, que autoriza exposição vexatória, do suspeito algemado antes da sentença definitiva",
+   "Apenas direito à imagem civil",
+   "Liberdade de imprensa de modo absoluto, permitindo apresentar o suspeito como culpado antes do julgamento definitivo pela autoridade policial",
+   "Presunção de inocência, dignidade e garantias judiciais, sem prejuízo de informação pública neutra"
+  ],
+  "a": 4,
+  "e": "CF art.5º, LVII; Convenção Americana art.8º, §2º; DUDH art.11: presunção de inocência até prova legal de culpa em julgamento público com garantias."
+ },
+ {
+  "s": "dh",
+  "t": "Uso da força policial",
+  "q": "Policial atira em suspeito desarmado que foge a pé, sem risco a terceiros, apenas para impedir fuga de furto simples. Pelos Princípios Básicos da ONU sobre Uso da Força, a conduta é:",
+  "o": [
+   "Avaliada apenas por regulamento interno",
+   "Desproporcional: força letal só para proteger vida contra ameaça iminente de morte ou lesão grave, ou impedir crime grave com tal ameaça",
+   "Lícita para garantir prisão, pois a fuga de suspeito de furto autoriza arma de fogo para garantir a prisão",
+   "Lícita se houver aviso verbal",
+   "Lícita se suspeito tiver antecedentes, porque antecedentes criminais justificam, por si sós, força letal para impedir a fuga a pé"
+  ],
+  "a": 1,
+  "e": "Princípios Básicos sobre Uso da Força e Armas de Fogo (ONU, 1990), princípios 9 a 11: armas de fogo só em legítima defesa ou defesa de outrem contra ameaça iminente de morte/lesão grave e como último recurso."
+ },
+ {
+  "s": "dh",
+  "t": "Tratados de DH na CF",
+  "q": "Tratado de direitos humanos aprovado em cada Casa do Congresso, em dois turnos, por 3/5 dos membros, equivale a:",
+  "o": [
+   "Lei ordinária, ainda que aprovado por rito de emenda",
+ 

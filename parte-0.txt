@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- versao: simulado-maximo1 (2026-12-25) -->
+<!-- versao: simulado-aocp1 (2026-12-25) -->
 <!-- versao: somente-simulado1 (2026-12-22) -->
 <html lang="pt-BR">
   <head>
@@ -498,6 +498,11 @@
           <button data-view="relampago">Relâmpago 10Q</button>
           <button data-view="treino">Treino por matéria</button>
         </nav>
+          <nav class="abas" id="banco-seletor" aria-label="Banco de questões" style="margin-top:8px">
+            <button data-banco="maximo" class="ativa">Nível Máximo (FCC)</button>
+            <button data-banco="aocp">Estilo AOCP</button>
+          </nav>
+          <p id="banco-aviso" style="margin:6px 0 0;font-size:.85rem;opacity:.85"></p>
       </div>
     </header>
 
@@ -606,7 +611,7 @@
 
       <footer>
         <strong>Curso Preparatório PMBA</strong> — área independente de simulados para o concurso de Soldado da Polícia Militar da Bahia,
-        sem vínculo oficial com a PM-BA, o Governo do Estado da Bahia ou a FCC.<br />
+        sem vínculo oficial com a PM-BA, o Governo do Estado da Bahia, a FCC ou o Instituto AOCP. O modo Estilo AOCP traz questões autorais estilo AOCP — banca de Soldado ainda não confirmada oficialmente.<br />
         Questões autorais de nível máximo dentro do edital Soldado PM-BA, estilo FCC, baseadas no edital SAEB/05/2022, treinando acima do nível da prova para chegar pronto — não são a prova real copiada.<br />
         Bons estudos — e até a farda!
       </footer>
@@ -1840,4 +1845,461 @@
  {
   "s": "hist",
   "t": "Leis abolicionistas",
-  "q": "Ordene corretamente a sequência legal que antecedeu a abolição: I. Lei do Ventre Livre. II. Lei Eusébio de Queirós, que proibiu o tráf
+  "q": "Ordene corretamente a sequência legal que antecedeu a abolição: I. Lei do Ventre Livre. II. Lei Eusébio de Queirós, que proibiu o tráfico transatlântico. III. Lei dos Sexagenários. IV. Lei Áurea.",
+  "o": [
+   "II (1850), I (1871), III (1885), IV (1888).",
+   "I (1871), II (1850), IV (1888), III (1885).",
+   "III (1885), II (1850), I (1871), IV (1888).",
+   "II (1850), III (1885), I (1871), IV (1888).",
+   "IV (1888), III (1885), I (1871), II (1850)."
+  ],
+  "a": 0,
+  "e": "O tráfico foi proibido em 1850; filhos de escravizadas nasceram livres a partir de 1871; sexagenários foram libertados em 1885, com condições; a Lei Áurea aboliu a escravidão em 13/5/1888, sem indenização nem integração dos libertos."
+ },
+ {
+  "s": "hist",
+  "t": "Abolição e República",
+  "q": "A relação entre abolição (1888) e Proclamação da República (1889) pode ser descrita como:",
+  "o": [
+   "A Lei Áurea foi assinada pelo presidente Deodoro da Fonseca como primeiro ato da República, como parte da consolidação republicana e da separação entre Igreja e Estado.",
+   "Os fazendeiros apoiaram unanimemente a monarquia após 1888 por terem sido indenizados pelo Estado, pois a indenização estatal preservou seu patrimônio e sua lealdade política.",
+   "A abolição sem indenização afastou parte dos fazendeiros escravistas da monarquia, somando-se a crises militar, religiosa e política que enfraqueceram o Império.",
+   "A República foi proclamada por escravizados libertos que tomaram o poder em Salvador, que assumiram o governo provisório e convocaram uma assembleia constituinte.",
+   "A abolição ocorreu somente após a Constituição republicana de 1891, quando a primeira Constituição republicana extinguiu legalmente a escravidão."
+  ],
+  "a": 2,
+  "e": "A perda do apoio escravista foi um fator, não o único: Questão Militar, Questão Religiosa e republicanismo também pesaram. A armadilha cronológica coloca a abolição depois da República."
+ },
+ {
+  "s": "hist",
+  "t": "Segundo Reinado",
+  "q": "No Segundo Reinado, a expansão cafeeira no Sudeste relacionou-se a:",
+  "o": [
+   "Substituição imediata e total do trabalho escravizado por assalariados desde 1840, com contratação imediata de imigrantes europeus para todas as fazendas cafeicultoras do vale do Paraíba.",
+   "Declínio definitivo do porto de Santos e retorno da capital para Salvador, com retorno das rotas comerciais e da sede do governo para a antiga capital colonial baiana.",
+   "Proibição da imigração europeia e retorno ao monopólio comercial português, com fechamento dos portos ao comércio estrangeiro e restauração do monopólio metropolitano português.",
+   "Industrialização pesada com siderurgia estatal já na década de 1850, com usinas siderúrgicas estatais abastecendo ferrovias e fábricas do Rio de Janeiro e de São Paulo.",
+   "Uso inicial de mão de obra escravizada, pressão britânica contra o tráfico, imigração europeia crescente e deslocamento do eixo econômico para São Paulo e Rio de Janeiro."
+  ],
+  "a": 4,
+  "e": "O café financiou ferrovias, bancos e urbanização, primeiro com escravizados e, após 1850/1870, com imigrantes. A armadilha antecipa uma transição trabalhista que foi gradual e regionalmente desigual."
+ },
+ {
+  "s": "hist",
+  "t": "Guerra do Paraguai",
+  "q": "Uma consequência interna importante da Guerra do Paraguai (1864-1870) foi:",
+  "o": [
+   "Abolição imediata da escravidão em 1870 por exigência paraguaia, por imposição do governo paraguaio nas negociações de paz ao fim do conflito platino.",
+   "Fortalecimento político do Exército e de suas reivindicações corporativas, que mais tarde alimentariam a Questão Militar e o republicanismo entre oficiais.",
+   "Transferência da capital do Império para Salvador, em reconhecimento ao papel baiano no recrutamento de voluntários para a guerra platina.",
+   "Extinção do Exército brasileiro e criação da Guarda Nacional como força única, substituindo o Exército profissional por milícias provinciais comandadas por coronéis locais.",
+   "Instauração do Estado Novo por Getúlio Vargas, com fechamento do Congresso, censura à imprensa e propaganda oficial pelo DIP."
+  ],
+  "a": 1,
+  "e": "A guerra ampliou o prestígio e a organização militar; oficiais passaram a criticar a monarquia. Estado Novo é de 1937 e a abolição, de 1888 — armadilhas de cronologia."
+ },
+ {
+  "s": "hist",
+  "t": "República Velha e coronelismo",
+  "q": "Na República Velha, o coronelismo sustentava-se principalmente por:",
+  "o": [
+   "Sufrágio universal secreto fiscalizado por Justiça Eleitoral independente desde 1891, com fiscalização judicial das eleições e garantia de sigilo ao eleitor rural brasileiro.",
+   "Partidos nacionais de massa com programas ideológicos rígidos e alternância regular, com alternância regular entre partidos programáticos de alcance verdadeiramente nacional.",
+   "Intervenção permanente das Forças Armadas em todos os municípios, com ocupação militar permanente das câmaras municipais e das assembleias estaduais.",
+   "Controle local do voto por chefes políticos, fraude eleitoral, voto aberto e troca de favores entre coronéis, governadores e governo federal.",
+   "Voto feminino obrigatório e representação proporcional moderna, com participação feminina ampla e distribuição proporcional das cadeiras legislativas."
+  ],
+  "a": 3,
+  "e": "A política dos governadores articulava oligarquias estaduais e coronéis municipais, com 'voto de cabresto'. Justiça Eleitoral e voto secreto só vêm com o Código Eleitoral de 1932; voto feminino também é conquista desse período."
+ },
+ {
+  "s": "hist",
+  "t": "Era Vargas 1930-1937",
+  "q": "Considere: I. A Revolução de 1930 pôs fim à hegemonia da política café com leite. II. O Governo Provisório criou o Ministério do Trabalho e avançou na legislação trabalhista. III. A Constituição de 1934 previu voto feminino e Justiça Eleitoral. Está correto o que se afirma em:",
+  "o": [
+   "I, II e III.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas.",
+   "I, apenas."
+  ],
+  "a": 0,
+  "e": "1930 rompeu o arranjo oligárquico; Vargas criou o Ministério do Trabalho (1930) e a Carta de 1934 incorporou direitos sociais e políticos, embora a CLT só fosse consolidada em 1943, no Estado Novo."
+ },
+ {
+  "s": "hist",
+  "t": "Estado Novo",
+  "q": "O Estado Novo (1937-1945) caracterizou-se por:",
+  "o": [
+   "Democracia liberal plena, liberdade de imprensa e eleições diretas regulares para presidente, com liberdade de imprensa e eleições presidenciais diretas realizadas regularmente.",
+   "Federalismo radical com extinção do governo central e autonomia total dos estados, com autonomia estadual plena e extinção dos ministérios do governo central.",
+   "Autoritarismo, fechamento do Congresso, censura, propaganda oficial pelo DIP e, ao mesmo tempo, consolidação de direitos trabalhistas na CLT (1943).",
+   "Abolição da legislação trabalhista e retorno ao voto aberto coronelista, com retorno do voto aberto e do controle coronelista sobre eleitores rurais.",
+   "Implantação do parlamentarismo e deposição de Vargas em 1937, com deposição de Vargas e transferência do poder ao Congresso Nacional."
+  ],
+  "a": 2,
+  "e": "A Carta de 1937 ('Polaca') sustentou um regime autoritário e centralizador. A armadilha é negar a face social: direitos trabalhistas foram consolidados sob ditadura, como instrumento também de controle."
+ },
+ {
+  "s": "hist",
+  "t": "Intentona e Integralismo",
+  "q": "Distinguem-se corretamente a Intentona Comunista (1935) e o levante integralista (1938) porque:",
+  "o": [
+   "Ambas foram golpes monarquistas para restaurar D. Pedro II, para restaurar a monarquia e devolver o trono à família imperial brasileira.",
+   "A Intentona foi liderada por Plínio Salgado e o levante integralista, por Luís Carlos Prestes, com lideranças e programas ideológicos invertidos entre os dois movimentos.",
+   "As duas ocorreram em Salvador e proclamaram repúblicas baianas provisórias, proclamando governos provisórios baianos durante a menoridade de D. Pedro II.",
+   "A Intentona instaurou o Estado Novo e o levante integralista promulgou a Constituição de 1946, encerrando o regime autoritário e restaurando as liberdades democráticas no país.",
+   "A primeira foi uma insurreição ligada à Aliança Nacional Libertadora e a comunistas; o segundo foi uma tentativa de golpe da Ação Integralista Brasileira, de inspiração fascista, já sob o Estado Novo."
+  ],
+  "a": 4,
+  "e": "Prestes e a ANL estão ligados a 1935; Plínio Salgado liderava o integralismo, reprimido após o ataque ao Palácio Guanabara em 1938. A armadilha troca as lideranças e os campos ideológicos."
+ },
+ {
+  "s": "hist",
+  "t": "Tenentismo e Coluna Prestes",
+  "q": "O tenentismo dos anos 1920 expressava, sobretudo:",
+  "o": [
+   "Apoio irrestrito dos tenentes ao coronelismo e ao voto de cabresto, em defesa do voto de cabresto e da política dos governadores oligárquicos.",
+   "Insatisfação de jovens oficiais com a República oligárquica, defesa de moralização política e reformas, sem constituir um movimento de massas operárias.",
+   "Um programa de restauração monárquica liderado por fazendeiros de café, liderado por cafeicultores paulistas em aliança com a família imperial.",
+   "A luta de marinheiros contra castigos corporais, liderada por João Cândido em 1910, em protesto contra castigos corporais e baixos soldos na Marinha brasileira.",
+   "A campanha civilista de Rui Barbosa à presidência em 1910, sem participação militar, sem participação de oficiais e centrada na moralização das eleições presidenciais."
+  ],
+  "a": 1,
+  "e": "Revolta do Forte de Copacabana (1922) e Coluna Prestes (1925-27) criticavam as oligarquias. Não confundir com a Revolta da Chibata (1910), de marinheiros contra castigos físicos."
+ },
+ {
+  "s": "hist",
+  "t": "Petróleo na Bahia",
+  "q": "A descoberta de petróleo em Lobato, Salvador, em 1939, e a posterior Refinaria Landulpho Alves, em Mataripe (1950), indicam que:",
+  "o": [
+   "A Petrobras foi criada em 1939 e descobriu petróleo somente após 1970, com descoberta posterior à estatal petrolífera.",
+   "O petróleo baiano só foi explorado depois da Constituição de 1988, após a Constituição ampliar a exploração mineral.",
+   "Lobato foi um arraial sertanejo destruído na Guerra de Canudos, onde sertanejos resistiram a expedições republicanas.",
+   "A Bahia teve papel pioneiro na história petrolífera brasileira, anterior à criação da Petrobras (1953).",
+   "A refinaria de Mataripe foi construída no período colonial para processar açúcar, para processar cana dos engenhos do Recôncavo."
+  ],
+  "a": 3,
+  "e": "Lobato (1939) foi a primeira descoberta comercialmente relevante; Mataripe entrou em operação em 1950, antes da Petrobras (Lei 2.004/1953). A armadilha inverte a ordem entre descoberta, refino e estatal."
+ },
+ {
+  "s": "hist",
+  "t": "JK e desenvolvimentismo",
+  "q": "O governo Juscelino Kubitschek (1956-1961) associou-se a:",
+  "o": [
+   "Plano de Metas, industrialização com capital estrangeiro, construção de Brasília e crescimento acelerado acompanhado de inflação e endividamento.",
+   "Estatização total da economia e rompimento com o capital estrangeiro, com rompimento com empresas estrangeiras e controle estatal da produção industrial.",
+   "Retorno à economia exclusivamente agroexportadora e fechamento de indústrias automobilísticas, com fechamento das montadoras e retorno às exportações agrícolas.",
+   "Plano Real, privatizações amplas e controle da inflação nos anos 1990, com privatizações amplas e estabilização monetária após décadas de inflação alta.",
+   "Estado Novo, censura pelo DIP e Carta de 1937, com censura pelo DIP, fechamento do Congresso e Carta autoritária de 1937."
+  ],
+  "a": 0,
+  "e": "JK prometeu '50 anos em 5', atraiu montadoras e construiu Brasília (inaugurada em 1960). Plano Real é de 1994; Estado Novo é varguista — trocas cronológicas típicas de prova."
+ },
+ {
+  "s": "hist",
+  "t": "Jango e golpe de 1964",
+  "q": "As Reformas de Base propostas por João Goulart incluíam temas como reforma agrária, tributária e eleitoral, e sua crise culminou:",
+  "o": [
+   "Na proclamação da República e na Constituição de 1891, encerrando a monarquia e instalando um governo provisório republicano no Rio de Janeiro.",
+   "Na Revolução de 1930 e na ascensão de Getúlio Vargas, rompendo a política café com leite e levando Getúlio Vargas ao poder nacional.",
+   "No golpe civil-militar de 1964, em contexto de polarização, temor anticomunista de setores conservadores e apoio de parte das Forças Armadas e de elites civis.",
+   "Na redemocratização com a eleição indireta de Tancredo Neves em 1985, após a campanha das Diretas Já e a mobilização popular pela redemocratização do país.",
+   "Na abolição da escravidão e queda da monarquia, com libertação dos escravizados e perda de apoio dos fazendeiros à monarquia brasileira."
+  ],
+  "a": 2,
+  "e": "Jango foi deposto em 31/3-1/4/1964. A armadilha desloca o episódio para outros marcos de ruptura (1889, 1930, 1985), todos com atores e contextos distintos."
+ },
+ {
+  "s": "hist",
+  "t": "Ditadura e AI-5",
+  "q": "O Ato Institucional nº 5 (1968) representou:",
+  "o": [
+   "Abertura política ampla, anistia geral e eleições diretas para presidente, com anistia ampla e retorno imediato das eleições presidenciais diretas no país.",
+   "Criação da CLT e do Ministério do Trabalho, consolidando direitos trabalhistas urbanos e controle estatal sobre os sindicatos brasileiros.",
+   "Promulgação da Constituição cidadã de 1988, ampliando direitos civis, políticos e sociais após o fim do regime militar.",
+   "Fim da censura e legalização imediata de todos os partidos, com legalização imediata dos partidos e liberdade plena de imprensa e reunião.",
+   "Endurecimento do regime militar, com fechamento do Congresso, cassações, suspensão de garantias e ampliação da repressão."
+  ],
+  "a": 4,
+  "e": "O AI-5, no governo Costa e Silva, inaugurou os 'anos de chumbo'. Abertura lenta e gradual é do governo Geisel (a partir de 1974); anistia é de 1979."
+ },
+ {
+  "s": "hist",
+  "t": "Milagre econômico",
+  "q": "O chamado milagre econômico (1968-1973) combinou:",
+  "o": [
+   "Distribuição ampla de renda, reforma agrária nacional e queda da dívida externa, com reforma agrária nacional e redução consistente do endividamento externo brasileiro.",
+   "Crescimento elevado do PIB, expansão industrial e de obras, com arrocho salarial, concentração de renda e crescente endividamento externo.",
+   "Hiperinflação controlada pelo Plano Real e privatização da Petrobras, com estabilização monetária e venda de empresas estatais ao capital privado nacional.",
+   "Colapso imediato da indústria e retorno ao padrão-ouro, com retorno ao padrão-ouro e paralisação das grandes obras de infraestrutura.",
+   "Crescimento baseado apenas no açúcar do Recôncavo colonial, concentrado nos engenhos do Recôncavo e nas exportações baianas de açúcar."
+  ],
+  "a": 1,
+  "e": "O crescimento foi real, mas socialmente concentrador e financiado também por empréstimos externos, cuja conta pesou após os choques do petróleo. A armadilha confunde crescimento com desenvolvimento equitativo."
+ },
+ {
+  "s": "hist",
+  "t": "Redemocratização",
+  "q": "A transição democrática brasileira dos anos 1980 teve como marcos:",
+  "o": [
+   "AI-5, fechamento do Congresso e cassação de mandatos, com cassações de mandatos e suspensão de garantias constitucionais dos cidadãos brasileiros.",
+   "Revolução de 1930, Governo Provisório e Constituição de 1934, com Governo Provisório, Ministério do Trabalho e nova Constituição de direitos sociais.",
+   "Proclamação da República, Constituição de 1891 e política dos governadores, com federalismo, presidencialismo e política dos governadores das oligarquias estaduais.",
+   "Campanha das Diretas Já (1984), eleição indireta de Tancredo Neves (1985) e Constituição de 1988, que ampliou direitos civis, políticos e sociais.",
+   "Plano de Metas, Brasília e industrialização automobilística, com Plano de Metas, montadoras estrangeiras e inauguração da nova capital federal."
+  ],
+  "a": 3,
+  "e": "Apesar da derrota da emenda Dante de Oliveira, a mobilização pelas Diretas pressionou a abertura; Tancredo venceu no Colégio Eleitoral, mas morreu antes da posse, assumindo Sarney. A Carta de 1988 consolidou a redemocratização."
+ },
+ {
+  "s": "hist",
+  "t": "Quilombos e resistência negra",
+  "q": "Sobre a resistência de pessoas escravizadas no Brasil colonial e imperial, é correto afirmar que:",
+  "o": [
+   "Assumiu formas variadas — fugas, quilombos, revoltas, negociações, preservação cultural e religiosa —, e não apenas rebeliões armadas.",
+   "Limitou-se a pedidos formais ao imperador, sem fugas nem formações quilombolas, sem fugas, quilombos ou preservação de práticas culturais e religiosas africanas.",
+   "Ocorreu somente na Bahia, inexistindo quilombos em outras regiões, inexistindo quilombos, fugas e revoltas de escravizados nas demais províncias brasileiras.",
+   "Foi encerrada pela Lei Eusébio de Queirós, que libertou todos os escravizados em 1850, libertando todos os escravizados e encerrando legalmente o regime escravista brasileiro.",
+   "Contou sempre com apoio dos senhores de engenho contra a Coroa portuguesa, em aliança permanente com proprietários de engenho contra autoridades coloniais portuguesas."
+  ],
+  "a": 0,
+  "e": "Palmares é o exemplo mais conhecido, mas houve quilombos e resistências cotidianas em todo o país. A Lei de 1850 proibiu o tráfico transatlântico, não aboliu a escravidão — distinção clássica de prova."
+ },
+ {
+  "s": "hist",
+  "t": "Primeiro Reinado e abdicação",
+  "q": "A abdicação de D. Pedro I, em 1831, relaciona-se a:",
+  "o": [
+   "Assinatura da Lei Áurea e perda de apoio dos fazendeiros escravistas, com perda de apoio dos fazendeiros escravistas após a libertação sem indenização estatal.",
+   "Golpe militar que instaurou a ditadura em 1964, com fechamento do Congresso, cassações e ampliação da repressão aos opositores políticos.",
+   "Crise política com liberais, impopularidade após a Guerra da Cisplatina e a Noite das Garrafadas, e temor de restauração absolutista.",
+   "Campanha das Diretas Já e Constituição de 1988, com mobilização popular por eleições diretas e promulgação de nova Constituição democrática.",
+   "Descoberta de petróleo em Lobato e criação da Petrobras, com exploração petrolífera no Recôncavo e criação de estatal para o setor energético."
+  ],
+  "a": 2,
+  "e": "D. Pedro I abdicou em 7/4/1831 em favor do filho menor, abrindo a Regência. A armadilha atribui a abdicação a causas da queda da monarquia (1889) ou de períodos republicanos."
+ },
+ {
+  "s": "hist",
+  "t": "Conjuração Baiana: repressão",
+  "q": "A repressão à Conjuração Baiana (1798) evidenciou o caráter seletivo da justiça colonial porque:",
+  "o": [
+   "Todos os envolvidos, independentemente de cor e posição, receberam exatamente a mesma pena, independentemente de cor, origem social ou participação atribuída na conspiração baiana.",
+   "Nenhum participante foi punido, pois o movimento venceu e proclamou a independência da Bahia, pois o movimento venceu as autoridades coloniais e governou Salvador por anos.",
+   "Apenas senhores de engenho brancos foram executados, e os artesãos foram anistiados, enquanto artesãos e soldados pobres foram anistiados pelas autoridades coloniais portuguesas.",
+   "A repressão foi conduzida pela República, com base na Constituição de 1891, com base em garantias constitucionais republicanas e julgamento por tribunal do júri.",
+   "Quatro líderes populares negros e pardos foram enforcados e esquartejados, enquanto participantes de maior posição social receberam penas mais brandas ou foram absolvidos."
+  ],
+  "a": 4,
+  "e": "João de Deus, Lucas Dantas, Manuel Faustino e Luís Gonzaga das Virgens foram executados em 1799. A desigualdade das penas revela hierarquia racial e social da ordem escravista colonial."
+ },
+ {
+  "s": "hist",
+  "t": "Cronologia baiana",
+  "q": "Assinale a ordem cronológica correta de acontecimentos ligados à Bahia:",
+  "o": [
+   "Conjuração Baiana (1798) — fundação de Salvador (1549) — Canudos (1896-97) — Malês (1835) — 2 de Julho (1823), começando pela conspiração popular e terminando na independência baiana.",
+   "Fundação de Salvador (1549) — Conjuração Baiana (1798) — expulsão dos portugueses de Salvador (1823) — Revolta dos Malês (1835) — Canudos (1896-97).",
+   "Malês (1835) — Conjuração Baiana (1798) — fundação de Salvador (1549) — Canudos (1896-97) — 2 de Julho (1823), começando pela revolta africana e terminando na independência baiana.",
+   "2 de Julho (1823) — fundação de Salvador (1549) — Malês (1835) — Conjuração Baiana (1798) — Canudos (1896-97), começando pela independência e terminando na fundação de Salvador.",
+   "Canudos (1896-97) — Malês (1835) — 2 de Julho (1823) — Conjuração Baiana (1798) — fundação de Salvador (1549), começando pela guerra sertaneja e terminando na fundação de Salvador."
+  ],
+  "a": 1,
+  "e": "A sequência ancora cinco marcos baianos: capital colonial, conspiração popular, independência, revolta africana e guerra sertaneja republicana. As alternativas embaralham séculos para testar cronologia fina."
+ },
+ {
+  "s": "hist",
+  "t": "Era Vargas e Bahia / trabalho",
+  "q": "A legislação trabalhista da Era Vargas deve ser interpretada como:",
+  "o": [
+   "Universalização imediata de direitos a rurais, domésticos e informais desde 1930, incluindo rurais, domésticos e informais desde o início do governo Vargas.",
+   "Simples retorno ao coronelismo, sem nenhum direito trabalhista reconhecido, sem reconhecimento legal de férias, jornada limitada ou salário mínimo nacional.",
+   "Abolição do trabalho assalariado e implantação do socialismo, com estatização dos meios de produção e extinção do trabalho assalariado urbano.",
+   "Avanço de direitos para trabalhadores urbanos formais, mas com exclusão inicial de trabalhadores rurais e domésticos e com controle estatal sobre sindicatos.",
+   "Medida exclusiva da Bahia, sem validade nacional, restrita aos trabalhadores baianos e sem aplicação nas demais unidades federativas."
+  ],
+  "a": 3,
+  "e": "CLT (1943) protegeu sobretudo o trabalhador urbano com carteira; rurais só foram incluídos de forma ampla décadas depois. A armadilha é tratar direito trabalhista varguista como universal desde a origem."
+ },
+ {
+  "s": "hist",
+  "t": "República e federalismo",
+  "q": "A Constituição de 1891, primeira republicana, estabeleceu:",
+  "o": [
+   "Federalismo, presidencialismo, separação entre Igreja e Estado e voto masculino alfabetizado, mantendo exclusões como a das mulheres e dos analfabetos.",
+   "Monarquia constitucional com Poder Moderador e voto censitário, com Poder Moderador do imperador e voto censitário dos proprietários de terras.",
+   "Voto feminino obrigatório, Justiça Eleitoral e direitos trabalhistas consolidados, com Justiça Eleitoral, voto secreto e direitos trabalhistas consolidados em lei nacional.",
+   "Estado Novo autoritário com Congresso fechado, com Congresso fechado, censura à imprensa e propaganda oficial pelo DIP.",
+   "Parlamentarismo monárquico e religião oficial católica, com religião oficial católica e ministros responsáveis perante o Parlamento imperial."
+  ],
+  "a": 0,
+  "e": "1891 descentralizou poder para os estados e separou Igreja e Estado, mas a cidadania política permaneceu restrita. Voto feminino e Justiça Eleitoral são de 1932/1934."
+ },
+ {
+  "s": "hist",
+  "t": "Comparação Malês, Sabinada e Canudos",
+  "q": "Considere as afirmações: I. Malês e Sabinada ocorreram em Salvador na década de 1830, mas com bases sociais e objetivos distintos. II. Canudos ocorreu já na República e foi destruído por expedições do Exército. III. Os três movimentos venceram e impuseram seus projetos ao Estado brasileiro. Está correto o que se afirma em:",
+  "o": [
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I e II, apenas.",
+   "I, II e III.",
+   "II, apenas."
+  ],
+  "a": 2,
+  "e": "Malês (1835) e Sabinada (1837-38) são regenciais e urbanos, porém diferentes; Canudos (1896-97) é republicano e sertanejo. Todos foram derrotados militarmente — a afirmação III é a armadilha."
+ },
+ {
+  "s": "geo",
+  "t": "Semiárido e caatinga",
+  "q": "Sobre o semiárido nordestino e a caatinga, assinale a alternativa correta:",
+  "o": [
+   "Caatinga é uma floresta equatorial sempre verde, típica de chuvas abundantes o ano todo, com chuvas regulares durante todo o ano e rios perenes caudalosos em toda a região sertaneja.",
+   "O semiárido brasileiro corresponde exatamente a todo o território da Bahia, sem áreas úmidas no litoral, sem litoral úmido, cerrado ocidental ou áreas serranas de clima mais ameno no estado.",
+   "A caatinga ocorre naturalmente apenas no litoral baiano, enquanto o sertão é coberto por mata atlântica densa, enquanto o interior sertanejo mantém floresta densa e úmida durante todo o ano.",
+   "Semiárido significa ausência total de rios e impossibilidade de agricultura irrigada em qualquer ponto, inviabilizando reservatórios, poços e perímetros irrigados em qualquer município sertanejo.",
+   "A caatinga é vegetação adaptada à escassez e irregularidade das chuvas, com plantas caducifólias e xerófilas; o semiárido é definido por critérios climáticos e de risco de seca, não apenas pela presença de cactos."
+  ],
+  "a": 4,
+  "e": "No semiárido chove pouco e de forma irregular, com rios intermitentes em muitas áreas; a caatinga perde folhas na seca para economizar água. A Bahia também tem litoral úmido, cerrado no oeste e áreas de altitude mais frescas."
+ },
+ {
+  "s": "geo",
+  "t": "Massas de ar e climas da Bahia",
+  "q": "No litoral baiano, as chuvas mais frequentes no outono-inverno relacionam-se, em grande parte, a:",
+  "o": [
+   "Massa equatorial continental seca, que impede qualquer precipitação no litoral, impedindo a formação de nuvens e a ocorrência de chuvas no litoral baiano.",
+   "Avanço de frentes frias associadas à massa polar atlântica, que encontra ar quente e úmido tropical, favorecendo instabilidade e chuva.",
+   "Ausência permanente de massas de ar sobre o Atlântico Sul, sem circulação atmosférica capaz de transportar umidade do oceano para o continente.",
+   "Massa tropical continental, quente e seca, como única responsável por chuvas intensas e contínuas, produzindo chuvas contínuas e volumosas ao encontrar o ar úmido do litoral.",
+   "Corrente fria de Humboldt, que banha diretamente o litoral de Salvador, resfriando as águas costeiras e reduzindo a evaporação sobre o Atlântico tropical."
+  ],
+  "a": 1,
+  "e": "A mPa, ao avançar, forma frentes que atingem o litoral leste; já o interior semiárido depende sobretudo da Zona de Convergência Intertropical no verão-outono. Humboldt atua no Pacífico sul-americano, não na Bahia."
+ },
+ {
+  "s": "geo",
+  "t": "Rio São Francisco",
+  "q": "Sobre o rio São Francisco, é correto afirmar que:",
+  "o": [
+   "Nasce na Chapada Diamantina e deságua na Baía de Todos-os-Santos, em Salvador, atravessando o Recôncavo e servindo de via de escoamento para engenhos de açúcar coloniais.",
+   "É um rio totalmente intermitente, sem barragens nem aproveitamento hidrelétrico, secando completamente na estação seca e inviabilizando navegação, irrigação e geração hidrelétrica.",
+   "Corre apenas pelo litoral baiano, sem atravessar áreas de caatinga, banhando apenas municípios costeiros de mata atlântica e restingas do litoral baiano.",
+   "Nasce em Minas Gerais, na Serra da Canastra, atravessa a Bahia e deságua no Atlântico entre Alagoas e Sergipe, sendo estratégico para energia, irrigação e abastecimento no semiárido.",
+   "Sua foz fica no Pará, junto à foz do Amazonas, após atravessar a Amazônia e receber afluentes de regime equatorial e grande vazão."
+  ],
+  "a": 3,
+  "e": "O 'Velho Chico' é perene e atravessa o sertão; Sobradinho, Paulo Afonso e Xingó ilustram seu uso energético. A armadilha o confunde com rios baianos como Paraguaçu, que nasce na Chapada Diamantina."
+ },
+ {
+  "s": "geo",
+  "t": "Hidrelétricas do São Francisco",
+  "q": "Sobradinho, Itaparica (Luiz Gonzaga), Paulo Afonso e Xingó têm em comum:",
+  "o": [
+   "Serem aproveitamentos hidrelétricos do rio São Francisco, com impactos positivos de geração e regulação, mas também deslocamentos populacionais e alterações ambientais e na pesca.",
+   "Serem usinas nucleares instaladas no litoral baiano, instaladas para gerar energia a partir de fissão nuclear junto ao litoral de Salvador.",
+   "Localizarem-se todas no rio Paraguaçu, na Chapada Diamantina, represando nascentes da Chapada Diamantina para abastecer municípios do Recôncavo baiano.",
+   "Gerarem energia exclusivamente a partir de ventos do sertão baiano, aproveitando ventos constantes das serras sertanejas para girar turbinas eólicas de grande porte.",
+   "Terem sido construídas no período colonial para mover engenhos de açúcar, movendo moendas de engenhos de açúcar e trapiches do Recôncavo durante o período colonial."
+  ],
+  "a": 0,
+  "e": "As barragens do São Francisco geram energia e regulam vazões, mas inundaram áreas e afetaram comunidades ribeirinhas. Não são eólicas nem nucleares — matrizes distintas na Bahia e no Brasil."
+ },
+ {
+  "s": "geo",
+  "t": "Transposição do São Francisco",
+  "q": "A transposição do São Francisco deve ser compreendida como:",
+  "o": [
+   "Desvio completo do rio para o Sudeste, encerrando seu curso natural até o Atlântico, encerrando seu curso natural e deixando sem água municípios ribeirinhos do submédio São Francisco.",
+   "Projeto colonial português concluído no século XVIII, executado com mão de obra escravizada para abastecer engenhos e vilas do sertão nordestino.",
+   "Obra de transferência de águas para bacias do Nordeste setentrional, voltada ao abastecimento e à segurança hídrica, com debates sobre custos e impactos.",
+   "Obra que eliminou definitivamente a seca e a necessidade de gestão hídrica no semiárido, dispensando gestão, manutenção e distribuição local da água aos municípios beneficiados pelo projeto.",
+   "Canal que liga o São Francisco diretamente ao Amazonas por via navegável contínua, permitindo navegação contínua entre o Nordeste e a Amazônia por canais artificiais interligados."
+  ],
+  "a": 2,
+  "e": "Os eixos Norte e Leste levam parte da vazão a estados como Ceará, Pernambuco, Paraíba e Rio Grande do Norte. A armadilha exagera: não é desvio total nem solução mágica sem gestão, manutenção e distribuição local."
+ },
+ {
+  "s": "geo",
+  "t": "Recôncavo Baiano",
+  "q": "O Recôncavo Baiano caracteriza-se historicamente por:",
+  "o": [
+   "Região de cerrado do extremo oeste, dominada por soja e algodão mecanizados, com latossolos corrigidos por calagem e produção mecanizada de soja, milho e algodão.",
+   "Área serrana da Chapada Diamantina, voltada à mineração de diamantes no século XIX, com garimpos de diamantes, serras elevadas e nascentes de rios do interior baiano.",
+   "Trecho do semiárido cortado apenas por rios intermitentes, sem acesso ao mar, sem porto marítimo e dependente exclusivamente de rios temporários para abastecimento humano.",
+   "Zona de manguezal sem ocupação histórica nem importância portuária, sem engenhos, povoamento colonial ou função comercial na formação histórica da Bahia.",
+   "Área em torno da Baía de Todos-os-Santos, com solos de massapê, engenhos de açúcar, Salvador como porto e, depois, indústria e petróleo no entorno."
+  ],
+  "a": 4,
+  "e": "Recôncavo, massapê e açúcar formam o núcleo colonial baiano; no século XX somaram-se petróleo e indústria. Cerrado do oeste e Chapada são outras unidades regionais da Bahia."
+ },
+ {
+  "s": "geo",
+  "t": "Chapada Diamantina",
+  "q": "A Chapada Diamantina destaca-se por:",
+  "o": [
+   "Planície costeira de restinga, sem elevações, ocupada por manguezais, ocupada por manguezais e restingas, sem serras, cânions ou nascentes de rios interiores.",
+   "Relevo de planalto com serras, nascentes de rios como o Paraguaçu, histórico garimpo de diamantes em Lençóis e Mucugê e atual importância turística e de conservação.",
+   "Depressão abaixo do nível do mar, onde nasce o rio São Francisco, onde o São Francisco nasce e corre para o Atlântico entre Alagoas e Sergipe.",
+   "Área exclusivamente de caatinga plana, sem nascentes relevantes para a Bahia, sem campos rupestres, matas de altitude ou divisores de águas do interior baiano.",
+   "Região portuária da Baía de Todos-os-Santos, sede do Polo de Camaçari, concentrando indústria petroquímica, porto de Aratu e refinaria de petróleo do Recôncavo."
+  ],
+  "a": 1,
+  "e": "A Chapada é divisor de águas e área de nascentes; o diamante atraiu garimpeiros no século XIX. A armadilha a confunde com litoral e Recôncavo, ambientes opostos em relevo e função."
+ },
+ {
+  "s": "geo",
+  "t": "Clima de altitude",
+  "q": "Localidades baianas de maior altitude, como áreas da Chapada Diamantina, tendem a apresentar temperaturas mais amenas que o sertão baixo principalmente porque:",
+  "o": [
+   "A latitude da Chapada é polar, próxima ao Círculo Polar Antártico, recebendo radiação solar equivalente à das regiões polares durante todo o ano.",
+   "A corrente fria de Humboldt resfria diretamente o interior baiano, resfriando serras e planaltos do interior baiano a partir do oceano Pacífico.",
+   "A caatinga produz neve permanente nas serras baianas, mantendo neve permanente nos cumes mais elevados da Chapada Diamantina baiana.",
+   "A temperatura do ar diminui, em geral, com o aumento da altitude, devido à menor pressão e expansão do ar.",
+   "O fuso horário diferente reduz a incidência solar local, reduzindo as horas de insolação e a radiação recebida pelas áreas serranas."
+  ],
+  "a": 3,
+  "e": "É o efeito da altitude sobre a temperatura, somado a vegetação e umidade locais. Latitude tropical explica calor geral; altitude modera — distinção central para climas baianos."
+ },
+ {
+  "s": "geo",
+  "t": "Massas de ar no Brasil",
+  "q": "Associe corretamente massa de ar e característica predominante:",
+  "o": [
+   "mEc — quente e úmida, formada sobre a Amazônia; mPa — fria, originária de altas latitudes do Atlântico Sul; mTc — quente e seca, ligada ao interior do continente.",
+   "mEc — fria e seca, vinda do Polo Sul; mPa — quente e úmida, formada na Amazônia; mTc — fria e úmida, vinda do oceano, com origens invertidas entre as massas.",
+   "mTa — fria e seca, responsável pela friagem amazônica; mEa — quente e seca do Chaco, provocando friagem na Amazônia e chuvas intensas no Centro-Oeste durante o verão.",
+   "Todas as massas de ar que atuam no Brasil são frias e úmidas durante todo o ano, sem variação sazonal de temperatura, umidade ou origem geográfica sobre o território brasileiro.",
+   "mPa é quente e seca e explica as chuvas de verão no Centro-Oeste, transportando umidade amazônica para o Centro-Oeste e o Sudeste durante o verão brasileiro."
+  ],
+  "a": 0,
+  "e": "A mEc traz umidade amazônica; a mPa provoca queda de temperatura e frentes; a mTc é quente e seca. Trocar origem e umidade é a armadilha clássica de climatologia."
+ },
+ {
+  "s": "geo",
+  "t": "El Niño e Nordeste",
+  "q": "Em anos de El Niño forte, tende-se a observar no Nordeste setentrional e em parte do semiárido:",
+  "o": [
+   "Chuvas sempre acima da média e fim garantido da seca no sertão, com recarga garantida de reservatórios e rios intermitentes em todo o sertão nordestino.",
+   "Congelamento dos rios intermitentes da caatinga, com temperaturas negativas prolongadas sobre a caatinga e os reservatórios do semiárido.",
+   "Maior risco de chuvas abaixo da média e agravamento de secas, embora o fenômeno não explique sozinho toda variabilidade climática regional.",
+   "Aumento automático da vazão do São Francisco em todos os trechos, elevando vazões em todos os trechos e eliminando conflitos pelo uso da água.",
+   "Deslocamento do fuso horário baiano em uma hora, alterando a hora oficial baiana em relação aos demais estados do Nordeste brasileiro."
+  ],
+  "a": 2,
+  "e": "O El Niño altera a circulação atmosférica e frequentemente reduz chuvas no norte do Nordeste; La Niña tende ao efeito oposto, sem determinismo absoluto. A armadilha transforma tendência em certeza."
+ },
+ {
+  "s": "geo",
+  "t": "Vegetações da Bahia",
+  "q": "A distribuição vegetal baiana está corretamente descrita em:",
+  "o": [
+   "Caatinga em todo o litoral, mata atlântica em todo o sertão e cerrado apenas em Salvador, com domínios vegetais invertidos entre litoral úmido, sertão semiárido e capital baiana.",
+   "Floresta equatorial amazônica dominando o oeste baiano e caatinga na Baía de Todos-os-Santos, com floresta equatorial no oeste agrícola e caatinga nas margens da baía de Salvador.",
+   "Ausência de cerrado na Bahia, pois ele ocorre somente no Sul do Brasil, restrito ao Sul e ao Centro-Oeste, sem ocorrência nas áreas planas do oeste baiano.",
+   "Manguezal nas serras da Chapada e campos rupestres nas praias de Salvador, com formações costeiras nas serras interiores e vegetação de altitude nas praias soteropolitanas.",
+   "Mata atlântica e restinga/manguezal no litoral úmido; caatinga no sertão semiárido; cerrado no oeste; formações de altitude e campos rupestres na Chapada."
+  ],
+  "a": 4,
+  "e": "A Bahia é um mosaico: litoral úmido, sertão seco, oeste de cerrado a

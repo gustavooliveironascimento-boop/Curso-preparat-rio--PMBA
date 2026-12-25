@@ -1,99 +1,520 @@
-fico ilícito de entorpecentes e drogas afins, terrorismo e crimes hediondos: inafiançáveis e insuscetíveis de graça ou anistia."],
-      ["Validade do concurso público (CF, art. 37, III)","Até 2 anos, prorrogável uma única vez por igual período."],
-      ["DUDH — ano e número de artigos","Declaração Universal dos Direitos Humanos: adotada em 1948, com 30 artigos."],
-      ["Convenção Americana — outro nome","Pacto de São José da Costa Rica (1969). Edital cobra os arts. 1º ao 32."],
-      ["Convenção Americana, art. 4º — direito à vida","Protegido pela lei e, em geral, desde o momento da concepção."],
-      ["Declaração de Pequim — ano e evento","1995, na Quarta Conferência Mundial sobre as Mulheres: Ação para Igualdade, Desenvolvimento e Paz."],
-      ["CPM — deserção (art. 187)","Ausentar-se o militar, sem licença, por mais de 8 dias."],
-      ["CPM — desacato a superior","Art. 298: desacatar superior, ofendendo-lhe a dignidade ou o decoro. Caiu nas provas de 2017, 2020 e 2023."],
-      ["CPM — prevaricação (art. 319)","Retardar ou deixar de praticar, indevidamente, ato de ofício, para satisfazer interesse ou sentimento pessoal."],
-      ["CPM — peculato culposo (art. 303, § 3º)","Concorrer culposamente para o crime de outrem. Reparado o dano antes da sentença irrecorrível, extingue-se a punibilidade."],
-      ["CP — arrependimento posterior (art. 16)","Crime sem violência ou grave ameaça + reparação do dano até o RECEBIMENTO da denúncia ou queixa = pena reduzida de 1 a 2/3."],
-      ["CP — tentativa (art. 14, II)","Iniciada a execução, o crime não se consuma por circunstâncias alheias à vontade do agente. Pena reduzida de 1 a 2/3."],
-      ["CP — corrupção ativa × passiva","Ativa (art. 333): particular oferece/promete vantagem. Passiva (art. 317): funcionário solicita/recebe ou aceita promessa."],
-      ["Lei de Tortura — regime inicial","Lei 9.455/1997, art. 1º, § 7º: o condenado por tortura inicia o cumprimento da pena em regime FECHADO. Pena-base: reclusão de 2 a 8 anos."],
-      ["Homicídio simples — pena","CP, art. 121, caput: reclusão de 6 a 20 anos. Homicídio qualificado: 12 a 30 anos."],
-      ["Importunação sexual × assédio sexual","Importunação (215-A): ato libidinoso sem anuência. Assédio (216-A): constranger para obter vantagem sexual usando superioridade hierárquica ou ascendência."],
-      ["Maria da Penha — 5 formas de violência (art. 7º)","Física, psicológica, sexual, patrimonial e moral."],
-      ["Estatuto da Igualdade Racial, art. 11","É obrigatório o estudo da história geral da África e da história da população negra no Brasil no ensino fundamental e médio, público e privado."],
-      ["Injúria racial (Lei 14.532/2023)","Equiparada ao crime de racismo: inafiançável e imprescritível, com pena de reclusão de 2 a 5 anos."],
-      ["Estatuto dos PMs da Bahia — base institucional","Lei 7.990/2001: a hierarquia e a disciplina são a base institucional da Polícia Militar da Bahia."],
-      ["Poder de polícia — conceito","Atividade que limita ou disciplina direito, interesse ou liberdade, regulando ato ou abstenção de fato, em razão de interesse público (CTN, art. 78)."],
-      ["Abuso de poder — modalidades","Excesso de poder (fora dos limites da competência) e desvio de finalidade (fim diverso do previsto em lei)."],
-      ["Crase — três casos que sempre caem","Hora determinada (à 1h), \"a Bahia\" (admite artigo) e casa/terra determinadas (à casa do vizinho)."],
-      ["Voz passiva analítica — como montar","Objeto vira sujeito + verbo ser no mesmo tempo + particípio. \"Prenderam o suspeito\" → \"O suspeito foi preso\"."],
-      ["PA — termo geral","aₙ = a₁ + (n − 1) × r. Soma: Sₙ = (a₁ + aₙ) × n ÷ 2."],
-      ["PG — termo geral","aₙ = a₁ × qⁿ⁻¹."],
-      ["Área do trapézio","A = (base maior + base menor) × altura ÷ 2."],
-      ["Volume do cilindro","V = π × r² × h."],
-      ["Soma das raízes — equação do 2º grau","Soma = −b/a; Produto = c/a."],
-      ["Excel/Calc — dois-pontos × ponto e vírgula","Dois-pontos = intervalo (A1:A5). Ponto e vírgula = separa argumentos ou células isoladas (A1;A5)."],
-      ["Linux — criar pasta","mkdir. No Windows (prompt), o equivalente é md."],
-      ["Windows — ver o endereço IP","Comando ipconfig no prompt de comando. Gerenciador de Tarefas: Ctrl + Shift + Esc."],
-      ["CF, art. 5º, XI — casa inviolável","Ninguém penetra sem consentimento do morador, salvo flagrante delito, desastre, prestar socorro ou, durante o dia, por determinação judicial."],
-      ["CF, art. 5º, IV — manifestação do pensamento","É livre, sendo VEDADO o anonimato."],
-      ["Habeas corpus — quando cabe","Sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação na liberdade de locomoção, por ilegalidade ou abuso de poder (CF, art. 5º, LXVIII)."],
-      ["DUDH, art. 3º","Todo ser humano tem direito à vida, à liberdade e à segurança pessoal."],
-      ["Convenção Americana, art. 5º — integridade","Ninguém deve ser submetido a tortura nem a penas ou tratos cruéis, desumanos ou degradantes; processados ficam separados dos condenados."],
-      ["PIDESC, art. 13 — educação","Ensino primário obrigatório e acessível gratuitamente a todos; ensino secundário generalizado e progressivamente gratuito."],
-      ["CPM — abandono de posto (art. 195)","Abandonar, sem ordem superior, o posto ou lugar de serviço, antes de ser substituído."],
-      ["CPM — embriaguez em serviço (art. 202)","Detenção de 6 meses a 2 anos para o militar que se embriaga em serviço ou se apresenta embriagado para prestá-lo."],
-      ["CPM — dormir em serviço (art. 203)","Detenção de 3 meses a 1 ano."],
-      ["CPM — motim (art. 149)","Reunirem-se militares agindo contra ordem de superior, recusando obediência ou resistindo com violência. Com armamento, vira revolta."],
-      ["CP — concussão (art. 316)","Funcionário público EXIGE vantagem indevida em razão da função. Não confunda: corrupção passiva é solicitar/receber."],
-      ["CP — peculato comum (art. 312)","Apropriar-se ou desviar, em proveito próprio ou alheio, de dinheiro ou bem de que tem a posse em razão do cargo."],
-      ["Perseguição / stalking (CP, art. 147-A)","Perseguir alguém reiteradamente, ameaçando sua integridade ou restringindo sua locomoção: reclusão de 6 meses a 2 anos e multa."],
-      ["Feminicídio (CP, art. 121-A)","Matar mulher por razões da condição do sexo feminino: crime autônomo desde a Lei 14.994/2024, pena de reclusão de 20 a 40 anos."],
-      ["Maria da Penha — âmbitos (art. 5º)","Unidade doméstica, família e qualquer relação íntima de afeto, independentemente de coabitação."],
-      ["20 de novembro — feriado nacional","Dia Nacional de Zumbi e da Consciência Negra: feriado em todo o país desde a Lei nº 14.759/2023."],
-      ["Sabinada — resumo em 1 linha","Salvador, 1837–1838: república provisória na Bahia até a maioridade de D. Pedro II, liderada por Francisco Sabino."],
-      ["Revolta dos Malês — resumo em 1 linha","Salvador, 1835: maior revolta urbana de escravizados do Brasil, liderada por africanos muçulmanos (malês)."],
-      ["2 de Julho de 1823","Independência da Bahia: expulsão definitiva das tropas portuguesas de Salvador."],
-      ["Matriz energética × matriz elétrica","Energética total: lidera petróleo e derivados. Elétrica: lidera a hidrelétrica. Pegadinha clássica da FCC."],
-      ["Referência absoluta em planilha","$A$1: o cifrão trava linha e coluna ao copiar a fórmula. Sem cifrão, a referência é relativa e se desloca."],
-      ["Função SE no Excel/Calc","=SE(teste; valor_se_verdadeiro; valor_se_falso). Ex.: =SE(A1>=60;\"Aprovado\";\"Reprovado\")."],
-      ["Phishing — o que é","Fraude que imita bancos, empresas ou órgãos para roubar senhas e dados. Defesa: conferir remetente e endereço real, desconfiar de urgência."],
-      ["Soma dos termos de uma PA","Sₙ = (a₁ + aₙ) × n ÷ 2."],
-      ["Probabilidade — regra de ouro","Casos favoráveis ÷ casos possíveis. Em dois dados, o total de resultados é 36."],
-      ["LibreOffice — formatos padrão","Texto .odt, planilha .ods, apresentação .odp."],
-      ["Crase proibida — memorize","Nunca há crase antes de verbo, de pronome pessoal (a ela, a mim), de palavra masculina e de numeral cardinal isolado."],
-      ["Habeas data — objeto","Conhecer e retificar dados pessoais em registros/bancos de dados de entidades governamentais ou de caráter público (CF, art. 5º, LXXII)."],
-      ["PEC — quórum de aprovação","Dois turnos em cada Casa do Congresso e 3/5 dos votos dos membros (CF, art. 60, § 2º)."],
-      ["CF, art. 144, § 6º","PMs e CBMs: forças auxiliares e reserva do Exército, subordinados aos governadores dos Estados, do DF e dos Territórios."],
-      ["Convenção Americana, art. 22 — circulação","Toda pessoa que se ache legalmente no território de um Estado tem direito de circular nele e de nele residir, com as restrições legais."],
-      ["PIDESC, art. 6º","Direito ao trabalho: oportunidade de ganhar a vida mediante trabalho livremente escolhido ou aceito."],
-      ["Anulação × revogação (Súmula 473 STF)","Anulação: ilegalidade, efeitos retroativos (ex tunc). Revogação: conveniência/oportunidade, efeitos futuros (ex nunc), respeitados os direitos adquiridos."],
-      ["Responsabilidade do Estado (CF, art. 37, § 6º)","Objetiva: o Estado responde pelos danos de seus agentes independentemente de culpa, com regresso contra o agente em caso de dolo ou culpa."],
-      ["Legítima defesa (CP, art. 25)","Repelir, usando moderadamente dos meios necessários, injusta agressão atual ou iminente a direito próprio ou de terceiro."],
-      ["Estado de necessidade (CP, art. 24)","Salvar de perigo atual, não provocado pela vontade do agente, direito próprio ou alheio cujo sacrifício não era razoável exigir-se."],
-      ["Estelionato (CP, art. 171)","Obter vantagem ilícita em prejuízo alheio, induzindo ou mantendo alguém em erro por artifício, ardil ou meio fraudulento."],
-      ["Juros simples — fórmula","J = C × i × t. Montante: M = C + J."],
-      ["Volume do cone","V = (π × r² × h) ÷ 3 — um terço do cilindro de mesma base e altura."],
-      ["Área do círculo","A = π × r². Comprimento da circunferência: C = 2 × π × r."],
-      ["PROCV em planilhas","Procura um valor na primeira coluna de uma tabela e retorna o valor de outra coluna na mesma linha (procura vertical)."],
-      ["Ctrl + Shift + T","Reabre a última guia fechada no navegador. Janela anônima no Chrome: Ctrl + Shift + N."],
-      ["RAM × HD/SSD","RAM é volátil (apaga ao desligar) e guarda o que está em uso. HD/SSD guarda de forma permanente."],
-      ["Canudos — líder e anos","Antônio Conselheiro, 1896–1897: arraial de Belo Monte destruído pela 4ª expedição do Exército."],
-      ["Rio Paraguaçu","Maior rio totalmente baiano: nasce na Chapada Diamantina e deságua na Baía de Todos-os-Santos."],
-      ["Sub-regiões do Nordeste","Zona da Mata, Agreste (transição), Sertão e Meio-Norte."],
-      ["Acordo de Paris — meta","Aquecimento global bem abaixo de 2 °C, com esforços para 1,5 °C sobre os níveis pré-industriais."],
-      ["AI-5 (1968)","Fechou o Congresso, cassou mandatos e suspendeu o habeas corpus para crimes políticos — o ato mais duro do regime militar."],
-      ["Diretas Já","1983–1984: campanha pela Emenda Dante de Oliveira (eleição direta para presidente), rejeitada em 1984, mas decisiva para a redemocratização."],
-      ["CPM — desrespeito × desacato","Desrespeito (art. 160): faltar com consideração/respeito ao superior. Desacato (art. 298): ofender a dignidade ou o decoro do superior."],
-      ["CPM — motim × revolta","Motim (art. 149): militares reunidos contra ordem de superior. Com emprego de armamento, o motim vira revolta."],
-      ["Maria da Penha — decisão em 48h","Recebido o pedido de medidas protetivas de urgência, o juiz decide em até 48 horas (art. 18)."],
-      ["Lei de Cotas (12.711/2012)","Vagas em universidades/institutos federais para alunos de escola pública, com subcotas de renda e para pretos, pardos, indígenas e pessoas com deficiência."],
-      ["CEDAW — decreto","Decreto nº 4.377/2002. Não confunda: Convenção contra a Discriminação Racial = Decreto nº 65.810/1969."],
-      ["Feminicídio (CP, art. 121-A)","Crime autônomo desde a Lei 14.994/2024: matar mulher por razões da condição do sexo feminino — reclusão de 20 a 40 anos."],
-      ["Tortura — aumento de pena","Lei 9.455/1997, art. 1º, § 4º: a pena aumenta de 1/6 a 1/3 se o crime é cometido por agente público, contra criança, gestante, pessoa com deficiência, adolescente ou maior de 60 anos, ou mediante sequestro."],
-      ["Voto — obrigatório e facultativo","Obrigatório: maiores de 18 anos. Facultativo: 16 e 17 anos, maiores de 70 e analfabetos (CF, art. 14, § 1º)."],
-      ["DUDH, art. 19","Liberdade de opinião e de expressão: procurar, receber e transmitir informações e ideias por quaisquer meios e sem fronteiras."],
-      ["Função MÉDIA no Calc/Excel","=MÉDIA(A1:A5) soma o intervalo e divide pela quantidade de valores — parente de SOMA, MÁXIMO e MÍNIMO."],
-      ["PG — soma dos termos","Sₙ = a₁ × (qⁿ − 1) ÷ (q − 1), para q ≠ 1."],
-      ["MMC em problemas de encontro","Sinais, ônibus ou engrenagens que 'voltam a coincidir' pedem MMC dos intervalos — não some os tempos!"],
-      ["Conjuração Baiana (1798)","Revolta dos Alfaiates: movimento popular influenciado pela Revolução Francesa — república, independência e abolição da escravidão."]
+de seu alcance critérios neutros com efeito desvantajoso e tratamentos fundados em mais de um motivo discriminatório ao mesmo tempo",
+   "há discriminação indireta no primeiro caso, mas a Convenção, por ser tratado comum, tem status de lei ordinária e não alcança discriminação por gênero",
+   "há apenas discriminação múltipla no segundo caso, pois critério neutro nunca configura discriminação racial indireta",
+   "ambos os casos são atípicos no plano convencional, porque a Convenção ainda não foi promulgada no Brasil",
+   "configuram-se, respectivamente, discriminação racial indireta e discriminação múltipla ou agravada, e a Convenção tem equivalência de emenda constitucional no Brasil"
+  ],
+  "a": 4,
+  "e": "Convenção Interamericana contra o Racismo (Decreto 10.932/2022), art. 1º, 2 e 3: discriminação indireta e múltipla/agravada. Aprovada pelo rito do art. 5º, § 3º, da CF, tem status de emenda constitucional."
+ },
+ {
+  "s": "igual",
+  "t": "Cotas em concursos federais — Lei 15.142/2025",
+  "q": "Edital federal de 2026, com 100 vagas para cargo efetivo, reserva 20 vagas apenas a pretos e pardos, invocando a Lei nº 12.990/2014. O edital:",
+  "o": [
+   "está correto, porque a Lei nº 12.990/2014 permanece vigente e fixa reserva de 20% exclusivamente para pretos e pardos em concursos federais, sem inclusão de indígenas ou quilombolas e sem alteração percentual posterior aplicável aos editais publicados depois de 2025",
+   "está correto quanto ao percentual, mas deveria incluir indígenas e quilombolas dentro dos mesmos 20%",
+   "está desatualizado: a Lei nº 15.142/2025 revogou a Lei nº 12.990/2014 e reserva 30% das vagas a pretos e pardos, indígenas e quilombolas nos concursos federais",
+   "está desatualizado apenas porque a nova reserva é de 50%, metade para pretos e pardos e metade para indígenas e quilombolas",
+   "está correto, pois a reserva de 30% da Lei nº 15.142/2025 aplica-se somente a processos seletivos temporários, nunca a concursos para cargos efetivos da administração pública federal direta, autárquica ou fundacional"
+  ],
+  "a": 2,
+  "e": "Lei 15.142/2025, art. 1º: reserva de 30% a pretos e pardos, indígenas e quilombolas em concursos federais (regulamento reparte 25%/3%/2%); revogou a Lei 12.990/2014."
+ },
+ {
+  "s": "igual",
+  "t": "Racismo — símbolos nazistas e recolhimento",
+  "q": "Loja vende camisetas com suástica para divulgação do nazismo e perfil em rede social divulga mensagens de incitação ao preconceito racial. Na Lei nº 7.716/1989:",
+  "o": [
+   "vender símbolo nazista é atípico se houver finalidade comercial, pois o art. 20 só pune fabricação para uso pessoal, e o juiz não pode determinar recolhimento de material nem interdição de mensagens divulgadas por meio eletrônico ou rede social de qualquer natureza",
+   "a venda configura apenas infração consumerista, e a divulgação em rede social é protegida de forma absoluta pela liberdade de expressão",
+   "é crime fabricar, comercializar, distribuir ou veicular símbolos que utilizem a cruz suástica para fins de divulgação do nazismo, podendo o juiz determinar recolhimento do material e interdição das mensagens; a finalidade de divulgação do nazismo é elemento que distingue a conduta do uso histórico, educativo ou jornalístico do símbolo",
+   "ambas as condutas configuram injúria racial do art. 2º-A, porque todo símbolo ou mensagem racista ofende pessoa determinada",
+   "é crime somente a divulgação em rede social, porque a comercialização de suástica foi descriminalizada pela Lei nº 14.532/2023, que teria limitado a repressão penal ao ambiente digital e aos meios de comunicação social de massa"
+  ],
+  "a": 2,
+  "e": "Lei 7.716/1989, art. 20, §§ 1º e 3º: comercializar/veicular suástica para divulgação do nazismo é crime (2 a 5 anos e multa); o juiz pode determinar recolhimento e interdição de mensagens/meios."
+ },
+ {
+  "s": "igual",
+  "t": "Injúria qualificada — CP, art. 140, § 3º",
+  "q": "Agente ofende a dignidade de vítima determinada (i) por sua religião, (ii) por sua condição de pessoa idosa e (iii), em outro fato, por sua raça. Após a Lei nº 14.532/2023, a classificação é:",
+  "o": [
+   "os três fatos são injúria qualificada do art. 140, § 3º, do CP, porque raça, religião e idade permanecem reunidas no mesmo dispositivo, com pena de reclusão de um a três anos e multa, ação penal condicionada à representação e possibilidade de fiança pela autoridade policial",
+   "os fatos (i) e (ii) são atípicos, porque o art. 140, § 3º, do CP só protege raça, cor, etnia e nacionalidade",
+   "os três fatos são injúria racial do art. 2º-A da Lei nº 7.716/1989, inclusive religião e idade",
+   "o fato (iii) é injúria simples do art. 140, caput, do CP, porque a ofensa racial a pessoa determinada deixou de ser crime em 2023",
+   "os fatos (i) e (ii) configuram injúria qualificada do art. 140, § 3º, do CP; o fato (iii) configura injúria racial do art. 2º-A da Lei nº 7.716/1989"
+  ],
+  "a": 4,
+  "e": "Lei 14.532/2023 retirou raça/cor/etnia/nacionalidade do CP, art. 140, § 3º (restaram religião, condição de pessoa idosa ou com deficiência) e criou o art. 2º-A da Lei 7.716/1989 para a injúria racial."
+ },
+ {
+  "s": "igual",
+  "t": "Maria da Penha — afastamento pela autoridade policial",
+  "q": "Em município que não é sede de comarca, verifica-se risco atual à integridade física de mulher em violência doméstica. O delegado determina o afastamento imediato do agressor do lar e comunica o juiz em 24 horas. A providência:",
+  "o": [
+   "é nula, porque afastamento do lar é medida exclusivamente judicial, vedada qualquer atuação da autoridade policial, ainda que haja risco atual à integridade física da mulher e o município não seja sede de comarca nem disponha de juiz de plantão acessível no momento",
+   "é válida: havendo risco atual ou iminente, a autoridade policial pode afastar o agressor do lar quando o município não for sede de comarca, comunicando o juiz em 24 horas",
+   "é válida apenas se houver prisão em flagrante anterior e denúncia já oferecida pelo Ministério Público",
+   "é nula quanto ao prazo, porque a comunicação ao juiz deve ocorrer em até 5 dias úteis",
+   "é válida somente se o agressor consentir por escrito, pois a autoridade policial não pode impor medida protetiva sem concordância do afastado e sem prévia audiência de justificação perante o juízo competente da comarca vizinha"
+  ],
+  "a": 1,
+  "e": "Lei 11.340/2006, art. 12-C: risco atual/iminente autoriza afastamento imediato do lar pelo juiz ou, se o município não for sede de comarca, pelo delegado (ou policial, se delegado indisponível), com comunicação ao juiz em 24h."
+ },
+ {
+  "s": "igual",
+  "t": "Maria da Penha — renúncia à representação",
+  "q": "Em crime de ação penal pública condicionada à representação, praticado em violência doméstica, a vítima quer renunciar à representação já oferecida, por petição simples, depois de recebida a denúncia. Pela Lei Maria da Penha:",
+  "o": [
+   "a renúncia é válida a qualquer tempo, inclusive após a sentença, bastando petição simples da ofendida, porque a vontade da vítima prevalece sobre a persecução penal em todos os crimes de violência doméstica e familiar contra a mulher, sem exceção legal",
+   "a renúncia depende de concordância do agressor e de homologação pela autoridade policial que lavrou o boletim",
+   "a renúncia é vedada em qualquer hipótese, porque todos os crimes de violência doméstica são de ação pública incondicionada",
+   "a renúncia só é admitida perante o juiz, em audiência especialmente designada, antes do recebimento da denúncia, ouvido o Ministério Público",
+   "a renúncia pode ser feita perante o delegado, a qualquer tempo antes da sentença, sem audiência judicial nem oitiva do Ministério Público, desde que a vítima declare expressamente que não deseja a punição do agressor"
+  ],
+  "a": 3,
+  "e": "Lei 11.340/2006, art. 16: nas ações condicionadas, renúncia à representação só perante o juiz, em audiência especialmente designada, antes do recebimento da denúncia, ouvido o MP."
+ },
+ {
+  "s": "igual",
+  "t": "Maria da Penha — sigilo do nome da vítima",
+  "q": "Em processo por violência doméstica e familiar contra a mulher, portal de notícias pretende divulgar o nome da ofendida, alegando publicidade processual absoluta. Pela legislação atual:",
+  "o": [
+   "o nome da ofendida deve ser mantido em sigilo nos processos de violência doméstica e familiar contra a mulher, sem prejuízo da publicidade dos demais atos processuais",
+   "a publicidade é absoluta e o nome da vítima deve ser divulgado, porque sigilo só existe em processo de criança e adolescente",
+   "o sigilo depende de pedido do agressor, titular do direito à intimidade no processo penal",
+   "o sigilo alcança também o nome do agressor, que jamais pode ser divulgado em qualquer fase",
+   "o nome da ofendida só é sigiloso após condenação transitada em julgado, podendo ser livremente divulgado durante inquérito e instrução, ainda que a exposição cause revitimização e risco concreto à segurança da mulher e de seus dependentes"
+  ],
+  "a": 0,
+  "e": "Lei 11.340/2006, art. 17-A, incluído pela Lei 14.857/2024: sigilo do nome da ofendida em processos de violência doméstica e familiar contra a mulher."
+ },
+ {
+  "s": "igual",
+  "t": "Maria da Penha — monitoração eletrônica",
+  "q": "Agressor descumpriu medida protetiva anterior e há risco iminente à vítima. O juiz cogita impor monitoração eletrônica com dispositivo de alerta à ofendida, mas entende que ela só pode acompanhar prisão preventiva. Atualmente:",
+  "o": [
+   "o entendimento está correto, porque monitoração eletrônica é instituto exclusivo da execução penal e da prisão domiciliar, não podendo ser imposta como medida protetiva de urgência em favor de mulher em situação de violência doméstica e familiar, ainda que haja descumprimento anterior",
+   "a monitoração só pode ser imposta após condenação, como condição do regime aberto",
+   "a monitoração depende de consentimento do agressor e não pode gerar alerta à vítima ou à polícia",
+   "a monitoração eletrônica é medida protetiva autônoma, com prioridade no descumprimento anterior ou risco iminente, disponibilizando-se à vítima aplicativo ou dispositivo de alerta de aproximação",
+   "a monitoração é permitida apenas se a vítima custear o equipamento e o aplicativo de alerta, vedada a emissão de alerta automático à unidade policial mais próxima quando o agressor romper o perímetro de exclusão fixado judicialmente"
+  ],
+  "a": 3,
+  "e": "Lei 11.340/2006, art. 22, VIII e §§ 6º a 9º, na redação da Lei 15.383/2026: monitoração eletrônica como medida protetiva autônoma, prioritária em descumprimento/risco iminente, com alerta à vítima e à polícia."
+ },
+ {
+  "s": "igual",
+  "t": "Lesão corporal contra a mulher — CP, art. 129",
+  "q": "Homem lesiona a integridade corporal de mulher por razões da condição do sexo feminino, fora de relação doméstica; em outro fato, lesiona a companheira prevalecendo-se de relação doméstica. As penas atuais são, respectivamente:",
+  "o": [
+   "reclusão de 2 a 5 anos no primeiro fato e detenção de 1 a 4 anos no segundo, sem prejuízo de qualificadoras por resultado mais grave; a qualificadora por resultado mais grave, quando presente, afasta a aplicação isolada dessas faixas básicas",
+   "detenção de 3 meses a 3 anos nos dois fatos, porque a Lei nº 14.994/2024 não alterou o art. 129 do CP",
+   "reclusão de 20 a 40 anos no primeiro fato, por equiparação ao feminicídio tentado, e detenção de 1 a 4 anos no segundo",
+   "detenção de 1 a 4 anos no primeiro fato e reclusão de 2 a 5 anos no segundo, invertendo-se as faixas conforme haja ou não relação doméstica entre agressor e vítima",
+   "pena idêntica de reclusão de 2 a 5 anos nos dois fatos, porque razões do sexo feminino e violência doméstica foram unificadas em um único tipo penal pela Lei nº 14.994/2024, sem distinção de pena entre as duas hipóteses de lesão corporal"
+  ],
+  "a": 0,
+  "e": "CP, art. 129, § 13 (Lei 14.994/2024): lesão contra mulher por razões do sexo feminino, reclusão de 2 a 5 anos. Art. 129, § 9º: lesão em violência doméstica, detenção de 1 a 4 anos."
+ },
+ {
+  "s": "igual",
+  "t": "Violência política contra a mulher",
+  "q": "Durante campanha, grupo constrange candidata, mediante ameaça e humilhação por sua condição de mulher, para impedir sua campanha eleitoral e o exercício de mandato. A conduta:",
+  "o": [
+   "é mero ilícito eleitoral administrativo, sem tipificação penal, porque violência política de gênero só existe após a posse no mandato, ficando a candidata em campanha protegida apenas por regras de propaganda eleitoral e por sanções de natureza exclusivamente administrativa",
+   "configura apenas injúria simples, ainda que a finalidade seja impedir campanha ou mandato de mulher",
+   "configura violência política contra a mulher, punida penalmente quando houver constrangimento, humilhação, perseguição ou ameaça para impedir ou dificultar campanha ou mandato",
+   "é atípica se praticada por apoiadores de candidatura adversária, pois disputa eleitoral exclui violência de gênero",
+   "só é crime se houver agressão física com lesão corporal grave, não bastando ameaça, humilhação ou perseguição dirigidas a candidata ou detentora de mandato eletivo com o fim de afastá-la da vida política"
+  ],
+  "a": 2,
+  "e": "Lei 14.192/2021; CP, art. 359-P: assediar, constranger, humilhar, perseguir ou ameaçar candidata a cargo eletivo ou detentora de mandato, com a finalidade de impedir ou dificultar sua campanha eleitoral ou o desempenho do mandato (reclusão de 1 a 4 anos e multa, se não constitui crime mais grave)."
+ },
+ {
+  "s": "igual",
+  "t": "Assédio sexual — CP, art. 216-A",
+  "q": "Chefe constrange subordinada, valendo-se de sua ascendência inerente ao emprego, para obter favorecimento sexual; a vítima tem 17 anos e é estagiária. O enquadramento é:",
+  "o": [
+   "importunação sexual do art. 215-A, porque todo ato libidinoso sem anuência recebe essa classificação, ainda que praticado por superior hierárquico que se valha da ascendência do emprego para constranger subordinada a favorecimento sexual no ambiente de trabalho",
+   "assédio sexual do art. 216-A, sem qualquer aumento, porque a idade da vítima é irrelevante nesse tipo penal",
+   "estupro de vulnerável, porque vítima menor de 18 anos torna qualquer constrangimento sexual crime hediondo",
+   "conduta atípica, porque estagiária não é empregada e ascendência só existe entre servidores públicos concursados",
+   "assédio sexual do art. 216-A, com pena aumentada até um terço por ser a vítima menor de 18 anos"
+  ],
+  "a": 4,
+  "e": "CP, art. 216-A: constranger alguém com intuito de obter favorecimento sexual, prevalecendo-se de superioridade hierárquica ou ascendência do emprego/cargo/função; § 2º aumenta até 1/3 se vítima menor de 18 anos."
+ },
+ {
+  "s": "igual",
+  "t": "Importunação sexual — CP, art. 215-A",
+  "q": "Em ônibus lotado, agente pratica ato libidinoso contra passageira, sem sua anuência e sem violência ou grave ameaça, para satisfazer lascívia própria. Não há relação hierárquica. A conduta configura:",
+  "o": [
+   "assédio sexual, porque qualquer ato libidinoso em transporte público pressupõe ascendência do agente sobre a vítima",
+   "importunação sexual, punida com reclusão de 1 a 5 anos, se o fato não constitui crime mais grave",
+   "estupro, porque ato libidinoso sem anuência sempre se equipara a conjunção carnal mediante violência presumida, ainda que ausentes violência, grave ameaça ou impossibilidade de resistência da vítima no momento da prática do ato libidinoso",
+   "mera contravenção de importunação ofensiva ao pudor, revogada sem substituto penal equivalente",
+   "violação sexual mediante fraude, porque o agente se aproveitou da lotação do ônibus para enganar a passageira quanto à natureza do ato praticado contra ela sem o seu consentimento expresso ou tácito"
+  ],
+  "a": 1,
+  "e": "CP, art. 215-A (Lei 13.718/2018): praticar ato libidinoso contra alguém, sem anuência, para satisfazer lascívia própria ou de terceiro; reclusão de 1 a 5 anos, se não constitui crime mais grave."
+ },
+ {
+  "s": "igual",
+  "t": "Divulgação de cena íntima — CP, art. 218-C",
+  "q": "Ex-companheiro divulga, por vingança, vídeo íntimo da vítima sem consentimento. Jornal, em matéria sobre o caso, cogita publicar imagem identificando vítima maior de idade, sem consentimento dela. Segundo o CP:",
+  "o": [
+   "ambas as divulgações são atípicas se o vídeo já circulava em grupos de mensagens, porque a intimidade se perde com a primeira divulgação, ainda que feita sem consentimento e com finalidade de vingança ou humilhação da vítima pelo ex-companheiro",
+   "o ex-companheiro responde pelo art. 218-C sem aumento, e o jornal pode identificar a vítima por interesse público absoluto",
+   "o ex-companheiro responde apenas por injúria, e o jornal responde pelo art. 218-C em qualquer hipótese",
+   "a divulgação jornalística é sempre crime, mesmo com consentimento de vítima maior e preservação de sua identificação",
+   "o ex-companheiro responde pelo art. 218-C com aumento por relação íntima de afeto e fim de vingança/humilhação; a exceção jornalística exige não identificar a vítima e, sendo maior, seu consentimento"
+  ],
+  "a": 4,
+  "e": "CP, art. 218-C: divulgar cena de sexo/nudez/pornografia sem consentimento; § 1º aumenta de 1/3 a 2/3 por relação íntima ou fim de vingança/humilhação. § 2º exclui publicação jornalística/científica/cultural/acadêmica com identificação resguardada e consentimento de maior de 18 anos."
+ },
+ {
+  "s": "igual",
+  "t": "CEDAW — padrões socioculturais",
+  "q": "Política pública busca modificar padrões socioculturais baseados em inferioridade de um sexo e em funções estereotipadas de homens e mulheres, inclusive em material educativo. Crítico diz que a CEDAW só trata de voto e nacionalidade. Pela Convenção:",
+  "o": [
+   "o crítico está certo, porque a CEDAW limita-se a direitos políticos e nacionalidade da mulher, não alcançando educação, cultura, padrões sociais, estereótipos de gênero ou eliminação de conceitos de inferioridade ou superioridade de qualquer dos sexos na sociedade",
+   "a CEDAW impõe aos Estados modificar padrões socioculturais e eliminar preconceitos e práticas baseados em inferioridade/superioridade de sexo ou funções estereotipadas",
+   "a CEDAW permite estereótipos de gênero desde que tradicionais, vedando apenas discriminação em lei escrita",
+   "a CEDAW trata de padrões socioculturais apenas como recomendação sem dever estatal correspondente",
+   "a CEDAW proíbe material educativo sobre igualdade, por violar neutralidade cultural do Estado, devendo a educação limitar-se a reproduzir funções tradicionais de homens e mulheres sem questionar preconceitos baseados na ideia de inferioridade feminina"
+  ],
+  "a": 1,
+  "e": "CEDAW (Decreto 4.377/2002), art. 5º, a: Estados devem modificar padrões socioculturais de conduta para eliminar preconceitos e práticas baseados em inferioridade/superioridade ou estereótipos de gênero."
+ },
+ {
+  "s": "igual",
+  "t": "Belém do Pará — âmbitos e direitos",
+  "q": "Mulher sofre violência psicológica e patrimonial do companheiro em casa e, depois, é discriminada e ameaçada por agente estatal em repartição pública. Pela Convenção de Belém do Pará:",
+  "o": [
+   "só o fato doméstico é violência contra a mulher, porque a Convenção não alcança violência praticada ou tolerada pelo Estado ou seus agentes, limitando-se ao âmbito privado da família e da unidade doméstica em que a mulher conviva com o agressor",
+   "só o fato estatal interessa, porque violência doméstica é assunto privado fora do tratado",
+   "nenhum dos fatos é abrangido, porque a Convenção só reconhece violência física e sexual",
+   "ambos podem ser violência contra a mulher, pois ela abrange âmbitos público e privado, e toda mulher tem direito a vida livre de violência e de discriminação; a proteção convencional alcança também a discriminação que acompanha a violência, ainda que praticada por agente estatal",
+   "o fato doméstico só é abrangido se houver coabitação atual e casamento civil, e o fato estatal só se houver lesão corporal comprovada por exame médico-legal realizado imediatamente após a agressão sofrida na repartição pública"
+  ],
+  "a": 3,
+  "e": "Convenção de Belém do Pará, arts. 1º, 2º e 6º: violência contra a mulher abrange família/unidade doméstica, comunidade e violência praticada ou tolerada pelo Estado; direito a vida livre de violência e discriminação."
+ },
+ {
+  "s": "igual",
+  "t": "Heteroidentificação e fraude em cotas",
+  "q": "Candidato autodeclarado preto tem autodeclaração não confirmada por comissão de heteroidentificação em concurso federal, sem oportunidade de recurso, e é eliminado também da ampla concorrência apesar de nota suficiente. O procedimento:",
+  "o": [
+   "deve respeitar contraditório e ampla defesa; a não confirmação, por si, não equivale automaticamente a fraude nem deve eliminar candidato com nota para ampla concorrência, salvo declaração falsa comprovada",
+   "está correto integralmente, porque comissão de heteroidentificação decide sem recurso e a não confirmação sempre configura fraude, com eliminação de todas as listas, ainda que o candidato tenha nota suficiente para vaga de ampla concorrência no mesmo concurso",
+   "está correto quanto à eliminação da ampla concorrência, mas deveria haver recurso apenas para candidatos indígenas",
+   "é inválido porque heteroidentificação é proibida em qualquer concurso, valendo apenas autodeclaração sem confirmação complementar",
+   "é válido se a comissão for composta só por servidores do órgão, dispensados contraditório, motivação e recurso administrativo do candidato cuja autodeclaração racial não foi confirmada pela banca examinadora do certame"
+  ],
+  "a": 0,
+  "e": "STF, ADC 41: cotas raciais e heteroidentificação são constitucionais, com respeito a contraditório/ampla defesa. Lei 15.142/2025 prevê confirmação complementar; fraude comprovada gera eliminação, não mera divergência de avaliação."
+ },
+ {
+  "s": "igual",
+  "t": "Estatuto — meios de comunicação",
+  "q": "Emissora pública recusa qualquer valorização da herança cultural e da participação da população negra em sua programação, afirmando que o Estatuto nada diz sobre comunicação social. A afirmação:",
+  "o": [
+   "está correta, porque o Estatuto disciplina apenas saúde, educação, trabalho e terras quilombolas, sem qualquer norma sobre meios de comunicação, produção audiovisual, publicidade ou participação da população negra na programação de emissoras públicas ou privadas brasileiras",
+   "está correta quanto a emissora pública, mas falsa quanto a emissora privada, obrigada a cota de programação",
+   "não se sustenta: o Estatuto prevê valorização da herança cultural e da participação da população negra nos meios de comunicação e incentivo à produção audiovisual com protagonismo negro",
+   "está errada porque o Estatuto impõe percentual fixo de 50% de protagonistas negros em toda obra audiovisual",
+   "está errada apenas porque comunicação social é matéria exclusiva da Constituição, sem lei ordinária aplicável"
+  ],
+  "a": 2,
+  "e": "Lei 12.288/2010, arts. 43 a 46: meios de comunicação devem valorizar herança cultural e participação da população negra; incentivo a produção audiovisual e participação de negros em filmes, peças e publicidade."
+ },
+ {
+  "s": "pm",
+  "t": "Pena de morte — tempo de guerra",
+  "q": "Em tempo de paz, militar comete crime gravíssimo e a acusação pede pena de morte prevista no CPM, sustentando que a Constituição a admite para crimes militares em qualquer tempo. O pedido:",
+  "o": [
+   "deve ser acolhido, porque a Constituição admite pena de morte para todo crime militar, em paz ou em guerra, bastando previsão no Código Penal Militar e gravidade concreta do fato praticado pelo militar em serviço ou fora dele, sem necessidade de guerra declarada",
+   "deve ser acolhido se o crime for hediondo e o réu for reincidente específico",
+   "não deve ser acolhido: a pena de morte só é admitida em caso de guerra declarada, nos termos da lei, sendo executada por fuzilamento no CPM",
+   "não deve ser acolhido porque o CPM aboliu a pena de morte inclusive em tempo de guerra declarada",
+   "deve ser acolhido apenas para oficiais, porque praças não podem ser submetidas a pena de morte em tempo de paz, ainda que o crime militar praticado seja considerado gravíssimo pela acusação e pela legislação penal militar aplicável"
+  ],
+  "a": 2,
+  "e": "CF, art. 5º, XLVII, a: pena de morte só em guerra declarada (art. 84, XIX). CPM, arts. 55, a, e 56: pena de morte executada por fuzilamento."
+ },
+ {
+  "s": "pm",
+  "t": "Penas acessórias — oficial e praça",
+  "q": "Oficial é condenado a 3 anos de reclusão por crime militar; praça é condenada, em outro processo, também a 3 anos. Quanto às penas acessórias do CPM:",
+  "o": [
+   "a praça fica sujeita à exclusão das Forças Armadas e o oficial à perda de posto e patente, esta dependente do julgamento constitucional de indignidade/incompatibilidade",
+   "ambos perdem automaticamente posto, patente ou graduação por decisão do comandante da unidade, sem julgamento de tribunal competente e sem necessidade de condenação superior a dois anos de pena privativa de liberdade imposta em sentença definitiva",
+   "nenhum sofre pena acessória, porque penas acessórias foram abolidas pela Lei nº 14.688/2023",
+   "o oficial é excluído das Forças Armadas e a praça perde posto e patente, invertendo-se os institutos",
+   "só há pena acessória se a condenação superar 4 anos, tanto para oficial quanto para praça, ficando condenações de três anos sem qualquer consequência acessória de perda de posto, patente, graduação ou exclusão da corporação militar"
+  ],
+  "a": 0,
+  "e": "CPM, arts. 98, 99 e 102: oficial condenado a mais de 2 anos fica sujeito à perda de posto e patente, mediante julgamento do art. 142, § 3º, VI, da CF; praça condenada a mais de 2 anos é excluída. Para PM estadual, CF, art. 125, § 4º."
+ },
+ {
+  "s": "pm",
+  "t": "Prescrição no CPM — Lei 14.688/2023",
+  "q": "Crime militar praticado em 2025 tem pena máxima inferior a 1 ano. A defesa sustenta prescrição da pretensão punitiva em 2 anos, pela tabela antiga do CPM. Atualmente:",
+  "o": [
+   "a defesa está certa, porque o CPM mantém prescrição de 2 anos para pena máxima inferior a um ano, sem alteração pela Lei nº 14.688/2023, que teria modificado apenas a nomenclatura da prescrição da ação penal para prescrição da pretensão punitiva",
+   "a prescrição é de 4 anos, porque toda pena máxima inferior a 2 anos prescreve nesse prazo no CPM",
+   "a prescrição é de 3 anos apenas para crimes culposos, permanecendo 2 anos para crimes dolosos",
+   "não há prescrição para crime militar, qualquer que seja a pena máxima cominada em abstrato",
+   "a prescrição é de 3 anos, pois a Lei nº 14.688/2023 elevou esse prazo, aplicável a fato posterior à sua vigência; o prazo novo, por ser mais gravoso, só alcança fatos praticados após o início de vigência da lei que o elevou"
+  ],
+  "a": 4,
+  "e": "CPM, art. 125, VII, com redação da Lei 14.688/2023: máximo inferior a 1 ano prescreve em 3 anos (antes, 2). Por ser mais gravosa, não retroage a fatos anteriores à vigência."
+ },
+ {
+  "s": "pm",
+  "t": "Extinção da punibilidade — causas especiais",
+  "q": "Militar condenado por peculato culposo repara o dano antes da sentença irrecorrível; outro, acusado de calúnia militar, retrata-se cabalmente antes da sentença. No CPM:",
+  "o": [
+   "nenhuma das condutas extingue punibilidade, porque reparação do dano e retratação só atenuam a pena em crimes militares, ainda que ocorram antes da sentença irrecorrível e ainda que o peculato seja culposo e a retratação da calúnia seja cabal e completa",
+   "ambas podem extinguir a punibilidade, nas hipóteses expressamente previstas para peculato culposo e para calúnia ou difamação",
+   "só a reparação extingue, porque retratação não é causa extintiva em crime contra a honra militar",
+   "só a retratação extingue, porque peculato, mesmo culposo, é imprescritível e inafiançável",
+   "ambas extinguem apenas se houver perdão do comandante da unidade e homologação administrativa, dispensada previsão expressa no Código Penal Militar sobre reparação do dano ou retratação do agente em crimes contra a honra"
+  ],
+  "a": 1,
+  "e": "CPM, art. 123: extingue-se a punibilidade, entre outras causas, pelo ressarcimento do dano no peculato culposo, antes da sentença irrecorrível, e pela retratação do agente nos crimes de calúnia ou difamação, antes da sentença."
+ },
+ {
+  "s": "pm",
+  "t": "Obediência hierárquica e coação irresistível",
+  "q": "Soldado pratica fato criminoso sob coação irresistível de terceiro; outro cumpre ordem de superior manifestamente criminosa, sabendo de sua ilicitude. Pelo CPM:",
+  "o": [
+   "ambos são culpados em igual medida, porque coação e ordem superior nunca excluem culpabilidade militar, ainda que a coação seja irresistível e ainda que a ordem cumprida pelo subordinado seja manifestamente criminosa e reconhecida como tal por ele",
+   "nenhum é culpado, porque obediência hierárquica sempre protege o subordinado, mesmo diante de ordem manifestamente criminosa",
+   "só o primeiro é culpado, porque ordem de superior sempre transfere responsabilidade ao comandante",
+   "o primeiro não é culpado, respondendo o autor da coação; o segundo não se beneficia da obediência hierárquica diante de ordem manifestamente criminosa",
+   "ambos ficam isentos apenas se confessarem o fato ao comandante em 24 horas, hipótese em que a coação irresistível e a ordem manifestamente criminosa produziriam o mesmo efeito excludente de culpabilidade previsto no Código Penal Militar"
+  ],
+  "a": 3,
+  "e": "CPM, art. 38: não é culpado quem comete crime sob coação irresistível ou em estrito cumprimento de dever legal ou ordem de superior, salvo ordem manifestamente criminosa; responde o autor da coação ou da ordem."
+ },
+ {
+  "s": "pm",
+  "t": "Erro de direito e erro de fato no CPM",
+  "q": "Militar alega desconhecer que sua conduta era crime militar; outro, por erro escusável sobre fato constitutivo do tipo, supõe situação que, se existisse, tornaria a ação legítima. No CPM:",
+  "o": [
+   "ambos ficam isentos, porque ignorância da lei penal militar e erro de fato produzem o mesmo efeito, ainda que o desconhecimento da proibição seja inescusável e ainda que o erro sobre fato constitutivo do tipo pudesse ter sido evitado pelo agente com atenção ordinária",
+   "nenhum fica isento, porque o CPM não admite erro de fato nem erro sobre ilicitude",
+   "o desconhecimento da lei isenta, mas o erro de fato apenas atenua a pena",
+   "a ignorância ou errada compreensão da lei penal não exime de pena, podendo atenuá-la; o erro de fato escusável pode excluir o dolo ou a culpabilidade, conforme o caso",
+   "ambos respondem por crime culposo, ainda que o tipo não preveja modalidade culposa, porque erro de direito e erro de fato sempre convertem crime doloso militar em crime culposo punível com a mesma pena prevista para a forma dolosa"
+  ],
+  "a": 3,
+  "e": "CPM, arts. 35 e 36: ignorância/errada compreensão da lei penal não exime, podendo atenuar; erro de fato que exclui dolo ou, se escusável, a culpabilidade, afasta a punição nos termos do dispositivo."
+ },
+ {
+  "s": "pm",
+  "t": "Tentativa, desistência e crime impossível",
+  "q": "Militar inicia execução de crime militar, mas desiste voluntariamente de prosseguir; outro tenta matar colega com arma absolutamente ineficaz para o resultado pretendido. Pelo CPM:",
+  "o": [
+   "ambos respondem por tentativa, porque desistência voluntária e ineficácia absoluta do meio são irrelevantes no direito penal militar, bastando o início da execução com intenção criminosa para punir o agente pela forma tentada do crime pretendido originalmente",
+   "na desistência voluntária, o agente só responde pelos atos já praticados, se criminosos; na ineficácia absoluta do meio, há crime impossível e não se pune a tentativa",
+   "na desistência, responde pela tentativa com pena integral; no crime impossível, responde pelo crime consumado",
+   "ambos ficam isentos de qualquer responsabilidade, inclusive por atos já praticados que constituam crime autônomo",
+   "a desistência só beneficia oficial, e o crime impossível só beneficia praça, porque o Código Penal Militar distingue a posição hierárquica do agente para fins de punição da tentativa e de reconhecimento da ineficácia absoluta do meio empregado"
+  ],
+  "a": 1,
+  "e": "CPM, arts. 30 a 32: tentativa punida com pena do crime diminuída; desistência voluntária/arrependimento eficaz limitam responsabilidade aos atos praticados; ineficácia absoluta do meio ou impropriedade absoluta do objeto geram crime impossível."
+ },
+ {
+  "s": "pm",
+  "t": "Agravantes e atenuantes no CPM",
+  "q": "Réu militar tinha 20 anos ao tempo do crime, agiu sob provocação injusta da vítima e, ao mesmo tempo, praticou o fato em serviço e com abuso de poder. Na dosimetria militar:",
+  "o": [
+   "menoridade relativa e provocação injusta podem atenuar; prática em serviço e abuso de poder podem agravar, cabendo ao juiz ponderar o conjunto",
+   "serviço e abuso de poder são atenuantes, por demonstrarem atuação funcional do militar",
+   "todas as circunstâncias se compensam automaticamente, vedada qualquer valoração pelo juiz militar",
+   "idade menor de 21 anos é agravante, e provocação injusta é irrelevante, porque o CPM só considera circunstâncias ligadas à hierarquia e ao serviço, sem atenuantes pessoais do agente ou do contexto em que o crime militar foi praticado contra a vítima",
+   "só contam agravantes, porque atenuantes do CPM foram revogadas pela Lei nº 14.688/2023, restando ao juiz militar aplicar exclusivamente circunstâncias que aumentem a pena do réu condenado por crime militar em tempo de paz"
+  ],
+  "a": 0,
+  "e": "CPM, arts. 70 e 72: agravam, entre outras, prática em serviço e abuso de poder; atenuam menoridade de 21 anos, provocação injusta e relevante valor social/moral, conforme o caso."
+ },
+ {
+  "s": "pm",
+  "t": "Furto militar e furto de uso",
+  "q": "Soldado subtrai celular de colega no alojamento para ficar com o aparelho; outro pega viatura sem autorização apenas para uso momentâneo e a repõe logo no lugar, sem dano. No CPM:",
+  "o": [
+   "ambos praticam furto de uso, porque subtração dentro de quartel nunca é furto simples, ainda que o agente pretenda ficar definitivamente com o bem subtraído do colega no alojamento da unidade militar em que ambos servem e convivem diariamente",
+   "ambos praticam furto simples qualificado pelo local militar, sem distinção de finalidade",
+   "o primeiro pratica apropriação indébita e o segundo, peculato de uso, porque viatura é bem público",
+   "o primeiro pratica apenas transgressão disciplinar e o segundo, deserção especial",
+   "o primeiro pratica furto; o segundo pode configurar furto de uso, se comprovados uso momentâneo e pronta restituição ou reposição; a finalidade de uso momentâneo e a pronta reposição são elementos essenciais para afastar o furto comum do art. 240"
+  ],
+  "a": 4,
+  "e": "CPM, art. 240: furto, reclusão até 6 anos (qualificadoras e atenuações nos parágrafos). Art. 241: furto de uso, detenção até 6 meses, quando a coisa é subtraída para uso momentâneo e logo restituída/reposta."
+ },
+ {
+  "s": "pm",
+  "t": "Roubo, extorsão e chantagem no CPM",
+  "q": "Militar (i) subtrai bem da vítima mediante grave ameaça; (ii) constrange vítima, com grave ameaça, a transferir-lhe vantagem econômica; (iii) ameaça revelar fato lesivo à reputação para obter vantagem. Os crimes são, respectivamente:",
+  "o": [
+   "extorsão, roubo e chantagem, porque a ordem dos tipos se define apenas pela presença de ameaça, sem importar se há subtração, constrangimento a ato patrimonial ou ameaça de revelação de fato lesivo à reputação da vítima ou de pessoa que lhe seja cara",
+   "roubo, roubo e extorsão, porque chantagem não é crime autônomo no CPM",
+   "roubo, extorsão e chantagem",
+   "furto qualificado, estelionato e ameaça, porque nenhum deles envolve violência contra pessoa",
+   "extorsão mediante sequestro nos três casos, porque vantagem econômica obtida por ameaça sempre se equipara a sequestro da vítima para fins de obtenção de resgate ou vantagem indevida de natureza patrimonial"
+  ],
+  "a": 2,
+  "e": "CPM, arts. 242 (roubo: subtrair com violência/ameaça), 243 (extorsão: constranger a ato/omissão patrimonial) e 245 (chantagem: ameaça de revelar fato lesivo à reputação)."
+ },
+ {
+  "s": "pm",
+  "t": "Apropriação indébita x peculato",
+  "q": "Militar recebe de colega, em confiança pessoal e fora de função pública, dinheiro para guardar e depois se apropria dele; outro apropria-se de bem público de que tem posse em razão do cargo. A distinção é:",
+  "o": [
+   "ambos praticam peculato, porque qualquer apropriação por militar é peculato, ainda que o bem seja particular, recebido em confiança pessoal e sem qualquer relação com cargo, comissão ou função pública exercida pelo agente na administração militar",
+   "ambos praticam apropriação indébita, porque peculato exige desvio para terceiro",
+   "o primeiro pratica furto e o segundo, apropriação indébita qualificada",
+   "nenhum pratica crime patrimonial, porque confiança pessoal e posse funcional excluem ilicitude",
+   "o primeiro pratica apropriação indébita; o segundo, peculato, porque a posse decorre do cargo ou comissão"
+  ],
+  "a": 4,
+  "e": "CPM, art. 248: apropriação indébita de coisa alheia móvel de que tem posse/detenção. Art. 303: peculato quando bem público ou particular está na posse em razão de cargo ou comissão."
+ },
+ {
+  "s": "pm",
+  "t": "Estelionato militar",
+  "q": "Militar obtém vantagem ilícita em prejuízo da administração militar, induzindo setor de pagamento em erro mediante documentos fraudulentos. No CPM, a conduta:",
+  "o": [
+   "é apenas infração disciplinar, porque fraude contra administração militar não é crime patrimonial, ainda que o agente obtenha vantagem ilícita em prejuízo do erário mediante induzimento de servidor do setor de pagamento a erro por meio de documentos fraudulentos apresentados",
+   "configura peculato-furto em qualquer hipótese, porque há prejuízo à administração militar",
+   "configura estelionato, com agravação quando o prejuízo é da administração militar",
+   "configura apropriação indébita, porque o agente já tinha posse do dinheiro antes da fraude",
+   "é atípica se o valor for devolvido depois da descoberta, ainda que a vantagem ilícita tenha sido obtida mediante artifício ou ardil que induziu a administração militar a erro e causou prejuízo patrimonial concreto ao erário"
+  ],
+  "a": 2,
+  "e": "CPM, art. 251: estelionato, reclusão de 2 a 7 anos; § 3º agrava se o prejuízo é da administração militar. Peculato pressupõe posse prévia em razão do cargo, não obtenção mediante fraude."
+ },
+ {
+  "s": "pm",
+  "t": "Dano em material de utilidade militar",
+  "q": "Militar, dolosamente, inutiliza equipamento de comunicação de utilidade militar recolhido a depósito, sem subtraí-lo. A conduta, no CPM:",
+  "o": [
+   "é furto qualificado, porque inutilizar bem militar equivale a subtraí-lo para si ou para outrem, ainda que o equipamento permaneça no depósito da unidade e o agente não obtenha posse, detenção ou qualquer vantagem patrimonial sobre o bem danificado dolosamente",
+   "é apenas transgressão disciplinar, porque dano a bem público não é crime militar",
+   "configura peculato culposo, porque houve prejuízo à administração sem apropriação",
+   "configura dano em material ou aparelhamento de guerra ou de utilidade militar, tipo específico mais grave que o dano simples",
+   "configura sabotagem apenas em tempo de guerra, sendo atípica em tempo de paz, ainda que o equipamento inutilizado seja de utilidade militar e esteja recolhido a depósito sob responsabilidade da administração militar"
+  ],
+  "a": 3,
+  "e": "CPM, art. 262: dano em material ou aparelhamento de guerra ou de utilidade militar, ainda que em construção/fabricação ou recolhido a depósito. Difere do dano simples do art. 259."
+ },
+ {
+  "s": "pm",
+  "t": "Homicídio e lesão corporal no CPM",
+  "q": "Em briga no quartel, militar ofende levemente a integridade corporal de colega, com lesão levíssima; em outro fato, mata colega dolosamente em serviço. No CPM:",
+  "o": [
+   "a lesão levíssima pode ser considerada infração disciplinar pelo juiz, conforme circunstâncias; o homicídio doloso é crime militar do art. 205, sem prejuízo de competência do Júri se a vítima for civil",
+   "ambos são apenas transgressões disciplinares, porque briga entre militares em quartel não gera crime contra a pessoa, ainda que resulte morte dolosa de um dos envolvidos durante o serviço na unidade militar em que ambos se encontravam de serviço",
+   "a lesão levíssima é sempre crime de lesão grave, e o homicídio entre militares é crime comum",
+   "o homicídio doloso de militar por militar vai sempre ao Tribunal do Júri, mesmo sem vítima civil",
+   "a lesão levíssima só é disciplinar se houver perdão da vítima, e o homicídio em serviço é punido apenas com exclusão da corporação, sem processo penal militar nem aplicação das penas previstas no Código Penal Militar para o crime de homicídio"
+  ],
+  "a": 0,
+  "e": "CPM, art. 209, § 6º: lesão levíssima pode ser considerada infração disciplinar pelo juiz. Art. 205: homicídio. CF, art. 125, § 4º, e CPM, art. 9º, § 2º: doloso contra a vida de civil vai ao Júri."
+ },
+ {
+  "s": "pm",
+  "t": "Crimes contra a honra — exclusão e retratação",
+  "q": "Oficial, no cumprimento do dever de informação, emite conceito desfavorável sobre subordinado, sem intenção de ofender; outro militar calunia colega e se retrata cabalmente antes da sentença. No CPM:",
+  "o": [
+   "ambos respondem por calúnia, porque conceito desfavorável de superior e retratação são irrelevantes, ainda que o conceito seja emitido no cumprimento de dever de informação e ainda que a retratação da calúnia ocorra cabalmente antes da prolação da sentença no processo militar",
+   "o primeiro pode estar excluído de crime contra a honra; o segundo pode ter punibilidade extinta pela retratação antes da sentença; a exclusão não protege ofensa gratuita ou abuso, e a retratação deve ser cabal e anterior à sentença",
+   "nenhum fato é crime, porque crimes contra a honra não existem no CPM",
+   "o conceito desfavorável é sempre injúria, e a retratação só atenua a pena da calúnia",
+   "o primeiro responde por difamação e o segundo fica isento apenas se a vítima perdoar expressamente em audiência, hipótese em que a retratação cabal anterior à sentença não produziria efeito extintivo da punibilidade previsto na legislação penal militar"
+  ],
+  "a": 1,
+  "e": "CPM, art. 218: não constituem calúnia/difamação/injúria, entre outros, conceito desfavorável de superior no cumprimento do dever de informação. Art. 123 prevê extinção pela retratação em calúnia/difamação antes da sentença."
+ },
+ {
+  "s": "pm",
+  "t": "Uso indevido de uniforme e insígnia",
+  "q": "Soldado usa, indevidamente, insígnia de graduação superior à sua; civil usa, indevidamente, uniforme militar a que não tem direito, sem praticar outro crime. No CPM:",
+  "o": [
+   "ambos praticam o mesmo crime, com mesma pena, porque o CPM não distingue militar de civil no uso indevido de uniforme, distintivo ou insígnia, ainda que o militar use insígnia de graduação superior e o civil use uniforme militar sem direito algum",
+   "o soldado pode responder pelo art. 171; o civil, pelo art. 172, com penas distintas",
+   "nenhum pratica crime, porque uso de uniforme é apenas infração administrativa ou disciplinar",
+   "o soldado pratica crime do art. 172 e o civil, crime do art. 171, invertendo-se os sujeitos",
+   "só o civil responde penalmente, porque militar pode usar qualquer insígnia em serviço, ainda que de posto ou graduação superior à sua e sem autorização da autoridade militar competente para conceder-lhe tal distinção hierárquica"
+  ],
+  "a": 1,
+  "e": "CPM, art. 171: militar usar indevidamente uniforme/distintivo/insígnia de posto ou graduação superior (detenção de 6 meses a 1 ano). Art. 172: qualquer pessoa usar indevidamente uniforme/distintivo/insígnia militar (detenção até 6 meses)."
+ },
+ {
+  "s": "pm",
+  "t": "Desrespeito a símbolo nacional e despojamento",
+  "q": "Diante da tropa, militar ultraja a bandeira nacional; outro, por menosprezo, despoja-se de condecoração militar em público. No CPM:",
+  "o": [
+   "ambos praticam desrespeito a superior, porque símbolo nacional e condecoração se equiparam a superior hierárquico para fins penais militares, ainda que nenhum superior esteja presente e ainda que o ultraje seja dirigido exclusivamente à bandeira nacional diante da tropa formada",
+   "nenhum pratica crime, porque liberdade de expressão protege ultraje a símbolo e despojamento de condecoração em qualquer contexto militar",
+   "ambos praticam apenas transgressão disciplinar, sem tipificação penal militar específica",
+   "o primeiro pratica desrespeito a símbolo nacional; o segundo, despojamento desprezível, com aumento por ser em público ou diante da tropa",
+   "o primeiro pratica despojamento desprezível e o segundo, desrespeito a símbolo nacional, porque condecoração militar é símbolo nacional e bandeira é uniforme para fins dos arts. 161 e 162 do Código Penal Militar brasileiro"
+  ],
+  "a": 3,
+  "e": "CPM, art. 161: ultraje a símbolo nacional diante da tropa ou em lugar sujeito à administração militar (detenção de 1 a 2 anos). Art. 162: despojamento desprezível de uniforme/condecoração/insígnia, com aumento da metade diante da tropa ou em público."
+ },
+ {
+  "s": "pm",
+  "t": "Fuga de preso — facilitação, culpa e evasão",
+  "q": "Militar encarregado da custódia facilita dolosamente fuga de preso; outro, por negligência, permite fuga; o próprio preso evade-se mediante violência. No CPM:",
+  "o": [
+   "todos praticam o mesmo crime de fuga de preso, com mesma pena, porque o CPM não distingue facilitação dolosa, negligência do custodiante e evasão violenta do próprio preso legalmente recolhido a estabelecimento penal militar ou civil sob custódia da autoridade",
+   "o preso que foge sem violência comete sempre crime autônomo de evasão, e o custodiante negligente nunca responde penalmente",
+   "a facilitação dolosa, a modalidade culposa do custodiante e a evasão do preso são tratadas em tipos distintos, com penas próprias",
+   "facilitar fuga é atípico se o preso for militar, porque disciplina interna resolve o fato",
+   "só responde o preso, porque custodiante que facilita ou negligencia comete mera transgressão disciplinar, ainda que sua conduta dolosa ou culposa seja a causa direta da fuga de pessoa legalmente presa ou submetida a medida de segurança detentiva"
+  ],
+  "a": 2,
+  "e": "CPM, arts. 178 (promover/facilitar fuga), 179 (modalidade culposa) e 180 (evasão de preso ou internado, inclusive com violência/arrombamento). São figuras distintas."
+ },
+ {
+  "s": "pm",
+  "t": "Falsidade documental militar",
+  "q": "Militar falsifica documento público para uso em processo administrativo; outro insere declaração falsa em documento verdadeiro com fim de alterar a verdade sobre fato juridicamente relevante; terceiro usa documento falso sabendo da falsidade. No CPM, em tese:",
+  "o": [
+   "todos praticam apenas uso de documento falso, porque falsificação e falsidade ideológica foram absorvidas pelo uso posterior do documento, ainda que o agente tenha fabricado documento público falso ou inserido declaração falsa em documento verdadeiro com relevância jurídica",
+   "todos praticam peculato, porque documento falso sempre gera prejuízo patrimonial à administração militar",
+   "nenhum pratica crime se o documento for usado só em processo administrativo, fora do Poder Judiciário",
+   "só responde quem usa o documento, ficando impunes quem falsifica documento público e quem insere declaração falsa em documento verdadeiro, ainda que ambos atuem com o fim de alterar a verdade sobre fato juridicamente relevante para a administração militar",
+   "falsificação, falsidade ideológica e uso de documento falso são tipos distintos no CPM, conforme a conduta de cada agente"
+  ],
+  "a": 4,
+  "e": "CPM, arts. 311 (falsificação de documento), 312 (falsidade ideológica) e 315 (uso de documento falso). A distinção está em fabricar/alterar, inserir declaração falsa ou usar sabendo da falsidade."
+ },
+ {
+  "s": "pm",
+  "t": "Justiça Militar estadual — competência",
+  "q": "Soldado da PM Bahia comete crime militar contra civil, sem ser doloso contra a vida; civil, em outro fato, comete crime militar federal. Quanto à competência:",
+  "o": [
+   "a Justiça Militar estadual julga militares estaduais por crimes militares, cabendo ao tribunal competente decidir sobre perda de posto/patente de oficiais e graduação de praças; civil não é julgado pela Justiça Militar estadual; ressalvada a competência do Tribunal do Júri para crime doloso contra a vida de civil, nos termos constitucionais",
+   "a Justiça Militar estadual julga também civis por qualquer crime militar, estadual ou federal, porque sua competência é definida apenas pela natureza militar do fato, sem importar a condição de militar estadual, militar federal ou civil do acusado no processo penal",
+   "soldado estadual só pode ser julgado pela Justiça comum, porque Justiça Militar estadual julga apenas oficiais",
+   "perda de graduação de praça estadual é decidida pelo comandante-geral, sem tribunal competente",
+   "crime militar de soldado contra civil vai sempre ao Tribunal do Júri, ainda que não seja doloso contra a vida, porque a condição civil da vítima desloca automaticamente a competência da Justiça Militar estadual para a justiça comum estadual"
+  ],
+  "a": 0,
+  "e": "CF, art. 125, §§ 3º e 4º: Justiça Militar estadual julga militares dos Estados nos crimes militares e ações judiciais contra atos disciplinares; tribunal competente decide perda de posto/patente e graduação. Civil não se submete à JM estadual."
+ }
+];
+    var BANCO_ATUAL = "maximo";
+    function bancoAtual(){ return BANCO_ATUAL==="aocp" ? QUESTOES_AOCP : QUESTOES; }
 
-    ];
     </script>
 
     <script>
@@ -192,13 +613,13 @@ fico ilícito de entorpecentes e drogas afins, terrorismo e crimes hediondos: in
       return a;
     }
     function questoesDa(materiaId) {
-      return QUESTOES.filter(function (q) { return q.s === materiaId; });
+      return bancoAtual().filter(function (q) { return q.s === materiaId; });
     }
     function atualizarStats() {
       var sr = $("stat-respondidas"), sa = $("stat-acerto"), sb = $("stat-banco");
       if (sr) sr.textContent = prog.respondidas;
       if (sa) sa.textContent = prog.respondidas ? Math.round(prog.acertos / prog.respondidas * 100) + "%" : "—";
-      if (sb) sb.textContent = QUESTOES.length;
+      if (sb) sb.textContent = bancoAtual().length;
       var sf = $("stat-flash");
       if (sf && typeof FLASHCARDS !== "undefined") sf.textContent = FLASHCARDS.length;
     }
@@ -368,7 +789,7 @@ fico ilícito de entorpecentes e drogas afins, terrorismo e crimes hediondos: in
       return m + ":" + (s < 10 ? "0" : "") + s;
     }
     function iniciarRelampago() {
-      var pool = embaralhar(QUESTOES.slice()).slice(0, 10);
+      var pool = embaralhar(bancoAtual().slice()).slice(0, 10);
       rel = { questoes: pool, respostas: {}, atual: 0, tempo: 15 * 60, timer: null, entregue: false };
       rel.questoes.forEach(function (_, i) { rel.respostas[i] = null; });
       $("rel-inicio").classList.add("escondido");
@@ -1183,6 +1604,22 @@ fico ilícito de entorpecentes e drogas afins, terrorismo e crimes hediondos: in
       });
       $("btn-apagar-nao").addEventListener("click", function () { $("apagar-confirm").innerHTML = ""; });
     });
+
+    /* ---------- Seletor de banco ---------- */
+    function atualizarAvisoBanco(){
+      var el=$("banco-aviso"); if(!el) return;
+      el.textContent = BANCO_ATUAL==="aocp"
+        ? "Banco ativo: questões autorais estilo AOCP (240) — banca de Soldado ainda não confirmada oficialmente."
+        : "Banco ativo: questões autorais de nível máximo estilo FCC (432).";
+    }
+    document.querySelectorAll("#banco-seletor button").forEach(function(b){
+      b.addEventListener("click",function(){
+        BANCO_ATUAL=b.getAttribute("data-banco");
+        document.querySelectorAll("#banco-seletor button").forEach(function(x){x.classList.toggle("ativa",x===b);});
+        atualizarAvisoBanco(); montarCardsTreino(); atualizarStats();
+      });
+    });
+    atualizarAvisoBanco();
 
     /* ---------- Inicialização ---------- */
     montarCardsTreino();
