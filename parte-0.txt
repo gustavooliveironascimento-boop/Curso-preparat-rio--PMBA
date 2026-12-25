@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- versao: simulado-dificil1 (2026-12-23) -->
+<!-- versao: simulado-maximo1 (2026-12-25) -->
 <!-- versao: somente-simulado1 (2026-12-22) -->
 <html lang="pt-BR">
   <head>
@@ -8,7 +8,7 @@
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:," />
     <title>Curso Preparatório PMBA — Simulados Soldado PM-BA</title>
-    <meta name="description" content="Curso Preparatório PMBA: questões autorais difíceis, nível concurso Soldado PM-BA, estilo FCC, baseadas no edital SAEB/05/2022. Simulado de 80 questões, relâmpago de 10 e treino por matéria. Não é a prova real copiada." />
+    <meta name="description" content="Curso Preparatório PMBA: questões autorais de nível máximo dentro do edital Soldado PM-BA, estilo FCC, baseadas no edital SAEB/05/2022. Simulado de 80 questões, relâmpago de 10 e treino por matéria. Não é a prova real copiada." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -508,8 +508,8 @@
       <!-- SIMULADO COMPLETO -->
       <section class="view ativa" id="view-simulado">
         <div id="sim-inicio">
-          <h2>Simulado completo — 80 questões difíceis</h2>
-          <p><strong>Questões autorais difíceis, nível concurso Soldado PM-BA, estilo FCC, baseadas no edital SAEB/05/2022 — não são a prova real copiada.</strong> Formato da prova de Soldado PM-BA: 50 questões de Conhecimentos Gerais + 30 de Específicos,
+          <h2>Simulado completo — 80 questões nível máximo</h2>
+          <p><strong>Questões autorais de nível máximo dentro do edital Soldado PM-BA, estilo FCC, baseadas no edital SAEB/05/2022, treinando acima do nível da prova para chegar pronto — não são a prova real copiada.</strong> Formato da prova de Soldado PM-BA: 50 questões de Conhecimentos Gerais + 30 de Específicos,
              5 alternativas, 1,25 ponto por questão, total de 100 pontos. Cronômetro de <strong>4h30</strong> (o tempo da prova com a redação);
              ao zerar, o simulado é entregue automaticamente. Você pode navegar livremente entre as questões antes de entregar.</p>
           <div class="grade c3">
@@ -607,7 +607,7 @@
       <footer>
         <strong>Curso Preparatório PMBA</strong> — área independente de simulados para o concurso de Soldado da Polícia Militar da Bahia,
         sem vínculo oficial com a PM-BA, o Governo do Estado da Bahia ou a FCC.<br />
-        Questões autorais difíceis, nível concurso Soldado PM-BA, estilo FCC, baseadas no edital SAEB/05/2022 — não são a prova real copiada.<br />
+        Questões autorais de nível máximo dentro do edital Soldado PM-BA, estilo FCC, baseadas no edital SAEB/05/2022, treinando acima do nível da prova para chegar pronto — não são a prova real copiada.<br />
         Bons estudos — e até a farda!
       </footer>
     </main>
@@ -633,243 +633,1211 @@
 
     /* ============ BANCO DE QUESTÕES (autorais, estilo FCC) ============ */
     var QUESTOES = [
-    /* ---------- PORTUGUÊS ---------- */
-    { s:"port", t:"Crase", q:"Assinale a alternativa que preenche corretamente as lacunas:\n\"Chegaremos ___ Bahia ___ uma hora da tarde e, em seguida, iremos ___ casa de um amigo.\"",
-      o:["à – à – à","à – à – a","à – a – à","a – a – à","a – à – a"], a:0,
-      e:"Bahia admite artigo definido (\"a Bahia\"), logo há crase; hora determinada pede crase (\"à uma hora\"); \"casa\" determinada pelo adjunto \"de um amigo\" também pede crase." },
-    { s:"port", t:"Vozes verbais", q:"Transpondo para a voz passiva analítica a frase \"Os policiais prenderam o suspeito em flagrante\", obtém-se:",
-      o:["Prendeu-se o suspeito em flagrante.","O suspeito foi preso em flagrante pelos policiais.","O suspeito era preso em flagrante pelos policiais.","O suspeito foi preso em flagrante.","O suspeito foi prendido em flagrante pelos policiais."], a:1,
-      e:"Na passiva analítica, o objeto direto vira sujeito, o verbo vai para ser + particípio no mesmo tempo (pretérito perfeito: \"foi preso\") e o sujeito vira agente da passiva." },
-    { s:"port", t:"Concordância verbal", q:"Assinale a alternativa que preenche corretamente a lacuna:\n\"___ muitos candidatos inscritos para o concurso da Polícia Militar.\"",
-      o:["Haveram","Existia","Havia","Hão","Haviam"], a:2,
-      e:"O verbo \"haver\" com sentido de \"existir\" é impessoal e fica na 3ª pessoa do singular: \"Havia muitos candidatos\"." },
-    { s:"port", t:"Pronomes", q:"Assinale a alternativa gramaticalmente correta:",
-      o:["Ele entregou o documento para mim mesmo assinar.","Ele entregou o documento para mim assinar.","Ele entregou o documento para mim assinar ele.","Ele entregou o documento para eu assinar.","Ele entregou o documento para eu mesmo assinar ele."], a:3,
-      e:"Depois da preposição \"para\", quando o pronome é sujeito do infinitivo, usa-se o pronome reto: \"para eu assinar\". \"Mim\" não pode ser sujeito." },
-    { s:"port", t:"Regência verbal", q:"O verbo \"assistir\", no sentido de presenciar/estar presente, é transitivo indireto. Está correta a frase:",
-      o:["O soldado assistiu o treinamento de tiro.","O soldado assistiu no treinamento de tiro.","O soldado assistiu pelo treinamento de tiro.","O soldado assistiu do treinamento de tiro.","O soldado assistiu ao treinamento de tiro."], a:4,
-      e:"\"Assistir\" no sentido de presenciar exige a preposição \"a\": assistir ao treinamento, ao jogo, à aula." },
-    { s:"port", t:"Pontuação", q:"Na frase \"Soldados, mantenham a formação!\", a vírgula foi empregada para:",
-      o:["isolar o vocativo","isolar um aposto explicativo","separar o sujeito do predicado","separar orações coordenadas","indicar a omissão de um verbo"], a:0,
-      e:"\"Soldados\" é vocativo — o termo usado para chamar/interpelar o interlocutor — e deve ser isolado por vírgula." },
-    { s:"port", t:"Sintaxe", q:"Assinale a alternativa em que se encontra uma oração sem sujeito:",
-      o:["Eles chegaram cedo ao batalhão.","Choveu durante toda a madrugada.","Alguém ligou para o quartel.","Nós estudamos o edital inteiro.","Os recrutas marcharam pelo pátio."], a:1,
-      e:"Verbos que indicam fenômeno da natureza (chover, nevar, trovejar) são impessoais: a oração não tem sujeito." },
-    { s:"port", t:"Interpretação de texto", q:"Leia o texto:\n\"Quem estuda um pouco por dia nem sempre percebe o próprio avanço. É como quem sobe uma escada longa olhando apenas para os pés: cada degrau parece igual ao anterior. Só quando para e olha para trás é que enxerga a altura que já venceu.\"\nDe acordo com o texto, o progresso nos estudos:",
-      o:["só existe quando é percebido de imediato","ocorre em grandes saltos, de uma vez","é gradual e muitas vezes só é notado em retrospectiva","depende de comparações com outros estudantes","é interrompido quando o estudante faz pausas"], a:2,
-      e:"A comparação com a escada mostra um avanço degrau a degrau, percebido apenas quando se \"olha para trás\" — ou seja, em retrospectiva." },
-    { s:"port", t:"Conjunções", q:"Na frase \"Embora estivesse exausto, o policial continuou o patrulhamento\", a conjunção \"embora\" expressa ideia de:",
-      o:["conclusão","causa","finalidade","concessão","condição"], a:3,
-      e:"\"Embora\" é conjunção subordinativa concessiva: admite um fato contrário ao da oração principal sem impedir sua realização." },
-    { s:"port", t:"Reescrita de frases", q:"Assinale a alternativa que reescreve, mantendo o sentido original, a frase: \"Apesar de a prova ser difícil, muitos candidatos foram aprovados.\"",
-      o:["A prova era tão difícil que muitos candidatos foram aprovados.","Muitos candidatos foram aprovados porque a prova era difícil.","Como a prova era difícil, muitos candidatos foram aprovados.","Se a prova fosse difícil, muitos candidatos seriam aprovados.","Conquanto a prova fosse difícil, muitos candidatos foram aprovados."], a:4,
-      e:"\"Apesar de\" e \"conquanto\" são concessivas e mantêm a relação de contraste. As demais alternativas mudam a relação lógica (causa, consequência, condição)." },
-    { s:"port", t:"Acentuação e ortografia", q:"Segundo o Novo Acordo Ortográfico, está grafada corretamente a palavra:",
-      o:["pôde","análize","idéia","vôo","heróico"], a:0,
-      e:"\"Pôde\" mantém o acento diferencial (pretérito de \"poder\" × presente \"pode\"). Perderam o acento: voo, ideia, heroico; \"análise\" é com s." },
-    { s:"port", t:"Significação das palavras", q:"Assinale a alternativa que preenche corretamente a lacuna:\n\"A ___ de treinamento dos novos soldados começará às 8 horas.\"",
-      o:["censsão","sessão","cessão de direitos","cessão","seção"], a:1,
-      e:"\"Sessão\" é o intervalo de tempo de uma reunião ou atividade. \"Seção\" é divisão/repartição; \"cessão\" é ato de ceder." },
-    /* ---------- MATEMÁTICA ---------- */
-    { s:"mat", t:"Razão e proporção", q:"Um instrutor vai distribuir 240 questões de treino entre 3 grupos de alunos, em partes diretamente proporcionais a 2, 3 e 5. O maior grupo receberá:",
-      o:["120 questões","144 questões","48 questões","96 questões","72 questões"], a:0,
-      e:"Soma das partes: 2+3+5 = 10. Cada parte vale 240 ÷ 10 = 24. Maior grupo: 5 × 24 = 120 questões." },
-    { s:"mat", t:"Sistemas de equações", q:"Duas camisas e uma calça custam, juntas, R$ 190,00. Uma camisa e duas calças custam, juntas, R$ 230,00. O preço de uma calça é:",
-      o:["R$ 110,00","R$ 90,00","R$ 50,00","R$ 80,00","R$ 70,00"], a:1,
-      e:"2x + y = 190 e x + 2y = 230. Da primeira, y = 190 − 2x. Substituindo: x + 2(190 − 2x) = 230 → −3x = −150 → x = 50 (camisa). Logo, y = 190 − 100 = R$ 90,00 (calça)." },
-    { s:"mat", t:"Sequências", q:"Uma sequência de figuras é montada com palitos de fósforo: a 1ª figura usa 4 palitos, a 2ª usa 7, a 3ª usa 10, e assim por diante, sempre somando 3 palitos a cada nova figura. A 20ª figura usará:",
-      o:["57 palitos","60 palitos","61 palitos","67 palitos","63 palitos"], a:2,
-      e:"É uma PA de a1 = 4 e razão 3. a20 = 4 + 19 × 3 = 4 + 57 = 61 palitos." },
-    { s:"mat", t:"Análise combinatória", q:"Certo código é formado por 3 letras distintas escolhidas entre as 26 letras do alfabeto. O número de códigos diferentes que podem ser formados é:",
-      o:["78","17.576","650","15.600","19.500"], a:3,
-      e:"Sem repetição e com ordem importando: 26 × 25 × 24 = 15.600 códigos." },
-    { s:"mat", t:"Equação do 2º grau", q:"A soma das raízes da equação x² − 5x + 6 = 0 é igual a:",
-      o:["11","−6","6","−5","5"], a:4,
-      e:"Nas equações do tipo ax² + bx + c = 0, a soma das raízes é −b/a = −(−5)/1 = 5. (As raízes são 2 e 3.)" },
-    { s:"mat", t:"Trigonometria", q:"Uma rampa de acesso tem 10 metros de comprimento e faz um ângulo de 30° com o solo. A altura que a rampa alcança é de:\n(Dado: sen 30° = 0,5)",
-      o:["5 m","10 m","20 m","8,6 m","2,5 m"], a:0,
-      e:"sen 30° = altura ÷ comprimento → 0,5 = h ÷ 10 → h = 5 m." },
-    { s:"mat", t:"Geometria plana", q:"Um terreno em forma de trapézio tem bases de 8 m e 12 m e altura de 5 m. Sua área é de:",
-      o:["60 m²","50 m²","80 m²","40 m²","100 m²"], a:1,
-      e:"Área do trapézio = (base maior + base menor) × altura ÷ 2 = (12 + 8) × 5 ÷ 2 = 50 m²." },
-    { s:"mat", t:"Geometria espacial", q:"Um tanque em forma de cilindro tem raio da base de 3 m e altura de 10 m. Seu volume é de:\n(Use π = 3)",
-      o:["90 m³","900 m³","270 m³","180 m³","300 m³"], a:2,
-      e:"V = π × r² × h = 3 × 9 × 10 = 270 m³." },
-    { s:"mat", t:"Porcentagem", q:"Um produto que custava R$ 250,00 foi vendido com desconto de 20%. O valor pago pelo comprador foi de:",
-      o:["R$ 230,00","R$ 180,00","R$ 210,00","R$ 200,00","R$ 190,00"], a:3,
-      e:"Desconto: 20% de 250 = R$ 50,00. Valor pago: 250 − 50 = R$ 200,00." },
-    { s:"mat", t:"Progressão aritmética", q:"Em uma progressão aritmética de primeiro termo 3 e razão 4, o 15º termo é:",
-      o:["63","67","51","55","59"], a:4,
-      e:"a15 = a1 + 14 × r = 3 + 14 × 4 = 3 + 56 = 59." },
-    { s:"mat", t:"Probabilidade", q:"Em uma urna há 4 bolas vermelhas e 6 bolas azuis, todas do mesmo tamanho. Retirando-se uma bola ao acaso, a probabilidade de ela ser vermelha é de:",
-      o:["2/5","1/2","3/5","2/3","1/5"], a:0,
-      e:"Total de bolas: 10. Favoráveis: 4. Probabilidade = 4/10 = 2/5." },
-    { s:"mat", t:"Funções", q:"Seja a função f(x) = 3x − 7, definida para os números reais. O valor de f(5) é:",
-      o:["9","8","7","5","6"], a:1,
-      e:"f(5) = 3 × 5 − 7 = 15 − 7 = 8." },
-    /* ---------- HISTÓRIA ---------- */
-    { s:"hist", t:"Sabinada", q:"A Sabinada (1837–1838), revolta ocorrida em Salvador durante o Período Regencial, caracterizou-se por:",
-      o:["proclamar uma república provisória na Bahia até a maioridade de D. Pedro II","ser um levante exclusivo de escravizados muçulmanos","exigir o fim imediato do tráfico negreiro no Atlântico","lutar pela anexação da Bahia a Portugal","defender a volta de D. Pedro I ao trono"], a:0,
-      e:"Liderada por Francisco Sabino, a Sabinada proclamou a República Baiana, de caráter provisório — duraria até D. Pedro II atingir a maioridade." },
-    { s:"hist", t:"Revolta dos Malês", q:"A Revolta dos Malês, ocorrida em Salvador em 1835, foi:",
-      o:["uma revolta de soldados contra o atraso do soldo","a maior revolta urbana de escravizados do Brasil, liderada por africanos muçulmanos","um movimento de senhores de engenho contra os impostos coloniais","um conflito entre portugueses e brasileiros pela independência","uma conspiração de alfaiates por igualdade racial"], a:1,
-      e:"Os malês eram africanos escravizados de religião islâmica (principalmente nagôs). O levante de janeiro de 1835 foi a maior revolta escrava urbana do país." },
-    { s:"hist", t:"Capitanias Hereditárias", q:"O sistema de Capitanias Hereditárias, implantado a partir de 1534, consistia em:",
-      o:["entregar toda a administração à Igreja Católica","proibir a escravidão nas terras doadas","dividir a colônia em faixas de terra doadas a particulares, que deviam colonizá-las por conta própria","eleger governadores por voto dos colonos","criar cidades muradas ao longo do litoral"], a:2,
-      e:"A Coroa doou lotes (capitanias) a donatários, que recebiam direitos e deveres de administrar, povoar e explorar a terra às próprias custas." },
-    { s:"hist", t:"Conjuração Baiana", q:"A Conjuração Baiana (1798), também chamada de Revolta dos Alfaiates, defendia, entre outras ideias:",
-      o:["o aumento dos impostos sobre o comércio","a volta da Bahia ao domínio espanhol","a expulsão dos portugueses de Portugal continental","a independência, a república e a abolição da escravidão","a manutenção da escravidão e da monarquia"], a:3,
-      e:"Influenciada pelo Iluminismo e pela Revolução Francesa, a Conjuração Baiana foi um movimento popular que defendia república, independência e o fim da escravidão." },
-    { s:"hist", t:"Guerra de Canudos", q:"A Guerra de Canudos (1896–1897), no sertão da Bahia, envolveu:",
-      o:["adeptos da Proclamação da República no interior do estado","tropas portuguesas que resistiam à independência","escravizados fugidos que fundaram um quilombo no litoral","soldados baianos em guerra contra a Argentina","seguidores de Antônio Conselheiro, destruídos após expedições militares do Exército"], a:4,
-      e:"O arraial de Belo Monte, liderado por Antônio Conselheiro, resistiu a três expedições e foi destruído pela quarta, em 1897." },
-    { s:"hist", t:"Independência da Bahia", q:"A Independência da Bahia é comemorada em 2 de julho porque, em 1823, nessa data:",
-      o:["as tropas portuguesas foram definitivamente expulsas de Salvador","D. Pedro I proclamou a independência às margens do Ipiranga","a Bahia aderiu formalmente ao Império espanhol","ocorreu a batalha do Jenipapo","foi assinado o tratado de reconhecimento por Portugal"], a:0,
-      e:"Mesmo após o 7 de setembro de 1822, tropas portuguesas permaneceram em Salvador. A expulsão definitiva ocorreu em 2 de julho de 1823." },
-    { s:"hist", t:"Tenentismo e Coluna Prestes", q:"A Coluna Prestes (1925–1927) foi:",
-      o:["a construção de uma ferrovia no sertão baiano","uma marcha militar rebelde que percorreu o interior do Brasil pregando reformas políticas","um movimento de fazendeiros paulistas pelo café","uma coluna de voluntários na Guerra do Paraguai","uma expedição científica ao rio São Francisco"], a:1,
-      e:"Ligada ao tenentismo, a coluna comandada por Luís Carlos Prestes marchou por cerca de 25 mil km pelo interior, denunciando o coronelismo e as oligarquias." },
-    { s:"hist", t:"Era Vargas", q:"Durante o Estado Novo (1937–1945), regime de Getúlio Vargas, ocorreu:",
-      o:["a promulgação da Constituição de 1946","a extinção dos sindicatos de trabalhadores","a outorga da Constituição de 1937 e a criação da CLT, em 1943","a abolição da censura à imprensa","o retorno imediato das eleições diretas para presidente"], a:2,
-      e:"O Estado Novo começou com a Constituição outorgada de 1937 (a \"Polaca\") e concentrou a legislação trabalhista na CLT, de 1943." },
-    { s:"hist", t:"Escravidão e abolição", q:"A abolição da escravidão no Brasil ocorreu em 13 de maio de 1888, por meio da:",
-      o:["Lei dos Sexagenários","Lei do Ventre Livre","Lei Eusébio de Queirós","Lei Áurea","Lei de Terras"], a:3,
-      e:"A Lei Áurea, assinada pela Princesa Isabel, declarou extinta a escravidão. Ventre Livre (1871) e Sexagenários (1885) foram etapas anteriores e parciais." },
-    { s:"hist", t:"Independência do Brasil", q:"O \"Dia do Fico\", em 9 de janeiro de 1822, refere-se à decisão de D. Pedro de:",
-      o:["proclamar a República","abdicar do trono em favor do filho","assinar a abertura dos portos","partir definitivamente para Portugal","permanecer no Brasil, desobedecendo às ordens das Cortes de Lisboa"], a:4,
-      e:"Pressionado a retornar a Portugal, D. Pedro declarou que ficaria no Brasil — episódio decisivo no caminho para a Independência, em setembro de 1822." },
-    { s:"hist", t:"Primeiro Reinado", q:"A Constituição de 1824, a primeira do Brasil, instituiu um quarto poder, exclusivo do Império brasileiro, denominado:",
-      o:["Poder Moderador","Poder Legislativo","Poder Judiciário","Poder Constituinte","Poder Executivo"], a:0,
-      e:"O Poder Moderador era exercido pelo imperador e estava \"acima\" dos demais, permitindo-lhe, por exemplo, dissolver a Câmara dos Deputados." },
-    { s:"hist", t:"Brasil pós-1964", q:"Após o fim do regime militar, o primeiro presidente civil eleito pelo voto direto popular foi:",
-      o:["José Sarney","Fernando Collor de Mello","Tancredo Neves","Fernando Henrique Cardoso","Itamar Franco"], a:1,
-      e:"Tancredo Neves (1985) foi eleito pelo Colégio Eleitoral e faleceu antes da posse, assumindo José Sarney. A primeira eleição direta foi a de 1989, vencida por Fernando Collor." },
-    /* ---------- GEOGRAFIA ---------- */
-    { s:"geo", t:"Relevo brasileiro", q:"Sobre as formas de relevo do Brasil, é correto afirmar que:",
-      o:["predominam planaltos e depressões, com planícies de menor extensão","as planícies ocupam a maior parte do território","não existem depressões no território brasileiro","o país possui cadeias montanhosas acima de 5.000 m","o relevo brasileiro é formado apenas por planícies costeiras"], a:0,
-      e:"O Brasil é um país de planaltos de altitudes modestas e extensas depressões; as planícies (Amazônica, Pantanal, costeira) ocupam área menor." },
-    { s:"geo", t:"Semiárido", q:"O clima semiárido, predominante no sertão baiano, caracteriza-se por:",
-      o:["baixas temperaturas o ano inteiro","altas temperaturas e chuvas escassas e irregulares","chuvas abundantes e regulares o ano todo","neve frequente no inverno","umidade elevada e rios perenes em toda a região"], a:1,
-      e:"O semiárido tem precipitação baixa e mal distribuída, com longos períodos de estiagem — é o clima do Polígono das Secas, onde predomina a caatinga." },
-    { s:"geo", t:"Rio São Francisco", q:"Sobre o rio São Francisco, é correto afirmar que:",
-      o:["não é utilizado para geração de energia elétrica","é um rio temporário, que seca por completo na estiagem","nasce na Serra da Canastra (MG) e deságua no Atlântico, entre Alagoas e Sergipe","atravessa apenas o estado da Bahia","nasce na Bahia e deságua no oceano Pacífico"], a:2,
-      e:"O \"Velho Chico\" nasce em Minas Gerais, atravessa a Bahia (onde fica a represa de Sobradinho) e deságua no Atlântico, na divisa AL/SE. É perene e grande gerador de energia." },
-    { s:"geo", t:"Matriz energética", q:"Na matriz energética brasileira (conjunto de todas as fontes de energia consumidas no país), a fonte de maior participação é:",
-      o:["energia solar","energia eólica","energia nuclear","petróleo e seus derivados","energia hidráulica"], a:3,
-      e:"Pegadinha clássica da FCC: na matriz elétrica, manda a hidráulica; mas na matriz energética total, que inclui combustíveis de transporte, a maior participação é do petróleo e derivados." },
-    { s:"geo", t:"Urbanização", q:"A região brasileira com o maior grau de urbanização e a maior concentração populacional é o:",
-      o:["Nordeste","Sul","Norte","Centro-Oeste","Sudeste"], a:4,
-      e:"O Sudeste concentra as maiores metrópoles (São Paulo, Rio de Janeiro, Belo Horizonte) e a maior parcela da população urbana do país." },
-    { s:"geo", t:"Biomas", q:"O único bioma exclusivamente brasileiro, adaptado ao clima semiárido, é:",
-      o:["Caatinga","Mata Atlântica","Amazônia","Cerrado","Pampa"], a:0,
-      e:"A Caatinga só existe no Brasil. Cerrado, Amazônia e Mata Atlântica se estendem por outros países sul-americanos." },
-    { s:"geo", t:"Chapada Diamantina", q:"A Chapada Diamantina, localizada na região central da Bahia, é historicamente conhecida por:",
-      o:["abrigar a maior usina nuclear do país","a exploração de diamantes e garimpos no século XIX","ser o maior porto exportador do estado","concentrar a produção de petróleo baiana","ser uma planície de inundação anual"], a:1,
-      e:"O nome vem do ciclo do diamante (e do ouro) no século XIX, em cidades como Lençóis e Mucugê. Hoje é área de ecoturismo, com o Parque Nacional da Chapada Diamantina." },
-    { s:"geo", t:"Agricultura na Bahia", q:"O oeste baiano (região de Barreiras e Luís Eduardo Magalhães) destaca-se nacionalmente pela:",
-      o:["produção de cacau no sistema cabruca","pecuária leiteira em pequenas propriedades","agricultura moderna de grãos, como soja e algodão, no cerrado","produção de cana-de-açúcar para exportação","extração de sal marinho"], a:2,
-      e:"O oeste da Bahia integra a fronteira agrícola do MATOPIBA, com produção mecanizada de soja, milho e algodão no cerrado. O cacau é típico do sul do estado (Ilhéus)." },
-    { s:"geo", t:"Mudanças climáticas", q:"O aumento do efeito estufa, associado às mudanças climáticas globais, é provocado principalmente pelo acúmulo na atmosfera de gases como:",
-      o:["hélio e argônio","vapor de água, apenas","ozônio estratosférico","dióxido de carbono e metano","oxigênio e nitrogênio"], a:3,
-      e:"CO₂ (queima de combustíveis fósseis e desmatamento) e metano (pecuária, resíduos) são os principais gases de efeito estufa de origem humana." },
-    { s:"geo", t:"Energia eólica", q:"A Bahia se destaca no cenário nacional da geração de energia eólica porque:",
-      o:["é o estado mais frio do Brasil","não possui nenhuma outra fonte de energia","seus ventos vêm exclusivamente do oceano Pacífico","possui as maiores hidrelétricas do país","o interior do estado tem ventos fortes e constantes, ideais para parques eólicos"], a:4,
-      e:"A Bahia está entre os maiores geradores eólicos do Brasil, com grandes parques no interior (regiões de Caetité, Guanambi e Sento Sé, entre outras)." },
-    { s:"geo", t:"Hidrografia da Bahia", q:"O maior rio genuinamente baiano — que nasce e deságua dentro do estado, na Baía de Todos-os-Santos — é o rio:",
-      o:["Paraguaçu","São Francisco","Contas","Jequitinhonha","Grande"], a:0,
-      e:"O Paraguaçu nasce na Chapada Diamantina e deságua na Baía de Todos-os-Santos, sendo o maior rio totalmente baiano. O São Francisco nasce em Minas Gerais." },
-    { s:"geo", t:"Clima", q:"As brisas marítima e terrestre, cobradas em provas da FCC, são ventos locais causados por:",
-      o:["erupções vulcânicas submarinas","diferenças de aquecimento entre a terra e o mar ao longo do dia e da noite","movimento de rotação da Lua","variações da maré oceânica","correntes marítimas polares"], a:1,
-      e:"Durante o dia, a terra aquece mais rápido e o vento sopra do mar para a terra (brisa marítima); à noite, o processo se inverte (brisa terrestre)." },
-    /* ---------- ATUALIDADES ---------- */
-    { s:"atual", t:"Globalização", q:"Entre as características do processo de globalização, destaca-se:",
-      o:["a crescente interdependência entre economias, culturas e comunicações no mundo","o fim do comércio internacional","a eliminação das empresas multinacionais","o isolamento econômico dos países","a proibição de fluxos migratórios"], a:0,
-      e:"Globalização é a intensificação da integração econômica, cultural e informacional entre países — tema expresso do edital." },
-    { s:"atual", t:"Tecnologia e sociedade", q:"O conceito de \"exclusão digital\" refere-se:",
-      o:["à proibição do uso de celulares em escolas","à desigualdade de acesso às tecnologias de informação e comunicação entre grupos sociais","à exclusão de arquivos em computadores","ao desligamento programado de aparelhos antigos","à censura de conteúdos na internet"], a:1,
-      e:"Exclusão digital é a falta de acesso (ou de letramento) a internet, dispositivos e serviços digitais, que aprofunda desigualdades sociais." },
-    { s:"atual", t:"Migrações", q:"A Operação Acolhida, criada pelo governo federal em 2018, é uma ação humanitária voltada ao atendimento e à interiorização de migrantes:",
-      o:["ucranianos, pelo aeroporto de Guarulhos","afegãos, na fronteira com o Paquistão","venezuelanos, principalmente a partir de Roraima","haitianos, pelo porto de Santos","sírios, pelo litoral da Bahia"], a:2,
-      e:"A Operação Acolhida recebe venezuelanos que entram por Pacaraima (RR) e promove a interiorização para outros estados. Migrações são tema recorrente nas provas da PM-BA." },
-    { s:"atual", t:"Migrações e refúgio", q:"Em 2021, o Brasil passou a conceder visto humanitário a nacionais de qual país, após a retomada do poder pelo Talibã?",
-      o:["Haiti","Venezuela","Síria","Afeganistão","Ucrânia"], a:3,
-      e:"Com a volta do Talibã ao poder em 2021, o Brasil instituiu o visto de acolhida humanitária para afegãos — questão de refugiados caiu na prova de 2023." },
-    { s:"atual", t:"Meio ambiente", q:"O Acordo de Paris, adotado em 2015, é um tratado internacional que tem como objetivo central:",
-      o:["transferir a sede da ONU para a França","proibir totalmente o uso de petróleo no mundo","extinguir as usinas nucleares até 2030","criar uma moeda única mundial","limitar o aquecimento global, mantendo o aumento da temperatura bem abaixo de 2 °C"], a:4,
-      e:"Assinado por quase 200 países, o Acordo de Paris busca conter o aumento da temperatura média global, com esforços para limitá-lo a 1,5 °C." },
-    { s:"atual", t:"Tecnologia", q:"Nos últimos anos, o avanço da inteligência artificial generativa (capaz de criar textos, imagens e vídeos) intensificou debates sobre:",
-      o:["regulação, desinformação, direitos autorais e impactos no mercado de trabalho","a extinção dos livros impressos","a volta das máquinas de escrever","a proibição de computadores pessoais","o fim da internet no mundo"], a:0,
-      e:"Ferramentas de IA generativa levantaram discussões sobre fake news, autoria, privacidade e substituição de tarefas — pauta constante de atualidades." },
-    { s:"atual", t:"Relações internacionais", q:"Atualmente, o maior parceiro comercial do Brasil — principal destino das exportações e origem das importações brasileiras — é:",
-      o:["Estados Unidos","China","Argentina","Alemanha","Japão"], a:1,
-      e:"A China é o maior parceiro comercial do Brasil desde 2009, comprando principalmente soja, minério de ferro e petróleo." },
-    { s:"atual", t:"Cultura e diversidade", q:"O conceito de multiculturalidade, previsto no edital, refere-se:",
-      o:["à separação obrigatória entre grupos culturais","à imposição de uma cultura única sobre as demais","à coexistência e ao reconhecimento de diferentes culturas em uma mesma sociedade","à proibição de manifestações culturais estrangeiras","ao fim das culturas regionais"], a:2,
-      e:"Multiculturalidade é a convivência de múltiplas culturas com reconhecimento e respeito à diversidade — conceito, efeitos e implicações são tema do edital." },
-    { s:"atual", t:"Sociedade e trabalho", q:"Entre as transformações recentes no mundo do trabalho no Brasil e no mundo, intensificadas a partir da pandemia de covid-19, destaca-se:",
-      o:["o retorno massivo ao trabalho rural","a extinção dos empregos formais urbanos","a jornada única de 12 horas em todos os setores","a expansão do home office e das plataformas digitais de trabalho","a proibição legal do trabalho remoto"], a:3,
-      e:"A pandemia acelerou o trabalho remoto e o trabalho por aplicativos/plataformas, temas recorrentes de atualidades e de redação." },
-    { s:"atual", t:"Demografia", q:"Os resultados do Censo Demográfico 2022 do IBGE confirmaram, no Brasil, a tendência de:",
-      o:["predominância de crianças de até 5 anos","crescimento acelerado da população jovem","retorno da maioria da população ao campo","dobro da população em dez anos","envelhecimento da população e redução do ritmo de crescimento populacional"], a:4,
-      e:"O Censo 2022 mostrou crescimento populacional menor que o esperado e envelhecimento progressivo — menos jovens, mais idosos." },
-    { s:"atual", t:"Economia e tecnologia", q:"O Pix, sistema criado pelo Banco Central e lançado em novembro de 2020, é:",
-      o:["um meio de pagamento instantâneo que funciona 24 horas, todos os dias","uma criptomoeda privada brasileira","um cartão de crédito estatal","uma rede social de pagamentos entre bancos","um imposto sobre transações bancárias"], a:0,
-      e:"O Pix permite transferências e pagamentos em segundos, a qualquer hora, e mudou os hábitos de pagamento no país — tema típico de atualidades e informática." },
-    { s:"atual", t:"Desinformação", q:"O fenômeno das \"fake news\" preocupa autoridades e plataformas porque:",
-      o:["não têm qualquer impacto na sociedade","a desinformação em massa pode influenciar eleições, saúde pública e a confiança nas instituições","são proibidas em todos os países desde 2010","elas existem apenas em jornais impressos","são notícias verdadeiras publicadas com atraso"], a:1,
-      e:"A circulação rápida de informações falsas pelas redes sociais afeta processos democráticos e campanhas de saúde — por isso é tema constante de prova e de redação." },
-    /* ---------- INFORMÁTICA ---------- */
-    { s:"info", t:"Suítes de escritório", q:"No LibreOffice, os aplicativos equivalentes ao Word, ao Excel e ao PowerPoint do Microsoft Office são, respectivamente:",
-      o:["Writer, Calc e Impress","Writer, Impress e Calc","Impress, Writer e Calc","Calc, Writer e Impress","Base, Calc e Draw"], a:0,
-      e:"Writer = textos (Word), Calc = planilhas (Excel), Impress = apresentações (PowerPoint). As suítes LibreOffice foram o assunto mais cobrado de Informática em 2023." },
-    { s:"info", t:"Planilhas", q:"Em uma planilha do Excel, a fórmula =SOMA(A1:A5) calcula:",
-      o:["a soma das células A1 e A5, apenas","a soma dos valores das células A1 até A5","apenas o valor da célula A1","a média das células A1 e A5","o produto das células A1 e A5"], a:1,
-      e:"Os dois-pontos indicam intervalo: A1:A5 abrange A1, A2, A3, A4 e A5. Já o ponto e vírgula separa argumentos ou células isoladas." },
-    { s:"info", t:"Planilhas", q:"Para calcular a média aritmética dos valores contidos nas células B3 até B6 de uma planilha do LibreOffice Calc, deve-se usar a fórmula:",
-      o:["=MÉDIA(B3;B6)","=TOTAL(B3:B6)","=MEDIA(B3:B6)","=SOMA(B3:B6)","=MEDIA(B3+B6)"], a:2,
-      e:"No Calc em português, a função é MÉDIA; com o intervalo indicado por dois-pontos: =MÉDIA(B3:B6). (O sistema aceita a grafia sem acento em algumas versões.)" },
-    { s:"info", t:"Windows", q:"No Windows 10, o Gerenciador de Tarefas — que permite ver e encerrar programas em execução — pode ser aberto diretamente pelo atalho:",
-      o:["Ctrl + P","Ctrl + Alt + Del, apenas","Alt + F4","Ctrl + Shift + Esc","Windows + L"], a:3,
-      e:"Ctrl + Shift + Esc abre o Gerenciador de Tarefas diretamente. Ctrl + Alt + Del abre a tela de segurança, onde ele também pode ser acessado." },
-    { s:"info", t:"Linux", q:"Em um terminal Linux, o comando utilizado para criar um novo diretório (pasta) é:",
-      o:["md","ls","rmdir","cd","mkdir"], a:4,
-      e:"mkdir (make directory) cria pastas no Linux. \"md\" é comando do Windows; cd navega entre pastas; ls lista o conteúdo." },
-    { s:"info", t:"Redes", q:"No prompt de comando do Windows, o comando que exibe as configurações de rede do computador, incluindo o endereço IP, é:",
-      o:["ipconfig","format","dir","tasklist","ping"], a:0,
-      e:"ipconfig mostra endereço IP, máscara de sub-rede e gateway. Caiu na prova de 2023 e já havia caído em 2020." },
-    { s:"info", t:"Atalhos de teclado", q:"O atalho Alt + F4, no Windows, tem a função de:",
-      o:["abrir o menu Iniciar","fechar a janela ou o programa ativo","renomear o arquivo selecionado","atualizar a página","capturar a tela inteira"], a:1,
-      e:"Alt + F4 fecha a janela/programa em uso (e, na área de trabalho, abre as opções de desligamento). F2 renomeia; F5 atualiza." },
-    { s:"info", t:"Atalhos de teclado", q:"Para desfazer a última ação realizada em editores de texto e planilhas, o atalho padrão é:",
-      o:["Ctrl + B","Ctrl + R","Ctrl + Z","Ctrl + Y","Ctrl + X"], a:2,
-      e:"Ctrl + Z desfaz; Ctrl + Y (ou Ctrl + Shift + Z) refaz. Ctrl + X recorta; Ctrl + C copia; Ctrl + V cola." },
-    { s:"info", t:"Computação em nuvem", q:"Computação em nuvem (cloud computing) é o modelo em que:",
-      o:["a internet deixa de ser necessária","os dados são guardados exclusivamente em pendrives","o computador funciona sem sistema operacional","recursos como armazenamento e programas são acessados pela internet, em servidores remotos","os arquivos ficam apenas no disco rígido do próprio computador"], a:3,
-      e:"Serviços como Google Drive, OneDrive e iCloud guardam dados em servidores remotos acessíveis pela internet — item expresso do edital." },
-    { s:"info", t:"Correio eletrônico", q:"Ao enviar um e-mail, o campo \"Cco\" (cópia oculta) serve para:",
-      o:["anexar arquivos grandes","enviar o e-mail com prioridade máxima","confirmar a leitura da mensagem","traduzir a mensagem automaticamente","incluir destinatários que não serão vistos pelos demais"], a:4,
-      e:"Quem está em Cco recebe a mensagem sem que os outros destinatários saibam. \"Cc\" é a cópia visível." },
-    { s:"info", t:"Arquivos e extensões", q:"Um arquivo de texto criado no LibreOffice Writer é salvo, por padrão, com a extensão:",
-      o:[".odt",".pdf",".txt",".docx",".xlsx"], a:0,
-      e:"O formato padrão do LibreOffice é o OpenDocument: .odt (texto), .ods (planilha) e .odp (apresentação). .docx é o padrão do Word." },
-    { s:"info", t:"Internet e intranet", q:"A principal diferença entre internet e intranet é que a intranet:",
-      o:["dispensa qualquer tipo de servidor","é uma rede restrita a uma organização, embora use as mesmas tecnologias da internet","funciona apenas em telefones celulares","é mais rápida em todos os países","não utiliza computadores"], a:1,
-      e:"A intranet usa protocolos e ferramentas da internet, mas com acesso limitado aos membros de uma empresa ou órgão público." },
-    /* ---------- DIREITO CONSTITUCIONAL ---------- */
-    { s:"const", t:"Princípios fundamentais", q:"De acordo com o art. 3º da Constituição Federal, constitui objetivo fundamental da República Federativa do Brasil:",
-      o:["erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais","promover o bem de todos, ainda que com preconceitos de origem e raça","assegurar a prevalência dos direitos individuais sobre os coletivos","construir uma sociedade livre, justa e solidária, sem qualquer outro objetivo","garantir o desenvolvimento nacional e erradicar as desigualdades sociais e regionais"], a:0,
-      e:"Pegadinha clássica da FCC: o art. 3º, III, fala em erradicar a pobreza e a marginalização e REDUZIR as desigualdades — não \"erradicar as desigualdades\"." },
-    { s:"const", t:"Segurança pública", q:"Conforme o art. 144 da Constituição Federal, são órgãos responsáveis pela segurança pública, EXCETO:",
-      o:["polícias militares e corpos de bombeiros militares","polícia penal municipal","polícia rodoviária federal","polícia federal","polícias penais federal, estaduais e distrital"], a:1,
-      e:"Não existe polícia penal municipal. O art. 144 lista: PF, PRF, polícia ferroviária federal, polícias civis, PMs e CBMs e as polícias penais (federal, estaduais e distrital)." },
-    { s:"const", t:"Direitos e garantias fundamentais", q:"Segundo o art. 5º, LXVII, da Constituição Federal, não haverá prisão civil por dívida, salvo a do:",
-      o:["fiador em contrato de locação","sócio de empresa falida","responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia e a do depositário infiel","devedor de tributos federais","devedor de multas de trânsito"], a:2,
-      e:"É a letra do inciso LXVII: as únicas prisões civis admitidas são a do devedor de alimentos e a do depositário infiel." },
-    { s:"const", t:"Administração Pública", q:"Os princípios expressos da Administração Pública, previstos no caput do art. 37 da Constituição Federal, são:",
-      o:["legalidade, impessoalidade, moralidade, sigilo e eficiência","legalidade, igualdade, moralidade, probidade e eficiência","impessoalidade, moralidade, eficiência, continuidade e legalidade","legalidade, impessoalidade, moralidade, publicidade e eficiência","supremacia do interesse público, legalidade, publicidade e razoabilidade"], a:3,
-      e:"É o famoso LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência — caiu direto na prova de 2023." },
-    { s:"const", t:"Direitos e garantias fundamentais", q:"A Constituição Federal assegura que a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de:",
-      o:["investigação administrativa em andamento","mandado judicial, a qualquer hora do dia ou da noite","simples denúncia anônima de vizinhos","determinação verbal de autoridade policial, a qualquer hora","flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial"], a:4,
-      e:"Art. 5º, XI: as exceções são flagrante delito, desastre, prestar socorro ou, durante o dia, por determinação judicial." },
-    { s:"const", t:"Princípios fundamentais", q:"São fundamentos da República Federativa do Brasil, previstos no art. 1º da Constituição Federal:",
-      o:["a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa e o pluralismo político","o pluralismo político, a autodeterminação dos povos e a concessão de asilo político","a cidadania, a dignidade da pessoa humana, a independência nacional e a não intervenção","a soberania, a igualdade racial, o desenvolvimento nacional e a solução pacífica dos conflitos","a dignidade da
+ {
+  "s": "port",
+  "t": "Interpretação de texto",
+  "q": "Texto: 'Quando a biblioteca passou a abrir aos domingos, o número de empréstimos não cresceu; cresceu, porém, o tempo de permanência dos leitores. Sem a pressa dos dias úteis, muitos trocavam a retirada rápida pela leitura demorada nas mesas.' Infere-se do texto que a abertura aos domingos:",
+  "o": [
+   "alterou sobretudo o modo de uso da biblioteca, sem elevar a quantidade de empréstimos.",
+   "aumentou os empréstimos porque os leitores passaram a permanecer mais tempo no local.",
+   "foi inútil, pois nenhum comportamento dos leitores se modificou com a nova rotina.",
+   "fez os leitores abandonarem os empréstimos e lerem apenas nos dias úteis.",
+   "reduziu a permanência dos leitores, que passaram a retirar livros com mais pressa."
+  ],
+  "a": 0,
+  "e": "O texto opõe empréstimos estáveis a permanência maior: mudou o modo de uso. A armadilha é confundir permanência com aumento de empréstimos, negado expressamente."
+ },
+ {
+  "s": "port",
+  "t": "Crase",
+  "q": "Assinale a frase em que o emprego do acento grave está integralmente correto.",
+  "o": [
+   "Entregou o relatório à ela assim que chegou à repartição.",
+   "Os dois ficaram cara à cara, sem dizer palavra alguma.",
+   "Começou à chover logo depois que saímos à rua.",
+   "Obedeceu à ordens recebidas e saiu à pressas.",
+   "Ele se referiu à decisão tomada ontem e voltou a falar do assunto à noite."
+  ],
+  "a": 4,
+  "e": "'Referir-se a' + 'a decisão' = à; 'à noite' é locução adverbial feminina. Não há crase antes de pronome pessoal (ela), em 'cara a cara', antes de verbo (chover) nem com plural sem artigo correspondente (ordens)."
+ },
+ {
+  "s": "port",
+  "t": "Concordância verbal",
+  "q": "Considere: I. Chegaram, depois de longa espera, o relatório e a ata assinada. II. Haviam muitos candidatos aguardando na porta do quartel. III. Fazem dois anos que ele ingressou na corporação. Está correto o que se afirma em:",
+  "o": [
+   "II e III, apenas.",
+   "I, II e III.",
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas."
+  ],
+  "a": 2,
+  "e": "Em I o sujeito composto posposto exige plural. 'Haver' existencial e 'fazer' indicando tempo decorrido são impessoais: 'havia muitos', 'faz dois anos'. A armadilha é concordar o verbo impessoal com o termo seguinte."
+ },
+ {
+  "s": "port",
+  "t": "Regência verbal",
+  "q": "Assinale a frase correta quanto à regência verbal, segundo a norma-padrão.",
+  "o": [
+   "Prefiro o turno da manhã do que o turno da noite, pois assisto as aulas com mais atenção.",
+   "Prefiro mais o turno da manhã que o turno da noite, pois assisto às aulas com mais atenção.",
+   "Prefiro o turno da manhã ao turno da noite, pois assisto as aulas com mais atenção.",
+   "Prefiro o turno da manhã sobre o turno da noite, pois assisto às aulas com mais atenção.",
+   "Prefiro o turno da manhã ao turno da noite, pois assisto às aulas com mais atenção."
+  ],
+  "a": 4,
+  "e": "'Preferir' é transitivo direto e indireto: prefere-se algo a outra coisa, sem 'mais' nem 'do que'. 'Assistir' no sentido de presenciar exige 'a': assisto às aulas. Quem acerta um verbo e erra o outro cai nas demais."
+ },
+ {
+  "s": "port",
+  "t": "Sintaxe do período composto",
+  "q": "Em 'O candidato que estudou com método, embora estivesse cansado, manteve a calma durante a prova', as orações destacadas pela ordem em que aparecem são, respectivamente:",
+  "o": [
+   "coordenada explicativa e subordinada adverbial concessiva.",
+   "subordinada adjetiva restritiva e subordinada adverbial concessiva.",
+   "subordinada adjetiva explicativa e subordinada adverbial causal.",
+   "subordinada substantiva subjetiva e subordinada adverbial concessiva.",
+   "subordinada adjetiva restritiva e subordinada adverbial condicional."
+  ],
+  "a": 1,
+  "e": "'Que estudou com método' restringe 'candidato' (sem vírgula): adjetiva restritiva. 'Embora estivesse cansado' exprime concessão, não causa nem condição: o cansaço é fato admitido, não hipótese."
+ },
+ {
+  "s": "port",
+  "t": "Pontuação",
+  "q": "Assinale a frase pontuada corretamente.",
+  "o": [
+   "Os recrutas após, o treinamento exaustivo, retornaram ao alojamento em silêncio.",
+   "Os recrutas, após o treinamento exaustivo retornaram ao alojamento, em silêncio.",
+   "Os recrutas, após o treinamento exaustivo, retornaram ao alojamento em silêncio.",
+   "Os recrutas após o treinamento exaustivo, retornaram ao alojamento em silêncio.",
+   "Os recrutas, após o treinamento exaustivo retornaram, ao alojamento em silêncio."
+  ],
+  "a": 2,
+  "e": "Adjunto adverbial deslocado entre sujeito e verbo fica entre vírgulas. As demais separam sujeito de verbo ou verbo de complemento com uma só vírgula, erro clássico de pontuação."
+ },
+ {
+  "s": "port",
+  "t": "Colocação pronominal",
+  "q": "Assinale a frase em que a colocação do pronome oblíquo está correta segundo a norma-padrão.",
+  "o": [
+   "Quando apresentou-se ao comandante, todos já estavam formados.",
+   "Nunca se deve subestimar um adversário preparado.",
+   "Nunca deve-se subestimar um adversário preparado.",
+   "Jamais esqueça-se de conferir o equipamento antes do serviço.",
+   "Em tratando-se de segurança, deve-se agir com cautela redobrada."
+  ],
+  "a": 1,
+  "e": "Advérbio de negação ('nunca', 'jamais') e conjunção subordinativa ('quando') atraem o pronome: próclise. A exceção que derruba a maioria é 'em se tratando de', construção consagrada com próclise, e não 'em tratando-se'."
+ },
+ {
+  "s": "port",
+  "t": "Verbos: tempo e modo",
+  "q": "Em 'Se ele tivesse revisado o conteúdo, teria acertado a questão', os tempos verbais exprimem, respectivamente:",
+  "o": [
+   "fato habitual no passado e consequência habitual.",
+   "hipótese passada não realizada e consequência também não realizada.",
+   "fato passado comprovado e consequência futura certa.",
+   "hipótese futura provável e consequência presente.",
+   "ordem atenuada e desejo presente."
+  ],
+  "a": 1,
+  "e": "Pretérito mais-que-perfeito do subjuntivo ('tivesse revisado') + futuro do pretérito composto ('teria acertado') formam o período hipotético irreal do passado: nada disso ocorreu. Não é hipótese futura, que usaria 'se ele revisar, acertará'."
+ },
+ {
+  "s": "port",
+  "t": "Vozes verbais",
+  "q": "Assinale a reescrita em voz passiva que mantém integralmente o sentido de 'A equipe de manutenção consertou as viaturas durante a madrugada'.",
+  "o": [
+   "As viaturas foram consertadas durante a madrugada, sem que se saiba por quem.",
+   "Consertou-se as viaturas pela equipe de manutenção durante a madrugada.",
+   "As viaturas tinham sido consertadas pela equipe de manutenção durante a madrugada.",
+   "As viaturas foram consertadas pela equipe de manutenção durante a madrugada.",
+   "As viaturas consertaram-se pela equipe de manutenção durante a madrugada."
+  ],
+  "a": 3,
+  "e": "Passiva analítica: objeto vira sujeito, verbo vai para 'ser' + particípio no mesmo tempo (pretérito perfeito: foram consertadas) e o agente é mantido. 'Tinha sido' muda o tempo; omitir o agente perde informação; 'consertou-se as viaturas' viola a concordância da passiva sintética."
+ },
+ {
+  "s": "port",
+  "t": "Reescrita e sentido",
+  "q": "'Embora o trânsito estivesse intenso, a viatura chegou no horário previsto.' Mantém o sentido original, com correção, a reescrita:",
+  "o": [
+   "Como o trânsito estava intenso, a viatura chegou no horário previsto.",
+   "Se o trânsito estivesse intenso, a viatura chegaria no horário previsto.",
+   "À medida que o trânsito se intensificava, a viatura chegava no horário previsto.",
+   "O trânsito estava intenso, portanto a viatura chegou no horário previsto.",
+   "Apesar de o trânsito estar intenso, a viatura chegou no horário previsto."
+  ],
+  "a": 4,
+  "e": "'Embora' e 'apesar de' são concessivos: fato que não impediu o resultado. 'Como' e 'portanto' transformam em causa/consequência, invertendo a lógica; 'se' torna hipotético o que era fato."
+ },
+ {
+  "s": "port",
+  "t": "Semântica",
+  "q": "Em 'O comandante deu carta branca ao sargento para reorganizar a escala', a expressão destacada significa:",
+  "o": [
+   "advertência formal por escrito.",
+   "promoção imediata de patente.",
+   "ordem de transferência para outra unidade, por necessidade do serviço.",
+   "autorização plena para agir com liberdade.",
+   "documento oficial assinado em branco, para preenchimento posterior pelo sargento."
+  ],
+  "a": 3,
+  "e": "'Carta branca' é expressão idiomática: liberdade/autorização total. A armadilha é a leitura literal de 'carta' como documento, ignorando o sentido figurado consolidado."
+ },
+ {
+  "s": "port",
+  "t": "Coesão textual",
+  "q": "Complete: 'O edital exige preparo físico e intelectual. _____, muitos candidatos dedicam-se apenas aos livros, negligenciando o treino.' O conector que estabelece a relação adequada é:",
+  "o": [
+   "Em suma",
+   "No entanto",
+   "Portanto",
+   "Além disso",
+   "Por conseguinte"
+  ],
+  "a": 1,
+  "e": "Há contraste entre a exigência dupla e a dedicação só aos livros: relação adversativa ('no entanto'). 'Portanto/por conseguinte' indicariam conclusão lógica, o oposto do que o trecho mostra."
+ },
+ {
+  "s": "port",
+  "t": "Figuras de linguagem",
+  "q": "Identifique a figura predominante em cada trecho: I. 'Ele tem um coração de pedra.' II. 'Li Machado de Assis durante toda a madrugada.' III. 'Já lhe disse isso um milhão de vezes!' A sequência correta é:",
+  "o": [
+   "metáfora, metonímia, hipérbole.",
+   "comparação, metáfora, eufemismo.",
+   "metonímia, metáfora, hipérbole.",
+   "metáfora, sinédoque de matéria, antítese.",
+   "personificação, metonímia, ironia."
+  ],
+  "a": 0,
+  "e": "I transfere sentido sem conectivo comparativo: metáfora. II troca autor pela obra: metonímia. III exagera a quantidade: hipérbole. Não há 'como' para comparação nem suavização para eufemismo."
+ },
+ {
+  "s": "port",
+  "t": "Ortografia",
+  "q": "Assinale a frase em que todas as palavras estão grafadas corretamente.",
+  "o": [
+   "Na sessão de ontem, discutiu-se a seção do terreno ao município.",
+   "Na seção de ontem, discutiu-se a cessão do terreno a sessão seguinte.",
+   "Na sessão de ontem, discutiu-se a cessão do terreno ao município.",
+   "Na seção de ontem, discutiu-se a sessão do terreno ao município.",
+   "Na cessão de ontem, discutiu-se a seção do terreno ao município."
+  ],
+  "a": 2,
+  "e": "'Sessão' é reunião; 'cessão' é transferência; 'seção' é divisão/parte. A frase correta combina reunião (sessão) com transferência do terreno (cessão); as demais trocam os homônimos."
+ },
+ {
+  "s": "port",
+  "t": "Interpretação de texto",
+  "q": "Texto: 'O bairro ganhou uma praça nova, com bancos e iluminação. Nos primeiros meses, porém, ela permanecia vazia ao entardecer: faltava quem a ocupasse — um comércio, uma feira, um ponto de encontro. Obra entregue não é, por si, espaço vivo.' Considere: I. O autor critica a qualidade da construção da praça. II. Para o autor, equipamentos urbanos dependem de usos sociais para cumprir sua função. III. A praça era vazia porque não tinha bancos nem iluminação. Está correto o que se afirma em:",
+  "o": [
+   "II e III, apenas.",
+   "I, apenas.",
+   "I, II e III.",
+   "II, apenas.",
+   "I e II, apenas."
+  ],
+  "a": 3,
+  "e": "O texto elogia implicitamente a estrutura (bancos, iluminação) e lamenta a ausência de usos: só II. I e III contradizem o texto, armadilha para quem lê 'vazia' como defeito da obra."
+ },
+ {
+  "s": "port",
+  "t": "Crase",
+  "q": "Assinale a frase correta quanto ao uso da crase.",
+  "o": [
+   "Ele chegou a Fortaleza ao meio-dia e retornou à Bahia no dia seguinte, após visitar a família.",
+   "Ele chegou à Fortaleza ao meio-dia e retornou a Bahia no dia seguinte, após visitar a família no fim de semana.",
+   "Ele chegou a Fortaleza à meio-dia e retornou à Bahia no dia seguinte.",
+   "Ele chegou à Fortaleza a meio-dia e retornou a Bahia no dia seguinte.",
+   "Ele chegou a Fortaleza ao meio-dia e retornou a Bahia no dia seguinte, à fim de descansar, após visitar a família."
+  ],
+  "a": 0,
+  "e": "Cidades que não admitem artigo ('Fortaleza') não levam crase; 'a Bahia' admite artigo, logo 'à Bahia'. 'Ao meio-dia' é masculino. 'À fim' é erro: 'a fim de' nunca leva crase. O teste 'volto da Bahia / volto de Fortaleza' resolve."
+ },
+ {
+  "s": "port",
+  "t": "Concordância nominal",
+  "q": "Assinale a frase correta segundo a norma-padrão, quanto à concordância nominal.",
+  "o": [
+   "É meio-dia e meio, e ela estava meia cansada após o plantão, depois de cumprir escala dobrada no quartel.",
+   "As portas estavam meio abertas e as janelas, meias fechadas.",
+   "Seguem anexas as cópias dos documentos e, inclusas, as declarações assinadas.",
+   "Segue anexo as cópias dos documentos e incluso as declarações assinadas.",
+   "Seguem anexos as cópias dos documentos e inclusas as declarações assinadas antes do início do expediente."
+  ],
+  "a": 2,
+  "e": "'Anexo' e 'incluso' concordam com o substantivo: cópias anexas, declarações inclusas. 'Meio' advérbio é invariável ('meio cansada', 'meio abertas'); 'meia' só como adjetivo ('meia hora')."
+ },
+ {
+  "s": "port",
+  "t": "Regência verbal",
+  "q": "Considere: I. Chegamos ao quartel antes do amanhecer. II. Ele obedece às normas do regimento. III. Assistimos o filme de instrução ontem à noite. Está correto, segundo a norma-padrão, o que se afirma em:",
+  "o": [
+   "III, apenas.",
+   "I e II, apenas.",
+   "I, II e III.",
+   "I e III, apenas.",
+   "II e III, apenas."
+  ],
+  "a": 1,
+  "e": "'Chegar' pede 'a' (chegar ao quartel, não 'no'); 'obedecer' é transitivo indireto (obedece às normas). Em III, 'assistir' = presenciar exige 'a': assistimos ao filme. Só seria direto se significasse dar assistência."
+ },
+ {
+  "s": "port",
+  "t": "Sintaxe: termos da oração",
+  "q": "Em 'A necessidade de reforço foi comunicada ao comando', o termo 'de reforço' exerce a função de:",
+  "o": [
+   "adjunto adverbial de causa.",
+   "predicativo do sujeito.",
+   "complemento nominal.",
+   "adjunto adnominal.",
+   "objeto indireto."
+  ],
+  "a": 2,
+  "e": "'Necessidade' é nome abstrato que exige complemento: 'necessidade de quê?' — complemento nominal. Adjunto adnominal apenas caracteriza e pode ser retirado sem prejuízo do sentido essencial do nome; aqui o termo completa o nome."
+ },
+ {
+  "s": "port",
+  "t": "Pontuação",
+  "q": "Assinale a frase em que os dois-pontos e o ponto e vírgula estão empregados corretamente.",
+  "o": [
+   "O kit continha três itens; algemas: colete e rádio; todos foram conferidos.",
+   "O kit continha três itens: algemas; colete; e rádio todos foram conferidos; antes da saída.",
+   "O kit continha três itens, algemas, colete e rádio: todos foram conferidos; antes da saída.",
+   "O kit continha três itens: algemas, colete e rádio; todos foram conferidos antes da saída.",
+   "O kit continha: três itens; algemas, colete e rádio, todos foram conferidos."
+  ],
+  "a": 3,
+  "e": "Dois-pontos anunciam enumeração após termo genérico ('três itens'); ponto e vírgula separa orações relacionadas sem conjunção. Separar verbo de objeto com dois-pontos ('continha: três itens') é o erro das demais."
+ },
+ {
+  "s": "port",
+  "t": "Pronomes demonstrativos",
+  "q": "Texto: 'O estudo exige constância e método. Este organiza o tempo; aquela sustenta o esforço nos dias difíceis.' Os pronomes 'este' e 'aquela' referem-se, respectivamente, a:",
+  "o": [
+   "método e estudo, nessa ordem.",
+   "tempo e esforço.",
+   "método e constância.",
+   "constância e método, nessa ordem.",
+   "estudo e constância."
+  ],
+  "a": 2,
+  "e": "Em enumeração de dois termos, 'este' retoma o último citado (método) e 'aquele/aquela', o primeiro (constância). Inverter a ordem é a armadilha clássica de coesão referencial."
+ },
+ {
+  "s": "port",
+  "t": "Verbos irregulares",
+  "q": "Assinale a frase correta quanto à conjugação verbal.",
+  "o": [
+   "Se ele ver o comandante, peça que intervenha na discussão e reponha o material.",
+   "Se ele vir o comandante, peça que intervinha na discussão e repõe o material.",
+   "Quando ele pôr o uniforme, virá-se apresentar ao oficial de dia.",
+   "Se ele vir o comandante, pede que intervenha na discussão e reponha o material ontem.",
+   "Se ele vir o comandante, peça que intervenha na discussão e reponha o material."
+  ],
+  "a": 4,
+  "e": "Futuro do subjuntivo de 'ver' é 'vir' (se ele vir); 'intervir' segue 'vir' (intervenha) e 'repor' segue 'pôr' (reponha). 'Se ele ver' confunde infinitivo com subjuntivo, erro mais cobrado."
+ },
+ {
+  "s": "port",
+  "t": "Vozes verbais",
+  "q": "Em 'Vendem-se terrenos próximos ao centro da cidade', o 'se' é:",
+  "o": [
+   "pronome reflexivo, pois os terrenos vendem a si mesmos.",
+   "parte integrante do verbo 'vender-se', pronominal essencial.",
+   "pronome de realce, sem função sintática.",
+   "partícula apassivadora, e o verbo concorda com 'terrenos'.",
+   "índice de indeterminação do sujeito, e o verbo deveria ficar no singular."
+  ],
+  "a": 3,
+  "e": "Verbo transitivo direto + 'se' + sujeito paciente ('terrenos') = passiva sintética; o verbo concorda no plural. Indeterminação só ocorre com verbo intransitivo ou transitivo indireto ('precisa-se de ajuda')."
+ },
+ {
+  "s": "port",
+  "t": "Reescrita e sentido",
+  "q": "'Ele não deixou de comparecer à formatura, apesar do atraso do ônibus.' A reescrita que mantém o sentido é:",
+  "o": [
+   "Ele compareceu à formatura, embora o ônibus tivesse atrasado.",
+   "Ele não compareceu à formatura por causa do atraso do ônibus.",
+   "Ele quase não compareceu à formatura, mas o ônibus chegou no horário.",
+   "Ele deixou de comparecer à formatura, apesar do atraso do ônibus.",
+   "Ele compareceria à formatura se o ônibus não tivesse atrasado."
+  ],
+  "a": 0,
+  "e": "'Não deixou de comparecer' = compareceu (dupla negação afirmativa); 'apesar de' = concessão. As demais invertem o fato ou o transformam em hipótese, armadilha de leitura apressada."
+ },
+ {
+  "s": "port",
+  "t": "Semântica",
+  "q": "No trecho 'A operação foi um sucesso: apreenderam-se armas, drogas e um veículo roubado', a palavra 'operação' está empregada no sentido de:",
+  "o": [
+   "intervenção cirúrgica.",
+   "cálculo matemático.",
+   "transação financeira.",
+   "funcionamento de máquina.",
+   "ação policial planejada."
+  ],
+  "a": 4,
+  "e": "O contexto (apreensões) fixa o sentido policial de 'operação' — polissemia resolvida pelo contexto. As demais acepções existem no dicionário, mas são incompatíveis com o trecho."
+ },
+ {
+  "s": "port",
+  "t": "Coesão textual",
+  "q": "Em 'O candidato estudou durante meses; contudo, não obteve a pontuação mínima. Sua dedicação, entretanto, servirá de base para a próxima tentativa', os conectores 'contudo' e 'entretanto' estabelecem relação de:",
+  "o": [
+   "conclusão lógica do argumento.",
+   "alternância entre possibilidades.",
+   "explicação do fato anterior.",
+   "oposição em relação ao esperado.",
+   "causa em relação ao fato anterior."
+  ],
+  "a": 3,
+  "e": "Ambos são adversativos: frustram a expectativa criada pelo esforço. Não explicam a causa da reprovação nem concluem; marcam contraste, função típica de 'contudo/entretanto/todavia'."
+ },
+ {
+  "s": "port",
+  "t": "Figuras de linguagem",
+  "q": "Assinale a alternativa em que há eufemismo.",
+  "o": [
+   "O silêncio gritava na sala vazia durante toda a madrugada.",
+   "Ela é uma flor delicada e perfumada.",
+   "Chorou rios de lágrimas ao receber a notícia da transferência para outra unidade.",
+   "Ele partiu desta vida após longa enfermidade.",
+   "Ele corre mais rápido que o vento."
+  ],
+  "a": 3,
+  "e": "'Partiu desta vida' suaviza 'morreu': eufemismo. As demais trazem hipérbole (vento, rios de lágrimas), paradoxo/personificação (silêncio gritava) e metáfora (flor)."
+ },
+ {
+  "s": "port",
+  "t": "Ortografia e acentuação",
+  "q": "Assinale a frase em que todas as palavras estão acentuadas corretamente.",
+  "o": [
+   "A assembleia decidiu que os itens serao entregues amanhã.",
+   "O voo de ontem atrasou, e a ideia de viajar à noite foi abandonada.",
+   "O vôo de ontem atrasou, e a idéia de viajar à noite foi abandonada.",
+   "O voo de ontem atrasou, e a ideia de viajar a noite foi abandonada, pois ele têm medo.",
+   "Ele mantem a calma e contem os ânimos durante a ocorrência."
+  ],
+  "a": 1,
+  "e": "Pelo acordo ortográfico, ditongos abertos 'ei/oi' em paroxítonas e 'oo' não levam acento: voo, ideia. 'À noite' exige crase; 'mantém/contém' são oxítonas acentuadas. Grafias antigas (vôo, idéia) são a armadilha."
+ },
+ {
+  "s": "port",
+  "t": "Interpretação de texto",
+  "q": "Texto: 'Dizem que a pressa é inimiga da perfeição. Nas emergências, porém, a perfeição sem pressa pode custar caro: o socorro que chega tarde, ainda que impecável, já não socorre.' A tese defendida pelo autor é que:",
+  "o": [
+   "emergências dispensam qualquer padrão de qualidade no atendimento.",
+   "o ditado popular está totalmente errado e deve ser abandonado.",
+   "a rapidez pode ser parte essencial da qualidade em situações de emergência.",
+   "a pressa deve ser evitada em qualquer circunstância, sem exceção.",
+   "o socorro impecável é sempre preferível, mesmo quando tardio."
+  ],
+  "a": 2,
+  "e": "O autor relativiza o ditado: em emergência, tempo integra a qualidade. Não defende pressa sempre nem dispensa qualidade — exageros que distorcem a tese, armadilha típica de interpretação."
+ },
+ {
+  "s": "port",
+  "t": "Concordância verbal",
+  "q": "Assinale a frase correta segundo a norma-padrão, quanto ao emprego de 'haver' e 'existir'.",
+  "o": [
+   "Havia dez anos que ele não via a família, e existiam razões para a distância.",
+   "Haviam dez anos que ele não via a família, e existia razões para a distância.",
+   "Havia dez anos que ele não via a família, e existia razões para a distância.",
+   "Faziam dez anos que ele não via a família, e existiam razões para a distância.",
+   "Haviam dez anos que ele não via a família, e existiam razões para a distância."
+  ],
+  "a": 0,
+  "e": "'Haver' indicando tempo e existencial é impessoal (havia); 'existir' é pessoal e concorda com o sujeito (existiam razões). Trocar os dois comportamentos é o erro central das demais."
+ },
+ {
+  "s": "port",
+  "t": "Regência e crase",
+  "q": "Assinale a frase correta quanto à regência e à crase.",
+  "o": [
+   "O relatório visava a redução dos custos, mas a medida não agradou a equipe.",
+   "O relatório visava à redução dos custos, mas a medida não agradou a equipe.",
+   "O relatório visava a redução dos custos, mas a medida não agradou à equipe.",
+   "O relatório visava à redução dos custos, e todos assistiram a apresentação.",
+   "O relatório visava à redução dos custos, mas a medida não agradou à equipe."
+  ],
+  "a": 4,
+  "e": "'Visar' no sentido de objetivar é transitivo indireto (visava à redução); 'agradar' = ser agradável também pede 'a' (agradou à equipe). Só no sentido de pôr visto 'visar' é direto — distinção que derruba quem generaliza."
+ },
+ {
+  "s": "port",
+  "t": "Sintaxe do período composto",
+  "q": "Em 'Ele afirmou que chegaria cedo, mas o trânsito o atrasou', as orações são, respectivamente:",
+  "o": [
+   "principal, subordinada adjetiva restritiva e coordenada conclusiva.",
+   "coordenada assindética, subordinada substantiva subjetiva e coordenada adversativa.",
+   "principal, subordinada adverbial causal e coordenada adversativa.",
+   "principal, subordinada substantiva completiva nominal e coordenada explicativa.",
+   "principal, subordinada substantiva objetiva direta e coordenada adversativa."
+  ],
+  "a": 4,
+  "e": "'Que chegaria cedo' completa o sentido de 'afirmou' (objeto direto oracional). 'Mas' introduz coordenada adversativa. Não é adjetiva porque o 'que' é conjunção integrante, não pronome relativo."
+ },
+ {
+  "s": "port",
+  "t": "Pontuação",
+  "q": "Compare: I. 'Os alunos que estudaram foram aprovados.' II. 'Os alunos, que estudaram, foram aprovados.' É correto afirmar que:",
+  "o": [
+   "em I, apenas parte dos alunos foi aprovada; em II, todos foram aprovados.",
+   "em I, todos foram aprovados; em II, apenas parte foi aprovada.",
+   "as duas frases têm exatamente o mesmo sentido.",
+   "em II, a vírgula está incorreta, pois separa sujeito de verbo.",
+   "em I, falta vírgula obrigatória antes de 'que'."
+  ],
+  "a": 0,
+  "e": "Sem vírgulas, a oração é restritiva (só os que estudaram); com vírgulas, explicativa (todos, e todos estudaram). A vírgula muda o sentido — não é erro nem facultativa aqui."
+ },
+ {
+  "s": "port",
+  "t": "Colocação pronominal",
+  "q": "Assinale a frase correta segundo a norma-padrão formal.",
+  "o": [
+   "Me dirá a verdade assim que a apuração terminar, lhe prometo.",
+   "Dir-lhe-ei a verdade assim que a apuração terminar.",
+   "Direi-lhe a verdade assim que a apuração terminar.",
+   "Lhe direi a verdade assim que a apuração terminar.",
+   "Diria-lhe a verdade assim que a apuração terminar ontem."
+  ],
+  "a": 1,
+  "e": "Com futuro do presente/pretérito sem atrator, usa-se mesóclise: dir-lhe-ei. Ênclise ao futuro ('direi-lhe') e próclise inicial ('lhe direi') violam a norma formal cobrada em concurso."
+ },
+ {
+  "s": "port",
+  "t": "Verbos: formas nominais",
+  "q": "Assinale a frase correta quanto ao emprego das formas verbais.",
+  "o": [
+   "Tendo entregado o relatório, ele foi liberado; o documento, já impresso, seguiu para o arquivo.",
+   "Tendo entregado o relatório, ele foi liberado; o documento, já imprimido, seguiu para o arquivo.",
+   "Tendo entregue o relatório, ele foi liberado; o documento, já imprimido, seguiu para o arquivo.",
+   "Entregue o relatório ontem, ele foi liberado; o documento impresso seguiu para o arquivo amanhã.",
+   "Tendo entregue o relatório, ele foi liberado; o documento, já impresso, seguiu para o arquivo."
+  ],
+  "a": 0,
+  "e": "Particípios abundantes: com 'ter/haver' usa-se a forma regular (tendo entregado); como adjetivo, a irregular (relatório entregue, documento impresso). Inverter os usos é o erro das demais."
+ },
+ {
+  "s": "port",
+  "t": "Reescrita completa",
+  "q": "Considere a frase: 'Os agentes apreenderam as mercadorias irregulares e as encaminharam à delegacia.' Assinale a reescrita correta e com o mesmo sentido.",
+  "o": [
+   "As mercadorias irregulares foram apreendidas pelos agentes e encaminhadas à delegacia.",
+   "As mercadorias irregulares foram apreendidas pelos agentes e encaminharam-se à delegacia.",
+   "Apreendeu-se as mercadorias irregulares e encaminhou-se elas à delegacia.",
+   "As mercadorias irregulares apreenderam-se pelos agentes e foram encaminhadas a delegacia.",
+   "Os agentes apreenderam as mercadorias irregulares e encaminharam-na à delegacia."
+  ],
+  "a": 0,
+  "e": "Passiva mantém concordância (foram apreendidas/encaminhadas) e crase de 'à delegacia'. 'Encaminharam-se' muda o agente; 'apreendeu-se as mercadorias' viola a passiva sintética; 'encaminharam-na' erra número do pronome (mercadorias = nas)."
+ },
+ {
+  "s": "mat",
+  "t": "Porcentagem: aumentos e descontos sucessivos",
+  "q": "Um produto custava R$ 200,00. Sofreu aumento de 20% e, depois, desconto de 25% sobre o novo preço. O preço final e a variação em relação ao preço inicial são, respectivamente:",
+  "o": [
+   "R$ 190,00 e redução de 5%.",
+   "R$ 180,00 e redução de 5%.",
+   "R$ 200,00 e variação nula.",
+   "R$ 170,00 e redução de 15%.",
+   "R$ 180,00 e redução de 10%."
+  ],
+  "a": 4,
+  "e": "200×1,20=240; 240×0,75=180, que é 90% de 200: redução de 10%. Somar +20% com −25% daria −5%, armadilha: os percentuais incidem sobre bases diferentes."
+ },
+ {
+  "s": "mat",
+  "t": "Juros compostos",
+  "q": "Um capital de R$ 5.000,00 é aplicado a juros compostos de 2% ao mês durante 3 meses. O montante ao final do período é:",
+  "o": [
+   "R$ 5.300,00.",
+   "R$ 5.302,00.",
+   "R$ 5.612,08.",
+   "R$ 5.250,00.",
+   "R$ 5.306,04."
+  ],
+  "a": 4,
+  "e": "M=5000×1,02³=5000×1,061208=5.306,04. R$ 5.300,00 seria juros simples (5000×0,02×3=300), a armadilha de ignorar a capitalização."
+ },
+ {
+  "s": "mat",
+  "t": "Juros simples",
+  "q": "Um capital aplicado a juros simples de 2% ao mês, durante 10 meses, gerou montante de R$ 1.560,00. O capital aplicado foi:",
+  "o": [
+   "R$ 1.200,00.",
+   "R$ 1.300,00.",
+   "R$ 1.248,00.",
+   "R$ 1.260,00.",
+   "R$ 1.360,00."
+  ],
+  "a": 1,
+  "e": "M=C(1+0,02×10)=1,20C=1560, logo C=1.300. Descontar 20% de 1560 (1.248) é a armadilha: o percentual incide sobre o capital, não sobre o montante."
+ },
+ {
+  "s": "mat",
+  "t": "Razão e proporção: misturas",
+  "q": "Uma mistura de 64 litros contém álcool e gasolina na razão 3:5. Acrescentando-se 8 litros de álcool puro, a nova razão entre álcool e gasolina passa a ser:",
+  "o": [
+   "5:4.",
+   "11:20.",
+   "4:9.",
+   "4:5.",
+   "3:5."
+  ],
+  "a": 3,
+  "e": "Álcool inicial: 64×3/8=24 L; gasolina: 40 L. Com +8 L de álcool: 32:40=4:5. Somar 8 à razão (11:5 ou similar) ignora que a razão se refere às quantidades reais."
+ },
+ {
+  "s": "mat",
+  "t": "Regra de três composta",
+  "q": "Seis operários, trabalhando 8 horas por dia, produzem 480 peças em 5 dias. Mantido o ritmo, dez operários, trabalhando 6 horas por dia, produzirão 900 peças em:",
+  "o": [
+   "5 dias.",
+   "6 dias.",
+   "9 dias.",
+   "12,5 dias.",
+   "7,5 dias."
+  ],
+  "a": 4,
+  "e": "Produção por operário-hora: 480/(6×8×5)=2 peças. Tempo=900/(10×6×2)=7,5 dias. Tratar horas como diretamente proporcionais ao tempo, sem inverter, gera os demais valores."
+ },
+ {
+  "s": "mat",
+  "t": "Equação do 2º grau: soma e produto",
+  "q": "Se x₁ e x₂ são as raízes da equação x² − 7x + 10 = 0, então x₁² + x₂² é igual a:",
+  "o": [
+   "29.",
+   "49.",
+   "20.",
+   "69.",
+   "39."
+  ],
+  "a": 0,
+  "e": "Soma=7 e produto=10. x₁²+x₂²=(x₁+x₂)²−2x₁x₂=49−20=29. Responder 49 é esquecer o termo −2x₁x₂; as raízes são 2 e 5, e 4+25=29 confirma."
+ },
+ {
+  "s": "mat",
+  "t": "Função quadrática: máximo",
+  "q": "O lucro diário de uma oficina, em reais, é L(x) = −2x² + 80x − 600, em que x é o número de serviços. O lucro máximo diário é:",
+  "o": [
+   "R$ 1.000,00.",
+   "R$ 200,00.",
+   "R$ 600,00.",
+   "R$ 800,00.",
+   "R$ 400,00."
+  ],
+  "a": 1,
+  "e": "Vértice: x=−80/(2×−2)=20 serviços. L(20)=−800+1600−600=200. Usar x=40 (raiz do termo linear) ou ignorar o −600 são as armadilhas usuais."
+ },
+ {
+  "s": "mat",
+  "t": "Função afim: comparação de custos",
+  "q": "A empresa A cobra R$ 500,00 fixos mais R$ 30,00 por hora; a empresa B cobra R$ 200,00 fixos mais R$ 50,00 por hora. Os custos se igualam quando o serviço dura:",
+  "o": [
+   "15 horas, ao custo de R$ 950,00.",
+   "10 horas, ao custo de R$ 800,00.",
+   "15 horas, ao custo de R$ 1.050,00.",
+   "20 horas, ao custo de R$ 1.100,00.",
+   "12 horas, ao custo de R$ 860,00."
+  ],
+  "a": 0,
+  "e": "500+30x=200+50x ⇒ 20x=300 ⇒ x=15; custo=500+450=950. Igualar só as partes variáveis ou errar o sinal ao isolar x produz as demais."
+ },
+ {
+  "s": "mat",
+  "t": "Progressão aritmética",
+  "q": "Numa PA de primeiro termo 7 e razão 4, a soma dos 20 primeiros termos é:",
+  "o": [
+   "1.660.",
+   "830.",
+   "900.",
+   "860.",
+   "940."
+  ],
+  "a": 2,
+  "e": "a₂₀=7+19×4=83. S₂₀=(7+83)×20/2=900. Usar a₂₀=7+20×4=87 (contar 20 razões em vez de 19) é a armadilha clássica."
+ },
+ {
+  "s": "mat",
+  "t": "Progressão geométrica",
+  "q": "A soma dos 8 primeiros termos da PG (3, 6, 12, 24, ...) é:",
+  "o": [
+   "1.530.",
+   "753.",
+   "765.",
+   "384.",
+   "768."
+  ],
+  "a": 2,
+  "e": "q=2; S₈=3×(2⁸−1)/(2−1)=3×255=765. Responder 384 é dar apenas o 8º termo; 768 é esquecer o −1 da fórmula."
+ },
+ {
+  "s": "mat",
+  "t": "Probabilidade sem reposição",
+  "q": "Uma urna contém 5 bolas vermelhas e 4 azuis. Retirando-se 2 bolas ao acaso, sem reposição, a probabilidade de ambas serem vermelhas é:",
+  "o": [
+   "20/81.",
+   "5/18.",
+   "25/81.",
+   "5/9.",
+   "2/9."
+  ],
+  "a": 1,
+  "e": "P=(5/9)×(4/8)=20/72=5/18. Manter o denominador 9 na segunda retirada (25/81) trata o sorteio como se houvesse reposição, a armadilha central."
+ },
+ {
+  "s": "mat",
+  "t": "Análise combinatória",
+  "q": "De um grupo de 8 homens e 6 mulheres, quantas comissões de 5 pessoas podem ser formadas com exatamente 3 homens e 2 mulheres?",
+  "o": [
+   "560.",
+   "840.",
+   "2.002.",
+   "336.",
+   "1.680."
+  ],
+  "a": 1,
+  "e": "C(8,3)=56 e C(6,2)=15; pelo princípio multiplicativo, 56×15=840. Somar as combinações (71) ou usar arranjos, contando a ordem, são os erros típicos."
+ },
+ {
+  "s": "mat",
+  "t": "Geometria plana: área",
+  "q": "Um quadrado de lado 10 cm tem um círculo inscrito (tangente aos quatro lados). Usando π=3,14, a área do quadrado que fica fora do círculo é:",
+  "o": [
+   "14,3 cm².",
+   "100 cm².",
+   "21,5 cm².",
+   "78,5 cm².",
+   "31,4 cm²."
+  ],
+  "a": 2,
+  "e": "Raio=5 cm; área do círculo=3,14×25=78,5; quadrado=100; diferença=21,5 cm². Usar raio=10 (confundir lado com raio) estoura a área do círculo."
+ },
+ {
+  "s": "mat",
+  "t": "Geometria plana: trapézio",
+  "q": "Um trapézio isósceles tem bases de 16 cm e 10 cm e altura de 4 cm. Seu perímetro é:",
+  "o": [
+   "52 cm.",
+   "26 cm.",
+   "36 cm.",
+   "30 cm.",
+   "40 cm."
+  ],
+  "a": 2,
+  "e": "A projeção de cada lado oblíquo é (16−10)/2=3 cm; com altura 4, o lado vale 5 (3-4-5). Perímetro=16+10+5+5=36 cm. Responder 52 é calcular a área, não o perímetro."
+ },
+ {
+  "s": "mat",
+  "t": "Geometria espacial: cilindro",
+  "q": "Um reservatório cilíndrico de raio 2 m e altura 5 m, totalmente cheio, contém, usando π=3,14, aproximadamente:",
+  "o": [
+   "62,8 litros.",
+   "125.600 litros.",
+   "20.000 litros.",
+   "62.800 litros.",
+   "31.400 litros."
+  ],
+  "a": 3,
+  "e": "V=π×2²×5=20π≈62,8 m³. Como 1 m³=1.000 L, são 62.800 L. Esquecer a conversão de unidades é a armadilha; usar diâmetro como raio quadruplica o volume."
+ },
+ {
+  "s": "mat",
+  "t": "Trigonometria no triângulo retângulo",
+  "q": "Um observador de 1,70 m de altura vê o topo de um prédio sob ângulo de elevação de 30°, estando a 30 m da base do prédio. Usando tg 30°≈0,577, a altura do prédio é aproximadamente:",
+  "o": [
+   "17,3 m.",
+   "15,0 m.",
+   "35,3 m.",
+   "51,9 m.",
+   "19,0 m."
+  ],
+  "a": 4,
+  "e": "Altura acima dos olhos: 30×0,577=17,31 m; somando 1,70 m do observador: ≈19,0 m. Esquecer a altura dos olhos dá 17,3 m, a armadilha mais comum."
+ },
+ {
+  "s": "mat",
+  "t": "Equação logarítmica",
+  "q": "A solução da equação log₂(x−1) + log₂(x+1) = 3 é:",
+  "o": [
+   "x = 3 ou x = −3.",
+   "x = 2.",
+   "x = 9.",
+   "x = −3.",
+   "x = 3."
+  ],
+  "a": 4,
+  "e": "log₂[(x−1)(x+1)]=3 ⇒ x²−1=8 ⇒ x=±3. Mas o domínio exige x>1, restando x=3. Aceitar −3 é ignorar a condição de existência do logaritmo."
+ },
+ {
+  "s": "mat",
+  "t": "Função exponencial",
+  "q": "Uma cultura de bactérias dobra de quantidade a cada 3 horas. Partindo de 500 bactérias, o tempo necessário para atingir 32.000 bactérias é:",
+  "o": [
+   "18 horas.",
+   "12 horas.",
+   "15 horas.",
+   "21 horas.",
+   "64 horas."
+  ],
+  "a": 0,
+  "e": "32.000/500=64=2⁶, ou seja, 6 duplicações; 6×3=18 horas. Responder 64 confunde o fator de crescimento com o tempo; crescimento linear também não se aplica."
+ },
+ {
+  "s": "mat",
+  "t": "Estatística: média ponderada",
+  "q": "Num concurso, as notas 6, 8 e 9 têm pesos 2, 3 e 5, respectivamente. A média ponderada dessas notas é:",
+  "o": [
+   "8,3.",
+   "8,1.",
+   "7,7.",
+   "8,0.",
+   "7,5."
+  ],
+  "a": 1,
+  "e": "(6×2+8×3+9×5)/(2+3+5)=(12+24+45)/10=81/10=8,1. A média simples (6+8+9)/3≈7,7 ignora os pesos, que puxam o resultado para a nota 9."
+ },
+ {
+  "s": "mat",
+  "t": "Porcentagem: lucro sobre custo e sobre venda",
+  "q": "Um comerciante compra um produto por R$ 80,00 e o vende por R$ 100,00. É correto afirmar que o lucro de R$ 20,00 corresponde a:",
+  "o": [
+   "20% tanto do custo quanto da venda.",
+   "25% tanto do custo quanto da venda.",
+   "40% do preço de custo.",
+   "25% do preço de custo e 20% do preço de venda.",
+   "20% do preço de custo e 25% do preço de venda."
+  ],
+  "a": 3,
+  "e": "20/80=25% sobre o custo; 20/100=20% sobre a venda. Trocar as bases de cálculo é exatamente a armadilha: percentual sem referência definida não significa nada."
+ },
+ {
+  "s": "mat",
+  "t": "Escala e área",
+  "q": "Na planta de um terreno em escala 1:200, um retângulo mede 5 cm por 4 cm. A área real desse retângulo é:",
+  "o": [
+   "40 m².",
+   "8.000 m².",
+   "2 m².",
+   "80 m².",
+   "20 m²."
+  ],
+  "a": 3,
+  "e": "Cada centímetro vale 2 m: lados reais de 10 m e 8 m; área=80 m². Multiplicar a área da planta (20 cm²) por 200, sem elevar a escala ao quadrado, é o erro clássico."
+ },
+ {
+  "s": "mat",
+  "t": "Regra de três inversa com etapas",
+  "q": "Doze trabalhadores fariam uma obra em 15 dias. Após 5 dias de trabalho, 4 trabalhadores deixam a obra. Mantido o ritmo, os restantes concluirão o serviço em mais:",
+  "o": [
+   "20 dias.",
+   "12 dias.",
+   "7,5 dias.",
+   "15 dias.",
+   "10 dias."
+  ],
+  "a": 3,
+  "e": "Trabalho total: 12×15=180 diárias; feitas 12×5=60; restam 120 para 8 trabalhadores: 120/8=15 dias. Aplicar a proporção sobre os 15 dias inteiros, sem descontar o já feito, gera as demais."
+ },
+ {
+  "s": "mat",
+  "t": "Sistema de equações",
+  "q": "Três cadernos e duas canetas custam R$ 34,00; dois cadernos e três canetas custam R$ 31,00. Um caderno e uma caneta, juntos, custam:",
+  "o": [
+   "R$ 11,00.",
+   "R$ 16,25.",
+   "R$ 13,00.",
+   "R$ 12,00.",
+   "R$ 15,00."
+  ],
+  "a": 2,
+  "e": "Somando as equações: 5 cadernos+5 canetas=65, logo um de cada custa 13. (Caderno=8, caneta=5.) Dividir 65 por 4 ou por 6 é o deslize de quem soma sem contar os itens."
+ },
+ {
+  "s": "mat",
+  "t": "Inequações",
+  "q": "O maior número inteiro que satisfaz simultaneamente 3x − 7 < 2x + 5 e x ≥ 0 é:",
+  "o": [
+   "11.",
+   "12.",
+   "5.",
+   "4.",
+   "13."
+  ],
+  "a": 0,
+  "e": "3x−7<2x+5 ⇒ x<12. O maior inteiro menor que 12 é 11. Responder 12 ignora que a desigualdade é estrita — a armadilha está no sinal <, não na álgebra."
+ },
+ {
+  "s": "mat",
+  "t": "Progressão geométrica: razão",
+  "q": "Numa PG, o 3º termo é 12 e o 6º termo é 96. A soma dos 5 primeiros termos dessa PG é:",
+  "o": [
+   "93.",
+   "96.",
+   "63.",
+   "186.",
+   "45."
+  ],
+  "a": 0,
+  "e": "a₆/a₃=q³=96/12=8 ⇒ q=2; a₁=12/4=3. S₅=3×(2⁵−1)=93. Usar q=8 (sem extrair a raiz cúbica) ou a₁=12 são os erros típicos."
+ },
+ {
+  "s": "mat",
+  "t": "Probabilidade",
+  "q": "Três moedas honestas são lançadas simultaneamente. A probabilidade de saírem pelo menos duas caras é:",
+  "o": [
+   "5/8.",
+   "7/8.",
+   "1/2.",
+   "3/8.",
+   "1/4."
+  ],
+  "a": 2,
+  "e": "Casos favoráveis: exatamente 2 caras (3 modos) + 3 caras (1 modo) = 4 de 8 resultados: 1/2. Contar só 'exatamente duas' dá 3/8 — 'pelo menos' inclui o caso extremo."
+ },
+ {
+  "s": "mat",
+  "t": "Permutação com repetição e condição",
+  "q": "Quantos anagramas da palavra BANANA têm todas as vogais juntas?",
+  "o": [
+   "36.",
+   "12.",
+   "60.",
+   "24.",
+   "6."
+  ],
+  "a": 1,
+  "e": "Trate AAA como um bloco: restam bloco, B, N, N — 4 elementos com N repetido: 4!/2!=12. Responder 60 é contar todos os anagramas (6!/(3!2!)), ignorando a condição."
+ },
+ {
+  "s": "mat",
+  "t": "Semelhança de triângulos",
+  "q": "Dois triângulos semelhantes têm perímetros na razão 2:3. Se a área do menor é 36 cm², a área do maior é:",
+  "o": [
+   "81 cm².",
+   "54 cm².",
+   "48 cm².",
+   "108 cm².",
+   "72 cm²."
+  ],
+  "a": 0,
+  "e": "Áreas variam com o quadrado da razão linear: (3/2)²=9/4; 36×9/4=81 cm². Multiplicar por 3/2 (54) aplica a razão de comprimentos à área, erro clássico."
+ },
+ {
+  "s": "mat",
+  "t": "Circunferência: comprimento de arco",
+  "q": "Num círculo de raio 12 cm, o comprimento de um arco de 150° é, usando π=3,14, aproximadamente:",
+  "o": [
+   "31,4 cm.",
+   "15,7 cm.",
+   "75,4 cm.",
+   "37,7 cm.",
+   "62,8 cm."
+  ],
+  "a": 0,
+  "e": "Comprimento total: 2π×12=75,36 cm; arco=150/360 desse total=31,4 cm (10π). Usar 150/180 ou o diâmetro como raio dobra o resultado."
+ },
+ {
+  "s": "mat",
+  "t": "Geometria espacial: esfera e cilindro",
+  "q": "Uma esfera de raio 3 cm está inscrita num cilindro de raio 3 cm e altura 6 cm. A razão entre o volume da esfera e o volume do cilindro é:",
+  "o": [
+   "3/4.",
+   "1/3.",
+   "4/5.",
+   "2/3.",
+   "1/2."
+  ],
+  "a": 3,
+  "e": "Esfera: (4/3)π×27=36π. Cilindro: π×9×6=54π. Razão=36/54=2/3. Esquecer o fator 4/3 da esfera é a armadilha que leva a 1/2."
+ },
+ {
+  "s": "mat",
+  "t": "Trigonometria: sinais e identidade",
+  "q": "Se sen x = 3/5 e x é um ângulo do 2º quadrante, então tg x é igual a:",
+  "o": [
+   "−3/4.",
+   "3/4.",
+   "−4/3.",
+   "4/3.",
+   "−3/5."
+  ],
+  "a": 0,
+  "e": "cos²x=1−9/25=16/25; no 2º quadrante o cosseno é negativo: cos x=−4/5. tg x=(3/5)/(−4/5)=−3/4. Ignorar o quadrante dá +3/4; inverter a fração dá −4/3 (cotangente)."
+ },
+ {
+  "s": "mat",
+  "t": "Logaritmos: propriedades",
+  "q": "O valor de log₂32 − log₄16 + log₉27 é:",
+  "o": [
+   "4.",
+   "4,5.",
+   "6.",
+   "3,5.",
+   "5,5."
+  ],
+  "a": 1,
+  "e": "log₂32=5; log₄16=2; log₉27=3/2 (pois 9^1,5=27). Total: 5−2+1,5=4,5. Tratar log₉27 como 3 ou como inteiro é a armadilha — a base 9 pede expoente fracionário."
+ },
+ {
+  "s": "mat",
+  "t": "Estatística: média e mediana",
+  "q": "Os valores 4, 6, 6, 8 e 11 têm média 7 e mediana 6. Acrescentando-se o valor 13 ao conjunto, a nova média e a nova mediana passam a ser, respectivamente:",
+  "o": [
+   "8 e 6.",
+   "7,5 e 7.",
+   "8,5 e 8.",
+   "7 e 7.",
+   "8 e 7."
+  ],
+  "a": 4,
+  "e": "Nova soma: 35+13=48; média=48/6=8. Ordenados (4,6,6,8,11,13), a mediana é a média dos termos centrais: (6+8)/2=7. Manter a mediana antiga ignora que o número de elementos ficou par."
+ },
+ {
+  "s": "mat",
+  "t": "Funções: composição",
+  "q": "Sendo f(x)=2x+1 e g(x)=x²−3, o valor de g(f(2)) é:",
+  "o": [
+   "12.",
+   "46.",
+   "5.",
+   "22.",
+   "9."
+  ],
+  "a": 3,
+  "e": "f(2)=5; g(5)=25−3=22. Calcular f(g(2))=f(1)=3 ou aplicar g primeiro inverte a ordem da composição, erro mais frequente."
+ },
+ {
+  "s": "mat",
+  "t": "MMC aplicado",
+  "q": "Dois ônibus partem juntos de um terminal às 6h. Um retorna ao terminal a cada 12 minutos e o outro, a cada 18 minutos. O próximo horário em que partirão juntos novamente é:",
+  "o": [
+   "6h30.",
+   "6h24.",
+   "7h00.",
+   "6h18.",
+   "6h36."
+  ],
+  "a": 4,
+  "e": "mmc(12,18)=36 minutos; 6h+36min=6h36. Usar o mdc (6) ou somar os intervalos (30) são as armadilhas; o reencontro exige múltiplo comum dos dois ciclos."
+ },
+ {
+  "s": "mat",
+  "t": "PG: termo médio",
+  "q": "Os números x−2, x+2 e x+10, nessa ordem, formam uma PG de termos positivos. A razão dessa PG é:",
+  "o": [
+   "1,5.",
+   "6.",
+   "2.",
+   "3.",
+   "4."
+  ],
+  "a": 2,
+  "e": "Numa PG, o termo médio ao quadrado é o produto dos extremos: (x+2)²=(x−2)(x+10) ⇒ x²+4x+4=x²+8x−20 ⇒ x=6. Termos: 4, 8, 16; razão 2. Usar média aritmética (condição de PA) leva a outro valor."
+ },
+ {
+  "s": "hist",
+  "t": "Conjuração Baiana x Inconfidência Mineira",
+  "q": "Comparando a Conjuração Baiana (1798) e a Inconfidência Mineira (1789), assinale a alternativa correta quanto à composição social e ao projeto predominante em cada movimento.",
+  "o": [
+   "Ambas foram lideradas por grandes proprietários escravistas e defenderam a manutenção integral da escravidão como condição da independência, reunindo fazendeiros e mineradores pela preservação da propriedade escravista.",
+   "A baiana foi um movimento de grandes senhores de engenho do Recôncavo pela monarquia constitucional, enquanto a mineira foi liderada por escravizados islamizados, com apoio de tropas e comerciantes contrários a impostos da Coroa.",
+   "A baiana teve forte participação de artesãos, soldados e homens livres pobres, muitos negros e pardos, e defendia igualdade e fim da escravidão; a mineira foi liderada sobretudo por elite mineradora e letrada, sem projeto abolicionista central.",
+   "A mineira propôs igualdade racial e abolição imediata, ao passo que a baiana se limitou a protestar contra o preço dos alimentos, sem ideias republicanas, limitando-se a pedir alimentos baratos e autonomia municipal.",
+   "As duas ocorreram após a vinda da família real e reagiram à abertura dos portos de 1808, quando a corte portuguesa já estava instalada no Rio de Janeiro e vigorava o Reino Unido."
+  ],
+  "a": 2,
+  "e": "Na Bahia de 1798, a Revolta dos Alfaiates uniu camadas populares e ideias de igualdade/abolição inspiradas no Iluminismo e na Revolução Haitiana. A armadilha inverte os perfis: em Minas, a elite conspiradora não colocou a abolição no centro."
+ },
+ {
+  "s": "hist",
+  "t": "Revolta dos Malês",
+  "q": "Sobre a Revolta dos Malês, em Salvador, em janeiro de 1835, é correto afirmar que:",
+  "o": [
+   "Foi uma revolta de senhores de engenho contra a Regência, encerrada com a proclamação duradoura de uma república baiana, articulada por proprietários do Recôncavo contra a Regência.",
+   "Teve como causa imediata a assinatura da Lei Áurea e a recusa dos fazendeiros em libertar escravizados, provocando levantes de cafeicultores contra a perda de mão de obra.",
+   "Resultou na abolição da escravidão na Bahia ainda em 1835, décadas antes do restante do Império, com libertação imediata dos africanos escravizados da capital baiana.",
+   "Foi liderada por Antônio Conselheiro e reprimida por expedições militares enviadas ao sertão baiano, após a formação de um arraial autônomo de sertanejos no interior.",
+   "Foi protagonizada principalmente por africanos escravizados e libertos, muitos muçulmanos, e sua repressão intensificou o controle sobre africanos, suas práticas religiosas e sua circulação."
+  ],
+  "a": 4,
+  "e": "Os malês eram africanos, muitos nagôs muçulmanos, escravizados e libertos. A derrota gerou prisões, açoites, deportações e vigilância reforçada. Não confundir com Sabinada (1837-38), republicana e urbana, nem com Canudos (1896-97)."
+ },
+ {
+  "s": "hist",
+  "t": "Sabinada",
+  "q": "A Sabinada (1837-1838), na Bahia, diferencia-se da Revolta dos Malês porque:",
+  "o": [
+   "Foi exclusivamente uma insurreição de africanos muçulmanos pela liberdade religiosa e pelo fim imediato da escravidão, reunindo africanos em torno de lideranças religiosas em Salvador.",
+   "Proclamou uma república baiana provisória durante a menoridade de D. Pedro II, com base social mais ampla nas camadas médias urbanas e militares, sem ter a abolição como eixo central.",
+   "Defendeu a permanência da Bahia como colônia portuguesa e a restauração do absolutismo de D. João VI, mantendo Salvador sob autoridade direta de Lisboa e do absolutismo.",
+   "Ocorreu no sertão, em torno de um arraial religioso liderado por Antônio Conselheiro, onde sertanejos resistiram a expedições republicanas por quase um ano.",
+   "Foi vitoriosa e manteve a Bahia separada do Brasil até a Proclamação da República, com reconhecimento diplomático e exército próprio por cinco décadas."
+  ],
+  "a": 1,
+  "e": "A Sabinada, liderada por Francisco Sabino, declarou a Bahia separada 'enquanto durasse a menoridade' do imperador. A armadilha troca seu caráter político-regional pelo perfil africano e muçulmano dos Malês."
+ },
+ {
+  "s": "hist",
+  "t": "Independência na Bahia e 2 de Julho",
+  "q": "Considere: I. O 7 de Setembro de 1822 não encerrou de imediato o domínio português em Salvador. II. Tropas portuguesas permaneceram na capital baiana até 2 de julho de 1823. III. A participação popular e de milícias, incluindo Maria Quitéria e Joana Angélica como símbolos de resistência, integrou a luta baiana. Está correto o que se afirma em:",
+  "o": [
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas.",
+   "I, II e III.",
+   "III, apenas."
+  ],
+  "a": 3,
+  "e": "A independência na Bahia exigiu guerra contra as forças do general Madeira de Melo, expulsas em 2/7/1823. Joana Angélica foi morta em 1822 ao resistir à invasão do convento; Maria Quitéria lutou disfarçada. A armadilha é supor independência instantânea e uniforme em 1822."
+ },
+ {
+  "s": "hist",
+  "t": "Canudos",
+  "q": "A Guerra de Canudos (1896-1897) revela, sobretudo:",
+  "o": [
+   "O choque entre um arraial sertanejo de pobres liderado por Antônio Conselheiro e a República recém-proclamada, que o tratou como ameaça monarquista e o destruiu após sucessivas expedições militares.",
+   "Uma disputa entre fazendeiros do Recôncavo pelo controle do porto de Salvador, resolvida por acordo parlamentar, motivada por taxas de exportação e pelo controle das alfândegas baianas.",
+   "Uma revolta de marinheiros contra castigos corporais, liderada por João Cândido no Rio de Janeiro, em protesto contra castigos corporais, baixos soldos e má alimentação.",
+   "Um movimento separatista de elite baiana que proclamou república provisória durante a Regência, durante a menoridade de D. Pedro II, com governo provisório em Salvador.",
+   "Uma insurreição de escravizados muçulmanos ocorrida antes da maioridade de D. Pedro II, protagonizada por africanos que pretendiam tomar Salvador e abolir a escravidão."
+  ],
+  "a": 0,
+  "e": "Canudos, no sertão baiano, reuniu sertanejos pobres em torno de Conselheiro; o governo republicano enviou quatro expedições e arrasou o arraial. As alternativas misturam Chibata (1910), Sabinada e Malês."
+ },
+ {
+  "s": "hist",
+  "t": "Colonização e Salvador",
+  "q": "A fundação de Salvador, em 1549, por Tomé de Sousa, relaciona-se diretamente a:",
+  "o": [
+   "Transferência da capital do Brasil para o Rio de Janeiro em razão do ciclo do ouro, após o deslocamento das rotas do ouro para o Rio de Janeiro.",
+   "Abertura dos portos às nações amigas após a chegada da família real, quando a corte fugiu das tropas napoleônicas que ocupavam Portugal.",
+   "Implantação do Governo-Geral para centralizar a administração colonial diante do fracasso relativo das capitanias hereditárias e das ameaças estrangeiras.",
+   "Proclamação da República baiana durante a Regência, durante a Regência, com governo provisório enquanto durasse a menoridade.",
+   "Instalação da primeira refinaria de petróleo do país no Recôncavo, ligada à exploração de petróleo e ao abastecimento de combustíveis."
+  ],
+  "a": 2,
+  "e": "Salvador foi sede do Governo-Geral (1549) e capital até 1763. A armadilha cronológica confunde com a transferência para o Rio (1763), já no contexto do ouro e da defesa do centro-sul."
+ },
+ {
+  "s": "hist",
+  "t": "Economia açucareira e escravidão",
+  "q": "No Recôncavo baiano colonial, a combinação engenho, grande propriedade e trabalho escravizado gerou:",
+  "o": [
+   "Uma economia camponesa de pequenas propriedades voltada ao mercado interno e sem uso de escravidão, com divisão igualitária das terras férteis entre colonos livres.",
+   "A industrialização precoce da Bahia, com fábricas têxteis movidas a vapor já no século XVI, empregando assalariados urbanos e exportando tecidos em larga escala.",
+   "A substituição completa do açúcar pelo café como produto baiano dominante no século XVII, com cafezais ocupando as terras de massapê e substituindo os engenhos.",
+   "A igualdade jurídica entre senhores, libertos e escravizados prevista nas Ordenações, assegurando cargos a libertos e proteção legal aos escravizados.",
+   "Uma sociedade hierarquizada, exportadora de açúcar e dependente de mão de obra africana escravizada, com Salvador como porto e centro administrativo."
+  ],
+  "a": 4,
+  "e": "O sistema de plantation articulou latifúndio, monocultura exportadora e escravidão africana. Café só ganha centralidade no século XIX, sobretudo no Sudeste; industrialização é fenômeno bem posterior."
+ },
+ {
+  "s": "hist",
+  "t": "Invasões holandesas",
+  "q": "Durante a União Ibérica, a ocupação holandesa de Salvador (1624-1625) e, depois, de Pernambuco, ligou-se a:",
+  "o": [
+   "Aliança de Portugal independente com a Holanda contra a Inglaterra após 1822, depois da independência, na disputa por rotas do Atlântico sul.",
+   "Guerra entre Holanda e Espanha, da qual Portugal fazia parte, e ao interesse holandês no açúcar e nas rotas atlânticas.",
+   "Disputa pelo petróleo do Recôncavo no século XX, envolvendo concessões petrolíferas e refinarias no Recôncavo baiano.",
+   "Reação holandesa à Lei Áurea e à perda de escravizados no Brasil, após a abolição, em busca de trabalhadores para colônias caribenhas.",
+   "Expansão napoleônica na Europa e fuga da família real para o Brasil, quando a corte portuguesa se transferiu para o Rio de Janeiro."
+  ],
+  "a": 1,
+  "e": "Com Portugal sob a Coroa espanhola (1580-1640), os holandeses atacaram possessões ibéricas. Salvador foi retomada em 1625; Pernambuco ficou sob domínio holandês até 1654. Petróleo e abolição são anacronismos."
+ },
+ {
+  "s": "hist",
+  "t": "Ciclo do ouro e Bahia",
+  "q": "O ciclo do ouro, no século XVIII, afetou a Bahia principalmente porque:",
+  "o": [
+   "Transformou Salvador na capital mineradora do Brasil e extinguiu a produção açucareira do Recôncavo, com jazidas auríferas no Recôncavo e casas de fundição em Salvador.",
+   "Levou à independência imediata da Bahia em 1700, quando mineradores proclamaram um governo republicano em Salvador e ruptura com Lisboa.",
+   "Fez do café o produto dominante baiano e aboliu o trabalho escravizado nas minas, com cafezais no Recôncavo substituindo a mão de obra escravizada.",
+   "Deslocou o eixo econômico e político para o centro-sul, culminando na transferência da capital de Salvador para o Rio de Janeiro em 1763, embora a Bahia mantivesse importância portuária e agrícola.",
+   "Provocou a fundação de Salvador como sede do Governo-Geral, para sediar o Governo-Geral e defender o litoral de invasores estrangeiros."
+  ],
+  "a": 3,
+  "e": "O ouro mineiro reorientou rotas e poder para o Rio, porto de escoamento. A armadilha exagera: a Bahia não desapareceu economicamente, e Salvador já existia desde 1549."
+ },
+ {
+  "s": "hist",
+  "t": "Reformas pombalinas",
+  "q": "As reformas do marquês de Pombal, no século XVIII, incluíram:",
+  "o": [
+   "Expulsão dos jesuítas, reforço do controle metropolitano e medidas para dinamizar a economia portuguesa e colonial.",
+   "Abolição da escravidão em todo o Brasil e proclamação da república, com libertação imediata dos escravizados e sufrágio universal masculino.",
+   "Abertura dos portos brasileiros a todas as nações em 1808, quando a corte chegou ao Rio e rompeu o monopólio metropolitano.",
+   "Criação do Poder Moderador na Constituição de 1824, criando um quarto poder do imperador acima dos demais poderes.",
+   "Instituição da CLT e do voto feminino no Brasil, consolidando direitos trabalhistas e o voto político das mulheres."
+  ],
+  "a": 0,
+  "e": "Pombal (governo de D. José I) expulsou a Companhia de Jesus em 1759 e buscou fortalecer o Estado português. Abertura dos portos é de D. João (1808); CLT e voto feminino são da Era Vargas."
+ },
+ {
+  "s": "hist",
+  "t": "Vinda da família real",
+  "q": "A chegada da família real ao Brasil, em 1808, teve como consequência imediata e estrutural:",
+  "o": [
+   "Restauração do Pacto Colonial e proibição de manufaturas no Brasil, com reforço das proibições manufatureiras e do monopólio comercial.",
+   "Abolição imediata da escravidão e reforma agrária no Recôncavo, com distribuição de terras do Recôncavo a libertos e pequenos agricultores.",
+   "Abertura dos portos às nações amigas, quebra do monopólio comercial português e elevação posterior do Brasil a Reino Unido (1815).",
+   "Transferência da capital para Salvador e fim do Governo-Geral, deslocando a corte para a antiga capital e recriando o Governo-Geral.",
+   "Proclamação da República e separação Igreja-Estado, com federalismo, separação Igreja-Estado e eleição presidencial direta."
+  ],
+  "a": 2,
+  "e": "Fugindo de Napoleão, D. João abriu os portos (1808), criou instituições e, em 1815, elevou o Brasil a Reino Unido a Portugal e Algarves. A armadilha inverte: o Pacto Colonial foi enfraquecido, não restaurado."
+ },
+ {
+  "s": "hist",
+  "t": "Constituição de 1824",
+  "q": "O Poder Moderador, previsto na Constituição de 1824, caracterizava-se por:",
+  "o": [
+   "Ser exercido pelo Supremo Tribunal Federal para julgar atos do imperador, atuando como controle constitucional sobre decretos do imperador.",
+   "Representar os interesses dos escravizados e garantir sufrágio universal, garantindo representação política ampla aos homens livres das províncias.",
+   "Eliminar a monarquia e instaurar o presidencialismo republicano, substituindo a monarquia por presidente eleito e governo congressual.",
+   "Subordinar o imperador ao Parlamento, como numa monarquia parlamentar clássica plena, com ministros responsáveis perante a Câmara e Legislativo indissolúvel por decisão pessoal do imperador.",
+   "Ser exercido pelo imperador, acima dos demais poderes, permitindo-lhe nomear ministros, dissolver a Câmara e intervir no equilíbrio institucional."
+  ],
+  "a": 4,
+  "e": "A Carta outorgada de 1824 criou quatro poderes; o Moderador concentrava prerrogativas no imperador. Não era controle judicial nem parlamentarismo pleno — daí tensões do Primeiro Reinado."
+ },
+ {
+  "s": "hist",
+  "t": "Regência e revoltas",
+  "q": "As revoltas regenciais (1831-1840) — como Cabanagem, Balaiada, Sabinada e Farroupilha — expressam, em conjunto:",
+  "o": [
+   "Um único programa nacional abolicionista coordenado por um partido republicano centralizado, coordenado por deputados e militares em defesa de um governo republicano centralizado.",
+   "Crise de autoridade após a abdicação de D. Pedro I, disputas entre elites regionais e participação popular com demandas distintas conforme a província.",
+   "Reação uniforme contra a Proclamação da República e o federalismo de 1891, em defesa da monarquia contra o federalismo e a autonomia dos estados republicanos.",
+   "Movimentos exclusivamente estrangeiros, sem participação de brasileiros pobres, organizados por agentes estrangeiros interessados em dividir o território brasileiro.",
+   "Apoio unânime à centralização monárquica e ao Poder Moderador, em torno da centralização monárquica e da manutenção do Poder Moderador imperial."
+  ],
+  "a": 1,
+  "e": "A Regência foi marcada por instabilidade, descentralização do Ato Adicional (1834) e revoltas heterogêneas. A armadilha é tratá-las como bloco único: Farroupilha foi mais elitista; Cabanagem e Balaiada tiveram forte base popular."
+ },
+ {
+  "s": "hist",
+  "t": "Comparação de revoltas regenciais",
+  "q": "Assinale a associação correta:",
+  "o": [
+   "Cabanagem — Bahia, república provisória de Francisco Sabino; Farroupilha — Pernambuco, liderada por africanos muçulmanos, com governos provisórios e lideranças trocadas entre norte e sul do país.",
+   "Balaiada — Rio Grande do Sul, proclamação da República Rio-Grandense; Sabinada — Maranhão, liderada por vaqueiros e artesãos, com lideranças e províncias invertidas em relação aos episódios históricos.",
+   "Malês — Pará, ocupação de Belém por cabanos; Canudos — Rio Grande do Sul, liderado por Bento Gonçalves, reunindo episódios de séculos e regiões distintas do Brasil imperial.",
+   "Cabanagem — Pará, forte participação popular e ocupação de Belém; Farroupilha — Rio Grande do Sul, liderada por estancieiros e ligada a disputas fiscais e políticas.",
+   "Sabinada — Maranhão, aliança de balaios e escravizados; Balaiada — Bahia, república durante a menoridade, com províncias e lideranças permutadas entre os movimentos regenciais."
+  ],
+  "a": 3,
+  "e": "Cabanagem (1835-40) foi paraense e popular; Farroupilha (1835-45) foi gaúcha e de elite pecuarista. As demais trocam províncias e lideranças entre Sabinada (Bahia), Balaiada (Maranhão) e Malês (Salvador)."
+ },
+ {
+  "s": "hist",
+  "t": "Leis abolicionistas",
+  "q": "Ordene corretamente a sequência legal que antecedeu a abolição: I. Lei do Ventre Livre. II. Lei Eusébio de Queirós, que proibiu o tráf

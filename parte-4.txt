@@ -1,155 +1,768 @@
-verbo, de pronome pessoal e de palavra masculina não há crase), e monta passiva com tempo verbal alterado. Regra prática para a véspera: revise os 15 verbos de regência mais cobrados (assistir, visar, preferir, obedecer, desobedecer, implicar, custar, lembrar/esquecer com e sem pronome), as vozes verbais e os casos de crase facultativa (antes de pronome possessivo feminino e de nome próprio feminino). Feche cada semana com 20 questões só de Português: é a matéria de maior peso e a base da sua redação.",
+ de fato entre homens e mulheres",
+   "a afirmação é falsa só para cargos eletivos, pois em cargos de direção a medida especial é discriminação permanente",
+   "a afirmação é verdadeira porque a CEDAW trata apenas de direitos civis, sem normas sobre igualdade de fato",
+   "a afirmação é falsa porque medidas especiais devem ser permanentes e nunca podem cessar, devendo a medida especial subsistir indefinidamente mesmo depois de alcançada a igualdade de oportunidade e tratamento, sem revisão de sua necessidade ou de seus resultados práticos"
+  ],
+  "a": 0,
+  "e": "CEDAW (Decreto 4.377/2002), art. 4º, 1: medidas especiais temporárias para acelerar igualdade de fato não são discriminação e cessam com o alcance dos objetivos. Art. 1º define discriminação contra a mulher."
+ },
+ {
+  "s": "igual",
+  "t": "CEDAW x Convenção de Belém do Pará",
+  "q": "Organização quer (i) invocar tratado que define violência contra a mulher, impõe deveres de prevenir, punir e erradicar e permite petição à Comissão Interamericana; e (ii) invocar tratado universal sobre eliminação de discriminação, com comitê próprio e protocolo facultativo de comunicações. Os tratados são, respectivamente:",
+  "o": [
+   "CEDAW e Convenção de Belém do Pará, nessa ordem",
+   "Convenção Americana de Direitos Humanos e Pacto de San José, sem relação com gênero",
+   "Convenção de Belém do Pará e CEDAW",
+   "Protocolo de San Salvador e Convenção sobre Direitos da Criança",
+   "CEDAW nos dois casos, porque Belém do Pará não trata de violência contra a mulher"
+  ],
+  "a": 2,
+  "e": "Convenção de Belém do Pará (1994), arts. 1º, 7º e 12: violência contra a mulher, deveres estatais e petição à CIDH. CEDAW (1979) é o tratado universal antidiscriminatório, com Comitê CEDAW e Protocolo Facultativo (2002 no Brasil)."
+ },
+ {
+  "s": "igual",
+  "t": "Cotas — Lei 12.711/2012 com Lei 14.723/2023: estrutura",
+  "q": "Em universidade federal, curso com 100 vagas: candidato afirma que a reserva é de 50% para negros independentemente de escola pública, e que metade da reserva é para renda de até 1,5 salário mínimo per capita. Após a Lei nº 14.723/2023:",
+  "o": [
+   "a afirmação está correta: cota racial federal independe de escola pública e o teto de renda permanece 1,5 salário mínimo, podendo candidato negro que sempre estudou em escola privada ocupar vaga reservada apenas pelo critério racial, e mantido o corte de renda em um salário mínimo e meio per capita",
+   "a reserva é de 20% para escola pública, sem recorte de renda, e subcotas seguem proporção nacional fixa de 50%",
+   "a afirmação está errada: reservam-se no mínimo 50% das vagas, por curso e turno, a quem cursou integralmente o ensino médio em escola pública; dentro da reserva, 50% para renda igual ou inferior a 1 salário mínimo per capita, com subcotas proporcionais para pretos, pardos, indígenas, quilombolas e pessoas com deficiência",
+   "a reserva alcança só cursos de licenciatura e dispensa ensino médio integral em escola pública",
+   "o teto de renda caiu para meio salário mínimo e quilombolas foram excluídos da reserva em 2023, ficando quilombolas fora das subcotas proporcionais e reduzido o teto de renda a meio salário mínimo, ainda que a revisão de 2023 tenha incluído expressamente esse grupo na reserva"
+  ],
+  "a": 2,
+  "e": "Lei 12.711/2012, arts. 1º e 3º, com redação da Lei 14.723/2023: 50% escola pública; metade da reserva para renda ≤ 1 SM per capita; subcotas PPIQ e PcD na proporção da população da UF (IBGE)."
+ },
+ {
+  "s": "igual",
+  "t": "Cotas — ordem de concorrência e vagas remanescentes",
+  "q": "Cotista obtém nota suficiente para ampla concorrência, mas a universidade o aloca na vaga reservada, liberando vaga ampla a candidato de nota menor; vagas reservadas não preenchidas são destinadas diretamente à ampla concorrência. Após a Lei nº 14.723/2023:",
+  "o": [
+   "ambos os procedimentos estão errados: o candidato concorre inicialmente à ampla concorrência e só depois às vagas reservadas; remanescentes vão primeiro a pretos, pardos, indígenas, quilombolas ou pessoas com deficiência e depois a estudantes de escola pública",
+   "ambos estão corretos, porque cotista nunca pode ocupar vaga de ampla concorrência, de modo que cotista com nota superior à de candidatos da ampla concorrência seria obrigatoriamente alocado na vaga reservada, liberando vaga ampla para candidato com nota menor",
+   "o primeiro está correto e o segundo errado, pois vaga reservada ociosa deve ser extinta",
+   "o primeiro está errado e o segundo correto, porque remanescente de cota vai sempre à ampla concorrência, destinando-se vaga reservada não preenchida diretamente à ampla concorrência, sem passar antes pelos demais grupos beneficiários nem por estudantes oriundos de escola pública",
+   "ambos estão errados apenas em cursos de medicina, onde não há reserva de vagas"
+  ],
+  "a": 0,
+  "e": "Lei 12.711/2012, art. 3º, §§ 1º e 2º (Lei 14.723/2023): ampla concorrência primeiro; remanescentes priorizam PPIQ/PcD e depois escola pública. Isso preserva a vaga reservada para outro cotista."
+ },
+ {
+  "s": "igual",
+  "t": "Cotas — quilombolas, pós-graduação e auxílio",
+  "q": "Após a revisão de 2023 da Lei de Cotas, afirma-se que quilombolas ficaram fora, que pós-graduação não pode ter ação afirmativa e que cotista vulnerável não tem prioridade em auxílio estudantil. A afirmação:",
+  "o": [
+   "é verdadeira nos três pontos, pois a Lei nº 14.723/2023 restringiu a política de cotas à graduação de pretos e pardos, excluídos quilombolas das subcotas, proibidas ações afirmativas na pós-graduação stricto sensu e vedada prioridade de cotistas vulneráveis nos programas de auxílio estudantil das instituições federais",
+   "é falsa só quanto aos quilombolas, porque pós-graduação e auxílio estudantil são vedados pela lei",
+   "é verdadeira quanto à pós-graduação, mas falsa quanto a quilombolas e auxílio, que foram abolidos",
+   "é falsa porque a lei impõe cota única de 50% na pós-graduação e auxílio igual para todos, sem prioridade, com reserva fixa de metade das vagas de mestrado e doutorado e auxílio estudantil dividido igualmente entre todos, sem prioridade para cotistas em situação de vulnerabilidade social",
+   "é falsa nos três pontos: quilombolas foram incluídos expressamente, instituições federais devem promover políticas de ação afirmativa na pós-graduação stricto sensu e cotistas em vulnerabilidade social têm prioridade no auxílio estudantil"
+  ],
+  "a": 4,
+  "e": "Lei 14.723/2023 alterou a Lei 12.711/2012: incluiu quilombolas (art. 3º), previu ações afirmativas na pós-graduação e prioridade de auxílio estudantil a cotistas vulneráveis (art. 7º-A)."
+ },
+ {
+  "s": "igual",
+  "t": "Consciência Negra — feriado nacional",
+  "q": "Município decide tratar 20 de novembro como ponto facultativo local, afirmando que Dia Nacional de Zumbi e da Consciência Negra é apenas data comemorativa sem feriado nacional. Pela legislação atual:",
+  "o": [
+   "a decisão está correta, porque 20 de novembro é feriado apenas nos Estados que o instituírem por lei própria",
+   "a decisão contraria a Lei nº 14.759/2023, que declarou feriado nacional o Dia Nacional de Zumbi e da Consciência Negra, em 20 de novembro",
+   "a decisão está correta, pois feriado nacional só pode ser criado por emenda constitucional",
+   "a decisão contraria a lei apenas quanto ao nome, porque o feriado nacional é em 13 de maio, Dia da Abolição",
+   "a decisão está correta para o setor privado, pois feriado nacional só vincula servidores públicos federais"
+  ],
+  "a": 1,
+  "e": "Lei 14.759/2023 incluiu 20 de novembro como feriado nacional (Dia Nacional de Zumbi e da Consciência Negra), alterando a Lei 10.607/2002. Antes, dependia de leis estaduais/municipais."
+ },
+ {
+  "s": "igual",
+  "t": "Igualdade salarial — Lei 14.611/2023",
+  "q": "Empresa com 150 empregados paga salários menores a mulheres na mesma função, sem critério objetivo, e se recusa a publicar relatório de transparência salarial alegando sigilo absoluto. Pela Lei nº 14.611/2023:",
+  "o": [
+   "a empresa está correta, porque igualdade salarial é recomendação sem sanção e relatório é facultativo para qualquer porte, podendo empresa com 150 empregados manter salários menores para mulheres na mesma função e recusar relatório de transparência, sem multa, indenização ou pagamento das diferenças salariais devidas",
+   "relatório semestral é exigido só de empresas com mais de 10 mil empregados e apenas para cargos de diretoria, ficando empresas de médio porte dispensadas de publicar dados de remuneração por sexo, ainda que paguem valores distintos a homens e mulheres que exercem a mesma função sem critério objetivo",
+   "diferença salarial por sexo é lícita se prevista em contrato individual assinado pela empregada",
+   "a empresa deve assegurar igualdade salarial e de critérios remuneratórios entre mulheres e homens, publicar relatórios semestrais de transparência salarial e de critérios remuneratórios, e a discriminação pode gerar multa e indenização, sem prejuízo de diferenças salariais devidas",
+   "a lei pune apenas discriminação racial no salário, sem tratar de igualdade entre mulheres e homens"
+  ],
+  "a": 3,
+  "e": "Lei 14.611/2023: igualdade salarial entre mulheres e homens; empresas com 100+ empregados publicam relatórios semestrais de transparência; descumprimento gera multa administrativa e reparação. CLT, art. 461, trata de equiparação salarial."
+ },
+ {
+  "s": "igual",
+  "t": "Violência psicológica e perseguição — tipos penais",
+  "q": "Ex-companheiro, reiteradamente, persegue a vítima, invade sua privacidade, ameaça sua integridade psicológica e a manipula com humilhações para controlar suas ações, sem agressão física. Os tipos penais especificamente voltados a essas condutas são:",
+  "o": [
+   "apenas injúria simples, porque perseguição e violência psicológica não são crimes autônomos no Brasil",
+   "feminicídio tentado em qualquer caso, ainda que sem ato executório de matar",
+   "importunação sexual, porque todo controle psicológico é, por definição, ato libidinoso",
+   "perseguição (stalking), art. 147-A do CP, e violência psicológica contra a mulher, art. 147-B do CP, conforme os elementos de cada conduta",
+   "apenas contravenção de perturbação da tranquilidade, revogada para condutas contra mulheres"
+  ],
+  "a": 3,
+  "e": "CP, arts. 147-A (perseguição, Lei 14.132/2021) e 147-B (violência psicológica contra a mulher, Lei 14.188/2021). A Lei Maria da Penha também reconhece violência psicológica (art. 7º, II)."
+ },
+ {
+  "s": "pm",
+  "t": "Crime militar próprio e impróprio",
+  "q": "Soldado deserta; outro, em serviço, furta bem de civil em situação prevista no art. 9º do CPM. Na classificação doutrinária clássica:",
+  "o": [
+   "ambos são próprios, porque todo crime do CPM só pode ser praticado por militar, pois a simples previsão do furto no Código Penal Militar bastaria para torná-lo crime militar próprio, ainda que o mesmo fato seja punido pela lei penal comum quando praticado por civil",
+   "a deserção é imprópria e o furto é próprio, pois furto não existe no Código Penal comum",
+   "ambos são impróprios, porque deserção tem correspondente exato no Código Penal comum, porque a deserção encontraria correspondente exato no Código Penal comum e poderia ser praticada por qualquer pessoa, ainda que sem vínculo militar ou dever de permanência na unidade",
+   "a deserção é crime militar próprio (só militar pode praticá-la, sem correspondente comum); o furto é crime militar impróprio (previsto também na lei comum, mas militar pelas circunstâncias do art. 9º)",
+   "nenhum é crime militar, pois crime militar exige tempo de guerra declarado"
+  ],
+  "a": 3,
+  "e": "Crime próprio: só militar, sem correspondente comum (deserção, art. 187 CPM). Impróprio: tipo também comum, militar pelas hipóteses do art. 9º CPM (furto, art. 240 CPM)."
+ },
+ {
+  "s": "pm",
+  "t": "CPM art. 9º — hipóteses de crime militar em tempo de paz",
+  "q": "Militar da ativa, de folga e à paisana, agride vizinho civil por disputa condominial, fora de lugar sujeito à administração militar e sem relação com o serviço. Outro militar, em serviço de patrulha, agride civil abordado. Em tempo de paz, pelo art. 9º do CPM:",
+  "o": [
+   "ambos são crimes militares, porque todo crime praticado por militar da ativa é militar, ainda que a agressão ocorra de folga, à paisana, fora de lugar sob administração militar e por motivo estritamente particular",
+   "o segundo fato é crime militar (militar em serviço ou atuando em razão da função contra civil); o primeiro, sem nenhuma hipótese do art. 9º, é crime comum, ainda que o autor seja militar",
+   "nenhum é crime militar, porque crime contra civil nunca é militar em tempo de paz, de forma que militar em patrulha que agride civil abordado responderia apenas por crime comum, mesmo agindo em serviço e em razão da função que exerce no momento da abordagem",
+   "o primeiro é militar por ser o autor da ativa; o segundo é comum por ser a vítima civil",
+   "ambos são comuns, pois lesão corporal não consta do CPM nem da legislação penal comum"
+  ],
+  "a": 1,
+  "e": "CPM, art. 9º, II, c: crime previsto no CPM, ainda que também na lei comum, praticado por militar em serviço ou em razão da função contra civil é militar. Ser militar, isoladamente, não basta."
+ },
+ {
+  "s": "pm",
+  "t": "Crime militar por extensão e Tribunal do Júri",
+  "q": "Policial militar em serviço, dolosamente, mata civil abordado. Após a Lei nº 13.491/2017, a classificação e o juízo competente são:",
+  "o": [
+   "crime comum sem qualquer natureza militar, julgado sempre por vara criminal comum, porque homicídio não está no CPM, pois crime previsto apenas na legislação penal comum jamais poderia ser militar, ainda que praticado por policial militar em serviço contra civil em hipótese do art. 9º, II, do CPM",
+   "crime militar julgado pela Justiça Militar estadual em todos os casos, sem exceção para vítima civil, cabendo à Justiça Militar estadual julgar inclusive homicídio doloso contra civil praticado por policial militar em serviço, sem remessa do caso ao Tribunal do Júri competente",
+   "crime militar próprio, porque homicídio só pode ser praticado por militar em serviço",
+   "contravenção disciplinar, porque morte de civil em abordagem é sempre excludente de ilicitude",
+   "crime militar por extensão (crime previsto na legislação penal comum praticado em hipótese do art. 9º, II), mas, sendo doloso contra a vida de civil e praticado por militar estadual, o julgamento cabe ao Tribunal do Júri"
+  ],
+  "a": 4,
+  "e": "Lei 13.491/2017 ampliou o art. 9º do CPM (crimes da legislação penal nas hipóteses dos incisos II e III). CF, art. 125, § 4º: Justiça Militar estadual julga crimes militares, ressalvada a competência do Júri quando a vítima for civil."
+ },
+ {
+  "s": "pm",
+  "t": "CPM art. 9º — civil como autor",
+  "q": "Civil invade quartel e furta material bélico sob administração militar, atentando contra patrimônio sob administração militar e ordem administrativa militar. Ele alega que civil jamais pratica crime militar em tempo de paz. A alegação:",
+  "o": [
+   "é falsa: crimes praticados por civil contra instituições militares são militares nas hipóteses do art. 9º, III, como contra patrimônio sob administração militar ou ordem administrativa militar",
+   "é verdadeira, porque crime militar exige autor militar da ativa em qualquer hipótese",
+   "é falsa só se o civil for servidor público federal; particular nunca pratica crime militar",
+   "é verdadeira em tempo de paz e falsa apenas em tempo de guerra declarada",
+   "é falsa porque todo furto praticado por civil, em qualquer lugar, é crime militar"
+  ],
+  "a": 0,
+  "e": "CPM, art. 9º, III: civil pode praticar crime militar contra instituições militares, nas hipóteses legais (lugar sujeito à administração militar, patrimônio sob administração militar, ordem administrativa militar etc.)."
+ },
+ {
+  "s": "pm",
+  "t": "Superior hierárquico e funcional — CPM art. 24",
+  "q": "Sargento comanda destacamento e tem sob suas ordens cabos e soldados; tenente de outra unidade, sem comando sobre eles, visita o local. Para os subordinados do destacamento, o sargento comandante é:",
+  "o": [
+   "superior hierárquico de todos os militares do país, inclusive do tenente visitante, exercendo autoridade funcional sobre qualquer militar que visite o destacamento, inclusive oficial de posto superior sem comando sobre os subordinados ali lotados e em serviço naquele local",
+   "mero colega, porque praça nunca pode ser superior de outro militar para fins do CPM, porque função de comando exercida por sargento sobre cabos e soldados não geraria relação de superioridade para fins penais militares, ainda que ele responda pelo destacamento e distribua ordens de serviço",
+   "superior funcional, porque exerce função de comando em relação aos seus subordinados, independentemente de haver oficial de posto superior sem comando sobre eles; superior hierárquico é quem tem posto/graduação superior ou antiguidade no mesmo posto/graduação",
+   "superior funcional apenas se for oficial-general comandante da unidade",
+   "inferior hierárquico dos cabos, porque comando de destacamento inverte a hierarquia"
+  ],
+  "a": 2,
+  "e": "CPM, art. 24, com redação da Lei 14.688/2023: superior hierárquico (posto/graduação/antiguidade) e superior funcional (quem exerce comando/chefia/direção em relação aos subordinados)."
+ },
+ {
+  "s": "pm",
+  "t": "Motim — elementos e pena",
+  "q": "Grupo de soldados reúne-se, recusa conjuntamente obediência a ordem de superior, assentindo em resistência comum, e ocupa viatura militar contra ordem superior, sem armas. Há:",
+  "o": [
+   "revolta, reclusão de 8 a 20 anos, porque ocupação de viatura sempre caracteriza agentes armados",
+   "apenas recusa de obediência individual, porque reunião de militares nunca agrava a desobediência",
+   "motim (art. 149 do CPM), reclusão de 4 a 8 anos, com aumento de 1/3 para os cabeças",
+   "conspiração consumada, porque motim exige apenas combinação prévia, sem reunião nem conduta contra a ordem",
+   "reunião ilícita, detenção de 2 a 6 meses para todos, ainda que haja recusa conjunta e ocupação"
+  ],
+  "a": 2,
+  "e": "CPM, art. 149, I a IV: reunirem-se militares agindo contra ordem, recusando obediência, assentindo em recusa conjunta ou ocupando instalação/viatura militar. Pena de 4 a 8 anos, +1/3 para cabeças. Sem armas, não é revolta."
+ },
+ {
+  "s": "pm",
+  "t": "Revolta e violência autônoma",
+  "q": "Os mesmos militares amotinados estão armados e, durante o motim, ferem superior. A classificação e a punição são:",
+  "o": [
+   "revolta (motim com agentes armados), reclusão de 8 a 20 anos, com aumento de 1/3 para os cabeças, sem prejuízo das penas correspondentes à violência praticada",
+   "motim simples, porque arma só importa se houver morte de superior, pois o emprego de armas pelos amotinados só transformaria o motim em revolta se o superior ferido viesse a morrer em razão da violência praticada durante a resistência conjunta",
+   "revolta, mas a violência fica absorvida e nunca pode ser punida autonomamente, ficando a lesão causada ao superior absorvida pela revolta e impunível autonomamente",
+   "apenas violência contra superior, porque revolta exige declaração formal de guerra",
+   "conspiração, porque agentes armados que já agem ainda estão na fase de combinação"
+  ],
+  "a": 0,
+  "e": "CPM, art. 149, parágrafo único: se os agentes estão armados, há revolta (8 a 20 anos, +1/3 cabeças). Art. 153: penas do motim/revolta aplicam-se sem prejuízo das correspondentes à violência."
+ },
+ {
+  "s": "pm",
+  "t": "Conspiração — denúncia e isenção",
+  "q": "Dois militares concertam-se para praticar motim. Antes da execução, quando ainda era possível evitar suas consequências, um deles denuncia o ajuste à autoridade. Pelo CPM:",
+  "o": [
+   "não há crime algum, porque conspiração só se consuma com o motim efetivamente realizado, de modo que o ajuste entre dois militares para praticar motim seria fato atípico enquanto não executado",
+   "há motim consumado para ambos, sem qualquer benefício a quem denuncia antes da execução, respondendo denunciante e denunciado como se o motim já tivesse sido executado, sem isenção para quem revela o ajuste antes da execução e ainda em tempo de evitar suas consequências",
+   "há conspiração, e a denúncia prévia aumenta a pena do denunciante de metade",
+   "há aliciação, porque concertar-se para motim e aliciar militar são o mesmo tipo penal",
+   "há conspiração (art. 152), reclusão de 3 a 5 anos, mas o denunciante que revela o ajuste antes da execução, quando ainda possível evitar as consequências, fica isento de pena"
+  ],
+  "a": 4,
+  "e": "CPM, art. 152: concertarem-se militares para o crime do art. 149, reclusão de 3 a 5 anos; parágrafo único isenta de pena quem denuncia o ajuste antes da execução, quando ainda possível evitar as consequências."
+ },
+ {
+  "s": "pm",
+  "t": "Aliciação, incitamento e apologia",
+  "q": "Militar A procura convencer colega determinado a aderir a motim planejado; B, em reunião, incita genericamente à indisciplina; C, em lugar sujeito à administração militar, faz apologia de crime militar e de seu autor. Os tipos são, respectivamente:",
+  "o": [
+   "incitamento, aliciação e conspiração, nessa ordem",
+   "aliciação para motim ou revolta (art. 154), incitamento (art. 155) e apologia de fato criminoso ou de seu autor (art. 156)",
+   "conspiração nos três casos, porque toda manifestação de indisciplina é ajuste para motim",
+   "apologia, aliciação e incitamento, nessa ordem",
+   "recusa de obediência nos três casos, porque não houve violência física"
+  ],
+  "a": 1,
+  "e": "CPM, arts. 154 (aliciar militar para crimes do capítulo do motim/revolta, 2 a 4 anos), 155 (incitar à desobediência, indisciplina ou crime militar, 2 a 4 anos) e 156 (apologia em lugar sujeito à administração militar, detenção de 6 meses a 1 ano)."
+ },
+ {
+  "s": "pm",
+  "t": "Omissão de lealdade militar",
+  "q": "Oficial presencia motim de subordinados, tem meios de agir para debelá-lo, nada faz e ainda deixa de levar o fato ao conhecimento do superior. A conduta configura:",
+  "o": [
+   "mera transgressão disciplinar sem relevância penal, porque oficial não tem dever de enfrentar motim",
+   "motim por participação omissiva, com a mesma pena dos cabeças em qualquer caso",
+   "prevaricação do art. 319, porque todo dever funcional descumprido é prevaricação",
+   "omissão de lealdade militar (art. 151 do CPM), reclusão de 3 a 5 anos",
+   "conspiração, porque silenciar diante do motim equivale a concertar-se para praticá-lo"
+  ],
+  "a": 3,
+  "e": "CPM, art. 151: deixar comandante ou oficial de proceder contra amotinados/revoltados, usando os meios ao alcance para debelar o motim/revolta, ou deixar de levar o fato ao superior. Pena de 3 a 5 anos."
+ },
+ {
+  "s": "pm",
+  "t": "Violência contra superior — qualificadoras e cumulação",
+  "q": "Soldado, em serviço, agride com arma o comandante de sua unidade, causando lesão corporal. Pelo art. 157 do CPM:",
+  "o": [
+   "há apenas desrespeito a superior, porque lesão corporal exclui violência contra superior, pois a lesão corporal causada ao comandante afastaria o crime de violência contra superior, restando apenas desrespeito, ainda que a agressão seja praticada com arma e em serviço",
+   "a pena é detenção de 3 meses a 2 anos em qualquer hipótese, sem qualificadoras no art. 157, sem qualquer diferença de pena pelo fato de a vítima comandar a unidade, de o agente estar em serviço ou de empregar arma para agredir o superior hierárquico durante o serviço",
+   "a lesão absorve a violência contra superior, vedada cumulação de penas",
+   "há violência contra superior qualificada por ser a vítima comandante da unidade (reclusão de 3 a 9 anos), com aumento por uso de arma e por ser em serviço, aplicando-se ainda, cumulativamente, a pena do crime contra a pessoa pela lesão",
+   "só há crime se a vítima for oficial-general; comandante de unidade não é protegido pelo art. 157"
+  ],
+  "a": 3,
+  "e": "CPM, art. 157: caput 3 meses a 2 anos; § 1º comandante da unidade ou oficial-general, 3 a 9 anos; § 2º arma +1/3; § 3º lesão cumula pena do crime contra a pessoa; § 4º morte 12 a 30 anos; § 5º em serviço +1/6."
+ },
+ {
+  "s": "pm",
+  "t": "Violência contra militar de serviço",
+  "q": "Tenente agride sentinela em posto de guarda, alegando que, por ser superior hierárquico da vítima, não pode praticar violência contra militar de serviço. A alegação:",
+  "o": [
+   "é verdadeira, porque superior hierárquico tem imunidade penal contra subordinado de serviço, podendo o tenente agredir sentinela em posto de guarda sem responder pelo art. 158, bastando invocar sua superioridade hierárquica sobre a praça que cumpre o serviço de vigilância",
+   "é falsa: o art. 158 pune praticar violência contra oficial de dia, de serviço ou de quarto, ou contra sentinela, vigia ou plantão, independentemente da hierarquia do agente, com reclusão de 3 a 8 anos",
+   "é falsa só se a sentinela for oficial; praça de serviço não é protegida pelo art. 158, pois a proteção do art. 158 alcançaria somente oficial de dia ou de quarto, deixando sentinela, vigia e plantão praças sem tutela penal específica contra violência de superior",
+   "é verdadeira, pois o fato é apenas violência contra inferior, de pena sempre menor e absorvente",
+   "é falsa porque o tipo correto é desrespeito a superior, ainda que haja agressão física a sentinela"
+  ],
+  "a": 1,
+  "e": "CPM, art. 158: violência contra militar de serviço protege a função (oficial de dia/serviço/quarto, sentinela, vigia, plantão), qualquer que seja a hierarquia do agente. Pena de 3 a 8 anos, com aumentos próprios."
+ },
+ {
+  "s": "pm",
+  "t": "Desrespeito a superior x desacato",
+  "q": "Diante de outro militar, soldado desrespeita superior com gestos de menosprezo, sem ofender-lhe dignidade ou decoro nem procurar deprimir-lhe a autoridade e sem violência. Em outra ocasião, a sós, xinga o superior para ofender sua dignidade e deprimir sua autoridade. Os tipos tendem a ser:",
+  "o": [
+   "desacato nos dois fatos, porque desrespeito exige violência física contra superior, porque gesto de menosprezo diante de outro militar, sem ofensa à dignidade e sem violência, já configuraria desacato, e o xingamento a sós receberia exatamente a mesma classificação penal",
+   "desrespeito nos dois fatos, porque desacato a superior só ocorre diante de tropa formada",
+   "nenhum crime nos dois, porque palavra e gesto contra superior são apenas transgressão disciplinar, de forma que nem desrespeitar superior diante de outro militar nem xingá-lo para deprimir sua autoridade constituiria crime, resolvendo-se ambos os fatos apenas na esfera disciplinar da unidade",
+   "violência contra superior nos dois, porque menosprezo equivale a agressão física",
+   "desrespeito a superior (art. 160) no primeiro fato, porque exige presença de outro militar; desacato a superior (art. 298) no segundo, porque ofende dignidade/decoro ou procura deprimir a autoridade, sem exigir outro militar presente"
+  ],
+  "a": 4,
+  "e": "CPM, art. 160: desrespeitar superior diante de outro militar (3 meses a 1 ano, subsidiário; +metade contra comandante/oficial-general/oficial de serviço). Art. 298: desacatar superior ofendendo dignidade/decoro ou procurando deprimir autoridade (reclusão até 4 anos)."
+ },
+ {
+  "s": "pm",
+  "t": "Desacato a militar e a superior",
+  "q": "Civil, em operação, desacata policial militar no exercício de função militar, ofendendo-lhe a dignidade. Soldado desacata seu superior hierárquico. A distinção é:",
+  "o": [
+   "o civil pode praticar desacato a militar (art. 299), pois a vítima está no exercício de função de natureza militar ou em razão dela; o soldado, inferior, pratica desacato a superior (art. 298)",
+   "civil nunca pratica crime militar, e soldado pratica apenas desrespeito, nunca desacato a superior, ainda que o civil ofenda policial militar no exercício de função de natureza militar e o soldado dirija ofensa à dignidade de seu próprio superior hierárquico durante o serviço",
+   "ambos praticam desacato a superior, porque toda vítima militar é superior de qualquer agente, porque qualquer militar ofendido seria considerado superior do agente, mesmo quando o autor é civil sem vínculo hierárquico e a vítima apenas exerce função militar no momento do fato",
+   "ambos praticam apenas desobediência do art. 301, porque desacato exige violência física",
+   "o civil pratica desrespeito a superior e o soldado, desacato a militar, invertidas as vítimas"
+  ],
+  "a": 0,
+  "e": "CPM, arts. 298 (desacato a superior, agente inferior) e 299 (desacato a militar no exercício de função militar ou em razão dela, detenção de 6 meses a 2 anos). Civil pode ser autor do art. 299 em hipótese do art. 9º, III."
+ },
+ {
+  "s": "pm",
+  "t": "Recusa de obediência e ordem manifestamente criminosa",
+  "q": "Superior ordena a soldado que torture detido para obter informação; soldado recusa. Em outro fato, recusa ordem lícita de assumir posto de serviço. Pelo CPM:",
+  "o": [
+   "ambas as recusas são recusa de obediência, porque ordem de superior deve ser cumprida ainda que manifestamente criminosa, devendo o soldado cumprir inclusive ordem de torturar detido para obter informação, sob pena de responder por recusa de obediência, e respondendo o superior apenas disciplinarmente pela ordem ilegal",
+   "nenhuma é crime, porque recusa de obediência foi revogada e virou mera transgressão disciplinar",
+   "a recusa da ordem manifestamente criminosa não configura recusa de obediência punível do subordinado, respondendo o superior pela ordem; a recusa da ordem lícita sobre matéria de serviço configura recusa de obediência (art. 163), detenção de 1 a 2 anos, se não constituir crime mais grave",
+   "a recusa da ordem de tortura é crime mais grave que a recusa de assumir posto",
+   "a recusa de assumir posto é desobediência do art. 301, com detenção até 6 meses, nunca recusa de obediência, pois recusar ordem lícita de assumir posto de serviço seria mera desobediência de pena menor, ainda que a ordem parta do superior e verse diretamente sobre matéria de serviço militar"
+  ],
+  "a": 2,
+  "e": "CPM, art. 163: recusar obedecer ordem do superior sobre serviço ou dever legal/regulamentar, 1 a 2 anos, subsidiário. CPM, art. 38: não é culpado quem age em estrita obediência a ordem, não manifestamente ilegal, de superior hierárquico; se a ordem é manifestamente ilegal, responde também o subordinado que a cumpre, e o autor da ordem responde pelo crime."
+ },
+ {
+  "s": "pm",
+  "t": "Recusa de obediência x desobediência",
+  "q": "Civil desobedece ordem legal de autoridade militar em área sob administração militar. Soldado recusa ordem de seu superior sobre matéria de serviço. Os tipos são, respectivamente:",
+  "o": [
+   "recusa de obediência nos dois casos, porque civil também tem superior hierárquico militar",
+   "desobediência nos dois casos, porque recusa de obediência exige violência contra superior",
+   "desobediência (art. 301 do CPM, detenção até 6 meses) e recusa de obediência (art. 163, detenção de 1 a 2 anos, se não constituir crime mais grave)",
+   "nenhum crime, porque ordem de autoridade militar só vincula militares da ativa",
+   "desacato a militar e desrespeito a superior, nessa ordem"
+  ],
+  "a": 2,
+  "e": "CPM, art. 301: desobedecer ordem legal de autoridade militar (até 6 meses). Art. 163 exige relação de superioridade e ordem sobre serviço/dever imposto em lei, regulamento ou instrução."
+ },
+ {
+  "s": "pm",
+  "t": "Reunião ilícita e publicação ou crítica indevida",
+  "q": "Militar promove reunião de colegas para discutir ato de superior e assunto de disciplina; outro publica, sem licença, documento oficial e critica publicamente ato de superior sobre disciplina. Os tipos são:",
+  "o": [
+   "reunião ilícita (art. 165), com pena maior para quem promove do que para quem participa, e publicação ou crítica indevida (art. 166), detenção de 2 meses a 1 ano, se não constituir crime mais grave",
+   "motim nos dois casos, porque qualquer reunião ou crítica de militares é motim consumado, pois reunir colegas para discutir ato de superior e publicar crítica sobre disciplina já configuraria motim consumado",
+   "conspiração e aliciação, porque discutir disciplina equivale a concertar motim",
+   "apenas transgressões disciplinares, sem tipos penais correspondentes no CPM, sem que reunião para discutir disciplina ou publicação não autorizada de documento oficial encontre tipo penal no CPM, resolvendo-se tudo por sanção administrativa interna da corporação",
+   "deserção e abandono de posto, porque reunião e publicação afastam o militar do serviço"
+  ],
+  "a": 0,
+  "e": "CPM, art. 165: promover reunião para discussão de ato de superior/disciplina (6 meses a 1 ano); participar (2 a 6 meses). Art. 166: publicar sem licença ato/documento oficial ou criticar publicamente superior, disciplina ou resolução do Governo (2 meses a 1 ano, subsidiário)."
+ },
+ {
+  "s": "pm",
+  "t": "Insubmissão x deserção",
+  "q": "Convocado deixa de apresentar-se à incorporação no prazo marcado. Militar já incorporado ausenta-se sem licença por mais de oito dias. Os crimes são:",
+  "o": [
+   "deserção nos dois casos, porque convocado e militar incorporado têm idêntica situação jurídica, porque convocado que não se apresenta à incorporação já seria desertor, ainda que nunca tenha sido incorporado nem assumido a condição de militar para fins de deserção prevista no CPM",
+   "insubmissão nos dois casos, porque deserção exige ausência por mais de 30 dias, exigindo a deserção do militar incorporado ausência superior a trinta dias, de modo que faltar sem licença por mais de oito dias ainda não consumaria o crime previsto no art. 187",
+   "nenhum crime, porque ausência inicial é sempre justificada por desconhecimento da convocação",
+   "abandono de posto nos dois casos, porque não há prazo mínimo em nenhum deles",
+   "insubmissão (art. 183) para o convocado, com pena de impedimento de 3 meses a 1 ano; deserção (art. 187) para o militar incorporado, detenção de 6 meses a 2 anos, agravada se oficial"
+  ],
+  "a": 4,
+  "e": "CPM, art. 183: insubmissão é do convocado que não se apresenta à incorporação ou se ausenta antes do ato oficial. Art. 187: deserção exige militar ausente sem licença por mais de 8 dias."
+ },
+ {
+  "s": "pm",
+  "t": "Deserção — prazo e consumação",
+  "q": "Soldado falta injustificadamente e permanece ausente sem licença. No sexto dia, comandante quer lavrar termo de deserção consumada. A pretensão:",
+  "o": [
+   "está correta, porque deserção se consuma no primeiro dia de falta injustificada, podendo o comandante lavrar termo de deserção consumada já no primeiro dia de falta, sem aguardar o decurso de oito dias completos de ausência sem licença do militar faltoso",
+   "é prematura: deserção exige ausência sem licença por mais de oito dias; a contagem começa à zero hora do dia seguinte à verificação da falta injustificada, consumando-se após ultrapassados oito dias completos",
+   "está correta no sexto dia, porque o prazo legal é de cinco dias de ausência",
+   "é prematura porque deserção exige ausência por mais de trinta dias, como no abandono de emprego civil, pois o prazo da deserção seria o mesmo do abandono de emprego civil, exigindo mais de trinta dias de ausência injustificada para que o crime militar se consumasse na unidade",
+   "está correta se o soldado for praça; oficial só deserta após sessenta dias"
+  ],
+  "a": 1,
+  "e": "CPM, art. 187: ausentar-se sem licença por mais de 8 dias. CPPM, art. 451, § 1º: contagem da zero hora do dia seguinte à falta injustificada. Antes disso há ausência ilegal/transgressão, não deserção consumada."
+ },
+ {
+  "s": "pm",
+  "t": "Deserção — casos assimilados",
+  "q": "Militar em férias não se apresenta no lugar designado dentro de oito dias após o fim das férias; outro, cumprida pena, não se apresenta em oito dias; terceiro simula incapacidade para obter exclusão do serviço ativo. Pelo art. 188 do CPM:",
+  "o": [
+   "nenhum responde por deserção, porque só deserta quem sai fisicamente do quartel sem licença",
+   "só o primeiro responde, porque férias e cumprimento de pena suspendem qualquer dever de apresentação",
+   "só o terceiro responde, e por falsidade ideológica, nunca por deserção assimilada",
+   "os três incorrem na mesma pena da deserção, pois são casos assimilados expressamente previstos",
+   "todos respondem por insubmissão, porque ainda não foram incorporados"
+  ],
+  "a": 3,
+  "e": "CPM, art. 188, I a IV: não se apresentar em 8 dias após trânsito/férias, fim/cassação de licença ou agregação, cumprimento de pena, ou obter exclusão/inatividade criando/simulando incapacidade. Mesma pena do art. 187."
+ },
+ {
+  "s": "pm",
+  "t": "Deserção — apresentação voluntária",
+  "q": "Desertor apresenta-se voluntariamente 5 dias após a consumação; outro, 40 dias após; terceiro, 90 dias após. A atenuante especial do art. 189 do CPM produz:",
+  "o": [
+   "redução de 1/3 para o primeiro, de metade para o segundo e de metade para o terceiro, recebendo quem se apresenta 40 dias depois redução maior que quem retorna em 5 dias, e mantido benefício de metade mesmo para apresentação ocorrida 90 dias após a consumação",
+   "extinção da punibilidade para os três, porque apresentação voluntária sempre apaga a deserção, apagando-se a deserção consumada pela simples apresentação voluntária, ainda que ela ocorra meses depois e sem qualquer redução proporcional ao tempo de ausência do desertor",
+   "nenhuma redução para nenhum, porque deserção não admite atenuante especial",
+   "redução de metade para o primeiro, de 1/3 para o segundo e nenhuma redução especial dessa regra para o terceiro, porque a apresentação deve ocorrer até 60 dias após a consumação",
+   "redução de metade para todos, independentemente do prazo de apresentação"
+  ],
+  "a": 3,
+  "e": "CPM, art. 189, I: apresentação voluntária até 8 dias após a consumação reduz de metade; de mais de 8 até 60 dias, reduz de 1/3. Após 60 dias não incide essa atenuante especial. Unidade em fronteira/estrangeiro agrava de 1/3 (inciso II)."
+ },
+ {
+  "s": "pm",
+  "t": "Deserção especial",
+  "q": "Tripulante deixa de apresentar-se no momento da partida da aeronave de que é tripulante e só se apresenta 10 dias depois. A hipótese é:",
+  "o": [
+   "deserção comum do art. 187 em qualquer caso, sem tipo especial para partida de navio, aeronave ou deslocamento de unidade",
+   "deserção especial (art. 190 do CPM), com pena escalonada pelo tempo até a apresentação; passados mais de oito dias, detenção de 6 meses a 2 anos, com aumentos conforme posto/graduação",
+   "abandono de posto, porque deserção especial exige ausência por mais de 60 dias",
+   "insubmissão, porque tripulante de aeronave é sempre convocado não incorporado",
+   "atípica, porque perder partida de aeronave é apenas atraso administrativo"
+  ],
+  "a": 1,
+  "e": "CPM, art. 190: deixar de apresentar-se na partida de navio/aeronave de que é tripulante ou no deslocamento da unidade/força. Pena: até 3 meses se apresentação em 24h; 4 meses a 1 ano se mais de 24h até 8 dias; 6 meses a 2 anos se mais de 8 dias, com aumentos."
+ },
+ {
+  "s": "pm",
+  "t": "Deserção por evasão ou fuga e asilo a desertor",
+  "q": "Militar preso evade-se do poder da escolta e permanece ausente por mais de oito dias. Sua mãe, sabendo da deserção, dá-lhe asilo. Pelo CPM:",
+  "o": [
+   "o militar pratica apenas fuga de preso, nunca deserção, ainda que ausente por mais de oito dias, respondendo o militar preso que se evade da escolta apenas por fuga, mesmo permanecendo ausente sem licença por mais de oito dias após escapar do poder de quem o conduzia",
+   "a mãe responde sem isenção, porque parentesco agrava o asilo a desertor, agravando-se a pena da mãe que acolhe o filho desertor, sem qualquer isenção por parentesco, ainda que ascendente, descendente, cônjuge e irmão recebam tratamento especial no CPM",
+   "ambos estão isentos, porque evasão de escolta e asilo familiar são condutas atípicas",
+   "o militar pratica insubmissão e a mãe, conspiração para deserção",
+   "o militar pratica deserção por evasão ou fuga (art. 192); quem dá asilo ou transporte a desertor responde pelo art. 193, mas ascendente, descendente, cônjuge ou irmão do desertor fica isento de pena"
+  ],
+  "a": 4,
+  "e": "CPM, art. 192: deserção por evasão/fuga (evadir-se da escolta, quebrar menagem, fugir após crime para evitar prisão, ausente por mais de 8 dias). Art. 193 pune asilo/transporte a desertor, com isenção para ascendente, descendente, cônjuge ou irmão."
+ },
+ {
+  "s": "pm",
+  "t": "Abandono de posto x descumprimento de missão",
+  "q": "Sentinela abandona, sem ordem superior, o posto designado antes de terminar o serviço. Outro militar, incumbido de missão de escolta, deixa de desempenhá-la, sem abandonar posto fixo. Os tipos são:",
+  "o": [
+   "abandono de posto (art. 195, detenção de 3 meses a 1 ano) e descumprimento de missão (art. 196, detenção de 6 meses a 2 anos, se não constituir crime mais grave)",
+   "deserção nos dois casos, porque qualquer afastamento do serviço por minutos é deserção",
+   "descumprimento de missão e abandono de posto, invertidos",
+   "recusa de obediência nos dois, porque abandono e missão exigem ordem expressa desobedecida com violência",
+   "nenhum crime, porque posto e missão são deveres apenas disciplinares"
+  ],
+  "a": 0,
+  "e": "CPM, art. 195: abandonar sem ordem superior posto/lugar/serviço antes de terminá-lo. Art. 196: deixar de desempenhar missão confiada. Abandono não exige prazo de 8 dias, ao contrário da deserção."
+ },
+ {
+  "s": "pm",
+  "t": "Dormir em serviço",
+  "q": "Soldado em serviço de sentinela dorme no posto. Outro, de folga no alojamento, dorme durante o descanso autorizado. Oficial de ronda dorme em serviço. Pelo art. 203 do CPM:",
+  "o": [
+   "todos praticam dormir em serviço, inclusive quem dorme de folga em descanso autorizado, alcançando o tipo também o militar de folga que dorme no alojamento durante descanso autorizado, como se estivesse de sentinela, vigia, plantão ou oficial de ronda em serviço",
+   "nenhum pratica, porque dormir é ato involuntário sempre excludente de crime",
+   "o sentinela e o oficial de ronda podem praticar dormir em serviço (detenção de 3 meses a 1 ano), pois o tipo alcança oficial de quarto/ronda ou equivalente e, não sendo oficial, sentinela, vigia, plantão, ronda ou serviço semelhante; o descanso autorizado de folga é atípico",
+   "só o oficial pratica, porque praça sentinela não é mencionada no tipo",
+   "só o soldado de folga pratica, porque sentinela e oficial de ronda têm dever de vigilância apenas disciplinar, pois sentinela que dorme no posto e oficial de ronda que dorme em serviço responderiam só disciplinarmente, enquanto o descanso autorizado de quem está de folga seria o crime do art. 203"
+  ],
+  "a": 2,
+  "e": "CPM, art. 203: dormir em serviço como oficial de quarto/ronda ou equivalente, ou, não sendo oficial, em serviço de sentinela, vigia, plantão às máquinas/leme, ronda ou semelhante. Pena de 3 meses a 1 ano."
+ },
+ {
+  "s": "pm",
+  "t": "Embriaguez em serviço",
+  "q": "Militar apresenta-se embriagado para prestar serviço e é afastado antes de assumir o posto, sem causar dano. Ele alega atipicidade por não ter efetivamente servido nem causado prejuízo. Pelo art. 202 do CPM:",
+  "o": [
+   "a alegação é verdadeira, porque o tipo exige assumir o posto e causar prejuízo à administração militar, exigindo o art. 202 que o militar efetivamente assuma o posto embriagado e cause prejuízo concreto à administração, de modo que ser afastado antes do serviço excluiria o crime",
+   "só há crime se a embriaguez for por droga ilícita, nunca por álcool",
+   "a alegação é falsa: embriagar-se em serviço ou apresentar-se embriagado para prestá-lo configura o crime, detenção de 6 meses a 2 anos, sem exigir dano concreto",
+   "há apenas transgressão disciplinar, porque embriaguez em serviço não consta do CPM, resolvendo-se a apresentação embriagado para o serviço apenas como transgressão disciplinar",
+   "há deserção, porque apresentar-se embriagado equivale a ausência por mais de oito dias"
+  ],
+  "a": 2,
+  "e": "CPM, art. 202: embriagar-se quando em serviço ou apresentar-se embriagado para prestá-lo. É crime de perigo, consumado com a apresentação embriagado, sem exigir dano."
+ },
+ {
+  "s": "pm",
+  "t": "Peculato militar — apropriação e desvio",
+  "q": "Militar responsável por almoxarifado tem posse, em razão da função, de valores da unidade e desvia parte em proveito próprio, em montante superior a 20 salários mínimos. O tipo e a pena são:",
+  "o": [
+   "peculato (art. 303 do CPM), reclusão de 3 a 15 anos, aumentada de 1/3 porque o valor supera 20 vezes o salário mínimo",
+   "furto simples do art. 240, porque peculato exige que o agente não tenha posse do bem",
+   "peculato culposo, porque desvio em proveito próprio é sempre negligência funcional",
+   "prevaricação, porque apropriação de valor público é mero retardamento de ato de ofício",
+   "peculato com pena de 2 a 12 anos do Código Penal comum, sem aumento por valor no CPM"
+  ],
+  "a": 0,
+  "e": "CPM, art. 303, caput: apropriar-se ou desviar bem móvel público/particular de que tem posse/detenção em razão do cargo/comissão, 3 a 15 anos; § 1º aumenta de 1/3 se valor superior a 20 salários mínimos."
+ },
+ {
+  "s": "pm",
+  "t": "Peculato-furto e peculato culposo",
+  "q": "Militar sem posse do bem subtrai equipamento valendo-se da facilidade de sua condição. Outro, por negligência na guarda, contribui culposamente para que terceiro desvie bem e repara o dano antes da sentença irrecorrível. A classificação é:",
+  "o": [
+   "peculato-apropriação para ambos, porque posse prévia é irrelevante no art. 303, porque subtrair bem valendo-se da facilidade da condição militar e contribuir culposamente para desvio de terceiro receberiam a mesma classificação",
+   "furto comum para o primeiro e nenhum crime para o segundo, porque peculato culposo não existe no CPM, não existindo peculato culposo no CPM, de modo que negligência na guarda que permite desvio por terceiro ficaria impune",
+   "peculato culposo para o primeiro e peculato-furto para o segundo, invertidos os elementos",
+   "prevaricação para ambos, porque facilidade funcional e negligência são elementos da prevaricação",
+   "peculato-furto (art. 303, § 2º), com a mesma pena do caput, para o primeiro; peculato culposo (art. 303, § 3º) para o segundo, com extinção da punibilidade pela reparação do dano antes da sentença irrecorrível"
+  ],
+  "a": 4,
+  "e": "CPM, art. 303, § 2º: peculato-furto é subtrair ou concorrer para subtração valendo-se da facilidade da condição. § 3º: peculato culposo. Reparação antes da sentença irrecorrível extingue a punibilidade no culposo; depois, reduz a pena de metade."
+ },
+ {
+  "s": "pm",
+  "t": "Prevaricação x condescendência criminosa",
+  "q": "Comandante deixa de praticar ato de ofício para satisfazer sentimento pessoal de amizade. Outro superior, por indulgência, deixa de responsabilizar subordinado infrator e de comunicar o fato à autoridade competente. Os tipos são:",
+  "o": [
+   "condescendência criminosa e prevaricação, invertidos",
+   "prevaricação (art. 319) para o primeiro e condescendência criminosa (art. 322) para o segundo",
+   "prevaricação nos dois, porque condescendência criminosa não existe no CPM",
+   "peculato nos dois, porque omissão funcional sempre envolve apropriação de bem",
+   "nenhum crime, porque interesse pessoal e indulgência são excludentes de ilicitude funcional"
+  ],
+  "a": 1,
+  "e": "CPM, art. 319: retardar/deixar de praticar ato de ofício ou praticá-lo contra lei para satisfazer interesse/sentimento pessoal (6 meses a 2 anos). Art. 322: deixar de responsabilizar subordinado infrator ou de comunicar o fato, por indulgência ou negligência."
+ },
+ {
+  "s": "pm",
+  "t": "Exercício de comércio por oficial",
+  "q": "Capitão da ativa gerencia empresa comercial e é sócio administrador; outro oficial é apenas cotista em sociedade por cotas de responsabilidade limitada, sem administração; sargento comercia por conta própria. Pelo art. 204 do CPM:",
+  "o": [
+   "todos praticam o art. 204, inclusive cotista sem gerência e sargento, porque o tipo alcança qualquer militar, alcançando o art. 204 também o oficial apenas cotista em sociedade limitada sem gerência e o sargento que comercia por conta própria, como se o tipo fosse comum a qualquer militar da ativa",
+   "nenhum pratica, porque comércio por oficial foi descriminalizado em 2023",
+   "só o sargento pratica, porque oficial tem liberdade comercial absoluta, podendo capitão da ativa gerenciar empresa comercial sem responder pelo art. 204, enquanto o sargento comerciante seria o único sujeito ativo possível do crime de exercício de comércio",
+   "o capitão pratica exercício de comércio por oficial (detenção de 1 a 2 anos, na redação da Lei nº 14.688/2023); a mera condição de cotista em sociedade limitada, sem gerência, é excepcionada; o tipo tem como sujeito ativo oficial da ativa, não praça",
+   "o capitão pratica peculato, porque gerenciar empresa privada é apropriação de bem público"
+  ],
+  "a": 3,
+  "e": "CPM, art. 204: comerciar oficial da ativa ou tomar parte na administração/gerência de sociedade comercial, ou dela ser sócio/participar, exceto como acionista/cotista em SA ou sociedade limitada. Pena atual: detenção de 1 a 2 anos (Lei 14.688/2023)."
+ },
+ {
+  "s": "pm",
+  "t": "Violência contra inferior e ofensa aviltante",
+  "q": "Superior agride inferior hierárquico causando lesão; outro superior submete inferior a ato de violência aviltante pela natureza do meio empregado, para humilhá-lo. O CPM prevê:",
+  "o": [
+   "nenhum crime, porque hierarquia autoriza violência corretiva ilimitada do superior, podendo o superior agredir inferior hierárquico e submetê-lo a violência aviltante para humilhá-lo, sem crime de violência contra inferior nem de ofensa aviltante previstos nos arts. 175 e 176 do CPM",
+   "desrespeito a superior nos dois casos, porque toda violência na hierarquia é contra superior",
+   "apenas transgressão disciplinar, porque inferior hierárquico não é protegido pelo CPM, porque lesão causada a inferior hierárquico e ato aviltante para humilhá-lo seriam apenas faltas disciplinares",
+   "violência contra inferior hierárquico (art. 175), com aplicação também da pena do crime contra a pessoa se houver lesão ou morte, e ofensa aviltante a inferior hierárquico (art. 176)",
+   "motim nos dois casos, porque violência entre militares sempre caracteriza reunião contra a ordem"
+  ],
+  "a": 3,
+  "e": "CPM, arts. 175 (violência contra inferior hierárquico, detenção de 3 meses a 2 anos na redação atual, com cumulação se lesão/morte) e 176 (ofensa aviltante a inferior, 1 a 2 anos). Hierarquia não autoriza abuso."
+ },
+ {
+  "s": "pm",
+  "t": "Resistência x oposição a ordem de sentinela",
+  "q": "Pessoa opõe-se, com violência, à execução de ato legal de militar executor. Soldado opõe-se a ordem de sentinela em posto de guarda. Os tipos são:",
+  "o": [
+   "oposição a ordem de sentinela e resistência, invertidos, tratando-se oposição violenta a ato legal de militar executor como oposição a ordem de sentinela, e oposição a sentinela em posto de guarda como resistência, invertidos os elementos de cada tipo",
+   "resistência mediante ameaça ou violência (art. 177) no primeiro fato e oposição a ordem de sentinela (art. 164) no segundo, se não constituírem crime mais grave",
+   "recusa de obediência nos dois, porque resistência exige ausência de violência, porque resistir com violência à execução de ato legal e opor-se a ordem de sentinela seriam simples recusa de obediência",
+   "desacato a militar nos dois, porque oposição a ato legal é sempre ofensa à dignidade",
+   "nenhum crime, porque ato legal militar pode ser impedido livremente por qualquer pessoa"
+  ],
+  "a": 1,
+  "e": "CPM, art. 177: opor-se à execução de ato legal com ameaça/violência ao executor ou a quem o auxilia. Art. 164: opor-se a ordem de sentinela (6 meses a 1 ano, subsidiário)."
+ },
+ {
+  "s": "pm",
+  "t": "Organização de grupo para violência e cabeças do motim",
+  "q": "Dois ou mais militares reúnem-se com armamento de propriedade militar e praticam violência contra pessoa e coisa, fora de quartel. A conduta pode configurar:",
+  "o": [
+   "apenas reunião ilícita, porque violência com arma militar fora do quartel é sempre crime comum sem natureza militar, pois grupo de militares reunidos com armamento da corporação que pratica violência contra pessoa e coisa fora do quartel responderia só por reunião ilícita, sem o tipo do art. 150 do CPM",
+   "conspiração, porque grupo armado que já pratica violência ainda está em fase de ajuste, permanecendo o grupo armado em fase de simples ajuste mesmo depois de praticar violência contra pessoa e coisa",
+   "deserção especial, porque sair do quartel com arma equivale a perder deslocamento da unidade",
+   "apologia, porque praticar violência é apenas exaltar crime militar alheio",
+   "organização de grupo para a prática de violência (art. 150 do CPM), reclusão de 4 a 8 anos, sem exigir que o fato ocorra em lugar sujeito à administração militar"
+  ],
+  "a": 4,
+  "e": "CPM, art. 150: reunirem-se dois ou mais militares com armamento/material bélico de propriedade militar, praticando violência à pessoa ou a coisa pública/particular, em lugar sujeito ou não à administração militar. Pena de 4 a 8 anos."
+ },
+ {
+  "s": "pm",
+  "t": "Concerto para deserção",
+  "q": "Três soldados concertam-se para desertar juntos e efetivamente desertam, ausentes por mais de oito dias. Além da deserção, o ajuste prévio é tratado pelo CPM como:",
+  "o": [
+   "concerto para deserção (art. 191), punido quando a deserção se consuma, sem se confundir com conspiração para motim ou revolta do art. 152",
+   "conspiração para motim, porque todo ajuste entre militares é conspiração do art. 152",
+   "aliciação para motim, porque desertar em grupo é forma de revolta armada",
+   "fato atípico, porque ajuste para desertar nunca é punido, ainda que a deserção se consume",
+   "insubmissão coletiva, porque soldados incorporados que desertam voltam à condição de convocados"
+  ],
+  "a": 0,
+  "e": "CPM, art. 191: concertarem-se militares para deserção, se esta se consuma. Difere da conspiração do art. 152, cujo objeto é motim/revolta (art. 149)."
+ },
+ {
+  "s": "pm",
+  "t": "Publicação indevida x revelação de segredo",
+  "q": "Militar critica publicamente, em rede social, ato de superior sobre disciplina, sem revelar segredo de segurança externa. Outro revela informação cujo sigilo interessa à segurança externa do Brasil. A distinção é:",
+  "o": [
+   "ambos são publicação indevida, porque revelação de segredo de segurança externa não tem tipo próprio, porque revelar informação cujo sigilo interessa à segurança externa do Brasil seria apenas publicação indevida, sem tipo próprio mais grave no art. 144 do Código Penal Militar",
+   "ambos são revelação de segredo, porque criticar superior sempre compromete a segurança externa",
+   "o primeiro tende à publicação ou crítica indevida (art. 166), tipo subsidiário; o segundo, à revelação de notícia, informação ou documento sigiloso de interesse da segurança externa (art. 144), crime mais grave",
+   "nenhum é crime, porque liberdade de expressão militar é absoluta e sem limites disciplinares, podendo militar criticar publicamente ato de superior sobre disciplina e revelar segredo de segurança externa sem qualquer limite penal ou disciplinar decorrente da função que exerce",
+   "o primeiro é deserção e o segundo, abandono de posto, por afastarem o militar do serviço"
+  ],
+  "a": 2,
+  "e": "CPM, art. 166 é subsidiário (2 meses a 1 ano) para publicação sem licença/crítica pública a superior, disciplina ou Governo. Art. 144 pune revelar notícia/informação/documento cujo sigilo interesse à segurança externa do Brasil, com pena bem mais grave."
+ },
+ {
+  "s": "pm",
+  "t": "Peculato mediante erro x concussão e corrupção passiva",
+  "q": "Militar recebe, no exercício do cargo, quantia por erro de particular e dela se apropria. Outro exige vantagem indevida em razão da função. Terceiro solicita e recebe vantagem indevida para retardar ato de ofício. Os tipos são, respectivamente:",
+  "o": [
+   "peculato do art. 303 nos três casos, porque toda vantagem funcional é apropriação de bem sob posse do agente, porque apropriar-se de quantia recebida por erro, exigir vantagem indevida e solicitar vantagem para retardar ato de ofício seriam todos peculato do art. 303",
+   "concussão, corrupção passiva e peculato mediante erro, invertida a ordem dos verbos exigir, solicitar e apropriar-se",
+   "peculato mediante aproveitamento do erro de outrem (art. 304), concussão (art. 305) e corrupção passiva (art. 308), esta com aumento se o ato de ofício é retardado, omitido ou praticado com infração de dever funcional",
+   "prevaricação nos três casos, porque interesse pessoal é o único elemento relevante dos crimes funcionais, pois interesse pessoal do agente bastaria para classificar os três fatos como prevaricação, ainda que haja apropriação por erro de outrem",
+   "corrupção ativa nos três casos, porque quem recebe vantagem em razão da função é sempre o particular"
+  ],
+  "a": 2,
+  "e": "CPM, art. 304: apropriar-se de dinheiro/utilidade recebido por erro de outrem no exercício do cargo (2 a 7 anos). Art. 305: concussão é exigir vantagem indevida (2 a 8 anos). Art. 308: corrupção passiva é solicitar/receber/aceitar promessa, com aumento se ato retardado/omitido/infringido o dever."
+ }
+];
+    </script>
+
+    <script>
+    "use strict";
+    /* ============ ÁREA DE ESTUDO — tópicos do edital SAEB/05/2022 ============ */
+    var ESTUDO = {
+      port: { foco: "Maior matéria da prova (10 questões) e base da redação. Em 2023, tudo veio a partir de textos: interpretação, pronomes e conjunções, vírgula, voz passiva e crase — crase e voz passiva caíram nas três últimas provas.",
+        topicos: [
+          ["Compreensão e interpretação de textos","Básico","A base de quase todas as questões: ideia central, inferência, finalidade do texto e informação explícita × implícita. Treine lendo o enunciado antes do texto."],
+          ["Tipologia e gêneros textuais","Básico","Narração, descrição, dissertação, injunção e exposição; gêneros como crônica, notícia, editorial e artigo de opinião."],
+          ["Classes de palavras","Básico","Pronomes e conjunções são os campeões de cobrança. Revise também verbos (tempos, modos e vozes) e preposições."],
+          ["Ortografia e acentuação gráfica","Básico","Novo Acordo Ortográfico: fim do trema, novas regras do hífen e acentos diferenciais que restaram (pôde, têm, vêm)."],
+          ["Pontuação","Intermediário","Vírgula: vocativo, aposto, termos deslocados e orações. Em 2023 caiu vírgula com vocativo dentro do texto."],
+          ["Sintaxe da oração e do período","Intermediário","Sujeito e seus tipos (incluindo oração sem sujeito), predicado, transitividade verbal e funções sintáticas aplicadas ao texto."],
+          ["Concordância nominal e verbal","Intermediário","Regras gerais e casos especiais: haver/fazer impessoais, verbos no infinitivo, coletivos e expressões partitivas."],
+          ["Regência nominal e verbal","Avançado","Verbos que a FCC adora: assistir, visar, preferir, obedecer, implicar. Regência errada é pegadinha clássica."],
+          ["Crase","Avançado","Caiu nas três últimas provas. Domine: a + a(s), a + aquele, horas determinadas, \"casa\" e \"terra\" determinadas e os casos proibidos."],
+          ["Significação das palavras e reescrita","Avançado","Sinônimos e antônimos no contexto, denotação × conotação e reescrita mantendo o sentido (trocas de conjunção mudam a relação lógica)."]
+        ]},
+      mat: { foco: "Problemas do cotidiano, sem calculadora: montar a conta certa e calcular rápido. Em 2023 caíram razão, sistema de equações, sequências, combinatória, equação do 2º grau, trigonometria, área e volume.",
+        topicos: [
+          ["Razão, proporção e porcentagem","Básico","Regra de três simples e composta, divisão proporcional e porcentagem — a porta de entrada de quase toda a prova."],
+          ["Conjuntos numéricos e operações","Básico","Naturais, inteiros, racionais e reais; potenciação, radiciação e expressões numéricas."],
+          ["Sequências, PA e PG","Básico","Termo geral e soma dos termos. Sequência de figuras (palitos) caiu em 2023 e em 2017."],
+          ["Equações e sistemas lineares","Intermediário","Equações do 1º e 2º graus (soma e produto das raízes) e sistemas 2×2 em problemas de preços e quantidades."],
+          ["Funções","Intermediário","1º grau, 2º grau (gráfico e vértice), modular, exponencial e logarítmica — leitura de gráficos é recorrente."],
+          ["Análise combinatória e probabilidade","Intermediário","Arranjos, permutações e combinações simples; probabilidade em espaços finitos. Placas e códigos são o modelo típico."],
+          ["Geometria plana e espacial","Intermediário","Perímetro e área das figuras planas; volumes de prisma, pirâmide, cilindro, cone e esfera."],
+          ["Trigonometria","Avançado","Razões no triângulo retângulo (seno, cosseno, tangente), lei dos senos/cossenos e ângulos notáveis."],
+          ["Polinômios, matrizes e números complexos","Avançado","Estão no edital, mas caem menos: estude o essencial (operações, determinante 2×2 e 3×3, forma algébrica dos complexos)."]
+        ]},
+      hist: { foco: "Bahia garante cerca de 2 das 8 questões: Sabinada e Revolta dos Malês caíram em 2023; Canudos e Conjuração Baiana nas anteriores. Decore o processo histórico, não só a data.",
+        topicos: [
+          ["Descobrimento e Brasil Colônia","Básico","Capitanias Hereditárias, economia açucareira, extrativismo, pecuária, escravidão e expansão territorial (bandeiras e tratados)."],
+          ["Escravidão e resistência","Básico","Tráfico negreiro, engenhos, quilombos e revoltas escravas — pano de fundo de várias questões."],
+          ["Independência do Brasil (1822)","Intermediário","Dia do Fico, 7 de setembro, guerras de independência e reconhecimento internacional."],
+          ["Primeiro Reinado e Regência","Intermediário","Constituição de 1824 (Poder Moderador), abdicação de D. Pedro I e as revoltas regenciais."],
+          ["História da Bahia: Conjuração e Independência","Intermediário","Conjuração Baiana (1798) e a Independência da Bahia, comemorada no 2 de Julho de 1823."],
+          ["História da Bahia: Malês, Sabinada e Canudos","Avançado","Os três movimentos que mais caem: Malês (1835), Sabinada (1837–38) e Canudos (1896–97). Saiba causa, líderes e desfecho de cada um."],
+          ["Primeira República e tenentismo","Avançado","Coronelismo, Política dos Governadores, Revolta da Armada, tenentismo e Coluna Prestes."],
+          ["Revolução de 1930, Era Vargas e pós-1964","Avançado","Estado Novo, CLT e Constituição de 1937; depois, os presidentes de 1964 à atualidade, com redemocratização."]
+        ]},
+      geo: { foco: "Programa curto e fechado: relevo, clima, urbanização, energia e Bahia rendem quase tudo. Em 2023, duas questões foram sobre a Bahia (hidrografia e agricultura).",
+        topicos: [
+          ["Relevo brasileiro","Básico","Planaltos, planícies e depressões: conceito e localização. Caiu nas três últimas provas, geralmente por associação."],
+          ["Clima do Brasil","Básico","Fatores do clima (latitude, altitude, maritimidade), massas de ar, tipos climáticos e o semiárido nordestino."],
+          ["Biomas e problemas ambientais","Intermediário","Amazônia, Cerrado, Caatinga, Mata Atlântica, Pantanal e Pampa; desmatamento, queimadas e mudanças climáticas."],
+          ["Urbanização e população","Intermediário","Crescimento urbano, metrópoles, problemas estruturais das cidades e dados do IBGE (Censo)."],
+          ["Matriz energética brasileira","Intermediário","Não confunda: matriz energética total (lidera o petróleo) × matriz elétrica (lidera a hidráulica). Eólica e solar em expansão, com a Bahia em destaque no vento."],
+          ["Geografia da Bahia: aspectos físicos","Avançado","Rio São Francisco e Paraguaçu, Chapada Diamantina, sertão semiárido e o litoral."],
+          ["Geografia da Bahia: economia e sociedade","Avançado","Oeste dos grãos (MATOPIBA), cacau no sul, polo petroquímico de Camaçari, turismo e a Região Metropolitana de Salvador."]
+        ]},
+      atual: { foco: "Não se estuda por apostila: é acompanhamento contínuo de notícias. Em 2023 caíram tecnologia, cultura, migrações e globalização — migrações caíram nas três últimas provas.",
+        topicos: [
+          ["Globalização","Básico","Conceito, efeitos e implicações sociais, econômicas, políticas e culturais; cadeias globais de produção e parceiros comerciais do Brasil (China em 1º lugar)."],
+          ["Tecnologias de informação e comunicação","Básico","Redes sociais, inteligência artificial, exclusão digital, desinformação (fake news) e transformações no trabalho."],
+          ["Multiculturalidade e diversidade cultural","Intermediário","Coexistência de culturas, manifestações culturais brasileiras e baianas (como o Afropunk, citado em 2023) e respeito à diversidade."],
+          ["Migrações e refugiados","Intermediário","Venezuelanos (Operação Acolhida), afegãos, haitianos e ucranianos: causas, acolhida humanitária e integração."],
+          ["Meio ambiente e clima","Intermediário","Acordo de Paris, conferências do clima (COPs), eventos extremos e transição energética."],
+          ["Fatos recentes do Brasil e da Bahia","Avançado","Perto da prova, revise os fatos dos últimos 12 meses: política, economia, segurança pública, saúde e cultura — a FCC usa notícias de meses antes da prova."]
+        ]},
+      info: { foco: "Ponto rápido com treino: suítes de escritório (LibreOffice na frente), atalhos, Windows/Linux e comandos básicos renderam 8 questões em 2023.",
+        topicos: [
+          ["Suítes de escritório: conceitos","Básico","Word × Writer, Excel × Calc, PowerPoint × Impress: menus, guias e funções equivalentes. Foi o assunto mais cobrado em 2023."],
+          ["Planilhas: fórmulas e funções","Básico","SOMA, MÉDIA, MÁXIMO, MÍNIMO; dois-pontos (intervalo) × ponto e vírgula (separador); referências relativas e absolutas ($)."],
+          ["Windows 7 e 10","Intermediário","Área de trabalho, ícones, lixeira, Gerenciador de Tarefas e de Arquivos, pastas e organização de arquivos."],
+          ["Atalhos de teclado","Intermediário","Ctrl+C/X/V/Z, Alt+F4, Alt+Tab, Windows+L, Ctrl+Shift+Esc — decore os 15 principais."],
+          ["Linux essencial","Intermediário","Terminal e comandos básicos: mkdir, cd, ls, rm, cp, mv; estrutura de diretórios."],
+          ["Internet, intranet e e-mail","Avançado","Navegadores, endereços IP, ipconfig, campos Para/Cc/Cco e boas práticas de correio eletrônico."],
+          ["Computação em nuvem","Avançado","Conceito, exemplos (Google Drive, OneDrive), vantagens e riscos de armazenar dados em servidores remotos."]
+        ]},
+      const: { foco: "Letra da lei direta: arts. 1º a 5º, 37, 42 e 144 concentram quase tudo. Segurança pública (art. 144) caiu nas três últimas provas.",
+        topicos: [
+          ["Princípios fundamentais (arts. 1º a 4º)","Básico","Fundamentos (art. 1º), objetivos (art. 3º — cuidado: REDUZIR as desigualdades) e princípios das relações internacionais (art. 4º)."],
+          ["Direitos e garantias fundamentais (art. 5º)","Básico","O bloco mais cobrado: incisos de liberdade, casa inviolável, prisão civil, inafiançáveis e mandados de segurança/habeas corpus."],
+          ["Direitos sociais e nacionalidade","Intermediário","Arts. 6º a 11 (direitos dos trabalhadores) e regras de nacionalidade originária e derivada."],
+          ["Organização do Estado","Intermediário","União, Estados, DF e Municípios: competências legislativas e administrativas mais cobradas."],
+          ["Administração Pública (art. 37)","Intermediário","Princípios LIMPE, concurso público (validade de até 2 anos, prorrogável uma vez) e regras de acumulação de cargos."],
+          ["Militares dos Estados (art. 42)","Avançado","PMs e CBMs como militares dos Estados; hierarquia e disciplina; regras previdenciárias próprias."],
+          ["Segurança pública (art. 144)","Avançado","Órgãos do caput, atribuições de cada polícia (§§ 1º a 7º) e guardas municipais (§ 8º). Caiu nas três provas."],
+          ["Constituição da Bahia","Avançado","Princípios fundamentais, direitos e garantias, servidores militares e segurança pública no texto estadual — leitura rápida, caiu em 2017 e 2020."]
+        ]},
+      dh: { foco: "Programa curtíssimo: só 4 documentos, e em 2023 caiu um por questão (Convenção Americana valeu duas). Custo-benefício máximo — dá para gabaritar.",
+        topicos: [
+          ["Declaração Universal dos Direitos Humanos (1948)","Básico","30 artigos. Decore os arts. 1º (livres e iguais), 3º (vida, liberdade e segurança) e 5º (proibição da tortura)."],
+          ["Convenção Americana — Pacto de São José (1969)","Básico","Arts. 1º ao 32 do edital. Destaques: vida desde a concepção (art. 4º), integridade pessoal (art. 5º) e circulação/residência (art. 22)."],
+          ["PIDESC (arts. 1º ao 15)","Intermediário","Direitos econômicos, sociais e culturais: trabalho (art. 6º), previdência, saúde e educação primária obrigatória e gratuita (art. 13)."],
+          ["Declaração de Pequim (1995)","Intermediário","Quarta Conferência Mundial sobre as Mulheres: igualdade, desenvolvimento e paz; áreas críticas de preocupação."],
+          ["Sistema interamericano","Avançado","Comissão e Corte Interamericana de Direitos Humanos (sede em São José, Costa Rica) e como o Brasil se submete à Corte."]
+        ]},
+      adm: { foco: "Princípios, poderes (polícia e abuso de poder) e o Estatuto dos PMs da Bahia (Lei 7.990/2001, arts. 1º–59) são o núcleo. Formas de provimento do art. 12 já caíram duas vezes.",
+        topicos: [
+          ["Administração Pública e princípios","Básico","Administração direta e indireta; princípios expressos (LIMPE) e implícitos (supremacia e indisponibilidade do interesse público)."],
+          ["Poderes administrativos: vinculado e discricionário","Básico","Diferença entre ato vinculado e discricionário; mérito administrativo e seus limites."],
+          ["Poder hierárquico e disciplinar","Intermediário","Delegação e avocação; apuração de infrações e aplicação de penalidades aos servidores."],
+          ["Poder de polícia","Intermediário","Definição clássica (CTN, art. 78), atributos (discricionariedade, autoexecutoriedade e coercibilidade) e limites."],
+          ["Uso e abuso de poder","Intermediário","Excesso de poder × desvio de finalidade: ambos invalidam o ato."],
+          ["Servidores públicos","Avançado","Cargo (estatutário), emprego (CLT) e função; formas de provimento e vacância."],
+          ["Estatuto dos PMs da Bahia (Lei 7.990/2001)","Avançado","Arts. 1º ao 59: hierarquia e disciplina, ingresso, provimento (art. 12), direitos e deveres do militar estadual. Leitura obrigatória."]
+        ]},
+      penal: { foco: "Parte geral em caso prático + pares de crimes que se confundem. Teoria do crime caiu nas três provas; tortura e crimes sexuais repetem.",
+        topicos: [
+          ["Do crime: elementos e consumação","Básico","Fato típico, ilicitude e culpabilidade; consumação e tentativa (art. 14), com a redução de pena de 1 a 2/3 na tentativa."],
+          ["Desistência, arrependimentos e crime impossível","Básico","Desistência voluntária e arrependimento eficaz (art. 15), arrependimento posterior (art. 16 — até o RECEBIMENTO da denúncia) e crime impossível (art. 17)."],
+          ["Exclusão de ilicitude e culpabilidade","Intermediário","Legítima defesa, estado de necessidade, estrito cumprimento do dever legal e exercício regular de direito; inimputabilidade."],
+          ["Crimes contra a vida","Intermediário","Homicídio (simples: 6 a 20 anos), lesão corporal e rixa — condutas e penas."],
+          ["Crimes contra a liberdade pessoal","Intermediário","Constrangimento ilegal, ameaça, perseguição (stalking, art. 147-A), sequestro e cárcere privado."],
+          ["Crimes contra o patrimônio","Avançado","Furto × roubo (violência/grave ameaça), extorsão, apropriação indébita e receptação — os pares que a FCC troca."],
+          ["Crimes contra a dignidade sexual","Avançado","Estupro, importunação sexual (215-A) × assédio sexual (216-A, exige hierarquia/ascendência)."],
+          ["Corrupção ativa e passiva; tortura","Avançado","Ativa = particular oferece (333); passiva = funcionário solicita/recebe (317). Tortura (Lei 9.455/97): regime inicial fechado e aumento de 1/6 a 1/3."]
+        ]},
+      igual: { foco: "Lei seca pura, programa fechado: Estatuto da Igualdade Racial, Maria da Penha, CF arts. 3º/5º e CEDAW caem sempre. Aprenda os artigos-chave de cor.",
+        topicos: [
+          ["CF: arts. 1º, 3º, 4º e 5º","Básico","Igualdade sem distinção (art. 5º, caput), objetivo de promover o bem de todos sem preconceitos (art. 3º, IV) e racismo inafiançável e imprescritível (art. 5º, XLII)."],
+          ["Estatuto da Igualdade Racial (Lei 12.288/2010)","Básico","Definições (população negra = pretos e pardos autodeclarados), educação (art. 11), saúde, cultura e trabalho. Caiu nas três provas."],
+          ["Lei Maria da Penha (Lei 11.340/2006)","Básico","Âmbitos de aplicação (art. 5º), cinco formas de violência (art. 7º) e medidas protetivas de urgência."],
+          ["Crimes de preconceito (Leis 7.716/1989 e 9.459/1997)","Intermediário","Crimes resultantes de preconceito de raça ou cor; injúria racial (CP, art. 140, § 3º) equiparada ao racismo pela Lei 14.532/2023."],
+          ["Convenção contra a Discriminação Racial (Decreto 65.810/1969)","Intermediário","Conceito de discriminação racial e obrigações dos Estados de eliminar práticas discriminatórias."],
+          ["CEDAW (Decreto 4.377/2002)","Intermediário","Eliminação de todas as formas de discriminação contra a mulher: compromissos dos Estados Partes. Caiu em 2023."],
+          ["Legislação complementar do edital","Avançado","Lei Caó (7.437/1985), Lei de Tortura (9.455/1997), Constituição da Bahia Cap. XXIII \"Do Negro\", Lei Estadual 10.549/2006 e Lei 10.678/2003 — leitura dos artigos principais."]
+        ]},
+      pm: { foco: "A matéria que mais repete: desacato caiu nas três provas, quase literal. Decore conduta + artigo + pena dos crimes da lista fechada do CPM.",
+        topicos: [
+          ["Crimes contra a autoridade e a disciplina: motim e revolta","Básico","Motim (art. 149), revolta (motim com armamento), conspiração e aliciação — diferenças entre eles."],
+          ["Violência e desrespeito a superior","Básico","Violência contra superior (art. 157) e desrespeito a superior: condutas e penas."],
+          ["Recusa de obediência e resistência","Intermediário","Recusa de obediência (art. 163) × resistência mediante ameaça ou violência (art. 177): a presença de violência separa os dois."],
+          ["Reunião ilícita e publicação ou crítica indevida","Intermediário","Crimes de disciplina ligados a reunião sem permissão e crítica pública indevida a atos de superior ou do governo."],
+          ["Crimes contra o serviço: deserção","Intermediário","Deserção (art. 187): ausência sem licença por mais de 8 dias. Decore o prazo."],
+          ["Abandono de posto, embriaguez e dormir em serviço","Avançado","Arts. 195, 202 e 203 do CPM: condutas típicas da vida de quartel, cobradas em caso prático."],
+          ["Crimes contra a Administração Militar","Avançado","Desacato a superior (art. 298) e a militar, desobediência (art. 301), peculato e peculato-furto (art. 303), peculato culposo (§ 3º) e concussão (art. 305)."],
+          ["Prevaricação","Avançado","Art. 319 do CPM: retardar ou omitir ato de ofício por interesse ou sentimento pessoal. Caiu em 2020 e 2023 em caso prático."]
+        ]}
+    };
+
+    /* ============ MINI-AULAS (resumos completos por matéria) ============ */
+    var RESUMOS = {
+      port: "Português na FCC não é decoreba de gramática solta: quase tudo nasce de um texto. Comece sempre pelo enunciado da questão, volte ao texto e localize o trecho exato. Interpretação cobra ideia central, inferência (o que se conclui, não o que está escrito igual) e a diferença entre informação explícita e implícita. Nas questões de gramática aplicada, a banca troca uma palavra do trecho e pergunta o efeito: pronome que retoma um termo, conjunção que muda a relação lógica (causa × concessão × condição), vírgula que isola vocativo ou aposto.\nTrês temas decidem a matéria: crase (some a preposição 'a' com o artigo 'a(s)': há crase diante de palavra feminina determinada, em horas determinadas e em 'àquela'; nunca há crase antes de verbo, de pronome pessoal e de palavra masculina), voz passiva (objeto vira sujeito, verbo 'ser' no mesmo tempo do original + particípio: 'prenderam o suspeito' → 'o suspeito foi preso') e concordância com verbos impessoais (haver = existir e fazer de tempo ficam no singular). Na reescrita, só aceite a alternativa que preserva sentido E relação lógica: trocar 'embora' por 'porque' muda tudo.",
+      mat: "A prova de Matemática da PM-BA é de problema aplicado, sem calculadora: quem monta a conta certa, ganha. A espinha dorsal é razão, proporção, regra de três e porcentagem — aparecem sozinhas e dentro de outros temas. Depois vêm equações e sistemas 2×2 (problema de preços: monte as duas equações e resolva por substituição), sequências (identifique se é PA, razão constante somada, ou PG, razão multiplicada; use aₙ = a₁ + (n−1)r na PA) e análise combinatória (ordem importa? arranjo/permutação; não importa? combinação; código com repetição proibida multiplica as casas diminuindo).\nNa geometria, decore as fórmulas com compreensão: área do trapézio é média das bases vezes a altura; volume do cilindro é área da base (πr²) vezes a altura; no triângulo retângulo, seno = oposto/hipotenusa, cosseno = adjacente/hipotenusa, tangente = oposto/adjacente, e os ângulos notáveis 30°, 45° e 60° têm valores fixos (sen 30° = 1/2). Em probabilidade, conte casos favoráveis sobre casos possíveis, simplificando a fração no final. Treine cálculo mental todos os dias: 15 minutos de contas rápidas valem mais que uma fórmula nova.",
+      hist: "História na PM-BA se resolve por processo, não por data solta: causa, personagens, desfecho e consequência. No Brasil Colônia, entenda a lógica da exploração: capitanias (1534) privatizam a colonização, o açúcar enriquece o Nordeste com trabalho escravizado africano, e a resistência aparece em quilombos e revoltas. Na Bahia, três movimentos são obrigatórios: a Revolta dos Malês (1835, africanos muçulmanos escravizados em Salvador, a maior revolta escrava urbana do país), a Sabinada (1837–38, república provisória até a maioridade de D. Pedro II) e Canudos (1896–97, sertanejos de Antônio Conselheiro destruídos pela quarta expedição do Exército).\nComplete o mapa com a Conjuração Baiana (1798, popular, republicana e abolicionista, influenciada pela Revolução Francesa), a Independência da Bahia (2 de julho de 1823, expulsão definitiva dos portugueses — depois do 7 de setembro) e o arco do século XX: República Oligárquica e coronelismo, tenentismo e Coluna Prestes, Era Vargas (Estado Novo de 1937 e CLT de 1943) e a redemocratização que leva à Constituição de 1988. A FCC mistura os movimentos nas alternativas: diferencie sempre quem lutava, contra quem e com qual objetivo.",
+      geo: "Geografia da FCC é conceitual e comparativa. No relevo, o Brasil é país de planaltos e depressões de altitudes modestas, sem grandes cadeias montanhosas; planícies ocupam menor área. No clima, domine os fatores (latitude, altitude, maritimidade e continentalidade) e o semiárido do sertão: chuvas escassas e irregulares, caatinga como vegetação adaptada e o rio São Francisco como exceção perene — nasce na Serra da Canastra (MG), banha a Bahia com a represa de Sobradinho e deságua entre Alagoas e Sergipe.\nA pegadinha mais famosa é matriz energética × matriz elétrica: na energia total do país lidera o petróleo e derivados; na eletricidade, lidera a hidrelétrica, com eólica (Bahia entre os maiores produtores, graças aos ventos constantes do interior) e solar em crescimento. Na Bahia, feche o mapa: Paraguaçu é o maior rio totalmente baiano, a Chapada Diamantina viveu o ciclo do diamante no século XIX e hoje é ecoturismo, o oeste (Barreiras e Luís Eduardo Magalhães) produz soja e algodão no cerrado do MATOPIBA, e o sul mantém o cacau. Urbanização se concentra no Sudeste, e a população brasileira envelhece, como mostrou o Censo 2022.",
+      atual: "Atualidades não tem programa fechado de apostila: tem eixos. O edital cobra globalização, tecnologias de informação e comunicação, multiculturalidade, migrações, meio ambiente e os fatos recentes do Brasil e do mundo. Em globalização, guarde a ideia de interdependência: cadeias produtivas espalhadas pelo mundo e a China como maior parceiro comercial do Brasil desde 2009. Em tecnologia, os temas são exclusão digital, inteligência artificial generativa (regulação, desinformação e trabalho) e o Pix como mudança de hábito de pagamento criada pelo Banco Central em 2020.\nMigrações caíram nas três últimas provas: decore a Operação Acolhida (venezuelanos entrando por Roraima, com interiorização) e a acolhida humanitária a afegãos (2021), haitianos e ucranianos. Em meio ambiente, o eixo é o Acordo de Paris (limitar o aquecimento a bem abaixo de 2 °C, com esforço por 1,5 °C) e os eventos climáticos extremos. Método de estudo: acompanhe notícias toda semana e, perto da prova, revise os fatos dos últimos 12 meses — a FCC transforma manchete recente em questão conceitual.",
+      info: "Informática é a matéria de ponto rápido: o conteúdo é curto e se repete. O coração da prova são as suítes de escritório: Writer, Calc e Impress (LibreOffice) equivalem a Word, Excel e PowerPoint, e os formatos padrão do LibreOffice são .odt, .ods e .odp. Em planilhas, domine SOMA, MÉDIA, MÁXIMO e MÍNIMO, a diferença entre dois-pontos (intervalo A1:A5) e ponto e vírgula (células separadas) e a referência absoluta com cifrão ($A$1 não muda ao copiar a fórmula).\nO segundo bloco é sistema operacional e atalhos: Ctrl+Z desfaz, Alt+F4 fecha a janela ativa, Alt+Tab alterna janelas, Windows+L bloqueia, Ctrl+Shift+Esc abre o Gerenciador de Tarefas e o comando ipconfig mostra o endereço IP; no Linux, mkdir cria pasta, cd navega, ls lista e rm remove. Feche com internet e segurança: intranet é a rede restrita da organização usando a mesma tecnologia da internet, nuvem é acessar arquivos e programas em servidores remotos, Cco oculta destinatários do e-mail, e phishing é a fraude que imita páginas e mensagens para roubar senhas — desconfie de links urgentes e confira o remetente.",
+      const: "Direito Constitucional na PM-BA é letra da lei de poucos artigos: 1º ao 5º, 37, 42 e 144. Nos princípios, separe fundamentos (art. 1º: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político) de objetivos (art. 3º: construir sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e a marginalização e REDUZIR as desigualdades — a FCC troca 'reduzir' por 'erradicar as desigualdades' para te derrubar) e de princípios das relações internacionais (art. 4º).\nNo art. 5º, decore os incisos mais cobrados: III (ninguém será submetido a tortura), IV (livre manifestação, vedado o anonimato), XI (casa inviolável: exceções são flagrante, desastre, socorro ou, durante o dia, ordem judicial), XLII (racismo inafiançável e imprescritível), XLIII (tortura, tráfico, terrorismo e hediondos inafiançáveis e insuscetíveis de graça ou anistia) e LXVII (prisão civil só do devedor de alimentos e do depositário infiel). No art. 37, o LIMPE e a validade do concurso (até 2 anos, prorrogável uma vez). No art. 144, o rol de órgãos e o § 5º: às PMs cabem a polícia ostensiva e a preservação da ordem pública — caiu nas três últimas provas.",
+      dh: "Direitos Humanos tem o menor programa e o maior retorno por hora de estudo: são quatro documentos. A Declaração Universal (1948, 30 artigos) abre com 'todos os seres humanos nascem livres e iguais em dignidade e direitos' (art. 1º), garante vida, liberdade e segurança (art. 3º) e proíbe a tortura (art. 5º). A Convenção Americana, o Pacto de São José da Costa Rica (1969), é cobrada nos arts. 1º a 32: vida protegida em geral desde a concepção (art. 4º), integridade pessoal e proibição de tortura (art. 5º), garantias judiciais (art. 8º) e liberdade de circulação e residência (art. 22).\nO PIDESC cuida dos direitos econômicos, sociais e culturais: trabalho livremente escolhido (art. 6º), saúde (art. 12) e educação com ensino primário obrigatório e gratuito (art. 13). A Declaração de Pequim (1995) nasceu da Quarta Conferência Mundial sobre as Mulheres e amarra igualdade, desenvolvimento e paz. E não confunda as sedes: a Corte Interamericana fica em São José, na Costa Rica; Haia, nos Países Baixos, é a Corte Internacional de Justiça da ONU. Com esses quatro textos lidos duas vezes, a matéria costuma ser gabaritada.",
+      adm: "Direito Administrativo se organiza em três blocos. Primeiro, princípios e estrutura: administração direta (órgãos sem personalidade própria) e indireta (autarquias, fundações públicas, empresas públicas e sociedades de economia mista); princípios expressos do art. 37 (LIMPE) e implícitos (supremacia e indisponibilidade do interesse público). Segundo, poderes: hierárquico (delegação e avocação), disciplinar (apurar e punir servidores), regulamentar (decretos para fiel execução da lei) e de polícia — o mais cobrado, definido no art. 78 do CTN como a atividade que limita direito, interesse ou liberdade em razão do interesse público, com atributos de discricionariedade, autoexecutoriedade e coercibilidade.\nTerceiro, os vícios e o Estatuto baiano: abuso de poder é excesso (agir fora da competência) ou desvio de finalidade (agir com fim diverso do legal), e ambos anulam o ato; ato vinculado não tem margem de escolha, ato discricionário tem mérito dentro da lei. No Estatuto dos Policiais Militares da Bahia (Lei 7.990/2001), a base institucional é hierarquia e disciplina, e o art. 12 traz as formas de provimento (nomeação, reversão, reintegração, readaptação) — remoção é movimentação, não provimento, e essa troca já caiu em prova.",
+      penal: "Direito Penal cobra a parte geral aplicada a casos práticos e os pares de crimes que se confundem. Na teoria do crime, separe: tentativa (art. 14, II — execução iniciada e crime não consumado por circunstâncias alheias à vontade, pena reduzida de 1 a 2/3), desistência voluntária e arrependimento eficaz (art. 15 — só responde pelos atos já praticados), arrependimento posterior (art. 16 — crime sem violência ou grave ameaça, dano reparado até o recebimento da denúncia, redução de 1 a 2/3) e crime impossível (art. 17 — meio absolutamente ineficaz ou objeto absolutamente impróprio, não se pune a tentativa). Nas excludentes, legítima defesa é repelir injusta agressão atual ou iminente com meios necessários e uso moderado.\nNos crimes em espécie, decore os pares: furto (subtração simples) × roubo (violência ou grave ameaça); corrupção ativa (art. 333, o particular oferece) × passiva (art. 317, o funcionário solicita ou recebe — crime formal, consuma-se ao solicitar); concussão (art. 316, o funcionário exige, com o peso da função); importunação sexual (art. 215-A, ato libidinoso sem anuência) × assédio sexual (art. 216-A, exige hierarquia ou ascendência). Penas-âncora: homicídio simples, reclusão de 6 a 20 anos; tortura (Lei 9.455/97), reclusão de 2 a 8 anos com início em regime fechado; perseguição/stalking (art. 147-A), reclusão de 6 meses a 2 anos e multa.",
+      igual: "Igualdade Racial e de Gênero é lei seca de programa fechado — quem lê os textos, gabarita. Na Constituição, o art. 3º, IV manda promover o bem de todos sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação, e o art. 5º, XLII torna o racismo crime inafiançável e imprescritível. No Estatuto da Igualdade Racial (Lei 12.288/2010), população negra é o conjunto de autodeclarados pretos e pardos pelo critério do IBGE, e o art. 11 torna obrigatório o estudo da história geral da África e da história da população negra no Brasil no ensino fundamental e médio, público e privado.\nNa Lei Maria da Penha (Lei 11.340/2006), são três âmbitos (unidade doméstica, família e relação íntima de afeto, mesmo sem coabitação) e cinco formas de violência (física, psicológica, sexual, patrimonial e moral, art. 7º), com medidas protetivas como afastamento do lar e proibição de aproximação. Complete com: injúria racial equiparada ao racismo pela Lei 14.532/2023 (reclusão de 2 a 5 anos), Lei Caó (7.437/1985, contravenções por preconceito), Convenção contra a Discriminação Racial (Decreto 65.810/1969), CEDAW (Decreto 4.377/2002 — não troque os decretos!) e o Capítulo XXIII 'Do Negro' da Constituição da Bahia.",
+      pm: "Direito Penal Militar é a matéria da repetição: a FCC cobra os mesmos crimes, quase com as mesmas palavras. O campeão é o desacato a superior (art. 298): ofender a dignidade ou o decoro do superior diante de outro militar. Ao redor dele, organize os crimes contra a autoridade e a disciplina: violência contra superior (art. 157), desrespeito a superior, recusa de obediência (art. 163 — recusar ordem de serviço, sem violência), resistência (art. 177 — opor-se a ato legal com violência ou ameaça: é a violência que separa os dois), motim (art. 149 — reunião de militares contra ordem de superior) e revolta (motim com emprego de armamento).\nNos crimes contra o serviço, decore o prazo da deserção (art. 187): ausência sem licença por mais de 8 dias. Abandono de posto (art. 195) é largar o posto antes da rendição; embriaguez em serviço (art. 202) e dormir em serviço (art. 203) completam a vida de quartel. Contra a Administração Militar: peculato (art. 303, apropriar-se do que tem na posse pelo cargo), peculato culposo (§ 3º — concorreu culposamente para o crime de outrem; reparar o dano antes da sentença irrecorrível extingue a punibilidade), concussão (art. 305 — exigir vantagem) e prevaricação (art. 319 — retardar ou omitir ato de ofício por interesse ou sentimento pessoal). Método: para cada crime, decore conduta + verbo + artigo."
+    };
+
+    /* ============ AULAS COMPLETAS — aprofundamento do zero ao avançado ============ */
+    var AULAS_EXTRA = {
+      port: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Comece pela leitura: todo dia, leia um texto de jornal ou crônica e resuma a ideia central em uma frase; quem não interpreta, não resolve nem a gramática, porque a FCC ancora as questões no texto. Avance para as classes gramaticais com função: pronome só cai bem quando você sabe o que ele retoma ou antecipa; conjunção, quando você percebe a relação que ela cria entre orações. Depois ataque a sintaxe aplicada: identifique sujeito, verbo e complementos em frases reais — é isso que destrava concordância, regência e pontuação de uma vez.\nNÍVEL DE PROVA. No nível avançado, o treino é de padrão de pegadinha: a banca troca o conectivo e muda a relação lógica, coloca crase onde há apenas preposição (antes de verbo, de pronome pessoal e de palavra masculina não há crase), e monta passiva com tempo verbal alterado. Regra prática para a véspera: revise os 15 verbos de regência mais cobrados (assistir, visar, preferir, obedecer, desobedecer, implicar, custar, lembrar/esquecer com e sem pronome), as vozes verbais e os casos de crase facultativa (antes de pronome possessivo feminino e de nome próprio feminino). Feche cada semana com 20 questões só de Português: é a matéria de maior peso e a base da sua redação.",
       mat: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. A ordem certa importa: (1) operações e frações sem calculadora, até ficarem automáticas; (2) razão, proporção, regra de três e porcentagem, que sustentam metade da prova; (3) equações do 1º grau, sistemas 2×2 e equações do 2º grau por soma e produto; (4) sequências (PA e PG), funções e leitura de gráficos; (5) combinatória e probabilidade; (6) geometria plana, espacial e trigonometria do triângulo retângulo. Não pule etapas: erro em sistema de equações quase sempre é erro de montagem, não de conta.\nNÍVEL DE PROVA. Treine com relógio: na prova real você terá, em média, pouco mais de 3 minutos por questão contando a redação. Monte a equação antes de calcular, elimine alternativas absurdas por ordem de grandeza e confira a unidade pedida (metros × centímetros é pegadinha clássica). Nos problemas de figuras e palitos, escreva os três primeiros termos e ache a razão antes de usar a fórmula. Reserve os últimos 15 minutos do simulado só para revisar as questões de Matemática marcadas — é onde o ponto escapando costuma estar.",
       hist: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Monte a linha do tempo antes dos detalhes: Colônia (1500–1822), Império (1822–1889), República Velha (1889–1930), Era Vargas (1930–1945), República Populista (1946–1964), Regime Militar (1964–1985) e Nova República (1985–hoje). Dentro de cada bloco, estude por processo: economia dominante, quem tinha poder, quem resistia e o que mudou. A Bahia entra como fio condutor permanente: açúcar e escravidão, Conjuração de 1798, guerra de independência até o 2 de Julho, Malês e Sabinada na Regência, Canudos na República Velha.\nNÍVEL DE PROVA. A FCC não pede a data isolada: pede a caracterização correta do movimento. Para cada revolta, decore o quarteto — quando, onde, quem liderou/participou e o que defendia — e, principalmente, o que ela NÃO foi: a Sabinada não foi separatista definitiva (era república provisória), os Malês não eram senhores de engenho, Canudos não era movimento monarquista organizado. Monte uma tabela comparativa das revoltas regenciais (Cabanagem, Balaiada, Sabinada, Farroupilha, Malês) e revise-a na véspera: a banca adora trocar os movimentos entre si nas alternativas.",
       geo: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Estruture a matéria em três mapas mentais. Mapa físico: relevo (planaltos predominantes, depressões e planícies costeiras/fluviais), climas e massas de ar, biomas e bacias hidrográficas, com o São Francisco como eixo. Mapa humano e econômico: urbanização e metropolização, dinâmica populacional do IBGE, agropecuária, indústria e matriz energética. Mapa da Bahia: litoral, Recôncavo, sertão e oeste; Paraguaçu e São Francisco; Chapada Diamantina; MATOPIBA; polo de Camaçari.\nNÍVEL DE PROVA. As pegadinhas são de troca e de escala: matriz energética (petróleo lidera) × matriz elétrica (hidráulica lidera); rio mais extenso totalmente brasileiro × maior bacia; clima semiárido (sertão) × tropical de altitude. Em urbanização, saiba que a maior parte da população brasileira é urbana e que a Região Metropolitana de Salvador concentra a indústria baiana, enquanto o oeste concentra o agronegócio de grãos. Associe cada conceito a um exemplo baiano: a FCC regionaliza a questão sempre que pode.",
-      atual: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Atualidades se constrói em camadas: primeiro os conceitos permanentes (globalização, multiculturalidade, migrações, transição energética, era digital), depois os fatos estruturantes dos últimos anos (Pix e digitalização dos pagamentos, expansão da inteligência artificial, Operação Acolhida, Acordo de Paris e COPs, envelhecimento populacional confirmado pelo Censo 2022) e, por fim, a revisão mensal das notícias recentes do Brasil, da Bahia e do mundo.\nNÍVEL DE PROVA. A FCC transforma manchete em conceito: não pergunta 'em que dia', pergunta causas, efeitos e relações. Para cada notícia importante, responda em voz alta: o que aconteceu, por que aconteceu, quem é afetado e que conceito do edital isso ilustra. Mantenha um caderno de atualidades com uma página por eixo (economia, política, sociedade, meio ambiente, tecnologia, cultura e segurança) e revise-o toda sexta-feira. Nos 30 dias antes da prova, intensifique: as questões costumam nascer de fatos de 3 a 12 meses antes do exame.",
-      info: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Comece pelo uso real: abra o LibreOffice Writer e o Calc e reproduza cada comando estudado — memória de procedimento fixa mais que leitura. Camada 1: arquivos, pastas, extensões e formatos (.odt, .ods, .odp × .docx, .xlsx, .pptx). Camada 2: editores — formatação, localizar/substituir, mala direta e revisão. Camada 3: planilhas — SOMA, MÉDIA, MÁXIMO, MÍNIMO, SE, referências relativas/absolutas e os separadores : e ;. Camada 4: sistemas operacionais, atalhos e comandos de Linux. Camada 5: redes, internet, nuvem e segurança.\nNÍVEL DE PROVA. Decore os atalhos em blocos de uso: edição (Ctrl+C/X/V/Z/Y), janelas (Alt+Tab, Alt+F4, Windows+L, Windows+E), sistema (Ctrl+Shift+Esc) e navegador (Ctrl+T, Ctrl+Shift+T, Ctrl+N). Em segurança, o trio que sempre cai: phishing (fraude para roubar dados), malware/ransomware (programa malicioso e sequestro de arquivos) e engenharia social (manipulação da pessoa, não da máquina). A FCC mistura nomes parecidos — Calc × Excel, Writer × Word — para testar se você sabe em qual suíte está; sempre confira o programa citado no enunciado.",
-      const: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Leia a Constituição na ordem da prova: arts. 1º a 4º (fundamentos, objetivos e relações internacionais), art. 5º completo (o coração da matéria — leia três vezes, marcando os incisos com prazo, exceção ou número), arts. 6º a 11 (sociais e trabalhadores), art. 37 (administração), art. 42 (militares estaduais) e art. 144 (segurança pública). Depois, a Constituição da Bahia nos capítulos de princípios, direitos, servidores militares e segurança pública.\nNÍVEL DE PROVA. O método é o da palavra trocada: a FCC reescreve o inciso alterando um termo — 'reduzir' vira 'erradicar', 'durante o dia' some da exceção da casa inviolável, 'inafiançável' vira 'insuscetível de fiança e de liberdade provisória' em crime errado. Combata com leitura ativa: para cada inciso cobrado, escreva a versão 'errada' que a banca criaria. Incisos-âncora: art. 5º, III, IV, XI, XLII, XLIII, LXVII e LXVIII; art. 37, III (validade do concurso); art. 144, §§ 5º e 6º (PMs e CBMs como forças auxiliares e reserva do Exército).",
-      dh: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. São só quatro documentos: leia todos, na íntegra, duas vezes. Primeira leitura para o mapa: DUDH (1948, direitos universais em 30 artigos), PIDESC (direitos econômicos, sociais e culturais, arts. 1º a 15 do edital), Convenção Americana (1969, arts. 1º a 32, direitos civis e políticos com sistema de petições) e Declaração de Pequim (1995, mulheres, igualdade, desenvolvimento e paz). Segunda leitura para os detalhes cobráveis: números de artigo, exceções e sujeitos obrigados.\nNÍVEL DE PROVA. A banca troca documento, ano e sede: DUDH é declaração da ONU de 1948 (não é tratado); a Corte Interamericana fica em São José da Costa Rica; a Convenção é de 1969 e o Brasil a ratificou em 1992. Monte um quadro com documento × ano × tema central × artigo mais cobrado (DUDH art. 3º e 5º; Convenção arts. 4º, 5º e 22; PIDESC arts. 6º e 13; Pequim e as áreas críticas). Com esse quadro dominado, as 5 questões da matéria viram ponto garantido — o melhor custo-benefício de todo o edital.",
-      adm: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Ordem de estudo: (1) princípios expressos e implícitos e a estrutura direta × indireta; (2) ato administrativo — elementos (competência, finalidade, forma, motivo e objeto) e atributos; (3) poderes — hierárquico, disciplinar, regulamentar e de polícia, com o abuso de poder como fecho; (4) servidores — cargo, emprego e função, provimento e vacância; (5) o Estatuto dos Policiais Militares da Bahia (Lei 7.990/2001), arts. 1º a 59, lido como texto de lei, não como resumo.\nNÍVEL DE PROVA. As trocas clássicas: remoção não é provimento (é movimentação); reintegração volta com ressarcimento, readaptação é para cargo compatível com limitação física/mental; poder de polícia não se confunde com polícia judiciária; autoexecutoriedade não é absoluta (há atos que dependem de Judiciário). No Estatuto baiano, grife hierarquia e disciplina como base institucional, os círculos hierárquicos e as formas de provimento do art. 12 — a banca já cobrou esse artigo mais de uma vez e tende a repetir.",
-      penal: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. A parte geral se aprende em cadeia: fato típico (conduta, resultado, nexo e tipicidade) → ilicitude e suas excludentes → culpabilidade (imputabilidade, potencial consciência e exigibilidade). Sobre essa base, encaixe os institutos com número: tentativa (art. 14, II, redução de 1 a 2/3), desistência e arrependimento eficaz (art. 15), arrependimento posterior (art. 16, até o recebimento da denúncia) e crime impossível (art. 17). Só então entre nos crimes em espécie, sempre em pares contrastantes.\nNÍVEL DE PROVA. A FCC apresenta caso prático curto e pede o enquadramento: leia o caso procurando o verbo central da conduta (subtrair, exigir, solicitar, oferecer, apropriar-se) — o verbo entrega o crime. Penas-âncora que valem decorar: homicídio simples 6–20 anos, lesão seguida de morte, roubo, extorsão, estupro, tortura 2–8 com regime inicial fechado e stalking 6 meses–2 anos. Nos crimes funcionais, monte a tabela: corrupção passiva (solicitar/receber, 317), concussão (exigir, 316), corrupção ativa (oferecer, 333 — crime do particular) e peculato (apropriar/desviar, 312).",
-      igual: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Programa fechado e curto: leia os textos de lei na ordem do edital — CF arts. 1º, 3º, 4º e 5º (com XLII decorado), Estatuto da Igualdade Racial completo, Lei Maria da Penha completa, Lei 7.716/1989 com as alterações da Lei 9.459/1997, Lei Caó, Convenção contra a Discriminação Racial, CEDAW e os textos estaduais (Constituição da Bahia, Cap. XXIII, e Lei 10.549/2006). Cada lei rende um fichamento de uma página: definições, artigos-chave e penas.\nNÍVEL DE PROVA. Cuidado com os decretos de promulgação, que a banca troca entre si: Discriminação Racial = Decreto 65.810/1969; CEDAW = Decreto 4.377/2002. Na Maria da Penha, decore âmbitos (art. 5º) e formas de violência (art. 7º) e saiba que a lei se aplica também a relações sem coabitação. Atualização obrigatória: a Lei 14.532/2023 equiparou a injúria racial ao racismo (inafiançável, imprescritível, 2 a 5 anos) e a Lei 14.994/2024 tornou o feminicídio crime autônomo (art. 121-A do CP, 20 a 40 anos). Quem estuda a lei atualizada sai na frente: apostila velha ainda traz o texto antigo.",
-      pm: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. O CPM cobrado no edital é uma lista fechada de crimes: estude em três blocos. Bloco autoridade e disciplina: motim e revolta (149), violência contra superior (157), desrespeito, recusa de obediência (163) e resistência (177). Bloco serviço e função: deserção (187, prazo de 8 dias), abandono de posto (195), embriaguez (202) e dormir em serviço (203). Bloco administração militar: desacato (298), desobediência (301), peculato e peculato-furto (303), concussão (305) e prevaricação (319).\nNÍVEL DE PROVA. O método é ficha por crime: conduta, verbo, sujeito, pena e o crime vizinho com que ele se confunde (recusa × resistência: a violência decide; motim × revolta: o armamento decide; peculato × peculato-furto: a posse prévia decide). Desacato a superior é o crime mais repetido da matéria — caiu nas três últimas provas, quase literal: leia o art. 298 até saber de cor, incluindo a exigência de a ofensa ocorrer diante de outro militar. Na véspera, revise só as fichas: Penal Militar é a matéria em que revisão curta rende mais ponto por minuto."
-    };
-
-    /* ============ AULAS POR TÓPICO — material completo (teoria + exemplo + quadro + pegadinhas) ============ */
-    /* Ordem idêntica à de ESTUDO[materia].topicos. As questões comentadas de cada aula vêm do banco QUESTOES da matéria. */
-    var AULAS_DETALHE = {
-      port: [
-        { te: "Toda questão de Português da FCC nasce de um texto — até a de gramática. Por isso, interpretação não é 'achismo': é técnica. Comece lendo o COMANDO da questão antes do texto: ele diz se a banca quer a ideia central, uma informação explícita, uma inferência ou a finalidade do trecho. Depois leia o texto marcando, parágrafo a parágrafo, o assunto de cada um em duas ou três palavras.\nIDEIA CENTRAL × DETALHE. A ideia central é aquilo de que o texto inteiro trata; tema é o assunto amplo (ex.: 'violência urbana'), tese é a posição do autor sobre o tema, e argumento é a razão usada para sustentar a tese. A alternativa correta de ideia central costuma ser uma PARÁFRASE — mesmas ideias, palavras diferentes. Desconfie de alternativa que copia palavras do texto mas inverte ou exagera o sentido ('sempre', 'nunca', 'apenas', 'totalmente' raramente estão no texto).\nEXPLÍCITO × IMPLÍCITO. Informação explícita está escrita; implícita (pressuposto e subentendido) se conclui do que está escrito. A FCC cobra muito a inferência VÁLIDA: aquela que o texto autoriza, nem mais, nem menos. Se a alternativa traz informação verdadeira no mundo, mas que o texto não diz nem permite concluir, ela está errada. Ao final, volte ao trecho: a resposta certa sempre tem lastro localizável no texto.",
-          ex: "Texto: 'Quem estuda um pouco por dia nem sempre percebe o próprio avanço. É como quem sobe uma escada longa olhando apenas para os pés.' Pergunta: o progresso, segundo o texto, é... Resolução: a comparação com a escada mostra avanço degrau a degrau, percebido só ao olhar para trás. Resposta: gradual e notado em retrospectiva. Erro comum: marcar 'ocorre em grandes saltos' — contradiz a imagem da escada.",
-          qu: ["Leia o comando ANTES do texto", "Tema = assunto · Tese = posição do autor · Argumento = razão", "Correta = paráfrase fiel, sem exagero (cuidado com sempre/nunca/apenas)", "Inferência válida = só o que o texto autoriza concluir"],
-          pe: ["Alternativa verdadeira no mundo, mas ausente do texto = errada", "Cópia literal de palavras do texto com sentido trocado = pegadinha clássica", "Detalhe de um parágrafo vendido como ideia central do texto inteiro"] },
-        { te: "TIPOLOGIA é o modo de organizar o texto; GÊNERO é a forma social que ele assume. São cinco tipos: NARRAÇÃO (fatos em sequência, verbos no passado, personagens — ex.: conto, notícia), DESCRIÇÃO (caracterização, verbos de estado, adjetivos — ex.: retrato, anúncio de imóvel), DISSERTAÇÃO/EXPOSIÇÃO (conceitos e informações — ex.: texto científico) e DISSERTAÇÃO/ARGUMENTAÇÃO (defesa de tese com argumentos — ex.: editorial, artigo de opinião, a sua redação da prova) e INJUNÇÃO (ordens e instruções — ex.: receita, manual, edital).\nA FCC pede o tipo predominante: um texto pode narrar um trecho e argumentar no resto — vale o que domina. Notícia narra/informa sem opinião do autor; editorial e artigo de opinião argumentam e assumem posição. Crônica mistura narração do cotidiano com reflexão. Carta argumentativa, requerimento e ofício aparecem como gêneros formais.\nNa prova, identificar o tipo ajuda na interpretação: em texto argumentativo, procure a tese; em narrativo, a sequência de fatos e o ponto de vista do narrador (1ª pessoa = personagem; 3ª pessoa = observador ou onisciente).",
-          ex: "Trecho: 'O governo deve investir em iluminação pública, pois ruas bem iluminadas inibem a criminalidade e devolvem o espaço ao cidadão.' Tipo? Há tese ('deve investir') + argumento ('pois...') = dissertação argumentativa. Se fosse 'Ontem, às 20h, a prefeitura inaugurou a nova iluminação da avenida', seria narração/informação (notícia).",
-          qu: ["Narração = fatos no tempo · Descrição = caracterização", "Dissertação argumentativa = tese + argumentos (editorial, artigo)", "Injunção = ordem/instrução (receita, manual)", "Vale o tipo PREDOMINANTE, não o trecho isolado"],
-          pe: ["Notícia NÃO tem opinião do autor; editorial tem", "Crônica não é só narração: mistura fato cotidiano + reflexão", "Texto com um trecho narrativo pode ser, no todo, argumentativo"] },
-        { te: "Classes de palavras são cobradas COM FUNÇÃO no texto, sobretudo pronomes e conjunções. PRONOMES: pessoais (eu, me, mim — atenção: 'para eu fazer' × 'para mim' sem verbo depois), possessivos (seu/sua podem gerar ambiguidade), demonstrativos (este/esse/aquele retomam e situam: 'esse' retoma o que já foi dito), relativos (que, o qual, onde, cujo — 'cujo' indica posse e nunca aceita artigo depois: 'cujo livro', nunca 'cujo o livro'), indefinidos e interrogativos.\nA função campeã é a RETOMADA (coesão referencial): o pronome substitui um termo já citado para evitar repetição. A questão pergunta 'o pronome X refere-se a...' — volte ao texto e teste cada candidato substituindo o pronome pelo termo: só um mantém o sentido e a concordância.\nCONJUNÇÕES ligam orações e criam a relação lógica: aditivas (e, nem), adversativas (mas, porém, contudo), alternativas (ou...ou), conclusivas (logo, portanto), explicativas (pois, porque), causais (porque, já que, como), concessivas (embora, apesar de), condicionais (se, caso), finais (para que), temporais, proporcionais e conformativas (conforme). Trocar a conjunção muda a relação — é o coração das questões de reescrita.\nVERBO: tempos e modos (indicativo = certeza; subjuntivo = hipótese/desejo; imperativo = ordem), correlação verbal e as vozes (ativa, passiva e reflexiva) completam o bloco.",
-          ex: "'Embora chovesse, o treinamento ocorreu, porque o instrutor julgou que os recrutas precisavam da prática.' Relações: embora = concessão; porque = causa/explicação; que = integrante (introduz o objeto de 'julgou'). Teste: trocar 'embora' por 'porque' destruiria o contraste — a chuva era obstáculo, não causa do treino.",
-          qu: ["Cujo = posse, sem artigo depois (cujo livro)", "Esse = retoma o já dito · Este = anuncia ou está perto de quem fala", "Mas = adversativa · Embora = concessiva · Se = condicional · Pois = explicativa/conclusiva conforme a posição", "Pronome se testa substituindo pelo termo retomado"],
-          pe: ["'Para mim fazer' está errado: sujeito do infinitivo pede 'para eu fazer'", "'Onde' só retoma lugar físico; para ideia usa-se 'em que'", "Pois antes do verbo = explicativo; depois, conclusivo — a posição muda a classificação"] },
-        { te: "ORTOGRAFIA oficial segue o Novo Acordo: caiu o trema (linguiça, frequente), caíram os acentos de ideia, voo, heroico e dos ditongos abertos éi/ói em paroxítonas (assembleia, jiboia) — mas PERMANECEM em oxítonas e monossílabos (herói, céu, dói). Permanecem os diferenciais: pôde/pode, pôr/por, têm/tem e vêm/vem (plural), além de dê, lê, vê.\nACENTUAÇÃO pela regra geral: oxítonas terminadas em a(s), e(s), o(s), em, ens (café, armazém); paroxítonas NÃO terminadas nessas letras (táxi, júri, caráter, fácil — e as terminadas em ditongo aberto perderam o acento); todas as proparoxítonas (médico, lâmpada). Monossílabos tônicos em a, e, o (pá, pé, pó). Hiato: i e u tônicos sozinhos na sílaba levam acento (saída, saúde), mas não após ditongo em paroxítona (feiura).\nHÍFEN: usa-se com prefixos diante de mesma letra (anti-inflamatório), com pan-, mal- diante de vogal/h, em palavras compostas consagradas (guarda-chuva, segunda-feira); perde-se em paraquedas, girassol, mandachuva. A FCC cobra poucas palavras, mas sempre as mesmas: decore a lista de exceções e os diferenciais.",
-          ex: "'Ele não pôde comparecer, mas pode vir amanhã.' Pôde = pretérito perfeito de poder (diferencial que ficou); pode = presente, sem acento. Já 'voo, ideia e assembleia' perderam o acento; 'herói' manteve, porque é oxítona de ditongo aberto.",
-          qu: ["Ficaram: pôde, pôr, têm, vêm · Caíram: voo, ideia, assembleia, linguiça (trema)", "Proparoxítona: TODAS acentuadas", "Hiato i/u tônico: saída, saúde (mas feiura, sem acento)", "Herói/céu mantêm acento: oxítonas de ditongo aberto"],
-          pe: ["'Análise' é com S; 'através' só no sentido de atravessar — 'por meio de' é outra coisa", "Sessão (tempo de reunião) × seção (parte) × cessão (ato de ceder)", "Mau (adjetivo) × mal (advérbio/substantivo): 'mau aluno', 'mal-estar', 'passou mal'"] },
-        { te: "PONTUAÇÃO é sintaxe visível: a vírgula marca deslocamentos e separações previstas, nunca 'pausa para respirar'. USOS OBRIGATÓRIOS da vírgula: separar vocativo ('Soldados, formem!'), aposto explicativo ('Salvador, capital da Bahia, ...'), termos deslocados (adjunto adverbial longo no início: 'Durante a madrugada, choveu'), orações coordenadas assindéticas e as ligadas por conjunção adversativa, enumerações e elipse do verbo ('Eu estudo Português; ele, Matemática').\nVÍRGULA PROIBIDA: entre sujeito e verbo, entre verbo e complemento, entre nome e complemento nominal, quando o adjunto curto está na ordem direta. PONTO E VÍRGULA separa itens de enumeração complexa e orações coordenadas extensas. DOIS-PONTOS introduzem explicação, enumeração e citação. ASPAS marcam citação e ironia; parênteses e travessão isolam intercalações.\nNa FCC, a questão típica reescreve o trecho trocando a pontuação e pergunta se o sentido e a correção se mantêm: retirar a vírgula do vocativo ou do aposto muda a função do termo e torna a alternativa errada.",
-          ex: "'Os candidatos, aprovados no exame, foram convocados.' As vírgulas isolam o aposto explicativo 'aprovados no exame'. Sem vírgulas — 'Os candidatos aprovados no exame foram convocados' — vira oração restritiva: só os aprovados (e não todos os candidatos) foram convocados. Sentido mudou: é essa a troca que a FCC cobra.",
-          qu: ["Vírgula: vocativo, aposto, termo deslocado, enumeração, elipse", "NUNCA vírgula entre sujeito e verbo nem verbo e complemento", "Explicativo (com vírgulas) × restritivo (sem vírgulas): o sentido muda", "Ponto e vírgula = enumeração complexa / coordenadas longas"],
-          pe: ["Adjunto adverbial CURTO e na ordem direta dispensa vírgula", "Aposto explicativo sem vírgulas vira restritivo — e a alternativa 'mantém o sentido' fica falsa", "Dois-pontos não é 'pausa': introduz explicação, lista ou fala"] },
-        { te: "SINTAXE é o mapa da frase: quem faz (sujeito), o que se diz dele (predicado) e como os termos se ligam. SUJEITO: simples (um núcleo), composto, oculto/elíptico ('Estudamos ontem' — nós), indeterminado (verbo na 3ª do plural sem referência, ou 'se' índice: 'Precisa-se de soldados') e INEXISTENTE/oracão sem sujeito (verbos impessoais: haver = existir, fazer de tempo, fenômenos da natureza — 'Choveu', 'Há vagas', 'Faz dois anos').\nPREDICADO: verbal (verbo de ação), nominal (verbo de ligação + predicativo: ser, estar, parecer, ficar, continuar) e verbo-nominal. TRANSITIVIDADE: intransitivo (sentido completo), transitivo direto (complemento sem preposição = objeto direto), transitivo indireto (com preposição = objeto indireto) e bitransitivo. O mesmo verbo muda de transitividade conforme o sentido ('assistir ao treino' TI; 'assistir o doente' = ajudar, TD na linguagem da banca tradicional).\nComplementos e termos acessórios: objeto direto/indireto, complemento nominal (completa um nome, com preposição), agente da passiva, adjunto adnominal (caracteriza o nome), adjunto adverbial (circunstância), aposto e vocativo. A FCC cobra função de termo destacado no texto — identifique primeiro o verbo e pergunte: quem? o quê? a quem? de quê?",
-          ex: "'Há muitos candidatos no pátio.' Verbo haver = existir: oração SEM sujeito; 'muitos candidatos' é objeto direto. Compare: 'Existem muitos candidatos' — aí 'muitos candidatos' é sujeito de 'existem'. A troca haver/existir muda a função: pegadinha pronta da FCC.",
-          qu: ["Sem sujeito: haver=existir, fazer (tempo), chover/nevar", "Indeterminado: 3ª plural sem referente ou 'se' índice", "Predicativo só existe com verbo de ligação", "Complemento nominal completa NOME · Objeto indireto completa VERBO"],
-          pe: ["'Precisa-se de soldados': sujeito indeterminado (se + verbo intransitivo/TI)", "Adjunto adnominal × complemento nominal: 'invasão da cidade' (CN: a cidade é invadida) × 'casa da cidade' (AA)", "'Bastante' advérbio é invariável; adjetivo varia ('bastantes alunos')"] },
-        { te: "CONCORDÂNCIA é o verbo e o nome obedecendo ao núcleo do sujeito e ao substantivo. VERBAL — regra: verbo concorda com o núcleo do sujeito, ignorando adjuntos ('O chefe dos soldados chegou', não 'chegaram'). Casos especiais: sujeito composto depois do verbo pode concordar com o mais próximo; coletivos com especificação admitem plural ('A maioria dos candidatos foi/foram'); expressões partitivas idem; 'um dos que' pede plural no verbo da relativa ('um dos alunos que mais estudaram'); porcentagens seguem o especificador ('10% dos alunos faltaram', '1% faltou').\nIMPERSONAIS ficam no singular: haver = existir ('Havia muitos inscritos'), fazer de tempo ('Faz três meses'), verbos de fenômeno. 'Ser' em horas, datas e distâncias concorda com o predicativo ('São duas horas', 'É meio-dia', 'Daqui ao quartel são 2 km').\nNOMINAL: artigo, adjetivo e numeral concordam com o substantivo; 'meio/meia' ('meio-dia e meia' × 'meia xícara'), 'bastante', 'anexo' e 'incluso' variam quando adjetivos; 'é proibido/é necessário' só variam com artigo definido ('É proibida a entrada' × 'É proibido entrada').",
-          ex: "'Haviam muitos candidatos' está ERRADO: haver impessoal fica no singular — 'Havia muitos candidatos'. Mas 'Existiam muitos candidatos' está certo, porque 'existir' tem sujeito ('muitos candidatos'). A FCC coloca os dois na mesma questão para testar a diferença.",
-          qu: ["Verbo concorda com o NÚCLEO, não com o adjunto ('o chefe dos soldados chegou')", "Havia (impessoal) × Existiam (com sujeito)", "São duas horas · É meio-dia · São 2 km daqui", "É proibido entrada × É proibida A entrada"],
-          pe: ["'Um dos que mais estudou' — a banca prefere o plural: 'estudaram'", "Coletivo especificado admite as duas concordâncias — não marque como erro sem ordem expressa", "'Fazem dois anos' é erro clássico: o certo é 'Faz dois anos'"] },
-        { te: "REGÊNCIA é a preposição (ou a ausência dela) que cada verbo e nome exige. A FCC tem uma lista favorita — domine-a: ASSISTIR: presenciar = TI ('assistiu AO treino'); ajudar = TD ('assistiu o ferido'); morar = 'assistir em' (raro). VISAR: mirar = TD ('visou o alvo'); objetivar = TI ('visa AO cargo'). PREFERIR é TD e TI ao mesmo tempo e NÃO aceita 'do que' nem intensidade: 'Prefiro café A chá' (nunca 'prefiro mais café do que chá').\nOBEDECER e DESOBEDECER são TI ('obedeceu À ordem'). IMPLICAR: acarretar = TD ('implica demissão'); ter implicância = TI com 'com'; envolver-se = TI com 'em'. CUSTAR: 'custou-me entender' (sujeito é a oração) × o erro 'custei a entender'. LEMBRAR/ESQUECER: sem pronome, TD ('esqueci o livro'); com pronome, TI ('esqueci-me DO livro'). QUERER (TD), NAMORAR (TD — 'namora com' é erro), SIMPATIZAR/ANTIPATIZAR (TI com 'com', não são pronominais), ASPIRAR (TD = respirar; TI = desejar: 'aspira AO cargo').\nREGÊNCIA NOMINAL segue a do verbo correspondente: obediência À ordem, aversão A, acesso A, capaz DE, apto A/para.",
-          ex: "'Prefiro o treinamento físico do que o teórico' — dois erros: preferir não aceita 'mais/muito' nem 'do que'. Correto: 'Prefiro o treinamento físico AO teórico.' A FCC adora essa frase em alternativa única: quem decora a estrutura acerta sem pensar.",
-          qu: ["Assistir AO (presenciar) · Assistir O (ajudar)", "Preferir X A Y — sem 'do que', sem 'mais'", "Obedecer/desobedecer/simpatizar: preposição A ou COM conforme o verbo — confira a lista", "Esqueci o livro × Esqueci-me DO livro"],
-          pe: ["'Namorar com alguém' é erro de regência: namorar é TD", "'Visar o passaporte' (carimbar, TD) × 'visar ao cargo' (objetivar, TI): o sentido manda", "Chegar é com A ('chegou ao quartel'); a banca tolera 'em' só em contextos específicos — em prova FCC, use A"] },
-        { te: "CRASE é a fusão da preposição A com o artigo A(S) ou com o A inicial de aquele/aquela/aquilo. Método infalível: troque a palavra feminina por uma masculina correspondente — se virar AO, há crase ('Vou à Bahia' → 'Vou ao Rio'); se virar apenas A, não há. Há crase: diante de palavra feminina determinada ('à cidade'), em horas determinadas ('à uma hora', 'às 14h'), em locuções (à noite, à vista, à medida que, à procura de), diante de aquela/aquele quando há preposição ('Refiro-me àquela ocorrência') e em 'casa/terra' determinadas ('Voltei à casa dos meus pais').\nNÃO há crase: antes de verbo ('a estudar'), de pronome pessoal e da maioria dos pronomes ('a ela', 'a esta'), de palavra masculina, de artigo indefinido ('a uma' — salvo hora), entre palavras repetidas ('cara a cara'), antes de nome de cidade sem artigo ('Vou a Salvador' — mas 'à Bahia', porque Bahia tem artigo) e quando o A é só preposição diante de substantivo usado em sentido genérico.\nFACULTATIVA: antes de pronome possessivo feminino ('a/à sua escolha') e de nome próprio feminino ('a/à Maria'). A FCC cobra crase em TODAS as provas: aplique o teste do masculino em cada lacuna, uma a uma.",
-          ex: "'Chegaremos à Bahia à uma hora e iremos à casa de um amigo.' Teste: Bahia → 'ao Rio' (crase ✓); hora determinada (crase ✓); casa determinada pelo adjunto 'de um amigo' (crase ✓). Sem determinação seria 'iremos a casa' (moradia própria, sem crase).",
-          qu: ["Teste do masculino: virou AO = crase · virou A = sem crase", "Horas determinadas: à 1h, às 14h · Hora com artigo indefinido genérico: a uma hora qualquer (sem crase)", "Casa/terra sem especificação: sem crase · determinadas: com crase", "Nunca crase antes de verbo, pronome pessoal e palavra masculina"],
-          pe: ["'A distância' × 'à distância de 2 metros': especificada, a banca aceita crase — atenção ao contexto", "Antes de 'esta/essa' NÃO há crase; antes de 'aquela', há", "'Vou a Salvador' (cidade sem artigo) × 'Vou à Bahia' (estado com artigo)"] },
-        { te: "SIGNIFICAÇÃO: sinônimos e antônimos valem NO CONTEXTO — a mesma palavra muda de sentido conforme o texto (polissemia). Denotação = sentido literal; conotação = sentido figurado. Homônimos (mesma forma, sentidos diversos), parônimos (formas parecidas, sentidos diferentes: eminente/iminente, flagrante/fragrante, ratificar/retificar) e os pares clássicos de prova: sessão/seção/cessão, mal/mau, onde/aonde, há/a, mas/mais, senão/se não, tampouco/tão pouco, acerca de/a cerca de/há cerca de.\nREESCRITA é o tipo de questão mais frequente junto com interpretação: a alternativa correta preserva SENTIDO, RELAÇÃO LÓGICA e CORREÇÃO. Estratégia: elimine primeiro as que mudam a relação lógica (causa ↔ concessão ↔ condição ↔ conclusão), depois as com erro gramatical (crase, concordância, regência, correlação verbal), e confira a voz e a ênfase. Trocar ativa por passiva mantendo o tempo verbal preserva o sentido; trocar 'embora' por 'porque' destrói.\nCORRELAÇÃO VERBAL na reescrita: 'Se eu estudasse (pret. imperf. subjuntivo), passaria (fut. pret. indicativo)' — a banca quebra a correlação em uma alternativa para eliminá-la.",
-          ex: "Original: 'Apesar de a prova ser difícil, muitos foram aprovados.' Reescrita fiel: 'Conquanto a prova fosse difícil, muitos foram aprovados.' (concessiva por concessiva). Infiel: 'Como a prova era difícil...' (virou causa) e 'A prova era tão difícil que...' (virou consequência).",
-          qu: ["Sinônimo vale no contexto, não no dicionário isolado", "Reescrita fiel mantém: sentido + relação lógica + correção + tempo verbal", "Eminente (ilustre) × iminente (prestes a ocorrer) · Ratificar (confirmar) × retificar (corrigir)", "Correlação: se + -sse (subjuntivo) combina com -ria (futuro do pretérito)"],
-          pe: ["Trocar a conjunção quase sempre muda a relação lógica — confira primeiro", "Passiva com tempo verbal alterado ('prendeu' → 'era preso') NÃO preserva o sentido", "'Senão' = caso contrário/defeito · 'Se não' = condição separada"] }
-      ],
-      mat: [
-        { te: "RAZÃO é a divisão entre duas grandezas (a/b); PROPORÇÃO é a igualdade de duas razões. Divisão proporcional: para repartir um total T em partes proporcionais a p1, p2, p3, calcule a constante k = T ÷ (p1+p2+p3) e multiplique. Proporcionalidade inversa usa os inversos dos números. REGRA DE TRÊS: monte a tabela alinhando as grandezas, verifique se a relação é direta (mais → mais) ou inversa (mais → menos: inverta uma coluna) e multiplique cruzado. Na composta, compare cada grandeza com a do resultado, uma a uma.\nPORCENTAGEM é razão de denominador 100: x% de V = V · x/100. Atalhos: 10% = ÷10; 25% = ÷4; 50% = ÷2. Aumento de x%: multiplique por (1 + x/100); desconto de x%: por (1 − x/100). Aumentos sucessivos NÃO se somam: +10% e +10% = ×1,1 ×1,1 = ×1,21 (+21%). Lucro sobre custo × sobre venda: confira a base pedida. A FCC mistura porcentagem com razão em problemas de batalhão, preços e efetivo — sempre identifique qual é a BASE (o 100%).",
-          ex: "240 questões repartidas em partes proporcionais a 2, 3 e 5: k = 240 ÷ 10 = 24; partes: 48, 72 e 120. Maior parte: 120. E um produto de R$ 250 com 20% de desconto: 250 × 0,8 = R$ 200 pagos.",
-          qu: ["Direta: mais→mais · Inversa: mais→menos (inverte a coluna)", "Aumento: ×(1+i) · Desconto: ×(1−i)", "Sucessivos multiplicam, não somam: +10% +10% = +21%", "Sempre pergunte: porcentagem DE QUÊ? (a base é o 100%)"],
-          pe: ["Regra de três composta: compare uma grandeza por vez com a do resultado", "Lucro calculado sobre a venda é menor que sobre o custo — a banca troca a base", "'20% de 250' = 50: não confunda o desconto com o valor final (200)"] },
-        { te: "CONJUNTOS NUMÉRICOS: naturais (N), inteiros (Z), racionais (Q — frações e decimais exatos/periódicos), irracionais (√2, π) e reais (R = Q ∪ irracionais). Dízima periódica é racional. Operações: respeite a ordem — parênteses, potências/raízes, multiplicações/divisões, somas/subtrações. Potenciação: a^m · a^n = a^(m+n); (a^m)^n = a^(mn); expoente negativo inverte a base; expoente zero = 1 (base ≠ 0). Radiciação é a operação inversa.\nProblemas de conjuntos (diagramas de Venn): total = soma das partes − interseções contadas duas vezes. Em questões de pesquisa ('gostam de A, de B, dos dois, de nenhum'), preencha SEMPRE começando pela interseção. MMC resolve encontros simultâneos (ônibus, sinais, ciclos); MDC resolve divisões em partes iguais maiores (cortar fitas, formar grupos).",
-          ex: "Dois sinais piscam a cada 12 s e 18 s. Juntos agora, juntos de novo em MMC(12,18) = 36 s. Já para cortar fitas de 12 m e 18 m em pedaços iguais do maior tamanho: MDC(12,18) = 6 m. Encontro = MMC; divisão igual máxima = MDC.",
-          qu: ["Dízima periódica = número racional", "Ordem: ( ) → potências → × ÷ → + −", "Venn: comece pela interseção", "Encontros/ciclos = MMC · Maior divisão igual = MDC"],
-          pe: ["Expoente negativo NÃO torna o resultado negativo: 2^(−2) = 1/4", "'Nem A nem B' fica FORA dos dois conjuntos no diagrama", "√2 e π são irracionais; 0,333... é racional"] },
-        { te: "PA (progressão aritmética): soma-se sempre a mesma RAZÃO r. Termo geral: aₙ = a₁ + (n−1)·r. Soma dos n primeiros: Sₙ = (a₁ + aₙ)·n/2. Termo central é a média dos extremos. PG (geométrica): multiplica-se pela razão q. Termo geral: aₙ = a₁ · q^(n−1). Soma finita: Sₙ = a₁·(qⁿ − 1)/(q − 1). Sequências de figuras: escreva os 3–4 primeiros termos, ache a diferença (ou o quociente) e só então aplique a fórmula — a FCC adora sequência de palitos/contagens.\nInterpolar meios: em PA, r = (aₙ − a₁)/(n−1) contando os intervalos, não os termos. Em problemas de treino ('corre 2 km no 1º dia e aumenta 300 m por dia'), traduza direto para a₁ e r. Cuidado com o índice: o 20º termo usa (20−1) = 19 passos, erro mais comum da matéria.",
-          ex: "Figuras com 4, 7, 10 palitos...: PA de a₁=4, r=3. 20ª figura: a₂₀ = 4 + 19·3 = 61 palitos. Se somar os palitos das 20 figuras: S₂₀ = (4+61)·20/2 = 650.",
-          qu: ["PA: aₙ = a₁ + (n−1)r · Sₙ = (a₁+aₙ)n/2", "PG: aₙ = a₁·q^(n−1)", "n-ésimo termo = (n−1) passos a partir do primeiro", "Sequência de figuras: liste os termos, ache r ou q, depois formule"],
-          pe: ["Somar a razão n vezes em vez de (n−1) é O erro da prova", "PG de razão entre 0 e 1 diminui — não confunda com PA negativa", "Interpolar: divida pelos INTERVALOS entre os extremos"] },
-        { te: "EQUAÇÃO DO 1º GRAU: isole a incógnita desfazendo as operações (o que soma passa subtraindo; o que multiplica passa dividindo). Em problemas, monte a equação a partir das frases: 'o dobro de um número somado a 5 é 17' → 2x + 5 = 17.\n2º GRAU (ax² + bx + c = 0): Δ = b² − 4ac. Δ > 0: duas raízes reais; Δ = 0: uma (dupla); Δ < 0: nenhuma real. Raízes: x = (−b ± √Δ)/2a. Atalho da FCC — SOMA E PRODUTO: S = −b/a, P = c/a. Muitas questões pedem só a soma ou o produto, sem resolver.\nSISTEMAS 2×2: substituição (isole uma incógnita e substitua) ou adição (multiplique para eliminar). Problema clássico de preços: duas compras diferentes viram duas equações. Confira a resposta substituindo nas DUAS equações. Inequações seguem as mesmas regras, mas multiplicar por negativo INVERTE o sinal da desigualdade.",
-          ex: "2 camisas + 1 calça = R$ 190; 1 camisa + 2 calças = R$ 230. Somando: 3c + 3p = 420 → c + p = 140. Com 2c + p = 190, subtraindo: c = 50; logo p = 90. Calça: R$ 90. E em x² − 5x + 6 = 0: soma = 5, produto = 6 → raízes 2 e 3, sem Bhaskara.",
-          qu: ["Soma das raízes = −b/a · Produto = c/a", "Δ<0: sem raízes reais · Δ=0: raiz dupla", "Sistema: monte a partir das frases e confira nas duas equações", "Inequação × número negativo inverte > <"],
-          pe: ["A questão pede a SOMA e o candidato perde tempo achando as raízes", "Sinal de −b/a: em x² −5x +6, a soma é +5, não −5", "Problema pede o preço da CALÇA e a alternativa traz o da camisa — leia o comando"] },
-        { te: "FUNÇÃO DO 1º GRAU f(x) = ax + b: gráfico é reta; a > 0 crescente, a < 0 decrescente; b é onde cruza o eixo y; raiz é onde cruza o eixo x (f(x) = 0 → x = −b/a). Problemas de tarifa (fixo + por km), salário (fixo + comissão) e custo são essa função disfarçada.\n2º GRAU f(x) = ax² + bx + c: parábola; a > 0 abre para cima (mínimo), a < 0 para baixo (máximo). VÉRTICE: xv = −b/2a; yv = −Δ/4a — é o ponto de máximo/mínimo dos problemas (altura máxima, lucro máximo, área máxima). Raízes = zeros da função. MODULAR: |x| é a distância até zero; |x| = a → x = a ou x = −a. EXPONENCIAL: cresce/decai por multiplicação constante (juros, população, meia-vida) — gráfico nunca toca o eixo x. LOGARÍTMICA é a inversa da exponencial: log é o expoente (log₁₀ 1000 = 3).\nLeitura de gráficos é metade das questões: identifique os eixos, os pontos de interseção e o que o enunciado pede ANTES de calcular.",
-          ex: "f(x) = 3x − 7. f(5) = 15 − 7 = 8. Raiz: 3x − 7 = 0 → x = 7/3. Para máximo: h(t) = −5t² + 20t (altura de um objeto): xv = −20/(2·−5) = 2 s; altura máxima h(2) = −20 + 40 = 20 m.",
-          qu: ["1º grau: raiz x = −b/a · b = intercepto em y", "Vértice: xv = −b/2a · yv = −Δ/4a", "a<0: parábola para baixo = problema de MÁXIMO", "|x| = a tem DUAS soluções: a e −a"],
-          pe: ["Confundir f(5) (valor da função) com a raiz (f(x)=0)", "Exponencial nunca cruza o eixo x — alternativa com cruzamento está errada", "No gráfico, trocar o que é x pelo que é y na leitura dos pontos"] },
-        { te: "CONTAGEM — princípio fundamental: se uma escolha tem m modos e outra n modos, juntas têm m·n modos. PERMUTAÇÃO (todos os elementos, ordem importa): Pₙ = n!. Com repetição, divida pelos fatoriais das repetições (anagramas de BANANA: 6!/(3!·1!...)). ARRANJO (parte dos elementos, ordem importa — pódio, senhas, códigos sem repetição): A = n!/(n−p)!. COMBINAÇÃO (ordem NÃO importa — comissões, equipes, grupos): C = n!/(p!·(n−p)!). Pergunta-chave: trocar a ordem muda o resultado? Sim → arranjo/permutação; não → combinação.\nPROBABILIDADE: P = casos favoráveis ÷ casos possíveis (espaço equiprovável). Complementar: P(não A) = 1 − P(A) — use quando 'pelo menos um' aparecer. Eventos independentes multiplicam; união soma e subtrai a interseção. Simplifique a fração no final: a FCC traz a resposta simplificada (4/10 vira 2/5).",
-          ex: "Código de 3 letras distintas entre 26: ordem importa e não repete → 26·25·24 = 15.600. Urna com 4 vermelhas e 6 azuis: P(vermelha) = 4/10 = 2/5. Comissão de 3 entre 8 alunos: ordem não importa → C(8,3) = 56.",
-          qu: ["Ordem muda o resultado? Sim = arranjo · Não = combinação", "Anagrama com repetição: divida pelas repetições", "P = favoráveis/possíveis · P(não A) = 1 − P(A)", "'Pelo menos um' → resolva pelo complementar"],
-          pe: ["Senha/código SEM repetição: as casas diminuem (26·25·24), não 26³", "Comissão/equipe nunca é arranjo: a ordem dos escolhidos não importa", "Esquecer de simplificar a fração e não achar a resposta entre as alternativas"] },
-        { te: "GEOMETRIA PLANA — áreas: quadrado l²; retângulo b·h; triângulo b·h/2; trapézio (B+b)·h/2 (média das bases × altura); losango D·d/2; círculo πr²; perímetro do círculo 2πr. Pitágoras: a² = b² + c² (hipotenusa ao quadrado = soma dos quadrados dos catetos) — terno 3-4-5 e seus múltiplos agilizam. Semelhança: razão k entre lados → razão k² entre áreas.\nGEOMETRIA ESPACIAL — volumes: cubo a³; paralelepípedo a·b·c; prisma = área da base × altura; cilindro πr²h; pirâmide = (área da base × altura)/3; cone = πr²h/3; esfera = 4πr³/3. Superfícies planificadas: a área lateral do cilindro é um retângulo 2πr × h. A FCC costuma dar π = 3 ou 3,14 no enunciado — use o valor DADO, não o da calculadora mental.\nUnidades: 1 m² = 10.000 cm²; 1 m³ = 1.000 litros. Conversão errada derruba questão certa.",
-          ex: "Trapézio de bases 8 e 12 e altura 5: A = (8+12)·5/2 = 50 m². Cilindro r=3, h=10, π=3: V = 3·9·10 = 270 m³ = 270.000 litros.",
-          qu: ["Trapézio: (B+b)·h/2 · Triângulo: b·h/2 · Círculo: πr²", "Pirâmide e cone têm /3 no volume; prisma e cilindro, não", "Semelhança: áreas variam com k², volumes com k³", "1 m³ = 1.000 L · Use o π que o enunciado mandar"],
-          pe: ["Raio × diâmetro: a fórmula usa o RAIO — a banca dá o diâmetro para testar", "Área lateral × área total do cilindro são coisas diferentes", "Pitágoras: a hipotenusa é o maior lado, oposta ao ângulo reto"] },
-        { te: "TRIGONOMETRIA no triângulo retângulo: em relação ao ângulo agudo θ — seno = cateto oposto/hipotenusa; cosseno = cateto adjacente/hipotenusa; tangente = oposto/adjacente (mnemônico: SOH-CAH-TOA). Ângulos notáveis: 30° (sen 1/2, cos √3/2, tg √3/3), 45° (sen = cos = √2/2, tg 1), 60° (sen √3/2, cos 1/2, tg √3). Decore a tabelinha inteira: ela resolve a maioria das questões.\nLEI DOS SENOS (a/sen A = b/sen B = c/sen C) para triângulos quaisquer com ângulo e lado oposto conhecidos; LEI DOS COSSENOS (a² = b² + c² − 2bc·cos A) quando há dois lados e o ângulo entre eles, ou os três lados. No ciclo trigonométrico, sen e cos repetem a cada 360° e mudam de sinal por quadrante — cobrado de forma simples.\nProblemas típicos: altura de prédio/mastro com ângulo de elevação e distância (use tangente), rampa e escada (seno), sombra projetada.",
-          ex: "Rampa de 10 m a 30° do solo: altura = 10 · sen 30° = 10 · 0,5 = 5 m. Observador a 20 m de um prédio, ângulo de 45°: altura = 20 · tg 45° = 20 · 1 = 20 m (some a altura dos olhos se o enunciado der).",
-          qu: ["SOH-CAH-TOA: sen=op/hip · cos=adj/hip · tg=op/adj", "30°: 1/2, √3/2, √3/3 · 45°: √2/2, √2/2, 1 · 60°: √3/2, 1/2, √3", "Altura com distância e ângulo → TANGENTE", "Lei dos cossenos: 2 lados + ângulo entre eles"],
-          pe: ["Oposto e adjacente dependem do ângulo escolhido — troque o ângulo, trocam os catetos", "Esquecer a altura do observador quando o enunciado a fornece", "Usar seno quando a relação dada é distância horizontal (pede tangente)"] },
-        { te: "POLINÔMIOS: grau = maior expoente. Operações seguem a álgebra usual; na divisão, o teorema do resto: o resto da divisão de P(x) por (x − a) é P(a). Se P(a) = 0, (x − a) é fator. Relações de Girard ligam coeficientes e raízes (para o 2º grau, são a soma e o produto já estudados). A FCC cobra o essencial: valor numérico, resto e fatoração simples.\nMATRIZES: ordem m×n (linhas × colunas). Soma exige mesma ordem; multiplicação exige colunas da 1ª = linhas da 2ª e NÃO é comutativa. Determinante 2×2: ad − bc (diagonal principal menos secundária). 3×3: regra de Sarrus. Matriz identidade e transposta completam o básico.\nNÚMEROS COMPLEXOS: i² = −1. Forma algébrica z = a + bi (a = parte real, b = imaginária). Igualdade: partes iguais separadamente. Conjugado de a + bi é a − bi; z · conjugado = a² + b² (sempre real). Potências de i ciclam de 4 em 4: i, −1, −i, 1.",
-          ex: "Resto de P(x) = x³ − 2x + 1 por (x − 2): P(2) = 8 − 4 + 1 = 5. Determinante de [[2,3],[1,4]] = 2·4 − 3·1 = 5. i²³ = i^(20)·i³ = 1·(−i) = −i (divida o expoente por 4 e use o resto).",
-          qu: ["Resto por (x−a) = P(a) · P(a)=0 → (x−a) é fator", "det 2×2 = principal − secundária", "i² = −1 · potências de i ciclam de 4 em 4", "Conjugado: z·z̄ = a² + b² (real)"],
-          pe: ["Multiplicação de matrizes não é elemento a elemento", "Parte imaginária de 3 + 2i é 2 (o coeficiente), não '2i'", "Esses temas caem POUCO: garanta o básico e priorize os demais tópicos"] }
-      ],
-      hist: [
-        { te: "A colonização portuguesa começou com o extrativismo do PAU-BRASIL (escambo com os indígenas), mas a ocupação efetiva veio com as CAPITANIAS HEREDITÁRIAS (1534): a Coroa dividiu a costa em faixas doadas a particulares (donatários), que deviam povoar e explorar por conta própria, recebendo direitos como fundar vilas e escravizar indígenas em 'guerra justa'. O fracasso da maioria (prosperaram Pernambuco e São Vicente) levou ao GOVERNO-GERAL (1549, Tomé de Sousa, capital Salvador).\nA economia estruturante foi o AÇÚCAR no Nordeste: engenhos com mão de obra escravizada — primeiro indígena, depois africana, em escala crescente a partir do fim do século XVI, pelo tráfico negreiro atlântico. A pecuária ocupou o sertão (couro, carne, transporte) e empurrou a ocupação para o interior, junto com as bandeiras paulistas (escravização de indígenas, busca de ouro) e as missões jesuíticas. Tratados como o de Tordesilhas (1494) e, depois, Madri (1750 — uti possidetis: vale a ocupação efetiva) desenharam o território.\nA União Ibérica (1580–1640) atraiu os holandeses, que ocuparam o Nordeste açucareiro (1630–1654, Maurício de Nassau em Pernambuco) até a Insurreição Pernambucana. No século XVIII, o OURO em Minas Gerais deslocou o eixo econômico para o Sudeste, com capital transferida para o Rio de Janeiro (1763) e forte tributação (quinto, derrama).",
-          ex: "Por que as capitanias 'deram errado' na maior parte? Porque a Coroa transferiu o custo da colonização a particulares sem recursos para defender e povoar faixas imensas. Exceções: Pernambuco (Duarte Coelho, açúcar) e São Vicente (Martim Afonso). A resposta institucional foi centralizar: Governo-Geral em 1549.",
-          qu: ["1534 capitanias · 1549 Governo-Geral (Salvador)", "Açúcar = Nordeste + escravidão africana em larga escala", "Madri (1750) = uti possidetis: fronteira pela ocupação", "Ouro (séc. XVIII) desloca o eixo para o Sudeste; capital vai ao Rio em 1763"],
-          pe: ["Tordesilhas é de 1494 (antes da chegada), não confunda com Madri", "Holandeses ocuparam o Nordeste açucareiro, não o Sul", "Capitania não era eleição nem venda: era DOAÇÃO hereditária com deveres"] },
-        { te: "A escravidão africana foi a base do trabalho colonial e imperial: milhões de africanos foram trazidos pelo tráfico atlântico entre os séculos XVI e XIX (a Bahia recebeu sobretudo povos da Costa da Mina e de Angola — nagôs/iorubás, jejes, bantos). O engenho combinava casa-grande, senzala e trabalho forçado em jornadas extenuantes; a resistência foi permanente: fugas, quilombos, revoltas, suicídio, preservação de línguas, religiões e culturas que moldaram a cultura brasileira e baiana.\nO maior símbolo é o QUILOMBO DOS PALMARES (Serra da Barriga, Alagoas), federação de mocambos que resistiu por quase um século e foi destruída em 1694–95; ZUMBI, seu último líder, morto em 20 de novembro de 1695 — hoje Dia da Consciência Negra. Na Bahia, a resistência urbana culminou na Revolta dos Malês (1835), estudada em tópico próprio.\nO fim do tráfico veio por pressão inglesa e leis em escada: Lei Feijó (1831, 'para inglês ver'), Lei Eusébio de Queirós (1850, fim efetivo do tráfico), Lei do Ventre Livre (1871), Lei dos Sexagenários (1885) e Lei Áurea (1888). A ordem e o sentido dessa escada caem em prova.",
-          ex: "Escada abolicionista em ordem: 1831 Feijó (proíbe no papel) → 1850 Eusébio de Queirós (acaba o tráfico) → 1871 Ventre Livre (filhos de escravizadas nascem livres) → 1885 Sexagenários (liberta maiores de 60) → 1888 Áurea (abole). Quem troca 1871 com 1885 erra a questão inteira.",
-          qu: ["Palmares: destruído em 1694–95 · Zumbi morto em 20/11/1695", "1831 Feijó · 1850 Eusébio de Queirós · 1871 Ventre Livre · 1885 Sexagenários · 1888 Áurea", "Tráfico ≠ escravidão: o tráfico acaba em 1850; a escravidão, só em 1888", "Bahia: forte presença nagô/jeje — base cultural do candomblé e dos Malês"],
-          pe: ["Lei Áurea não 'completou' o Ventre Livre: são leis diferentes, 17 anos apart", "Palmares ficava em Alagoas (Serra da Barriga), não na Bahia", "Feijó (1831) não acabou com o tráfico na prática — daí 'lei para inglês ver'"] },
-        { te: "A Independência foi processo, não um dia. Antecedentes: a vinda da Família Real (1808) abriu os portos, elevou o Brasil a Reino Unido (1815) e criou instituições; a Revolução do Porto (1820) exigiu o retorno do rei e a recolonização. D. João VI voltou em 1821 deixando D. Pedro como regente. Sob pressão das Cortes de Lisboa, que queriam o príncipe de volta, veio o DIA DO FICO (9 de janeiro de 1822): D. Pedro desobedeceu e ficou.\nEm 7 de setembro de 1822, às margens do Ipiranga, proclamou-se a Independência; a coroação foi em 1º de dezembro. Mas Portugal não reconheceu de imediato: houve GUERRAS DE INDEPENDÊNCIA onde tropas portuguesas resistiram — na Bahia (a mais longa, até 1823), no Piauí (Batalha do Jenipapo), no Maranhão, no Pará e na Cisplatina. O reconhecimento português veio em 1825, mediante indenização; EUA reconheceram em 1824.\nDiferencial baiano: na Bahia a independência só se consumou em 2 DE JULHO DE 1823, com a expulsão das tropas do general Madeira de Melo de Salvador, após batalhas como Pirajá e a resistência do Recôncavo (Cachoeira). É a maior festa cívica do estado.",
-          ex: "Pergunta clássica: 'A Independência do Brasil foi proclamada em 1822, mas na Bahia comemora-se em 2 de julho de 1823 porque...' Resposta: as tropas portuguesas permaneceram em Salvador e só foram expulsas nessa data. O 7 de Setembro não encerrou a guerra na Bahia.",
-          qu: ["1808 Família Real · 1820 Revolução do Porto · 9/1/1822 Fico · 7/9/1822 Ipiranga", "Bahia: 2 de julho de 1823 = expulsão definitiva dos portugueses", "Jenipapo = Piauí · Pirajá = Bahia", "Reconhecimento: EUA 1824 · Portugal 1825 (com indenização)"],
-          pe: ["2 de Julho não é a data da proclamação: é o fim da guerra NA BAHIA", "Fico é janeiro de 1822, antes do 7 de Setembro", "Independência brasileira foi monárquica — o Brasil virou Império, não república"] },
-        { te: "PRIMEIRO REINADO (1822–1831): D. Pedro I dissolveu a Assembleia Constituinte (Noite da Agonia, 1823) e OUTORGOU a Constituição de 1824: monarquia hereditária, voto censitário, religião católica oficial e quatro poderes — Executivo, Legislativo, Judiciário e o MODERADOR, exercido pelo imperador, que podia dissolver a Câmara, nomear senadores vitalícios e suspender magistrados. Perdas e conflitos (Confederação do Equador, 1824, em Pernambuco; Guerra da Cisplatina, 1825–28, que gerou o Uruguai) e o autoritarismo levaram à ABDICAÇÃO em 7 de abril de 1831.\nPERÍODO REGENCIAL (1831–1840): sem imperador maior, governaram regências (trina e depois una — Feijó e Araújo Lima). O Ato Adicional (1834) descentralizou: criou assembleias provinciais e extinguiu o Moderador na prática regencial. Foi a fase mais turbulenta do Império, com revoltas por todo o país (Cabanagem, Balaiada, Sabinada, Farroupilha) — combinação de disputas políticas, crise econômica e tensões sociais. A reação conservadora (Lei de Interpretação do Ato Adicional, 1840) e o Golpe da Maioridade encerraram o período: D. Pedro II coroado aos 14 anos (antecipação em 1840, coroação em 1841).",
-          ex: "Questão típica: 'A Constituição de 1824 instituiu um quarto poder...' Resposta: Poder Moderador, chave de todo o sistema, privativo do imperador. Se a alternativa disser 'Poder Constituinte' ou atribuir o Moderador ao Legislativo, está errada.",
-          qu: ["1824: Constituição OUTORGADA (não promulgada) · 4 poderes, com Moderador", "1831: abdicação de D. Pedro I (7 de abril)", "Ato Adicional (1834): descentralização regencial", "1840: Golpe da Maioridade antecipa D. Pedro II"],
-          pe: ["Constituição de 1824 foi outorgada — promulgada é a de 1988", "Confederação do Equador (1824) é do Primeiro Reinado, não da Regência", "Senador no Império era VITALÍCIO, escolhido pelo imperador de lista tríplice"] },
-        { te: "CONJURAÇÃO BAIANA (1798), também chamada Revolta dos Alfaiates ou dos Búzios: movimento popular em Salvador, influenciado pela Revolução Francesa e pela independência do Haiti, reunindo artesãos, soldados, alfaiates, negros livres e escravizados. Defendia INDEPENDÊNCIA, REPÚBLICA, fim da escravidão, igualdade racial e liberdade de comércio — o programa mais radical do período colonial. Denunciado após panfletos sediciosos, foi duramente reprimido: quatro líderes enforcados e esquartejados em 1799 (entre eles Manuel Faustino dos Santos Lira e João de Deus do Nascimento).\nINDEPENDÊNCIA DA BAHIA: após o 7 de Setembro, Salvador permaneceu ocupada pelos portugueses do general Madeira de Melo. O Recôncavo (Cachoeira, Santo Amaro, São Francisco do Conde) organizou a resistência; batalhas em Pirajá, Cabrito e Itaparica (heroína Maria Quitéria, soldado disfarçado; Joana Angélica, mártir no Convento da Lapa). Com o cerco e a derrota portuguesa, as tropas evacuaram Salvador em 2 de julho de 1823.\nA FCC trata os dois temas como identidade baiana: decore participantes, programa e desfecho de cada um, sem misturá-los.",
-          ex: "Diferença que decide a questão: a Conjuração (1798) foi CONSPIRAÇÃO reprimida antes de eclodir — ninguém proclamou república. Já 1822–23 foi GUERRA efetiva, com batalhas e expulsão dos portugueses. Alternativa que atribui batalhas à Conjuração está errada.",
-          qu: ["1798 Conjuração Baiana/Alfaiates: república, independência, abolição, igualdade", "Líderes executados em 1799 · Influência: Revolução Francesa e Haiti", "Maria Quitéria e Joana Angélica: heroínas da guerra de independência baiana", "Recôncavo = base da resistência · Salvador ocupada até 2/7/1823"],
-          pe: ["Conjuração Baiana ≠ Inconfidência Mineira (1789, MG, sem programa abolicionista)", "Conjuração foi popular e multirracial — diferente dos movimentos de elite", "Maria Quitéria lutou na guerra de 1822–23, não na Conjuração"] },
-        { te: "REVOLTA DOS MALÊS (Salvador, 25 de janeiro de 1835): a maior revolta urbana de escravizados do Brasil. 'Malê' vem de imalê (muçulmano, em iorubá): africanos nagôs islamizados, muitos alfabetizados em árabe, organizaram o levante para a noite do fim do Ramadã. Denunciado horas antes, o confronto ocorreu nas ruas; derrotados, os participantes sofreram repressão severíssima — execuções, açoites, deportações para a África. Consequência: endurecimento das leis sobre africanos e impulso ao fim do tráfico.\nSABINADA (1837–1838): revolta regencial liderada pelo médico e jornalista Francisco Sabino. Proclamou a REPÚBLICA BAIANA — mas PROVISÓRIA: duraria apenas até D. Pedro II atingir a maioridade. Participaram classes médias urbanas e militares; não era movimento abolicionista nem separatista definitivo. Cercados em Salvador, os sabinos foram derrotados pelas tropas regenciais em março de 1838.\nCANUDOS (1896–1897): no sertão baiano, o beato Antônio Conselheiro reuniu milhares de sertanejos no arraial de Belo Monte (Canudos), comunidade religiosa e igualitária em meio à seca e ao abandono da República recém-proclamada. Visto como ameaça monarquista, o arraial resistiu a TRÊS expedições militares e só caiu na quarta (1897), com massacre — episódio narrado por Euclides da Cunha em 'Os Sertões' (1902).",
-          ex: "O trio comparado: Malês = escravizados muçulmanos, 1835, urbano, por liberdade. Sabinada = classes médias/militares, 1837–38, república PROVISÓRIA até a maioridade. Canudos = sertanejos religiosos, 1896–97, destruído na 4ª expedição. A FCC troca justamente esses atributos entre as alternativas.",
-          qu: ["Malês: 1835, africanos muçulmanos, maior revolta escrava urbana", "Sabinada: 1837–38, Sabino, república provisória até a maioridade de D. Pedro II", "Canudos: 1896–97, Conselheiro, Belo Monte, 4 expedições, 'Os Sertões'", "Malês e Sabinada são da REGENCIA; Canudos, da PRIMEIRA REPÚBLICA"],
-          pe: ["Sabinada NÃO era separatista definitiva nem abolicionista", "Malês não eram senhores nem soldados: eram africanos escravizados e libertos", "Canudos não era exército monarquista organizado — era comunidade sertaneja religiosa"] },
-        { te: "PRIMEIRA REPÚBLICA/República Velha (1889–1930): proclamada em 15 de novembro de 1889 pelo marechal Deodoro da Fonseca. Constituição de 1891: república federativa, presidencialismo, voto masculino (excluídos analfabetos, mulheres e praças). O poder real ficou com as oligarquias estaduais: POLÍTICA DOS GOVERNADORES (acordo de apoio mútuo entre presidente e governadores) e CORONELISMO (chefes locais que controlavam votos — voto de cabresto — em troca de favores), sustentados por fraudes eleitorais.\nEconomia do café (São Paulo) e política do café com leite (alternância SP–MG na presidência, com exceções). Conflitos: Canudos, Contestado, Revolta da Vacina (1904), Revolta da Chibata (1910) e, nos anos 1920, o TENENTISMO: jovens oficiais contra as oligarquias (Revolta dos 18 do Forte, 1922; Revoluções de 1924) e a COLUNA PRESTES (1925–1927), marcha de cerca de 25 mil km pelo interior, incluindo a Bahia, denunciando o coronelismo.\nA crise de 1929 (quebra da Bolsa de Nova York e colapso do café) e a quebra do café com leite (Washington Luís indicou outro paulista, Júlio Prestes) abriram caminho à Revolução de 1930.",
-          ex: "'A Coluna Prestes foi...' Resposta segura: marcha militar tenentista que percorreu o interior do Brasil (inclusive a Bahia) entre 1925 e 1927, pregando reformas políticas contra as oligarquias. Não foi ferrovia, não foi guerra externa, não foi movimento de fazendeiros.",
-          qu: ["1889 Proclamação · 1891 primeira Constituição republicana", "Coronelismo + Política dos Governadores = engrenagem oligárquica", "Tenentismo: 1922 (18 do Forte) · Coluna Prestes 1925–27", "Café com leite quebrado em 1930 → Revolução de 1930"],
-          pe: ["Voto na República Velha excluía analfabetos e mulheres — não era universal", "Coluna Prestes é dos anos 1920, não da Era Vargas", "Deodoro foi o primeiro presidente; a primeira eleição direta foi Prudente de Morais (1894)"] },
-        { te: "REVOLUÇÃO DE 1930: Getúlio Vargas, derrotado nas urnas, chegou ao poder pelo movimento armado da Aliança Liberal após o assassinato de João Pessoa. Era Vargas em fases: Governo Provisório (1930–34), Governo Constitucional (1934–37, com a Constituição de 1934 — voto feminino, voto secreto, Justiça Eleitoral) e ESTADO NOVO (1937–1945), ditadura aberta com a Constituição outorgada de 1937 (a 'Polaca'), censura (DIP), centralização e, ao mesmo tempo, legislação trabalhista consolidada na CLT (1943) e criação de empresas estatais. O Brasil lutou na 2ª Guerra com a FEB (1944–45); Vargas foi deposto em 1945.\nREPÚBLICA POPULISTA (1946–1964): Constituição de 1946, Dutra, retorno de Vargas eleito (1951–54, suicídio em 1954), JK e os '50 anos em 5' (Brasília, 1960), Jânio (renúncia em 1961) e Jango, deposto pelo GOLPE de 1964. REGIME MILITAR (1964–1985): Atos Institucionais, AI-5 (1968) como auge da repressão, censura, cassações; 'milagre econômico' (1968–73), endividamento e crise; abertura lenta (anistia 1979), Diretas Já (1984) e eleição indireta de Tancredo Neves (1985).\nNOVA REPÚBLICA: Constituição Cidadã de 1988; Collor, primeiro presidente eleito pelo voto direto após o regime (1989) e primeiro a sofrer impeachment (1992); Plano Real (1994) sob Itamar/FHC. Monte a linha de presidentes sem decorar todos: foque nos marcos que a FCC pergunta.",
-          ex: "CLT é de 1943 (Estado Novo), Constituição 'Polaca' é de 1937, voto feminino é de 1932/1934, AI-5 é de 1968, Constituição Cidadã é de 1988. Cinco datas que organizam meio século de questões.",
-          qu: ["1930 Revolução · 1937 Estado Novo/Polaca · 1943 CLT", "1946 Constituição democrática · 1960 Brasília (JK)", "1964 golpe · 1968 AI-5 · 1985 fim do regime · 1988 Constituição Cidadã", "1989: primeira eleição direta presidencial pós-regime (Collor)"],
-          pe: ["Tancredo foi eleito pelo Colégio Eleitoral (1985), não por voto direto", "Estado Novo NÃO extinguiu sindicatos: controlou-os e criou a CLT", "Vargas suicidou-se em 1954, no segundo governo — eleito, não no Estado Novo"] }
-      ],
-      geo: [
-        { te: "O relevo brasileiro é antigo e desgastado pela erosão: predominam PLANALTOS (superfícies elevadas e aplainadas, entre 200 m e mais de 1.000 m — ex.: Planalto Central, Borborema, serras do sudeste) e DEPRESSÕES (superfícies rebaixadas em torno dos planaltos — ex.: Depressão Sertaneja no interior do Nordeste). As PLANÍCIES (terrenos planos de sedimentação recente) ocupam a MENOR área: Amazônica, Pantanal e a costeira. Não há dobramentos modernos: o Brasil não tem cordilheiras jovens nem vulcões ativos, e os picos mais altos ficam abaixo de 3.000 m (Pico da Neblina, 2.995 m, na fronteira com a Venezuela).\nA classificação mais usada em prova é a de Jurandyr Ross: 28 unidades combinando planaltos, depressões e planícies, com base na estrutura geológica (escudos cristalinos antigos e bacias sedimentares). Escudos = rochas cristalinas, minerais metálicos e maior altitude; bacias sedimentares = petróleo, carvão e aquíferos (Guarani).\nNa Bahia: o Planalto da Chapada Diamantina domina o centro; a Depressão Sertaneja cobre o interior semiárido; a planície costeira estreita abriga o Recôncavo e o litoral.",
-          ex: "'Predominam planícies no Brasil' — FALSO. Predominam planaltos e depressões; planícies são minoritárias. E 'cadeias acima de 5.000 m' não existem aqui: os Andes ficam nos países vizinhos. Essas duas trocas eliminam 3 alternativas de uma vez.",
-          qu: ["Predominam planaltos + depressões · Planícies = menor área", "Sem dobramentos modernos: nada de cordilheira jovem nem vulcão ativo", "Escudo cristalino = minérios · Bacia sedimentar = petróleo/aquífero", "Pico da Neblina: maior altitude do país, menos de 3.000 m"],
-          pe: ["Serra não é cordilheira de dobramento moderno: são planaltos desgastados", "Depressão não é buraco: é superfície rebaixada entre planaltos", "Pantanal é PLANÍCIE (inundável), não planalto"] },
-        { te: "O CLIMA resulta de fatores (latitude, altitude, maritimidade/continentalidade, relevo) e elementos dinâmicos (massas de ar). Tipos no Brasil: EQUATORIAL (Amazônia: quente e chuvoso o ano todo), TROPICAL (Centro-Oeste e interior do Sudeste: verão chuvoso, inverno seco), TROPICAL DE ALTITUDE (serras do Sudeste: temperaturas amenizadas pela altitude), TROPICAL ATLÂNTICO (litoral do Nordeste/Sudeste: chuvas de inverno no litoral nordestino), SUBTROPICAL (Sul: chuvas regulares, geadas, as menores temperaturas) e SEMIÁRIDO (sertão nordestino e norte de Minas).\nO SEMIÁRIDO é o clima-chave da Bahia e da prova: altas temperaturas, chuvas ESCASSAS E IRREGULARES (concentradas em poucos meses, com grande variação entre anos), longas estiagens — a 'seca' é fenômeno climático e social (Polígono das Secas). Causas da aridez: a massa tropical atlântica perde umidade, o relevo (Borborema) barra ventos úmidos no agreste/sertão e a alta pressão subtropical inibe chuvas. Vegetação adaptada: CAATINGA.\nMassas de ar mais cobradas: mEc (equatorial continental, quente e úmida, 'rios voadores' da Amazônia), mTa (tropical atlântica), mPa (polar atlântica — friagens e geadas no Sul, chuvas frontais no litoral) e mTc (tropical continental, quente e seca, do Chaco).",
-          ex: "'Clima semiárido: baixas temperaturas e chuvas regulares' — duplamente falso. Semiárido é QUENTE e de chuvas escassas e irregulares. A irregularidade (não só a escassez) é a palavra que a FCC espera: há anos de chuva razoável e anos de seca severa.",
-          qu: ["Semiárido = quente + chuva escassa e irregular + caatinga", "Subtropical = só no Sul, com geadas", "mPa = massa polar: friagem, geada e chuva frontal", "Altitude amortece a temperatura: tropical de altitude nas serras"],
-          pe: ["Deserto é mais seco que semiárido — o sertão NÃO é deserto (chove, mas mal distribuído)", "Litoral da Bahia é tropical úmido, não semiárido: o semiárido é o interior", "Maritimidade AMENIZA a variação térmica; continentalidade acentua"] },
-        { te: "BIOMAS brasileiros: AMAZÔNIA (maior floresta tropical, clima equatorial), CERRADO (savana do Planalto Central, solos ácidos corrigidos para o agronegócio), CAATINGA (único bioma EXCLUSIVAMENTE brasileiro, vegetação xerófita do semiárido — perde folhas na seca, troncos retorcidos, cactos e bromélias), MATA ATLÂNTICA (litoral, o mais devastado historicamente, hotspot de biodiversidade), PANTANAL (maior planície inundável, no Centro-Oeste) e PAMPA (campos do sul do RS).\nPROBLEMAS AMBIENTAIS cobrados: desmatamento (Amazônia e Cerrado lideram), queimadas, grilagem, garimpo ilegal (mercúrio nos rios), arenização no Pampa, desertificação no semiárido, poluição hídrica urbana e mudanças climáticas (aumento de eventos extremos: secas, enchentes, ondas de calor). Gases de efeito estufa de origem humana: CO₂ (combustíveis fósseis e desmatamento) e metano (pecuária e resíduos) intensificam o efeito estufa natural.\nConservação: unidades de conservação, Código Florestal (APPs e Reserva Legal) e acordos internacionais (Paris, 2015) formam o repertório de respostas.",
-          ex: "'Único bioma exclusivamente brasileiro' = CAATINGA. Cerrado, Amazônia e Mata Atlântica avançam por países vizinhos. A FCC repete essa pergunta com roupagens diferentes há anos — é ponto gratuito para quem decora.",
-          qu: ["Caatinga = exclusivo do Brasil · Mata Atlântica = mais devastada", "Pantanal = planície inundável · Pampa = campos do Sul", "Desertificação ameaça o semiárido; arenização, o Pampa", "CO₂ e metano = principais gases do aquecimento antrópico"],
-          pe: ["Caatinga não é 'mata seca sem vida': é rica e endêmica, adaptada à seca", "Cerrado fica no Planalto Central (e no oeste baiano), não no litoral", "Efeito estufa natural é vital; o problema é a INTENSIFICAÇÃO humana"] },
-        { te: "O Brasil urbanizou-se depressa: de país rural em 1940 a mais de 85% de população urbana (Censo 2022). Causas: industrialização concentrada, mecanização do campo e busca por serviços — êxodo rural que inchou as metrópoles sem infraestrutura equivalente: favelização, déficit habitacional, mobilidade precária, saneamento incompleto e violência urbana são os problemas estruturais cobrados.\nConceitos: URBANIZAÇÃO (crescimento da parcela urbana), METRÓPOLE (cidade principal de uma rede), REGIÃO METROPOLITANA (municípios conurbados sob gestão integrada), CONURBAÇÃO (manchas urbanas que se fundem), HIERARQUIA URBANA (metrópoles globais/nacionais, regionais, centros sub-regionais) e GENTRIFICAÇÃO (valorização que expulsa moradores pobres de áreas centrais).\nA região mais urbanizada e populosa é o SUDESTE (São Paulo, a maior metrópole; Rio; Belo Horizonte). O Censo 2022 confirmou: crescimento populacional mais lento, fecundidade abaixo da reposição e ENVELHECIMENTO acelerado — menos crianças, mais idosos, com impacto em previdência, saúde e mercado de trabalho.",
-          ex: "'Região com maior grau de urbanização' = Sudeste. E 'tendência confirmada pelo Censo 2022' = envelhecimento + desaceleração do crescimento. As duas frases, juntas, resolvem a maioria das questões de população da FCC.",
-          qu: ["Brasil: +85% urbano (Censo 2022)", "Sudeste = mais populoso e urbanizado", "Censo 2022: envelhecimento + crescimento mais lento", "Conurbação = fusão física das manchas urbanas"],
-          pe: ["Urbanização não é sinônimo de boas condições: houve crescimento sem infraestrutura", "Região metropolitana é recorte institucional; conurbação é o fenômeno físico", "A população ainda cresce — o que caiu foi o RITMO, e a estrutura envelheceu"] },
-        { te: "MATRIZ ENERGÉTICA (todas as fontes consumidas no país, incluindo combustíveis de transporte e indústria) × MATRIZ ELÉTRICA (só a geração de eletricidade): a distinção mais cobrada de Geografia. Na ENERGÉTICA total, lidera o PETRÓLEO E DERIVADOS (transporte rodoviário). Na ELÉTRICA, lidera a HIDRÁULICA (grandes usinas: Itaipu, Belo Monte, Tucuruí; na Bahia, o complexo de Paulo Afonso e Sobradinho no São Francisco), seguida por eólica e solar em forte expansão, biomassa, gás natural e nuclear (Angra).\nEÓLICA: o Nordeste lidera; a BAHIA está entre os maiores produtores, com parques no interior (Caetité, Guanambi, Sento Sé, Campo Formoso) graças a ventos fortes e CONSTANTES. SOLAR: o sertão nordestino tem das maiores irradiações do país; cresce a geração centralizada e a distribuída (telhados).\nVantagens/limites: hidrelétrica é renovável e barata, mas depende de chuvas e alaga áreas; eólica e solar são intermitentes (variam com vento e sol) e pedem complementação; termelétricas a gás entram como reserva. Pré-sal: petróleo em águas ultraprofundas, camada de sal — bacia de Santos lidera a produção nacional.",
-          ex: "Pegadinha-mãe: 'Na matriz energética brasileira, a maior fonte é a hidráulica.' FALSO — hidráulica lidera a matriz ELÉTRICA. Na energética total, quem lidera é o petróleo e derivados. Leia o enunciado palavra por palavra.",
-          qu: ["Energética total: petróleo lidera · Elétrica: hidráulica lidera", "Bahia: destaque nacional em EÓLICA (ventos constantes do interior)", "São Francisco na Bahia: Sobradinho e Paulo Afonso geram energia", "Pré-sal: águas ultraprofundas sob camada de sal"],
-          pe: ["Renovável ≠ sem impacto: hidrelétrica alaga e desloca populações", "Eólica baiana é do INTERIOR, não do litoral", "Solar e eólica são intermitentes — não 'funcionam o tempo todo'"] },
-        { te: "ASPECTOS FÍSICOS DA BAHIA: maior estado do Nordeste, com litoral extenso (Baía de Todos-os-Santos, a maior do país), planalto central (CHAPADA DIAMANTINA, de onde nascem rios importantes) e sertão semiárido a oeste e norte. Rios: o SÃO FRANCISCO nasce na Serra da Canastra (MG), atravessa o norte/oeste baiano (com as represas de Sobradinho e o cânion de Paulo Afonso) e deságua entre Alagoas e Sergipe — é rio PERENE, eixo de irrigação (Juazeiro/Petrolina, fruticultura) e de energia. O PARAGUAÇU é o maior rio GENUINAMENTE baiano: nasce na Chapada e deságua na Baía de Todos-os-Santos, abastecendo Salvador (barragem de Pedra do Cavalo). Outros: Contas, Pardo, Jequitinhonha (nasce em MG), Grande (afluente do São Francisco no oeste).\nA CHAPADA DIAMANTINA viveu o ciclo do diamante e do ouro no século XIX (garimpos em Lençóis, Mucugê, Andaraí); hoje é ecoturismo, com o Parque Nacional (criado em 1985) — grutas, cachoeiras e o Morro do Pai Inácio.\nClimas baianos: tropical úmido no litoral, tropical no centro e semiárido no sertão — três faixas que organizam vegetação (mata atlântica, cerrado a oeste, caatinga no interior) e economia.",
-          ex: "'Maior rio genuinamente baiano' = Paraguaçu. O São Francisco é maior, mas nasce em Minas. E 'Chapada Diamantina' se associa a diamantes/garimpo no século XIX — hoje, a turismo ecológico. Dois pares que a FCC repete.",
-          qu: ["Paraguaçu: maior rio 100% baiano, deságua na Baía de Todos-os-Santos", "São Francisco: nasce em MG, perene, Sobradinho/Paulo Afonso", "Chapada: diamantes no séc. XIX → ecoturismo hoje", "Bahia: litoral úmido
+      atual: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Atualidades se constrói em camadas: primeiro os conceitos permanentes (globalização, multiculturalidade, migrações, transição energética, era digital), depois os fatos estruturantes dos últimos anos (Pix e digitalização dos pagamentos, expansão da inteligência artificial, Operação Acolhida, Acordo de Paris e COPs, envelhecimento populacional confirmado pelo Censo 2022) e, por fim, a revisão mensal das notícias recentes do Brasil, da Bahia e do mundo.\nNÍVEL DE PROVA. A FCC transforma manchete em conceito: não pergunta 'em que dia', pergunta causas, efeitos e relações. Para cada notícia importante, responda em voz alta: o que aconteceu, por que aconteceu, quem é afetado e que conceito do edital isso ilustra. Mantenha um caderno de atualidades com uma página por eixo (economia, política, sociedade, meio ambiente

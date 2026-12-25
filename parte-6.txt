@@ -1,4 +1,94 @@
-isa ser espontânea/motivada por remorso — basta não ser coagida).\nARREPENDIMENTO POSTERIOR (art. 16): nos crimes cometidos SEM violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa ATÉ O RECEBIMENTO DA DENÚNCIA ou da queixa, por ato voluntário do agente, a pena é reduzida de 1 A 2/3. Requisitos cumulativos: crime sem violência/grave ameaça, reparação integral, prazo (recebimento — não oferecimento) e voluntariedade. É causa de diminuição, não exclui o crime.\nCRIME IMPOSSÍVEL (art. 17): não se pune a tentativa quando, por ineficácia ABSOLUTA do meio ou absoluta impropriedade do objeto, é impossível consumar-se o crime (ex.: tentar matar com água achando ser veneno inócuo; atirar em cadáver). Se a ineficácia é apenas RELATIVA (arma que falhou, dose insuficiente), há tentativa punível.",
+aldade entre os Estados, defesa da paz, solução pacífica dos conflitos, repúdio ao terrorismo e ao racismo, cooperação e concessão de asilo político. Parágrafo único: integração com a América Latina. Não confunda os três artigos: fundamentos (o que o Brasil É), objetivos (o que ele BUSCA) e princípios internacionais (como ele se RELACIONA).",
+          ex: "Questão: 'É objetivo fundamental erradicar as desigualdades sociais e regionais.' ERRADA. O texto é 'erradicar a pobreza e a marginalização e reduzir as desigualdades'. A banca conta com a leitura apressada — leia o inciso até o fim.",
+          qu: ["Fundamentos (art. 1º): soberania, cidadania, dignidade, trabalho/livre iniciativa, pluralismo", "Objetivos (art. 3º): sociedade livre/justa/solidária; desenvolvimento; erradicar pobreza e REDUZIR desigualdades; bem de todos sem preconceito", "Art. 4º: não intervenção, defesa da paz, repúdio ao racismo e ao terrorismo, asilo político", "Federação brasileira inclui os MUNICÍPIOS como entes federativos"],
+          pe: ["'Erradicar as desigualdades' = pegadinha nº 1 da matéria", "Pluralismo político (fundamento) × pluripartidarismo (consequência)", "Asilo político está no art. 4º; refúgio tem lei própria — a FCC mistura os artigos"] },
+        { te: "O ART. 5º é o coração da prova: todos são iguais perante a lei, com inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade. Incisos-âncora: II (ninguém é obrigado a fazer ou deixar de fazer algo senão em virtude de lei); III (ninguém será submetido a tortura nem a tratamento desumano ou degradante); IV (livre manifestação do pensamento, vedado o anonimato); V (direito de resposta e indenização); VI (liberdade de consciência, crença e culto); X (intimidade, vida privada, honra e imagem invioláveis).\nXI — CASA INVIOLÁVEL: ninguém nela pode penetrar sem consentimento do morador, SALVO em caso de flagrante delito ou desastre, ou para prestar socorro, ou, DURANTE O DIA, por determinação judicial. As quatro exceções e o 'durante o dia' caem literalmente. XIII (livre exercício de profissão, atendidas as qualificações legais); XV (livre locomoção em tempo de paz); XVI (reunião pacífica, sem armas, em locais abertos, com aviso prévio — não se exige autorização).\nPenais e processuais: XXXIX (não há crime sem lei anterior — anterioridade); XL (a lei penal não retroage, salvo para beneficiar o réu); XLII (RACISMO: inafiançável e IMPRESCRITÍVEL, reclusão); XLIII (tortura, tráfico, terrorismo e hediondos: inafiançáveis e insuscetíveis de GRAÇA ou ANISTIA); XLIV (ação de grupos armados contra a ordem constitucional: inafiançável e imprescritível); XLVII (não haverá penas de morte — salvo guerra declarada —, perpétuas, de trabalhos forçados, de banimento ou cruéis); XLIX (integridade física e moral do preso); LVIII (o civilmente identificado não será submetido a identificação criminal, salvo exceções legais).\nRemédios constitucionais: LXVIII habeas corpus (liberdade de locomoção); LXIX mandado de segurança (direito líquido e certo não amparado por HC/HD); LXX mandado de injunção (falta de norma regulamentadora); LXXI habeas data (conhecer/retificar dados pessoais); LXXII (HC e HD gratuitos); LXXIII ação popular (gratuita, salvo má-fé). LXVII — PRISÃO CIVIL: só por dívida de alimentos (inadimplemento voluntário e inescusável) e do depositário infiel.",
+          ex: "'A casa é asilo inviolável; nela se pode entrar à noite, sem consentimento, por ordem judicial.' ERRADA: ordem judicial só autoriza durante o DIA. À noite, sem consentimento, só flagrante, desastre ou socorro. É o inciso XI cobrado palavra por palavra.",
+          qu: ["XI: exceções = flagrante, desastre, socorro, ou de DIA por ordem judicial", "XLII racismo: inafiançável + imprescritível · XLIII tortura/tráfico/terrorismo/hediondos: inafiançáveis, sem graça/anistia", "LXVII prisão civil: alimentos e depositário infiel — só esses dois", "HC locomoção · HD dados · MS direito líquido e certo · MI falta de norma"],
+          pe: ["Racismo é IMPRESCRITÍVEL; hediondos NÃO são (só inafiançáveis)", "Reunião exige AVISO prévio, não autorização", "Pena de morte: proibida, SALVO em guerra declarada (art. 5º, XLVII, 'a')"] },
+        { te: "ART. 6º — DIREITOS SOCIAIS: educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados. A FCC troca itens da lista (inclui 'propriedade', que é direito individual, ou exclui 'transporte' e 'alimentação', incluídos por emendas). ART. 7º — direitos dos trabalhadores urbanos e rurais: relação de emprego protegida, seguro-desemprego, FGTS, salário mínimo nacionalmente unificado, piso proporcional, 13º, jornada de 8h/44h, repouso semanal remunerado (preferencialmente aos domingos), férias com +1/3, licença-maternidade de 120 dias, aviso prévio proporcional (mínimo 30 dias) e aposentadoria.\nNACIONALIDADE (arts. 12 e 13): brasileiros NATOS (jus soli — nascidos no Brasil, ainda que de pais estrangeiros, desde que não estejam a serviço de seu país; jus sanguinis — nascidos no estrangeiro de pai ou mãe brasileira a serviço do Brasil, ou registrados em repartição brasileira, ou que venham residir e optem após a maioridade) e NATURALIZADOS (originários de países de língua portuguesa com 1 ano de residência e idoneidade; demais estrangeiros com 15 anos ininterruptos e sem condenação, ou nas hipóteses legais). Cargos privativos de nato: Presidente e Vice, presidentes da Câmara e do Senado, ministro do STF, carreira diplomática, oficial das Forças Armadas e Ministro da Defesa. Perda da nacionalidade: cancelamento da naturalização por sentença ou aquisição voluntária de outra (com exceções).\nSímbolos da República: bandeira, hino, armas e selo (art. 13). Língua oficial: português.",
+          ex: "'Filho de brasileiros nascido no exterior, registrado em consulado brasileiro' = brasileiro NATO (art. 12, I, 'c'). Não é naturalizado: o registro em repartição competente equipara ao nascimento no Brasil. A FCC adora esse caso.",
+          qu: ["Art. 6º inclui alimentação e transporte; NÃO inclui propriedade", "13º, férias +1/3, licença-maternidade 120 dias, jornada 8h/44h", "Nato: jus soli com exceção + registro consular/optação", "Privativos de nato: Presidente, presidentes das Casas, STF, diplomata, oficial das FA, Min. Defesa"],
+          pe: ["Filho de estrangeiros a serviço do país deles, nascido no Brasil, NÃO é nato", "Naturalização de português: 1 ano; regra geral dos demais: 15 anos", "Perda da nacionalidade não é automática por casar com estrangeiro"] },
+        { te: "ORGANIZAÇÃO DO ESTADO (arts. 18 a 36): entes federativos autônomos — União, Estados, DF e Municípios (todos com autonomia política, administrativa e financeira; nenhum é soberano, soberania é da República). Territórios não são entes (pertencem à União). Criação de Estados exige plebiscito e lei complementar; de Municípios, lei estadual e plebiscito.\nCOMPETÊNCIAS: da União, privativas legislativas (art. 22 — direito civil, penal, processual, comercial, eleitoral, trabalho etc.) e administrativas/materiais (art. 21 — relações internacionais, defesa, moeda, correios, telecomunicações). CONCORRENTE (art. 24): União edita normas GERAIS; Estados, normas específicas; inexistindo lei federal, os Estados exercem competência plena; lei federal posterior suspende a eficácia da estadual no que lhe for contrário. Competência COMUM/material (art. 23): todos cuidam de saúde, meio ambiente, patrimônio, combate à pobreza. Municípios (art. 30): assuntos de interesse local e suplementação.\nIntervenção federal nos Estados (art. 34) e estadual nos Municípios (art. 35) é EXCEÇÃO à autonomia, em hipóteses taxativas. DF: rege-se por lei orgânica, acumula competências estaduais e municipais, não se divide em municípios.",
+          ex: "Questão: 'Legislar sobre direito penal é competência...' → privativa da União (art. 22, I). 'Proteger o meio ambiente' → competência comum (art. 23). 'Direito tributário' → concorrente (art. 24). Classificar o tema no artigo certo é 90% dessas questões.",
+          qu: ["Art. 21 = material da União · 22 = legislativa privativa · 23 = comum · 24 = concorrente", "Concorrente: União = normas gerais; Estado suplementa", "Município: interesse local (art. 30)", "Intervenção é exceção taxativa à autonomia"],
+          pe: ["Município É ente federativo no Brasil (peculiaridade brasileira)", "Competência privativa (art. 22) pode ser delegada por lei complementar; a do art. 21, não", "DF não se divide em municípios e acumula competências"] },
+        { te: "ART. 37 — ADMINISTRAÇÃO PÚBLICA: princípios expressos LIMPE: Legalidade (o administrador só faz o que a lei autoriza), Impessoalidade (finalidade pública, sem promoção pessoal), Moralidade (ética e probidade), Publicidade (transparência; sigilo só quando imprescindível) e Eficiência (incluída pela EC 19/1998). Concurso público: regra para cargos e empregos, com validade de ATÉ 2 ANOS, prorrogável UMA vez por igual período (art. 37, III); durante a validade, aprovados têm prioridade e é vedada nova seleção para as mesmas vagas sem convocar os anteriores (IV). Exceções: cargos em comissão (livre nomeação) e contratações temporárias por excepcional interesse público.\nAcumulação de cargos: vedada, EXCETO (com compatibilidade de horários): dois cargos de professor; professor + técnico/científico; dois cargos privativos de profissionais de saúde com profissões regulamentadas (art. 37, XVI). Remuneração: teto = subsídio dos ministros do STF (regra geral); vedada a vinculação/equiparação; irredutibilidade com exceções. Nepotismo é vedado pela Súmula Vinculante 13 (nomeação de parentes até 3º grau).\nResponsabilidade: o Estado responde objetivamente pelos danos de seus agentes (art. 37, § 6º), com regresso contra o agente em caso de dolo ou culpa. Agentes públicos: regras de aposentadoria, estabilidade após 3 anos (art. 41) para cargos efetivos, com avaliação de desempenho.",
+          ex: "'Concurso válido por 2 anos, prorrogado por mais 2' — é o teto constitucional: até 2 + uma prorrogação igual. Alternativa com 'prorrogável por até duas vezes' ou 'validade de 3 anos' está errada. E 'dois cargos de saúde acumuláveis' exige profissão regulamentada + horários compatíveis.",
+          qu: ["LIMPE: legalidade, impessoalidade, moralidade, publicidade, eficiência", "Concurso: até 2 anos + 1 prorrogação igual", "Acumulação: 2× professor; professor + técnico; 2× saúde regulamentada", "Estado responde objetivamente (§ 6º); regresso exige dolo ou culpa do agente"],
+          pe: ["Eficiência entrou pela EC 19/1998 — os outros quatro são de 1988", "Cargo em comissão NÃO exige concurso; cargo efetivo, sim", "Estabilidade (art. 41) é do servidor de cargo EFETIVO após 3 anos — não é do comissionado"] },
+        { te: "ART. 42 — MILITARES DOS ESTADOS: os membros das Polícias Militares e dos Corpos de Bombeiros Militares, instituições organizadas com base na HIERARQUIA e na DISCIPLINA, são militares dos Estados, do DF e dos Territórios. Aplica-se-lhes o art. 14, § 8º (militar alistável é elegível, com regras de afastamento), o art. 40, § 9º (contagem de tempo) e o art. 142, §§ 2º e 3º no que couber (vedação de sindicalização e greve, filiação partidária restrita ao militar da ativa, entre outros).\nA lei estadual específica disporá sobre ingresso, limites de idade, estabilidade e transferência para a inatividade (na Bahia, o Estatuto é a Lei 7.990/2001). Patentes: conferidas pelo governador; a perda do posto e da patente do oficial só por decisão de tribunal competente; o praça com mais de 10 anos só perde a graduação por decisão judicial em processo específico, conforme a lei estadual.\nContexto: PMs e CBMs são forças auxiliares e RESERVA do Exército (art. 144, § 6º) e subordinam-se aos governadores. A remuneração é por subsídio, na forma do art. 39, § 4º, aplicado pelo art. 42.",
+          ex: "A dupla base da PM está em dois artigos: art. 42 (são militares estaduais, hierarquia e disciplina) e art. 144, § 6º (forças auxiliares e reserva do Exército, subordinadas ao governador). Questões que trocam 'reserva da Marinha' ou 'subordinadas ao Presidente' estão erradas.",
+          qu: ["Art. 42: PM/CBM = militares dos Estados, hierarquia e disciplina", "Vedados greve e sindicalização ao militar (art. 142, § 3º, VIII)", "Perda de posto do oficial: só por decisão de tribunal competente", "Lei estadual específica regula ingresso e inatividade (BA: Lei 7.990/2001)"],
+          pe: ["PM não é força armada: FA são Marinha, Exército e Aeronáutica (art. 142)", "Militar estadual não se subordina ao Presidente da República, e sim ao governador", "Habeas corpus não cabe contra punição disciplinar militar (art. 142, § 2º)"] },
+        { te: "ART. 144 — SEGURANÇA PÚBLICA: dever do Estado, direito e responsabilidade de todos, exercida para preservação da ordem pública e da incolumidade das pessoas e do patrimônio, pelos órgãos do caput: I polícia federal; II polícia rodoviária federal; III polícia ferroviária federal; IV polícias civis; V polícias militares e corpos de bombeiros militares; VI polícias penais federal, estaduais e distrital (EC 104/2019). Decore o rol FECHADO: guarda municipal NÃO está no caput — está no § 8º.\nFunções: PF (§ 1º) — crimes contra a ordem política e social, infrações com repercussão interestadual/internacional, tráfico de drogas, contrabando e descaminho, polícia marítima/aeroportuária/de fronteiras, e funções de polícia judiciária da União. PRF (§ 2º): patrulhamento ostensivo das rodovias federais. PFF (§ 3º): ferrovias federais. POLÍCIAS CIVIS (§ 4º): polícia judiciária e apuração de infrações penais, EXCETO as militares (e as da competência da União), dirigidas por delegados de carreira. PMs e CBMs (§ 5º): às PMs, a POLÍCIA OSTENSIVA e a PRESERVAÇÃO DA ORDEM PÚBLICA; aos CBMs, a defesa civil. § 6º: PM/CBM são forças auxiliares e reserva do Exército, subordinadas aos governadores. § 7º: lei disciplina organização e garantias das polícias. § 8º: municípios podem constituir GUARDAS MUNICIPAIS para proteção de bens, serviços e instalações municipais. Polícias penais (§ 5º-A, EC 104/2019): segurança dos estabelecimentos penais.\nA FCC cobra o § 5º e o rol do caput nas três últimas provas: quem faz o quê é a pergunta.",
+          ex: "'Às polícias militares cabem a polícia ostensiva e a preservação da ordem pública' — art. 144, § 5º, literal. Se a alternativa atribuir à PM a 'apuração de infrações penais' (função da Polícia Civil, § 4º) ou à Civil o 'patrulhamento ostensivo', trocou as funções: errada.",
+          qu: ["Caput: PF, PRF, PFF, Civis, PMs/CBMs, Penais — rol taxativo", "§ 5º: PM = ostensiva + ordem pública · CBM = defesa civil", "§ 4º: Civil = judiciária/apuração, exceto crimes militares", "§ 8º: guarda municipal protege bens/serviços/instalações do município"],
+          pe: ["Guarda municipal NÃO integra o rol do caput do art. 144", "Polícia Penal entrou pela EC 104/2019 — apostila antiga não a traz", "PRF faz patrulhamento OSTENSIVO de rodovias; PF é judiciária da União"] },
+        { te: "A CONSTITUIÇÃO DO ESTADO DA BAHIA (1989) segue a estrutura da Federal e é cobrada nos capítulos de princípios, direitos, servidores militares e segurança pública. Pontos de estudo: fundamentos e objetivos estaduais espelhando os arts. 1º e 3º federais; reprodução dos direitos e garantias fundamentais; organização dos Poderes estaduais (Governador, Assembleia Legislativa, Tribunal de Justiça, Ministério Público estadual, Defensoria Pública e Tribunal de Contas do Estado).\nSegurança pública estadual: a Polícia Militar e o Corpo de Bombeiros Militar como instituições militares estaduais, a Polícia Civil dirigida por delegados, e a previsão da Polícia Penal estadual. Servidores militares: direitos, deveres e regime próprios, remetendo ao Estatuto (Lei 7.990/2001).\nEstratégia: a incidência é menor que a da CF — faça uma leitura ativa completa dos capítulos indicados no edital, grifando o que DIFERE ou ESPECIFICA o texto federal (composição de órgãos, competências estaduais, símbolos e datas do estado). É leitura de uma tarde com retorno garantido nas questões regionais.",
+          ex: "Como a FCC cobra: menos literalidade e mais correspondência — 'segundo a Constituição da Bahia, a segurança pública é exercida por...' com os órgãos estaduais. Quem leu os capítulos uma vez, com atenção às especificidades baianas, resolve sem chute.",
+          qu: ["CE/BA é de 1989, espelhando a CF/88", "Foco do edital: princípios, direitos, servidores militares e segurança pública estadual", "Grife o que a CE especifica além da CF (órgãos e competências estaduais)", "Estatuto dos PMs (Lei 7.990/2001) complementa a CE no regime militar"],
+          pe: ["Não confunda competências da CE com as da CF: a questão diz QUAL constituição", "A CE não pode contrariar a CF (simetria federativa)", "Tema de baixa incidência: leitura única e grifada basta — invista o grosso do tempo no art. 5º e no 144 da CF"] }
+      ],
+      dh: [
+        { te: "A DECLARAÇÃO UNIVERSAL DOS DIREITOS HUMANOS (DUDH) foi adotada pela Assembleia Geral da ONU em 10 de dezembro de 1948, em Paris, como reação às barbáries da 2ª Guerra. Tem 30 ARTIGOS e natureza de DECLARAÇÃO (resolução) — não é tratado, mas é a matriz de todos os pactos posteriores e parâmetro interpretativo universal.\nEstrutura: arts. 1º e 2º (fundamentos: liberdade, igualdade, não discriminação); arts. 3º a 21 (direitos civis e políticos); arts. 22 a 27 (direitos econômicos, sociais e culturais); arts. 28 a 30 (ordem internacional, deveres e vedação de interpretação destrutiva). Artigos-âncora: 1º ('Todos os seres humanos nascem livres e iguais em dignidade e direitos'); 2º (direitos sem distinção de raça, cor, sexo, idioma, religião, opinião, origem, riqueza); 3º (vida, liberdade e segurança pessoal); 4º (proibição da escravidão e do tráfico de escravos); 5º (ninguém será submetido a tortura nem a penas ou tratamentos cruéis, desumanos ou degradantes); 6º (personalidade jurídica); 7º (igualdade perante a lei); 9º (ninguém será arbitrariamente preso, detido ou exilado); 11 (presunção de inocência); 13 (livre circulação e residência; direito de sair e regressar ao país); 14 (asilo em caso de perseguição); 18 (liberdade de pensamento, consciência e religião); 19 (liberdade de opinião e expressão); 21 (participação no governo e eleições periódicas); 23 (trabalho e livre escolha de emprego); 25 (padrão de vida adequado: saúde, alimentação, moradia); 26 (educação — elementar gratuita e obrigatória).\nA FCC cobra os artigos iniciais e os de liberdade com literalidade: decore os arts. 1º, 3º, 5º, 9º e 26 com o texto.",
+          ex: "'Ninguém será submetido a tortura nem a penas ou tratamentos cruéis, desumanos ou degradantes' — DUDH, art. 5º. Se a questão atribuir a frase ao art. 3º (vida/liberdade/segurança) ou à Convenção Americana, a troca é do artigo/documento: confira os dois.",
+          qu: ["DUDH: ONU, Paris, 10/12/1948, 30 artigos, declaração (não é tratado)", "Art. 1º livres e iguais · Art. 3º vida/liberdade/segurança · Art. 5º tortura proibida", "Art. 26: educação elementar gratuita e obrigatória", "Arts. 3º–21 civis/políticos · 22–27 econômicos/sociais/culturais"],
+          pe: ["DUDH não é tratado internacional: é declaração da Assembleia Geral", "Escravidão proibida é o art. 4º; tortura, o art. 5º — a banca os aproxima", "Presunção de inocência na DUDH é o art. 11, não o art. 7º"] },
+        { te: "A CONVENÇÃO AMERICANA DE DIREITOS HUMANOS (1969), o PACTO DE SÃO JOSÉ DA COSTA RICA, é o principal tratado do sistema interamericano. O edital cobra os arts. 1º a 32 (direitos civis e políticos e deveres). Art. 1º: obrigação de RESPEITAR e GARANTIR os direitos, sem discriminação. Art. 2º: dever de adotar disposições de direito interno. Art. 3º: personalidade jurídica. Art. 4º — VIDA: protegida pela lei e, EM GERAL, DESDE O MOMENTO DA CONCEPÇÃO; pena de morte restrita (não se restabelece onde abolida, não se aplica a menores de 18 nem maiores de 70, nem a crimes políticos). Art. 5º — INTEGRIDADE PESSOAL: física, psíquica e moral; proibição de tortura e penas cruéis; privação de liberdade com respeito à dignidade e separação entre processados e condenados.\nArt. 6º: proibição de escravidão e trabalho forçado (com exceções: serviço militar, obrigações cívicas, trabalho de condenados). Art. 7º: liberdade e segurança pessoais — ninguém preso por dívidas (salvo alimentos). Art. 8º: GARANTIAS JUDICIAIS (juiz natural, presunção de inocência, ampla defesa, recurso, não autoincriminação, julgamento em prazo razoável). Art. 11: honra e vida privada. Art. 12: consciência e religião. Art. 13: pensamento e expressão (proibida censura prévia, com responsabilidades ulteriores). Art. 15: reunião pacífica. Art. 16: associação. Art. 22: CIRCULAÇÃO E RESIDÊNCIA (livre circulação, direito de sair, proibição de expulsão de nacional e de expulsão coletiva de estrangeiros). Art. 24: igualdade perante a lei. Art. 25: proteção judicial (recurso simples e rápido). Art. 27: suspensão de garantias em situações excepcionais — com direitos inderrogáveis (vida, integridade, personalidade jurídica, entre outros). Art. 32: correlação entre deveres e direitos.\nBrasil: ratificou em 1992 e aceitou a jurisdição obrigatória da Corte Interamericana em 1998.",
+          ex: "'O direito à vida é protegido, em geral, desde a concepção' — Convenção Americana, art. 4º, item 1. O 'em geral' é parte do texto e a banca o suprime ou desloca para testar a leitura literal. E a sede da Corte é São José — daí o nome do Pacto.",
+          qu: ["Pacto de São José: 1969 · Brasil ratificou em 1992 · Corte aceita em 1998", "Art. 4º vida desde a concepção (em geral) · Art. 5º integridade/tortura", "Art. 8º garantias judiciais · Art. 22 circulação e residência", "Art. 7º: não há prisão por dívida (salvo alimentos)"],
+          pe: ["Pena de morte na Convenção é RESTRITA, não abolida por completo", "Art. 27 permite suspender garantias, mas há direitos inderrogáveis", "Comissão fica em Washington; a CORTE, em São José da Costa Rica"] },
+        { te: "O PACTO INTERNACIONAL DOS DIREITOS ECONÔMICOS, SOCIAIS E CULTURAIS (PIDESC, ONU, 1966; Brasil: Decreto 591/1992) é cobrado nos arts. 1º a 15. Art. 1º: AUTODETERMINAÇÃO dos povos (comum ao PIDCP). Arts. 2º a 5º: realização progressiva conforme o máximo de recursos disponíveis, sem discriminação, com igualdade entre homens e mulheres. Art. 6º: direito ao TRABALHO livremente escolhido ou aceito. Art. 7º: condições justas e favoráveis — remuneração equitativa, salário igual por trabalho igual, segurança e higiene, descanso e limitação razoável da jornada. Art. 8º: direitos SINDICAIS, incluída a greve (conforme as leis de cada país). Art. 9º: SEGURIDADE SOCIAL. Art. 10: proteção à FAMÍLIA, à maternidade (licença remunerada) e às crianças (contra exploração econômica). Art. 11: nível de vida ADEQUADO — alimentação, vestimenta e moradia, e melhoria contínua; direito de estar protegido contra a fome. Art. 12: SAÚDE física e mental no mais alto nível possível. Art. 13: EDUCAÇÃO — primária OBRIGATÓRIA E GRATUITA para todos; secundária generalizada e progressivamente gratuita; superior acessível e progressivamente gratuita; liberdade de escolha dos pais. Art. 15: vida CULTURAL, progresso científico e proteção aos autores.\nContraste que a prova explora: direitos civis e políticos (PIDCP/Convenção) são de aplicação imediata; os do PIDESC são de realização PROGRESSIVA — sem que isso signifique 'direitos de segunda categoria': são indivisíveis e interdependentes (Declaração de Viena, 1993).",
+          ex: "'Ensino primário obrigatório e gratuito' aparece no PIDESC (art. 13) E na DUDH (art. 26). A questão se resolve pelo documento citado no enunciado — leia o cabeçalho antes das alternativas. Progressividade é a palavra-senha do PIDESC.",
+          qu: ["PIDESC: ONU 1966 · Decreto 591/1992 · arts. 1º–15 no edital", "Art. 6º trabalho · 9º seguridade · 11 nível de vida/moradia · 12 saúde · 13 educação", "Realização PROGRESSIVA (máximo de recursos disponíveis)", "Art. 1º autodeterminação é comum aos dois Pactos de 1966"],
+          pe: ["PIDESC ≠ PIDCP: econômico-sociais × civis-políticos — a banca troca as siglas", "Progressivo não significa opcional: há obrigações imediatas (não discriminar)", "Greve está no art. 8º do PIDESC (e na CF, art. 9º)"] },
+        { te: "A DECLARAÇÃO E PLATAFORMA DE AÇÃO DE PEQUIM (1995) resultou da QUARTA CONFERÊNCIA MUNDIAL SOBRE AS MULHERES (Pequim, China), sob o lema IGUALDADE, DESENVOLVIMENTO E PAZ. É documento político (não é tratado com artigos numerados como os pactos): estabelece objetivos estratégicos em 12 ÁREAS CRÍTICAS de preocupação, entre elas: pobreza feminina; educação e capacitação; saúde; violência contra a mulher; conflitos armados; economia (desigualdade no trabalho); poder e tomada de decisão; mecanismos institucionais; direitos humanos das mulheres; mídia; meio ambiente; e a menina (criança do sexo feminino).\nCompromissos centrais: eliminar a violência e a discriminação, garantir acesso igual à educação e à saúde, participação política e econômica paritária e incorporar a perspectiva de gênero (gender mainstreaming) às políticas públicas. Revisões periódicas: Pequim+5, +10... +30 avaliam avanços.\nNo edital, Pequim conversa com a CEDAW (tratado de 1979 sobre discriminação contra a mulher, cobrado em Igualdade Racial e de Gênero) — não confunda: CEDAW é CONVENÇÃO vinculante; Pequim é DECLARAÇÃO/Plataforma política de 1995.",
+          ex: "Questão típica: 'A Quarta Conferência Mundial sobre as Mulheres, que produziu a Declaração de Pequim, realizou-se em...' → 1995, Pequim. E 'igualdade, desenvolvimento e paz' é o tripé-lema da conferência — alternativa com outro tripé está errada.",
+          qu: ["Pequim 1995: 4ª Conferência Mundial sobre as Mulheres", "Lema: igualdade, desenvolvimento e paz", "12 áreas críticas: da pobreza à violência e à participação política", "Pequim = declaração/plataforma · CEDAW (1979) = convenção vinculante"],
+          pe: ["Pequim não é tratado com força de lei interna como a CEDAW", "A conferência é SOBRE AS MULHERES — não é conferência ambiental (essa é a Rio-92)", "Violência contra a mulher é uma das áreas críticas centrais"] },
+        { te: "O SISTEMA INTERAMERICANO (no âmbito da OEA) tem dois órgãos de proteção: a COMISSÃO Interamericana de Direitos Humanos (sede em WASHINGTON, EUA) — recebe petições individuais, analisa, busca solução amistosa e pode encaminhar o caso — e a CORTE Interamericana (sede em SÃO JOSÉ, Costa Rica) — tribunal que julga os Estados que aceitaram sua jurisdição contenciosa, com sentenças obrigatórias e indenizações. O Brasil aceitou a jurisdição da Corte em 1998.\nFluxo do caso: petição à Comissão → admissibilidade (exige, em regra, o ESGOTAMENTO dos recursos internos, com exceções) → mérito/solução amistosa → se não resolver, a Comissão (ou um Estado) submete à Corte → sentença. Medidas cautelares (Comissão) e provisórias (Corte) protegem em situações urgentes.\nSistema GLOBAL (ONU): comitês de tratados (como o Comitê de Direitos Humanos do PIDCP), o Alto Comissariado e a Corte Internacional de Justiça (Haia) — que julga controvérsias entre ESTADOS, não petições de indivíduos. A FCC mistura sedes e funções: fixe o mapa — Comissão/Washington, Corte IDH/São José, CIJ/Haia, TPI (crimes individuais, Haia, Estatuto de Roma).",
+          ex: "'Indivíduo apresenta petição por violação de direitos humanos no sistema interamericano' → o destino é a COMISSÃO (Washington). Só depois, sem solução, o caso pode chegar à Corte (São José). Quem marca 'Corte de Haia' confundiu os sistemas.",
+          qu: ["Comissão IDH: Washington, recebe petições · Corte IDH: São José, julga Estados", "Brasil aceitou a Corte IDH em 1998", "Regra: esgotar recursos internos antes da petição", "CIJ (Haia) julga Estados × Estados; TPI julga indivíduos por crimes graves"],
+          pe: ["A Corte IDH não recebe petição direta do indivíduo: passa pela Comissão", "Sentença da Corte IDH é obrigatória para o Estado condenado", "OEA não é ONU: o sistema interamericano é regional e autônomo"] }
+      ],
+      adm: [
+        { te: "ESTRUTURA: Administração DIRETA = órgãos sem personalidade jurídica própria, integrados à estrutura do ente (União, Estados, Municípios, DF): ministérios, secretarias, a própria Polícia Militar como órgão da administração estadual. Administração INDIRETA = entidades com personalidade própria criadas por lei específica: AUTARQUIA (serviço autônomo, direito público — ex.: universidades federais, INSS, agências reguladoras), FUNDAÇÃO PÚBLICA (patrimônio personalizado para fins sociais), EMPRESA PÚBLICA (capital 100% público, qualquer forma societária — ex.: Correios, Caixa) e SOCIEDADE DE ECONOMIA MISTA (capital misto com maioria estatal, sempre S/A — ex.: Banco do Brasil, Petrobras). Consórcios públicos completam o quadro.\nPRINCÍPIOS: expressos no art. 37 (LIMPE — ver Constitucional) e IMPLÍCITOS/gerais: SUPREMACIA do interesse público sobre o privado (fundamento dos poderes administrativos) e INDISPONIBILIDADE do interesse público (o administrador não dispõe do bem público como se fosse seu: não pode renunciar a competências nem transigir fora da lei). Somam-se razoabilidade, proporcionalidade, motivação, segurança jurídica e continuidade do serviço público.\nDescentralização (cria/transfere a outra pessoa jurídica — outorga) × desconcentração (distribui dentro da mesma pessoa — órgãos). Delegação de serviço público a particulares: concessão, permissão e autorização (Lei 8.987/1995).",
+          ex: "'Banco do Brasil' = sociedade de economia mista (S/A, capital misto, maioria estatal). 'INSS' = autarquia. 'Correios' = empresa pública (capital todo da União). A FCC pede a natureza jurídica pelo exemplo — decore um exemplo de cada espécie.",
+          qu: ["Direta = órgãos sem personalidade · Indireta = entidades com personalidade própria", "Autarquia e fundação pública: direito público · EP e SEM: direito privado", "SEM é sempre S/A; EP pode ter qualquer forma", "Supremacia + indisponibilidade: os dois princípios implícitos centrais"],
+          pe: ["Agência reguladora é autarquia (especial), não empresa", "Desconcentração não cria pessoa nova; descentralização, sim", "Empresa pública tem capital 100% público — se há capital privado, é SEM"] },
+        { te: "ATO ADMINISTRATIVO é a manifestação de vontade da Administração que produz efeitos jurídicos. ELEMENTOS (requisitos de validade): COMPEtência (quem pode — inderrogável em regra), FInalidade (o interesse público previsto em lei), FOrma (como se exterioriza, em regra escrita), MOtivo (a situação de fato e de direito que autoriza) e OBjeto (o conteúdo do ato) — mnemônico CO-FI-FO-MO-OB. ATRIBUTOS: presunção de legitimidade/veracidade, imperatividade (impõe-se independentemente de concordância), autoexecutoriedade (executa-se sem Judiciário — nem todos os atos a têm) e tipicidade.\nATO VINCULADO: a lei fixa todos os elementos, sem margem de escolha (ex.: conceder licença a quem preenche os requisitos). ATO DISCRICIONÁRIO: a lei deixa margem de conveniência e oportunidade quanto ao motivo e/ou objeto (o MÉRITO administrativo), sempre dentro da legalidade — o Judiciário pode controlar a legalidade, não o mérito. Vícios: ato com elemento defeituoso é inválido; vícios de competência (salvo competência exclusiva) e de forma (não essencial) admitem CONVALIDAÇÃO; os demais levam à ANULAÇÃO (ilegalidade — efeitos retroativos, ex tunc, pela própria Administração ou pelo Judiciário) × REVOGAÇÃO (conveniência/oportunidade de ato válido — só a Administração, efeitos ex nunc, respeitados os direitos adquiridos). Súmula 473 do STF resume os dois poderes.",
+          ex: "'A Administração pode anular seus atos ilegais (efeitos retroativos) e revogar os inconvenientes (efeitos futuros)' — Súmula 473/STF. Trocar anulação por revogação é a pegadinha: ilegal = anula; inoportuno = revoga.",
+          qu: ["Elementos: competência, finalidade, forma, motivo, objeto", "Anulação = ilegalidade, ex tunc · Revogação = mérito, ex nunc, só a Administração", "Convalidação sana vício de competência (não exclusiva) e de forma", "Judiciário controla legalidade, não o mérito discricionário"],
+          pe: ["Autoexecutoriedade não é atributo de TODOS os atos (multa exige processo próprio para cobrar)", "Ato vinculado também pode ser anulado se ilegal — vinculado não é sinônimo de válido", "Revogação não atinge direitos adquiridos nem atos já exauridos"] },
+        { te: "PODER HIERÁRQUICO: organiza a Administração e escalona órgãos e agentes, permitindo ao superior dar ordens, fiscalizar, rever atos, DELEGAR (transferir atribuições, em regra sem transferir a titularidade; não se delega o indelegável — edição de atos normativos, decisão de recursos hierárquicos e competências exclusivas) e AVOCAR (chamar para si, temporária e excepcionalmente, atribuição do subordinado — exige motivação e previsão legal). Da hierarquia nascem o dever de obediência (salvo ordem manifestamente ilegal) e o poder de correção.\nPODER DISCIPLINAR: apurar infrações e aplicar penalidades a servidores e a particulares sujeitos à disciplina administrativa (ex.: alunos, detentos, concessionários em certos casos). Exige processo administrativo com contraditório e ampla defesa para penas graves (Súmula Vinculante 5: a falta de defesa técnica por advogado no PAD não ofende a Constituição). Penalidades típicas: advertência, suspensão, demissão, cassação de aposentadoria — conforme o estatuto aplicável.\nDiferença de foco: hierárquico = organização interna e comandos; disciplinar = punição por infração funcional. Ambos convivem: a punição disciplinar é aplicada pela autoridade hierárquica.",
+          ex: "'Superior que chama para si, temporariamente, processo do subordinado' = AVOCAÇÃO. 'Superior que transfere atribuição ao subordinado' = DELEGAÇÃO. Os dois institutos são o par mais cobrado do poder hierárquico — e se invertem nas alternativas.",
+          qu: ["Delegar = desce · Avocar = sobe (temporário e motivado)", "Disciplinar: apura e pune com contraditório e ampla defesa", "Ordem manifestamente ilegal não deve ser cumprida", "SV 5: PAD sem advogado de defesa não é nulo por isso"],
+          pe: ["Avocação não é regra nem permanente: é exceção motivada", "Não se delega ato normativo nem competência exclusiva", "Poder disciplinar alcança também particulares sob disciplina especial (não só servidores)"] },
+        { te: "PODER DE POLÍCIA é a atividade da Administração que, nos termos do art. 78 do CTN, limita ou disciplina direito, interesse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de interesse público (segurança, higiene, ordem, costumes, economia, meio ambiente). Fundamento: supremacia do interesse público. ATRIBUTOS (tríade D-A-C): DISCRICIONARIEDADE (margem de escolha nos limites da lei — nem todo ato de polícia é discricionário), AUTOEXECUTORIEDADE (execução direta, sem ordem judicial prévia — com limites: medidas extremas e cobrança de multa exigem via própria) e COERCIBILIDADE (imposição coativa, com uso de força se necessário e legal).\nCiclo/fases: ordem de polícia (norma que limita), consentimento/licença (quando a lei exige anuência prévia), fiscalização e sanção de polícia (multa, interdição, apreensão, demolição). Limites: legalidade, proporcionalidade, finalidade pública e devido processo — o excesso é abuso de poder.\nNÃO confunda: poder de polícia (administrativo, preventivo/repressivo administrativo) × polícia judiciária (apuração de crimes, função das polícias civis/PF) × polícia ostensiva (PM, art. 144). E a delegação: o poder de polícia só é delegável a particulares em atividades materiais/fiscalizatórias restritas, nunca a sanção em sentido estrito na doutrina majoritária de prova.",
+          ex: "'Limitar liberdade e propriedade em nome do interesse público, com discricionariedade, autoexecutoriedade e coercibilidade' = poder de polícia, art. 78 do CTN. Se a alternativa trocar coercibilidade por 'consensualidade', elimine-a: polícia administrativa se impõe.",
+          qu: ["Art. 78 do CTN define poder de polícia", "Atributos: discricionariedade, autoexecutoriedade, coercibilidade", "Fases: ordem → consentimento → fiscalização → sanção", "Multa de polícia não se executa pela força direta: cobra-se pela via legal"],
+          pe: ["Nem todo ato de polícia é discricionário (licença é vinculada)", "Autoexecutoriedade tem limites — não é carta branca", "Poder de polícia não é função só da PM: é de toda a Administração (fiscais, vigilância sanitária etc.)"] },
+        { te: "USO é o exercício regular do poder dentro da lei. ABUSO DE PODER é o gênero, com duas espécies: EXCESSO DE PODER — o agente atua FORA dos limites de sua competência (ex.: autoridade aplica pena maior que a legal ou invade atribuição de outro órgão) — vício de COMPETÊNCIA; e DESVIO DE FINALIDADE (ou desvio de poder) — o agente atua dentro da competência, mas com finalidade DIVERSA da prevista em lei ou do interesse público (ex.: remove servidor para persegui-lo) — vício de FINALIDADE. Ambos tornam o ato INVÁLIDO (anulável), geram responsabilidade do agente e podem configurar crime de abuso de autoridade (Lei 13.869/2019) e improbidade (Lei 8.429/1992).\nDistinção prática: no excesso, o problema é o 'QUANTO/ONDE' (ultrapassou a competência); no desvio, é o 'PARA QUÊ' (usou o poder para fim estranho). Ato praticado com abuso é nulo/anulável — não é revogável, porque revogação pressupõe ato válido.\nA omissão também pode ser abusiva quando há dever legal de agir (a Lei de Abuso de Autoridade tipifica condutas omissivas e comissivas de autoridades, incluídos os militares, em situações como prisões ilegais, constrangimentos e uso indevido de algemas — Súmula Vinculante 11).",
+          ex: "Chefe que, competente para punir, demite o subordinado por vingança pessoal: DESVIO de finalidade (competência ok, fim errado). Chefe que aplica pena que a lei reserva a outra autoridade: EXCESSO de poder. A pergunta 'qual o vício?' se resolve perguntando onde está o defeito.",
+          qu: ["Excesso = fora da competência · Desvio = finalidade diversa da lei", "Abuso invalida o ato (anulação), não se revoga ato abusivo", "Abuso pode gerar: anulação + responsabilidade civil/penal/administrativa", "Lei 13.869/2019 = abuso de autoridade (crime)"],
+          pe: ["Desvio de finalidade não exige sair da competência — é justamente o contrário", "Excesso de poder não é 'punição severa demais dentro da lei': é atuar além dos limites legais", "SV 11: algemas só em casos excepcionais, com justificativa escrita"] },
+        { te: "REGIME JURÍDICO dos agentes públicos: CARGO público (regime ESTATUTÁRIO, lei própria — ex.: Lei 8.112/1990 federal; na Bahia, o Estatuto estadual e, para PMs, a Lei 7.990/2001), EMPREGO público (regime CELETISTA, em empresas públicas e sociedades de economia mista) e FUNÇÃO (atribuição sem cargo — ex.: função de confiança e cargos em comissão, de livre nomeação e exoneração).\nPROVIMENTO é o preenchimento do cargo: originário = NOMEAÇÃO (primeira investidura, por concurso ou em comissão). Derivados: PROMOÇÃO, READAPTAÇÃO (cargo compatível com limitação física/mental), REVERSÃO (retorno do aposentado), REINTEGRAÇÃO (retorno do demitido invalidado, com ressarcimento de todas as vantagens) e RECONDUÇÃO (retorno ao cargo anterior por inabilitação em estágio probatório ou reintegração do anterior ocupante). VACÂNCIA (o cargo fica vago): exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento.\nREMOÇÃO é deslocamento do servidor dentro do quadro, com ou sem mudança de sede — NÃO é provimento nem vacância (é a troca que a FCC já cobrou duas vezes). REDISTRIBUIÇÃO é o deslocamento do CARGO. Estágio probatório (3 anos, acompanhando a estabilidade) e avaliação de desempenho completam o bloco.",
+          ex: "'Remoção é forma de provimento' — ERRADA, e já caiu assim. Provimento preenche cargo vago; remoção movimenta servidor entre lotações. Outro par: reintegração volta COM ressarcimento; recondução volta SEM (retorno ao cargo de origem).",
+          qu: ["Provimento: nomeação, promoção, readaptação, reversão, reintegração, recondução", "Remoção NÃO é provimento nem vacância", "Reintegração = demissão invalidada + ressarcimento integral", "Cargo = estatutário · Emprego = CLT · Comissão = livre nomeação"],
+          pe: ["Promoção é provimento E vacância ao mesmo tempo (sai de um cargo e entra em outro)", "Readaptação é por limitação de capacidade, não é punição", "Reversão é do APOSENTADO que retorna (por interesse da Administração ou cessada a invalidez)"] },
+        { te: "O ESTATUTO DOS POLICIAIS MILITARES DA BAHIA (Lei estadual 7.990/2001) rege a PMBA e o CBM-BA. O edital cobra os arts. 1º a 59: disposições preliminares, hierarquia e disciplina, ingresso, provimento e a parte inicial de direitos e deveres. Base institucional (art. 2º e seguintes): a Polícia Militar é instituição permanente, força auxiliar e reserva do Exército, organizada com base na HIERARQUIA e na DISCIPLINA, destinada à polícia ostensiva e à preservação da ordem pública.\nHIERARQUIA: ordenação da autoridade em níveis (postos para oficiais — de aspirante a coronel; graduações para praças — de soldado a subtenente), com círculos hierárquicos e precedência pela antiguidade. DISCIPLINA: observância rigorosa das leis, regulamentos e ordens. Ingresso: concurso público, com requisitos de idade, escolaridade, altura, CNH e idoneidade, seguido de curso de formação (o aluno é praça especial). O ART. 12 traz as formas de provimento no âmbito militar estadual — ponto de repetição em prova: leia o artigo na íntegra e compare com as formas civis (a lógica é a mesma: nomeação como provimento originário).\nMétodo: leia os arts. 1º a 59 duas vezes — uma corrida, outra grifando números, prazos e requisitos. O Estatuto é texto curto e de altíssimo retorno: questões literais saem dele.",
+          ex: "Como cai: a banca reproduz um dispositivo do Estatuto trocando um termo (idade, forma de provimento, conceito de hierarquia) e pede o julgamento. Quem leu o texto de lei reconhece a troca; quem só leu resumo, chuta. Por isso a leitura integral dos arts. 1º–59 é inegociável nesta matéria.",
+          qu: ["Lei 7.990/2001 = Estatuto dos PMs da Bahia (PMBA e CBM-BA)", "Base: hierarquia e disciplina · PM = força auxiliar e reserva do Exército", "Edital cobra os arts. 1º a 59 — com destaque ao art. 12 (provimento)", "Postos = oficiais · Graduações = praças"],
+          pe: ["Estatuto é lei ESTADUAL (7.990/2001), não federal", "Hierarquia não é 'respeito genérico': é ordenação legal de autoridade por postos/graduações", "Aluno do curso de formação já é militar (praça especial), com deveres do Estatuto"] }
+      ],
+      penal: [
+        { te: "CRIME, na teoria adotada pela FCC (conceito analítico), é FATO TÍPICO, ILÍCITO (antijurídico) e CULPÁVEL. Fato típico compõe-se de: CONDUTA (ação ou omissão voluntária), RESULTADO (nos crimes materiais), NEXO CAUSAL (ligação conduta–resultado, art. 13 do CP: causa é a ação sem a qual o resultado não teria ocorrido; a superveniência de causa relativamente independente pode romper o nexo) e TIPICIDADE (adequação ao tipo penal, incluída a tipicidade conglobante). Crimes formais consumam-se com a conduta, independentemente do resultado naturalístico; os de mera conduta não têm resultado.\nCONSUMAÇÃO (art. 14, I): quando se reúnem todos os elementos do tipo. TENTATIVA (art. 14, II): iniciada a execução, o crime não se consuma por circunstâncias ALHEIAS à vontade do agente — pena do crime consumado REDUZIDA DE 1 A 2/3. Iter criminis: cogitação (impunível) → preparação (em regra impunível) → execução → consumação → exaurimento. Crime doloso (quis ou assumiu o risco — dolo direto e eventual) × culposo (imprudência, negligência ou imperícia, só punível quando previsto em lei).\nTempo e lugar do crime: o CP adota a teoria da ATIVIDADE para o tempo (considera-se praticado quando da ação/omissão) e da UBIQUIDADE para o lugar (onde ocorreu a ação ou onde se produziu/deveria produzir-se o resultado). Lei penal no tempo: não retroage, salvo para beneficiar o réu (novatio legis in melius); lei excepcional/temporária é ultrativa.",
+          ex: "Agente dispara para matar, a vítima é socorrida e sobrevive: TENTATIVA de homicídio (execução iniciada, resultado impedido por circunstância alheia à vontade), com redução de 1 a 2/3. Se ele, podendo continuar, desiste por vontade própria, muda o instituto: é desistência voluntária (tópico seguinte).",
+          qu: ["Crime = fato típico + ilícito + culpável", "Tentativa: art. 14, II, redução de 1 a 2/3", "Tempo do crime = atividade · Lugar = ubiquidade", "Cogitação e (em regra) preparação não se punem"],
+          pe: ["Redução da tentativa é de 1 a 2/3 — não confunda com o arrependimento posterior (mesma fração, outro instituto)", "Dolo eventual = assumiu o risco; culpa consciente = previu, mas confiou que não ocorreria", "Crime formal se consuma sem resultado naturalístico (ex.: concussão ao exigir)"] },
+        { te: "DESISTÊNCIA VOLUNTÁRIA e ARREPENDIMENTO EFICAZ (art. 15): dentro da tentativa, o agente, VOLUNTARIAMENTE, desiste de prosseguir na execução (desistência) ou impede que o resultado se produza (arrependimento eficaz) — responde SOMENTE pelos atos já praticados (ex.: desistiu de matar após ferir: responde por lesão corporal). Não basta o medo momentâneo ou a impossibilidade: a desistência deve ser voluntária (não precisa ser espontânea/motivada por remorso — basta não ser coagida).\nARREPENDIMENTO POSTERIOR (art. 16): nos crimes cometidos SEM violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa ATÉ O RECEBIMENTO DA DENÚNCIA ou da queixa, por ato voluntário do agente, a pena é reduzida de 1 A 2/3. Requisitos cumulativos: crime sem violência/grave ameaça, reparação integral, prazo (recebimento — não oferecimento) e voluntariedade. É causa de diminuição, não exclui o crime.\nCRIME IMPOSSÍVEL (art. 17): não se pune a tentativa quando, por ineficácia ABSOLUTA do meio ou absoluta impropriedade do objeto, é impossível consumar-se o crime (ex.: tentar matar com água achando ser veneno inócuo; atirar em cadáver). Se a ineficácia é apenas RELATIVA (arma que falhou, dose insuficiente), há tentativa punível.",
           ex: "Três casos, três institutos: (a) atirou, errou e, podendo atirar de novo, foi embora por decisão própria → desistência voluntária (responde pela lesão, se houve). (b) Furtou e devolveu o bem antes do recebimento da denúncia → arrependimento posterior (redução de 1 a 2/3). (c) 'Envenenou' com açúcar → crime impossível (não pune a tentativa).",
           qu: ["Art. 15: responde só pelos atos já praticados", "Art. 16: sem violência/grave ameaça + reparação até o RECEBIMENTO da denúncia → −1 a 2/3", "Art. 17: meio/objeto ABSOLUTAMENTE impróprio = crime impossível", "Desistência voluntária interrompe a tentativa por vontade do agente"],
           pe: ["Arrependimento posterior é até o RECEBIMENTO da denúncia, não até a sentença", "Fuga por chegada da polícia NÃO é desistência voluntária", "Ineficácia relativa (arma falhou) = tentativa punível, não crime impossível"] },
@@ -98,317 +188,4 @@ isa ser espontânea/motivada por remorso — basta não ser coagida).\nARREPENDI
       ["CF, art. 3º, III — objetivo da República","Erradicar a pobreza e a marginalização e REDUZIR as desigualdades sociais e regionais. (Não é \"erradicar as desigualdades\"!)"],
       ["Princípios do art. 37 da CF (LIMPE)","Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência."],
       ["CF, art. 5º, XLII — racismo","A prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão."],
-      ["CF, art. 5º, XLIII — inafiançáveis","Tortura, tráfico ilícito de entorpecentes e drogas afins, terrorismo e crimes hediondos: inafiançáveis e insuscetíveis de graça ou anistia."],
-      ["Validade do concurso público (CF, art. 37, III)","Até 2 anos, prorrogável uma única vez por igual período."],
-      ["DUDH — ano e número de artigos","Declaração Universal dos Direitos Humanos: adotada em 1948, com 30 artigos."],
-      ["Convenção Americana — outro nome","Pacto de São José da Costa Rica (1969). Edital cobra os arts. 1º ao 32."],
-      ["Convenção Americana, art. 4º — direito à vida","Protegido pela lei e, em geral, desde o momento da concepção."],
-      ["Declaração de Pequim — ano e evento","1995, na Quarta Conferência Mundial sobre as Mulheres: Ação para Igualdade, Desenvolvimento e Paz."],
-      ["CPM — deserção (art. 187)","Ausentar-se o militar, sem licença, por mais de 8 dias."],
-      ["CPM — desacato a superior","Art. 298: desacatar superior, ofendendo-lhe a dignidade ou o decoro. Caiu nas provas de 2017, 2020 e 2023."],
-      ["CPM — prevaricação (art. 319)","Retardar ou deixar de praticar, indevidamente, ato de ofício, para satisfazer interesse ou sentimento pessoal."],
-      ["CPM — peculato culposo (art. 303, § 3º)","Concorrer culposamente para o crime de outrem. Reparado o dano antes da sentença irrecorrível, extingue-se a punibilidade."],
-      ["CP — arrependimento posterior (art. 16)","Crime sem violência ou grave ameaça + reparação do dano até o RECEBIMENTO da denúncia ou queixa = pena reduzida de 1 a 2/3."],
-      ["CP — tentativa (art. 14, II)","Iniciada a execução, o crime não se consuma por circunstâncias alheias à vontade do agente. Pena reduzida de 1 a 2/3."],
-      ["CP — corrupção ativa × passiva","Ativa (art. 333): particular oferece/promete vantagem. Passiva (art. 317): funcionário solicita/recebe ou aceita promessa."],
-      ["Lei de Tortura — regime inicial","Lei 9.455/1997, art. 1º, § 7º: o condenado por tortura inicia o cumprimento da pena em regime FECHADO. Pena-base: reclusão de 2 a 8 anos."],
-      ["Homicídio simples — pena","CP, art. 121, caput: reclusão de 6 a 20 anos. Homicídio qualificado: 12 a 30 anos."],
-      ["Importunação sexual × assédio sexual","Importunação (215-A): ato libidinoso sem anuência. Assédio (216-A): constranger para obter vantagem sexual usando superioridade hierárquica ou ascendência."],
-      ["Maria da Penha — 5 formas de violência (art. 7º)","Física, psicológica, sexual, patrimonial e moral."],
-      ["Estatuto da Igualdade Racial, art. 11","É obrigatório o estudo da história geral da África e da história da população negra no Brasil no ensino fundamental e médio, público e privado."],
-      ["Injúria racial (Lei 14.532/2023)","Equiparada ao crime de racismo: inafiançável e imprescritível, com pena de reclusão de 2 a 5 anos."],
-      ["Estatuto dos PMs da Bahia — base institucional","Lei 7.990/2001: a hierarquia e a disciplina são a base institucional da Polícia Militar da Bahia."],
-      ["Poder de polícia — conceito","Atividade que limita ou disciplina direito, interesse ou liberdade, regulando ato ou abstenção de fato, em razão de interesse público (CTN, art. 78)."],
-      ["Abuso de poder — modalidades","Excesso de poder (fora dos limites da competência) e desvio de finalidade (fim diverso do previsto em lei)."],
-      ["Crase — três casos que sempre caem","Hora determinada (à 1h), \"a Bahia\" (admite artigo) e casa/terra determinadas (à casa do vizinho)."],
-      ["Voz passiva analítica — como montar","Objeto vira sujeito + verbo ser no mesmo tempo + particípio. \"Prenderam o suspeito\" → \"O suspeito foi preso\"."],
-      ["PA — termo geral","aₙ = a₁ + (n − 1) × r. Soma: Sₙ = (a₁ + aₙ) × n ÷ 2."],
-      ["PG — termo geral","aₙ = a₁ × qⁿ⁻¹."],
-      ["Área do trapézio","A = (base maior + base menor) × altura ÷ 2."],
-      ["Volume do cilindro","V = π × r² × h."],
-      ["Soma das raízes — equação do 2º grau","Soma = −b/a; Produto = c/a."],
-      ["Excel/Calc — dois-pontos × ponto e vírgula","Dois-pontos = intervalo (A1:A5). Ponto e vírgula = separa argumentos ou células isoladas (A1;A5)."],
-      ["Linux — criar pasta","mkdir. No Windows (prompt), o equivalente é md."],
-      ["Windows — ver o endereço IP","Comando ipconfig no prompt de comando. Gerenciador de Tarefas: Ctrl + Shift + Esc."],
-      ["CF, art. 5º, XI — casa inviolável","Ninguém penetra sem consentimento do morador, salvo flagrante delito, desastre, prestar socorro ou, durante o dia, por determinação judicial."],
-      ["CF, art. 5º, IV — manifestação do pensamento","É livre, sendo VEDADO o anonimato."],
-      ["Habeas corpus — quando cabe","Sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação na liberdade de locomoção, por ilegalidade ou abuso de poder (CF, art. 5º, LXVIII)."],
-      ["DUDH, art. 3º","Todo ser humano tem direito à vida, à liberdade e à segurança pessoal."],
-      ["Convenção Americana, art. 5º — integridade","Ninguém deve ser submetido a tortura nem a penas ou tratos cruéis, desumanos ou degradantes; processados ficam separados dos condenados."],
-      ["PIDESC, art. 13 — educação","Ensino primário obrigatório e acessível gratuitamente a todos; ensino secundário generalizado e progressivamente gratuito."],
-      ["CPM — abandono de posto (art. 195)","Abandonar, sem ordem superior, o posto ou lugar de serviço, antes de ser substituído."],
-      ["CPM — embriaguez em serviço (art. 202)","Detenção de 6 meses a 2 anos para o militar que se embriaga em serviço ou se apresenta embriagado para prestá-lo."],
-      ["CPM — dormir em serviço (art. 203)","Detenção de 3 meses a 1 ano."],
-      ["CPM — motim (art. 149)","Reunirem-se militares agindo contra ordem de superior, recusando obediência ou resistindo com violência. Com armamento, vira revolta."],
-      ["CP — concussão (art. 316)","Funcionário público EXIGE vantagem indevida em razão da função. Não confunda: corrupção passiva é solicitar/receber."],
-      ["CP — peculato comum (art. 312)","Apropriar-se ou desviar, em proveito próprio ou alheio, de dinheiro ou bem de que tem a posse em razão do cargo."],
-      ["Perseguição / stalking (CP, art. 147-A)","Perseguir alguém reiteradamente, ameaçando sua integridade ou restringindo sua locomoção: reclusão de 6 meses a 2 anos e multa."],
-      ["Feminicídio (CP, art. 121-A)","Matar mulher por razões da condição do sexo feminino: crime autônomo desde a Lei 14.994/2024, pena de reclusão de 20 a 40 anos."],
-      ["Maria da Penha — âmbitos (art. 5º)","Unidade doméstica, família e qualquer relação íntima de afeto, independentemente de coabitação."],
-      ["20 de novembro — feriado nacional","Dia Nacional de Zumbi e da Consciência Negra: feriado em todo o país desde a Lei nº 14.759/2023."],
-      ["Sabinada — resumo em 1 linha","Salvador, 1837–1838: república provisória na Bahia até a maioridade de D. Pedro II, liderada por Francisco Sabino."],
-      ["Revolta dos Malês — resumo em 1 linha","Salvador, 1835: maior revolta urbana de escravizados do Brasil, liderada por africanos muçulmanos (malês)."],
-      ["2 de Julho de 1823","Independência da Bahia: expulsão definitiva das tropas portuguesas de Salvador."],
-      ["Matriz energética × matriz elétrica","Energética total: lidera petróleo e derivados. Elétrica: lidera a hidrelétrica. Pegadinha clássica da FCC."],
-      ["Referência absoluta em planilha","$A$1: o cifrão trava linha e coluna ao copiar a fórmula. Sem cifrão, a referência é relativa e se desloca."],
-      ["Função SE no Excel/Calc","=SE(teste; valor_se_verdadeiro; valor_se_falso). Ex.: =SE(A1>=60;\"Aprovado\";\"Reprovado\")."],
-      ["Phishing — o que é","Fraude que imita bancos, empresas ou órgãos para roubar senhas e dados. Defesa: conferir remetente e endereço real, desconfiar de urgência."],
-      ["Soma dos termos de uma PA","Sₙ = (a₁ + aₙ) × n ÷ 2."],
-      ["Probabilidade — regra de ouro","Casos favoráveis ÷ casos possíveis. Em dois dados, o total de resultados é 36."],
-      ["LibreOffice — formatos padrão","Texto .odt, planilha .ods, apresentação .odp."],
-      ["Crase proibida — memorize","Nunca há crase antes de verbo, de pronome pessoal (a ela, a mim), de palavra masculina e de numeral cardinal isolado."],
-      ["Habeas data — objeto","Conhecer e retificar dados pessoais em registros/bancos de dados de entidades governamentais ou de caráter público (CF, art. 5º, LXXII)."],
-      ["PEC — quórum de aprovação","Dois turnos em cada Casa do Congresso e 3/5 dos votos dos membros (CF, art. 60, § 2º)."],
-      ["CF, art. 144, § 6º","PMs e CBMs: forças auxiliares e reserva do Exército, subordinados aos governadores dos Estados, do DF e dos Territórios."],
-      ["Convenção Americana, art. 22 — circulação","Toda pessoa que se ache legalmente no território de um Estado tem direito de circular nele e de nele residir, com as restrições legais."],
-      ["PIDESC, art. 6º","Direito ao trabalho: oportunidade de ganhar a vida mediante trabalho livremente escolhido ou aceito."],
-      ["Anulação × revogação (Súmula 473 STF)","Anulação: ilegalidade, efeitos retroativos (ex tunc). Revogação: conveniência/oportunidade, efeitos futuros (ex nunc), respeitados os direitos adquiridos."],
-      ["Responsabilidade do Estado (CF, art. 37, § 6º)","Objetiva: o Estado responde pelos danos de seus agentes independentemente de culpa, com regresso contra o agente em caso de dolo ou culpa."],
-      ["Legítima defesa (CP, art. 25)","Repelir, usando moderadamente dos meios necessários, injusta agressão atual ou iminente a direito próprio ou de terceiro."],
-      ["Estado de necessidade (CP, art. 24)","Salvar de perigo atual, não provocado pela vontade do agente, direito próprio ou alheio cujo sacrifício não era razoável exigir-se."],
-      ["Estelionato (CP, art. 171)","Obter vantagem ilícita em prejuízo alheio, induzindo ou mantendo alguém em erro por artifício, ardil ou meio fraudulento."],
-      ["Juros simples — fórmula","J = C × i × t. Montante: M = C + J."],
-      ["Volume do cone","V = (π × r² × h) ÷ 3 — um terço do cilindro de mesma base e altura."],
-      ["Área do círculo","A = π × r². Comprimento da circunferência: C = 2 × π × r."],
-      ["PROCV em planilhas","Procura um valor na primeira coluna de uma tabela e retorna o valor de outra coluna na mesma linha (procura vertical)."],
-      ["Ctrl + Shift + T","Reabre a última guia fechada no navegador. Janela anônima no Chrome: Ctrl + Shift + N."],
-      ["RAM × HD/SSD","RAM é volátil (apaga ao desligar) e guarda o que está em uso. HD/SSD guarda de forma permanente."],
-      ["Canudos — líder e anos","Antônio Conselheiro, 1896–1897: arraial de Belo Monte destruído pela 4ª expedição do Exército."],
-      ["Rio Paraguaçu","Maior rio totalmente baiano: nasce na Chapada Diamantina e deságua na Baía de Todos-os-Santos."],
-      ["Sub-regiões do Nordeste","Zona da Mata, Agreste (transição), Sertão e Meio-Norte."],
-      ["Acordo de Paris — meta","Aquecimento global bem abaixo de 2 °C, com esforços para 1,5 °C sobre os níveis pré-industriais."],
-      ["AI-5 (1968)","Fechou o Congresso, cassou mandatos e suspendeu o habeas corpus para crimes políticos — o ato mais duro do regime militar."],
-      ["Diretas Já","1983–1984: campanha pela Emenda Dante de Oliveira (eleição direta para presidente), rejeitada em 1984, mas decisiva para a redemocratização."],
-      ["CPM — desrespeito × desacato","Desrespeito (art. 160): faltar com consideração/respeito ao superior. Desacato (art. 298): ofender a dignidade ou o decoro do superior."],
-      ["CPM — motim × revolta","Motim (art. 149): militares reunidos contra ordem de superior. Com emprego de armamento, o motim vira revolta."],
-      ["Maria da Penha — decisão em 48h","Recebido o pedido de medidas protetivas de urgência, o juiz decide em até 48 horas (art. 18)."],
-      ["Lei de Cotas (12.711/2012)","Vagas em universidades/institutos federais para alunos de escola pública, com subcotas de renda e para pretos, pardos, indígenas e pessoas com deficiência."],
-      ["CEDAW — decreto","Decreto nº 4.377/2002. Não confunda: Convenção contra a Discriminação Racial = Decreto nº 65.810/1969."],
-      ["Feminicídio (CP, art. 121-A)","Crime autônomo desde a Lei 14.994/2024: matar mulher por razões da condição do sexo feminino — reclusão de 20 a 40 anos."],
-      ["Tortura — aumento de pena","Lei 9.455/1997, art. 1º, § 4º: a pena aumenta de 1/6 a 1/3 se o crime é cometido por agente público, contra criança, gestante, pessoa com deficiência, adolescente ou maior de 60 anos, ou mediante sequestro."],
-      ["Voto — obrigatório e facultativo","Obrigatório: maiores de 18 anos. Facultativo: 16 e 17 anos, maiores de 70 e analfabetos (CF, art. 14, § 1º)."],
-      ["DUDH, art. 19","Liberdade de opinião e de expressão: procurar, receber e transmitir informações e ideias por quaisquer meios e sem fronteiras."],
-      ["Função MÉDIA no Calc/Excel","=MÉDIA(A1:A5) soma o intervalo e divide pela quantidade de valores — parente de SOMA, MÁXIMO e MÍNIMO."],
-      ["PG — soma dos termos","Sₙ = a₁ × (qⁿ − 1) ÷ (q − 1), para q ≠ 1."],
-      ["MMC em problemas de encontro","Sinais, ônibus ou engrenagens que 'voltam a coincidir' pedem MMC dos intervalos — não some os tempos!"],
-      ["Conjuração Baiana (1798)","Revolta dos Alfaiates: movimento popular influenciado pela Revolução Francesa — república, independência e abolição da escravidão."]
-
-    ];
-    </script>
-
-    <script>
-    "use strict";
-    var LETRAS = ["A", "B", "C", "D", "E"];
-
-    /* ============ PROGRESSO SALVO NESTE APARELHO (localStorage) ============ */
-    var LS_KEY = "pmba-progresso-v1";
-    function progPadrao() {
-      return { respondidas: 0, acertos: 0, porMateria: {}, historico: [], erros: {},
-               flashSabidos: {}, videos: {}, planoFeito: {}, estudoConcluido: {}, semanaCiclo: 1,
-               redacoes: { total: 0, ultimaNota: null },
-               simulados: 0, relampagos: 0, treinos: 0, melhorSimulado: 0 };
-    }
-    function carregarProg() {
-      try {
-        var raw = localStorage.getItem(LS_KEY);
-        if (raw) {
-          var p = JSON.parse(raw);
-          if (p && typeof p === "object") {
-            var base = progPadrao();
-            for (var k in base) if (p[k] === undefined) p[k] = base[k];
-            return p;
-          }
-        }
-      } catch (e) {}
-      return progPadrao();
-    }
-    var prog = carregarProg();
-    function salvarProg() {
-      try { localStorage.setItem(LS_KEY, JSON.stringify(prog)); } catch (e) {}
-      atualizarStats();
-      if (typeof atualizarPainelHoje === "function") atualizarPainelHoje();
-    }
-    function pad2(n) { return (n < 10 ? "0" : "") + n; }
-    function chaveData(d) { return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate()); }
-    function hojeKey() { return chaveData(new Date()); }
-    function somarDias(chave, dias) {
-      var p = chave.split("-");
-      var d = new Date(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10) + dias);
-      return chaveData(d);
-    }
-    function formatarDataBR(chave) {
-      if (!chave) return "—";
-      var p = chave.split("-");
-      return p[2] + "/" + p[1] + "/" + p[0];
-    }
-    function chaveQuestao(q) { return q.s + "|" + q.t + "|" + q.q.slice(0, 80); }
-    function adicionarErro(q) {
-      var chave = chaveQuestao(q);
-      var e = prog.erros[chave];
-      if (!e) {
-        e = { s: q.s, t: q.t, q: q.q, certa: q.o[q.a], letra: LETRAS[q.a], exp: q.e, vezes: 0, ciclo: 0 };
-        prog.erros[chave] = e;
-      }
-      e.vezes++;
-      e.ciclo = 0;
-      e.ultima = hojeKey();
-      var intervalos = [1, 3, 7, 14];
-      e.proxima = somarDias(hojeKey(), intervalos[Math.min(e.vezes - 1, 3)]);
-    }
-    function registrarResposta(q, acertou) {
-      prog.respondidas++;
-      if (acertou) prog.acertos++;
-      var pm = prog.porMateria[q.s];
-      if (!pm) { pm = { total: 0, acertos: 0 }; prog.porMateria[q.s] = pm; }
-      pm.total++;
-      if (acertou) pm.acertos++;
-      var chave = chaveQuestao(q);
-      if (!acertou) {
-        adicionarErro(q);
-      } else if (prog.erros[chave]) {
-        var e = prog.erros[chave];
-        e.ciclo = (e.ciclo || 0) + 1;
-        if (e.ciclo >= 2) delete prog.erros[chave];
-      }
-      salvarProg();
-    }
-    function registrarHistorico(tipo, acertos, total) {
-      prog.historico.unshift({ tipo: tipo, data: hojeKey(), acertos: acertos, total: total });
-      if (prog.historico.length > 40) prog.historico.length = 40;
-    }
-    function errosVencidos() {
-      var h = hojeKey(), n = 0;
-      for (var k in prog.erros) if (prog.erros[k].proxima <= h) n++;
-      return n;
-    }
-
-    function $(id) { return document.getElementById(id); }
-    function embaralhar(arr) {
-      var a = arr.slice();
-      for (var i = a.length - 1; i > 0; i--) {
-        var j = Math.floor(Math.random() * (i + 1));
-        var t = a[i]; a[i] = a[j]; a[j] = t;
-      }
-      return a;
-    }
-    function questoesDa(materiaId) {
-      return QUESTOES.filter(function (q) { return q.s === materiaId; });
-    }
-    function atualizarStats() {
-      var sr = $("stat-respondidas"), sa = $("stat-acerto"), sb = $("stat-banco");
-      if (sr) sr.textContent = prog.respondidas;
-      if (sa) sa.textContent = prog.respondidas ? Math.round(prog.acertos / prog.respondidas * 100) + "%" : "—";
-      if (sb) sb.textContent = QUESTOES.length;
-      var sf = $("stat-flash");
-      if (sf && typeof FLASHCARDS !== "undefined") sf.textContent = FLASHCARDS.length;
-    }
-
-    /* ---------- Navegação ---------- */
-    function irPara(view) {
-      if (["simulado", "relampago", "treino"].indexOf(view) === -1) view = "simulado";
-      var botoes = document.querySelectorAll("#abas button");
-      botoes.forEach(function (b) { b.classList.toggle("ativa", b.getAttribute("data-view") === view); });
-      document.querySelectorAll(".view").forEach(function (v) { v.classList.toggle("ativa", v.id === "view-" + view); });
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-    document.querySelectorAll("#abas button").forEach(function (b) {
-      b.addEventListener("click", function () { irPara(b.getAttribute("data-view")); });
-    });
-    document.querySelectorAll("[data-ir]").forEach(function (b) {
-      b.addEventListener("click", function () { irPara(b.getAttribute("data-ir")); });
-    });
-
-    /* ---------- Render de uma questão ---------- */
-    function htmlQuestao(q, selecionada, corrigida) {
-      var html = '<div class="qmeta"><span>' + materia(q.s).nome + ' · ' + q.t + '</span></div>';
-      html += '<div class="enunciado">' + q.q + '</div>';
-      q.o.forEach(function (op, i) {
-        var cls = "alt";
-        if (corrigida) {
-          if (i === q.a) cls += " certa";
-          else if (i === selecionada) cls += " errada";
-        } else if (i === selecionada) cls += " escolhida";
-        html += '<button class="' + cls + '" data-alt="' + i + '"' + (corrigida ? " disabled" : "") + '>' +
-          '<span class="letra">' + LETRAS[i] + '</span><span>' + op + '</span></button>';
-      });
-      if (corrigida) {
-        var acertou = selecionada === q.a;
-        html += '<div class="comentario visivel ' + (acertou ? "ok" : "bad") + '">' +
-          '<strong>' + (acertou ? "✓ Você acertou!" : "✗ Resposta certa: letra " + LETRAS[q.a] + ".") + '</strong><br />' + q.e + '</div>';
-      }
-      return html;
-    }
-
-    /* ---------- SIMULADO COMPLETO ---------- */
-    var sim = null;
-    function montarSimulado() {
-      var lista = [];
-      MATERIAS.forEach(function (m) {
-        var qs = embaralhar(questoesDa(m.id)).slice(0, m.qtdProva);
-        lista = lista.concat(qs);
-      });
-      return embaralhar(lista);
-    }
-    function formatarTempo(seg) {
-      var h = Math.floor(seg / 3600), m = Math.floor((seg % 3600) / 60), s = seg % 60;
-      function p(n) { return (n < 10 ? "0" : "") + n; }
-      return h + ":" + p(m) + ":" + p(s);
-    }
-    function iniciarSimulado() {
-      sim = { questoes: montarSimulado(), respostas: {}, atual: 0, tempo: 4 * 3600 + 30 * 60, timer: null, entregue: false };
-      sim.questoes.forEach(function (_, i) { sim.respostas[i] = null; });
-      $("sim-inicio").classList.add("escondido");
-      $("sim-resultado").classList.add("escondido");
-      $("sim-prova").classList.remove("escondido");
-      clearInterval(sim.timer);
-      sim.timer = setInterval(function () {
-        sim.tempo--;
-        atualizarBarraSim();
-        if (sim.tempo <= 0) entregarSimulado();
-      }, 1000);
-      mostrarQuestaoSim();
-    }
-    function atualizarBarraSim() {
-      var resp = Object.keys(sim.respostas).filter(function (k) { return sim.respostas[k] !== null; }).length;
-      $("sim-tempo").textContent = formatarTempo(Math.max(sim.tempo, 0));
-      $("sim-tempo").classList.toggle("urgente", sim.tempo <= 600);
-      $("sim-progresso").style.width = (resp / sim.questoes.length * 100) + "%";
-      $("sim-contagem").textContent = resp + "/" + sim.questoes.length + " respondidas";
-    }
-    function mostrarQuestaoSim() {
-      var q = sim.questoes[sim.atual];
-      $("sim-questao").innerHTML = '<div class="qmeta"><span>Questão ' + (sim.atual + 1) + ' de ' + sim.questoes.length + '</span></div>' +
-        htmlQuestao(q, sim.respostas[sim.atual], false).replace(/^<div class="qmeta">.*?<\/div>/, "");
-      $("sim-questao").querySelectorAll("[data-alt]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          sim.respostas[sim.atual] = parseInt(btn.getAttribute("data-alt"), 10);
-          mostrarQuestaoSim();
-        });
-      });
-      var mapa = "";
-      sim.questoes.forEach(function (_, i) {
-        mapa += '<button data-ir-q="' + i + '" class="' + (sim.respostas[i] !== null ? "respondida" : "") + (i === sim.atual ? " atual" : "") + '">' + (i + 1) + "</button>";
-      });
-      $("sim-mapa").innerHTML = mapa;
-      $("sim-mapa").querySelectorAll("[data-ir-q]").forEach(function (btn) {
-        btn.addEventListener("click", function () { sim.atual = parseInt(btn.getAttribute("data-ir-q"), 10); mostrarQuestaoSim(); });
-      });
-      $("sim-anterior").disabled = sim.atual === 0;
-      $("sim-proxima").disabled = sim.atual === sim.questoes.length - 1;
-      atualizarBarraSim();
-    }
-    function entregarSimulado() {
-      if (!sim || sim.entregue) return;
-      sim.entregue = true;
-      clearInterval(sim.timer);
-      var acertos = 0, porMateria = {};
-      sim.questoes.forEach(function (q, i) {
-        if (!porMateria[q.s]) porMateria[q.s] = { total: 0, acertos: 0 };
-        porMateria[q.s].total++;
-        if (sim.respostas[i] === q.a) { acertos++; porMateria[q.s].acertos++; }
-        if (sim.respostas[i] !== null) registrarResposta(q, sim.respostas[i] === q.a);
-        else adicionarErro(q);
-      });
-      prog.simulados++;
-      if (acertos > prog.melhorSimulado) prog.melhorSimulado = acertos;
-      registrarHistorico("Simu
+      ["CF, art. 5º, XLIII — inafiançáveis","Tortura, trá

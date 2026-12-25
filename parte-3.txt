@@ -1,361 +1,1245 @@
-transporte, pela EC 90/2015." },
-    { s:"const", t:"Nacionalidade", q:"São brasileiros natos, segundo o art. 12, I, da CF:",
-      o:["os estrangeiros naturalizados após 5 anos de residência","os nascidos no estrangeiro, em qualquer hipótese","todos os que residirem no Brasil por mais de 15 anos","apenas os filhos de pai e mãe brasileiros","os nascidos no Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país"], a:4,
-      e:"Critério do jus soli com exceção: filho de estrangeiros a serviço do país deles não é nato. Filhos de brasileiros nascidos fora também podem ser natos nas hipóteses da alínea c." },
-    { s:"const", t:"Competência privativa da União", q:"Compete privativamente à União legislar sobre (CF, art. 22):",
-      o:["direito civil, comercial, penal, processual e eleitoral","guarda municipal","educação infantil municipal","trânsito nas vias urbanas municipais","ensino fundamental das redes municipais"], a:0,
-      e:"O art. 22 lista as competências privativas da União — direito civil, penal e eleitoral entre elas. Estados legislam concorrentemente (art. 24) e municípios, sobre interesse local (art. 30)." },
-    { s:"const", t:"Segurança pública — forças auxiliares", q:"Nos termos do art. 144, § 6º, da CF, as polícias militares e os corpos de bombeiros militares são:",
-      o:["órgãos da administração direta federal","forças auxiliares e reserva do Exército, subordinadas aos governadores dos Estados, do DF e dos Territórios","órgãos do Poder Judiciário estadual","corporações privadas de segurança","tropas da Marinha do Brasil"], a:1,
-      e:"Texto expresso do § 6º: PMs e CBMs, forças auxiliares e reserva do Exército, subordinam-se aos governadores — caiu em provas anteriores e vive no raio-x da matéria." },
-    { s:"const", t:"Acumulação de cargos", q:"A Constituição veda a acumulação remunerada de cargos públicos, mas admite exceções. É permitida a acumulação de:",
-      o:["cargo efetivo com mandato de deputado federal","qualquer cargo com cargo em empresa estatal","dois cargos de professor; um cargo de professor com outro técnico ou científico; dois cargos privativos de profissionais de saúde, havendo compatibilidade de horários","dois cargos de médico em horários coincidentes","três cargos de professor em tempo integral"], a:2,
-      e:"Art. 37, XVI: as três exceções clássicas, sempre com compatibilidade de horários. Militar tem regra própria no art. 142, § 3º." },
-    { s:"const", t:"Casa inviolável", q:"Conforme o art. 5º, XI, da CF, a entrada na casa de alguém sem consentimento do morador, por determinação judicial, só pode ocorrer:",
-      o:["somente aos finais de semana","em nenhuma hipótese, nem com ordem judicial","apenas com autorização do morador por escrito","durante o dia","a qualquer hora do dia ou da noite"], a:3,
-      e:"As exceções: flagrante delito, desastre ou prestar socorro (qualquer hora) e, durante o dia, por determinação judicial. 'Durante o dia' é a pegadinha clássica." },
-    { s:"const", t:"Estado de defesa", q:"O estado de defesa (CF, art. 136) é decretado pelo Presidente da República para preservar ou restabelecer a ordem pública ou a paz social em locais restritos e determinados, por prazo de até:",
-      o:["60 dias, sem prorrogação","10 dias, sem prorrogação","90 dias, prorrogáveis livremente","180 dias, com aprovação do Senado","30 dias, prorrogável uma vez por igual período"], a:4,
-      e:"Estado de defesa: até 30 dias + uma prorrogação de 30. Não confunda com estado de sítio (arts. 137 a 141), mais grave e com participação do Congresso." },
-    { s:"const", t:"Princípios das relações internacionais", q:"Entre os princípios que regem as relações internacionais do Brasil (CF, art. 4º), encontram-se:",
-      o:["independência nacional, prevalência dos direitos humanos, autodeterminação dos povos e não intervenção","isolamento diplomático e autarquia econômica","intervenção armada preventiva e expansão territorial","revisão obrigatória de todas as fronteiras","supremacia militar regional e corrida armamentista"], a:0,
-      e:"O art. 4º lista: independência nacional, prevalência dos direitos humanos, autodeterminação, não intervenção, igualdade entre os Estados, defesa da paz, solução pacífica de conflitos, repúdio ao terrorismo e ao racismo, cooperação e asilo político." },
-    /* ---------- DIREITOS HUMANOS ---------- */
-    { s:"dh", t:"DUDH — liberdade de opinião", q:"O art. 19 da Declaração Universal dos Direitos Humanos garante a todo ser humano o direito:",
-      o:["de portar armas para defesa pessoal","de recusar qualquer decisão judicial","de não pagar impostos por motivos de consciência","de votar e ser votado em qualquer país","à liberdade de opinião e expressão, incluindo procurar, receber e transmitir informações por qualquer meio"], a:4,
-      e:"O art. 19 da DUDH é a base internacional da liberdade de expressão — direito que a CF reproduz no art. 5º, IV e IX." },
-    { s:"dh", t:"Convenção Americana — garantias judiciais", q:"O art. 8º da Convenção Americana de Direitos Humanos trata, principalmente:",
-      o:["das garantias judiciais: ser ouvido por juiz ou tribunal competente, independente e imparcial, com as devidas garantias","do direito à vida desde a concepção","do direito de propriedade comunal","da liberdade de circulação entre os países americanos","da proibição de penas de morte em qualquer caso"], a:0,
-      e:"Art. 8º = garantias judiciais (devido processo). Vida é o art. 4º; integridade, o 5º; circulação e residência, o art. 22." },
-    { s:"dh", t:"PIDESC — direito ao trabalho", q:"No Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais, o direito ao trabalho está previsto no:",
-      o:["art. 1º","art. 6º","art. 12","art. 30","art. 15"], a:1,
-      e:"PIDESC: art. 6º reconhece o direito ao trabalho livremente escolhido ou aceito; saúde é o art. 12 e educação, os arts. 13 e 14." },
-    { s:"dh", t:"Características dos direitos humanos", q:"Os direitos humanos são tradicionalmente caracterizados como:",
-      o:["revogáveis pelo Estado em tempos de crise econômica","relativos, negociáveis e limitados a cada cultura","universais, indivisíveis, interdependentes e inter-relacionados","criados apenas após a Segunda Guerra Mundial, sem raízes anteriores","exclusivos dos cidadãos de cada país"], a:2,
-      e:"A Declaração de Viena (1993) reafirmou: todos os direitos humanos são universais, indivisíveis e interdependentes — nenhum grupo vale mais que outro." },
-    { s:"dh", t:"Comissão Interamericana", q:"A Comissão Interamericana de Direitos Humanos tem como uma de suas funções principais:",
-      o:["aplicar sanções econômicas automáticas","elaborar as constituições dos Estados americanos","julgar e condenar Estados a pagar indenizações","promover a observância dos direitos humanos, receber petições e examinar casos, podendo encaminhá-los à Corte Interamericana","comandar as polícias dos países membros"], a:3,
-      e:"Quem julga e condena é a Corte Interamericana. A Comissão (sede em Washington, D.C.) recebe petições, investiga e pode submeter o caso à Corte." },
-    { s:"dh", t:"Corte Interamericana", q:"A Corte Interamericana de Direitos Humanos, com sede em São José da Costa Rica, exerce função contenciosa, o que significa que ela pode:",
-      o:["declarar guerra entre Estados membros","prender chefes de Estado diretamente","substituir os tribunais superiores dos países","anular eleições nacionais","julgar casos de violação de direitos humanos atribuídos a Estados que reconheceram sua competência, determinando reparações"], a:4,
-      e:"O Brasil reconheceu a competência contenciosa da Corte em 1998: condenações geram dever de reparar e de adequar práticas internas." },
-    { s:"dh", t:"DUDH — educação", q:"Segundo o art. 26 da Declaração Universal dos Direitos Humanos, a educação:",
-      o:["será gratuita, pelo menos nos graus elementares e fundamentais, e o ensino elementar será obrigatório","não é mencionada na Declaração","deve ser paga em todos os níveis de ensino","deve ser ministrada exclusivamente pelo Estado","é direito apenas das crianças do sexo masculino"], a:0,
-      e:"Art. 26 da DUDH: gratuidade ao menos no ensino elementar/fundamental, obrigatoriedade do elementar e acesso ao superior por mérito." },
-    { s:"dh", t:"Convenção Americana — proteção judicial", q:"O art. 25 da Convenção Americana assegura a toda pessoa o direito a:",
-      o:["indenização automática sem processo","um recurso simples e rápido perante juízes ou tribunais competentes contra atos que violem seus direitos fundamentais","asilo em qualquer embaixada americana","escolher o juiz que julgará sua causa","não ser processada em nenhuma hipótese"], a:1,
-      e:"Art. 25 = proteção judicial (amparo): recurso efetivo contra violações de direitos, ainda que cometidas por agentes oficiais." },
-    { s:"dh", t:"Declaração de Pequim — áreas críticas", q:"A Plataforma de Ação de Pequim (1995) definiu áreas críticas de preocupação para o avanço das mulheres. Entre elas, figuram:",
-      o:["padronização de currículos militares","turismo e hotelaria de luxo","pobreza, educação, saúde, violência contra a mulher e participação no poder e na tomada de decisões","exploração espacial e mineração submarina","comércio internacional de armas leves"], a:2,
-      e:"São 12 áreas críticas — da pobreza à menina criança. Violência contra a mulher e mulheres no poder estão entre as mais lembradas pelas bancas." },
-    { s:"dh", t:"PIDESC — saúde", q:"O art. 12 do PIDESC reconhece o direito de toda pessoa:",
-      o:["de portar medicamentos controlados sem receita","de escolher o médico de qualquer hospital público sem fila","à internação gratuita em hospitais privados","ao desfrute do mais elevado nível possível de saúde física e mental","de recusar qualquer tratamento médico estatal"], a:3,
-      e:"O art. 12 é a base internacional do direito à saúde, que a CF/88 internalizou como direito social e dever do Estado (arts. 6º e 196)." },
-    { s:"dh", t:"Convenção Americana — liberdade de pensamento", q:"O art. 13 da Convenção Americana trata da liberdade de pensamento e de expressão, estabelecendo, em regra:",
-      o:["o monopólio estatal dos meios de comunicação","a proibição de críticas a autoridades","a censura prévia obrigatória de jornais","a liberdade absoluta sem qualquer responsabilidade","a proibição de censura prévia, admitida a responsabilidade posterior prevista em lei"], a:4,
-      e:"Art. 13: não pode haver censura prévia (salvo espetáculos públicos para proteção da infância, no § 4º), mas há responsabilidade ulterior fixada em lei." },
-    { s:"dh", t:"DUDH — vedação da escravidão", q:"A proibição da escravidão e da servidão na Declaração Universal dos Direitos Humanos está no:",
-      o:["art. 4º","art. 1º","art. 21","art. 10","art. 30"], a:0,
-      e:"Art. 4º da DUDH: 'Ninguém será mantido em escravidão ou servidão; a escravidão e o tráfico de escravos serão proibidos em todas as suas formas.'" },
-    /* ---------- DIREITO ADMINISTRATIVO ---------- */
-    { s:"adm", t:"Autarquias", q:"As autarquias, entes da administração indireta, caracterizam-se por:",
-      o:["terem capital exclusivamente privado e fins lucrativos","serem órgãos sem personalidade jurídica própria","poderem ser criadas por simples decreto do chefe do Executivo","não se submeterem a nenhum controle estatal","serem pessoas jurídicas de direito público, criadas por lei, com patrimônio e receita próprios, para atividades típicas da Administração"], a:4,
-      e:"Autarquia: criada por lei específica, direito público, autonomia administrativa e financeira. INSS e universidades federais são exemplos clássicos." },
-    { s:"adm", t:"Empresa pública × sociedade de economia mista", q:"A diferença essencial entre empresa pública e sociedade de economia mista está em que:",
-      o:["na empresa pública o capital é integralmente público; na sociedade de economia mista, há capital público e privado, com controle acionário estatal","a sociedade de economia mista é pessoa de direito público","a empresa pública é criada sem autorização legal","ambas têm capital totalmente privado","a empresa pública não pode prestar serviços"], a:0,
-      e:"Empresa pública: 100% de capital público (ex.: Correios, Caixa). SEM: capital misto com maioria das ações com direito a voto nas mãos do Estado (ex.: Petrobras, Banco do Brasil)." },
-    { s:"adm", t:"Anulação × revogação", q:"A Administração pode anular seus atos ilegais e revogar os atos inconvenientes ou inoportunos. Sobre o tema, é correto afirmar que:",
-      o:["o Judiciário pode revogar atos administrativos por conveniência","a anulação decorre de ilegalidade e retroage (ex tunc); a revogação decorre de mérito e produz efeitos futuros (ex nunc)","anulação e revogação são sinônimos perfeitos","a revogação pode atingir atos vinculados e direitos adquiridos","a anulação produz efeitos apenas futuros (ex nunc)"], a:1,
-      e:"Súmula 473 do STF: a Administração pode anular os atos ilegais (efeitos retroativos) e revogar os inconvenientes (efeitos futuros), respeitados os direitos adquiridos." },
-    { s:"adm", t:"Responsabilidade civil do Estado", q:"Nos termos do art. 37, § 6º, da CF, a responsabilidade civil das pessoas jurídicas de direito público por danos causados por seus agentes é:",
-      o:["subjetiva, exigindo prova de dolo do agente","limitada a danos materiais de pequeno valor","objetiva, independentemente de dolo ou culpa, assegurado o regresso contra o agente nos casos de dolo ou culpa","inexistente, pois o Estado é imune","sempre solidária com a vítima"], a:2,
-      e:"Responsabilidade objetiva do Estado (teoria do risco administrativo), com ação de regresso contra o agente causador em caso de dolo ou culpa." },
-    { s:"adm", t:"Ato administrativo — elementos", q:"São elementos (requisitos) do ato administrativo:",
-      o:["sujeito, lugar, tempo e assinatura de testemunhas","motivação, publicação, registro e arquivamento","preço, prazo, garantia e fiscalização","competência, finalidade, forma, motivo e objeto","legalidade, moralidade, publicidade e eficiência"], a:3,
-      e:"Os cinco elementos clássicos: competência, finalidade, forma, motivo e objeto. Vício em competência e forma pode ser convalidado; em finalidade e objeto, não." },
-    { s:"adm", t:"Licitação — princípios", q:"A Lei nº 14.133/2021 rege as licitações e contratos administrativos. Entre os princípios expressos dessa lei, figuram:",
-      o:["discricionariedade total do gestor","preferência obrigatória por empresas estrangeiras","apenas o menor preço, sem qualquer outro critério","sigilo absoluto e livre escolha do contratado","legalidade, impessoalidade, moralidade, publicidade, eficiência, igualdade e julgamento objetivo"], a:4,
-      e:"A nova lei de licitações reforça governança, planejamento e julgamento objetivo — a licitação busca a proposta mais vantajosa com isonomia entre os licitantes." },
-    { s:"adm", t:"Improbidade administrativa", q:"Após a Lei nº 14.230/2021, os atos de improbidade administrativa (Lei nº 8.429/1992) passaram a exigir, em regra:",
-      o:["a comprovação de dolo (vontade livre e consciente de alcançar o resultado ilícito)","apenas culpa grave do agente","a condenação criminal prévia do agente","a prova de enriquecimento em todos os casos, inclusive nos de atentado a princípios","a devolução do cargo pelo agente"], a:0,
-      e:"A reforma de 2021 tornou o dolo elemento obrigatório das modalidades de improbidade e afastou a punição por mera culpa." },
-    { s:"adm", t:"Poder regulamentar", q:"O poder regulamentar da Administração consiste em:",
-      o:["editar leis em sentido formal, substituindo o Legislativo","expedir decretos e regulamentos para a fiel execução das leis, sem inovar no ordenamento contra ou além da lei","revogar leis consideradas inconvenientes","aplicar penalidades aos servidores","julgar os processos administrativos disciplinares"], a:1,
-      e:"Regulamentar é detalhar a lei para executá-la (CF, art. 84, IV): regulamento não pode criar obrigação nova nem contrariar a lei regulamentada." },
-    { s:"adm", t:"Controle da Administração", q:"O controle externo da Administração Pública, a cargo do Congresso Nacional, é exercido com o auxílio:",
-      o:["do Ministério Público de Contas apenas","das ouvidorias internas de cada órgão","do Tribunal de Contas (da União, nos termos do art. 71 da CF)","da Controladoria-Geral da União","do Poder Judiciário, que aprova as contas"], a:2,
-      e:"Art. 71: o controle externo é do Congresso, com auxílio do TCU. A CGU atua no controle interno do Executivo federal." },
-    { s:"adm", t:"Serviço público — concessão", q:"Na concessão de serviço público (Lei nº 8.987/1995), o serviço é delegado a particular que o executa:",
-      o:["sem fiscalização do poder concedente","por prazo indeterminado e sem possibilidade de encampação","gratuitamente e sem contrato","por sua conta e risco, mediante licitação e contrato, sendo remunerado principalmente pela tarifa paga pelos usuários","como órgão da administração direta"], a:3,
-      e:"Concessão: delegação por licitação (concorrência), contrato, conta e risco do concessionário e remuneração tarifária — com fiscalização e intervenção possíveis." },
-    { s:"adm", t:"Estatuto PMBA — hierarquia", q:"Segundo o Estatuto dos Policiais Militares da Bahia (Lei nº 7.990/2001), a hierarquia militar se organiza em círculos hierárquicos. São círculos de oficiais:",
-      o:["coronéis e tenentes-coronéis apenas","oficiais-generais, superiores e praças","apenas o círculo de oficiais superiores","oficiais e praças especiais apenas","oficiais superiores, intermediários e subalternos"], a:4,
-      e:"Os oficiais se distribuem em superiores (coronel, tenente-coronel e major), intermediários (capitão) e subalternos (1º e 2º tenentes); as praças têm seus próprios círculos (subtenentes/sargentos e cabos/soldados)." },
-    { s:"adm", t:"Agentes públicos", q:"Na classificação clássica dos agentes públicos, os servidores estatutários, os empregados públicos celetistas e os temporários são espécies de:",
-      o:["agentes administrativos (servidores públicos em sentido amplo)","agentes delegados","agentes honoríficos","agentes políticos","agentes credenciados"], a:0,
-      e:"Agentes administrativos são os que exercem função pública com vínculo profissional — estatutários, celetistas e temporários. Agentes políticos são os eleitos e seus auxiliares imediatos." },
-    /* ---------- DIREITO PENAL ---------- */
-    { s:"penal", t:"Estelionato", q:"O crime de estelionato (CP, art. 171) consiste em:",
-      o:["apropriar-se de coisa achada","exigir vantagem indevida em razão da função pública","subtrair coisa alheia móvel mediante violência","danificar coisa alheia por motivo egoístico","obter vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro mediante artifício, ardil ou qualquer outro meio fraudulento"], a:4,
-      e:"Estelionato = fraude + erro da vítima + vantagem ilícita + prejuízo. A vítima entrega o bem enganada — diferente do furto (subtração) e do roubo (violência)." },
-    { s:"penal", t:"Calúnia", q:"Imputar falsamente a alguém fato definido como crime, sabendo que a imputação é falsa, configura o crime de:",
-      o:["calúnia","injúria","falso testemunho","difamação","denunciação caluniosa apenas administrativa"], a:0,
-      e:"Calúnia (art. 138): imputar fato criminoso falso. Difamação (139) é imputar fato ofensivo à reputação; injúria (140) ofende a dignidade/decoro." },
-    { s:"penal", t:"Receptação", q:"Adquirir, receber ou ocultar, em proveito próprio ou alheio, coisa que sabe ser produto de crime configura:",
-      o:["furto qualificado","receptação","apropriação indébita","favorecimento pessoal","extorsão indireta"], a:1,
-      e:"Receptação (art. 180): o agente não participou do crime anterior, mas explora seu produto sabendo da origem criminosa." },
-    { s:"penal", t:"Legítima defesa — requisitos", q:"Para a configuração da legítima defesa (CP, art. 25), exige-se que a agressão repelida seja:",
-      o:["praticada por autoridade pública em serviço regular","provocada dolosamente pelo próprio agente para justificar a reação","injusta, atual ou iminente, contra direito próprio ou de terceiro, repelida com meios necessários e uso moderado","apenas verbal, sem qualquer perigo","passada e já consumada há dias"], a:2,
-      e:"Os elementos: agressão injusta + atualidade/iminência + direito próprio ou alheio + necessidade dos meios + moderação no uso." },
-    { s:"penal", t:"Estado de necessidade", q:"O estado de necessidade (CP, art. 24) exclui a ilicitude quando o agente pratica o fato para salvar de perigo atual direito próprio ou alheio, desde que:",
-      o:["o bem sacrificado seja sempre de maior valor","haja autorização judicial prévia","o perigo tenha sido provocado por sua vontade e ele pudesse evitá-lo de outro modo","o perigo não tenha sido provocado por sua vontade e ele não podia de outro modo evitar o sacrifício do direito","a vítima seja sempre um desconhecido"], a:3,
-      e:"Requisitos: perigo atual não provocado voluntariamente, inevitabilidade e razoabilidade do sacrifício. Quem tem dever legal de enfrentar o perigo não pode alegá-lo." },
-    { s:"penal", t:"Dano", q:"Destruir, inutilizar ou deteriorar coisa alheia configura o crime de dano (CP, art. 163), cuja pena-base é de:",
-      o:["detenção de 3 a 5 anos","reclusão de 2 a 8 anos","reclusão de 6 a 20 anos","prisão simples de 15 dias","detenção de 1 a 6 meses, ou multa"], a:4,
-      e:"Dano simples: detenção de 1 a 6 meses ou multa. Com violência, grave ameaça ou motivo egoístico/prejuízo considerável, vira dano qualificado (detenção de 6 meses a 3 anos e multa)." },
-    { s:"penal", t:"Lesão corporal", q:"Ofender a integridade corporal ou a saúde de outra pessoa é a conduta típica do crime de:",
-      o:["lesão corporal","abandono de incapaz","rixa","homicídio culposo","periclitação da vida"], a:0,
-      e:"Art. 129: lesão corporal. Se resulta morte e as circunstâncias evidenciam que o agente não quis nem assumiu o risco do resultado, é lesão seguida de morte (preterdolosa)." },
-    { s:"penal", t:"Ameaça", q:"Ameaçar alguém, por palavra, escrito, gesto ou qualquer outro meio simbólico, de causar-lhe mal injusto e grave, configura o crime do art. 147 do CP, punido com:",
-      o:["reclusão de 4 a 10 anos","detenção de 1 a 6 meses, ou multa","reclusão de 1 a 3 anos","multa apenas, sem detenção","detenção de 2 a 4 anos"], a:1,
-      e:"Ameaça: detenção de 1 a 6 meses ou multa, e a ação penal é condicionada à representação da vítima." },
-    { s:"penal", t:"Roubo × extorsão", q:"A diferença central entre roubo (art. 157) e extorsão (art. 158) é que:",
-      o:["na extorsão, a vantagem é sempre lícita","no roubo não há violência","no roubo, o agente subtrai a coisa; na extorsão, a vítima é constrangida a entregar o bem ou fazer/tolerar algo para o agente obter vantagem","no roubo, a vítima entrega o bem de livre vontade","a extorsão só ocorre entre familiares"], a:2,
-      e:"No roubo, a violência serve à subtração feita pelo agente. Na extorsão, a vítima, coagida, pratica a conduta de entregar — o mal futuro é a marca da extorsão." },
-    { s:"penal", t:"Reincidência", q:"A reincidência, circunstância agravante da pena (CP, arts. 61, I, e 63), verifica-se quando o agente:",
-      o:["é processado duas vezes pelo mesmo fato","comete qualquer crime pela segunda vez na vida, mesmo sem condenação anterior","confessa espontaneamente o crime","comete novo crime depois de transitar em julgado sentença que o tenha condenado por crime anterior, no país ou no estrangeiro","comete crime durante o cumprimento de pena privativa de liberdade apenas"], a:3,
-      e:"Reincidência exige condenação anterior definitiva por crime. Ela se apaga após 5 anos do cumprimento/extinção da pena (art. 64, I)." },
-    { s:"penal", t:"Prescrição — conceito", q:"A prescrição, no Direito Penal, pode ser definida como:",
-      o:["a substituição da pena de prisão por multa","a redução automática da pena por bom comportamento","o perdão judicial concedido à vítima","o arquivamento do inquérito por falta de provas","a perda, pelo decurso do tempo, da pretensão punitiva ou executória do Estado"], a:4,
-      e:"Prescrição é causa de extinção da punibilidade (art. 107, IV): antes da condenação definitiva, atinge a pretensão de punir; depois, a de executar a pena." },
-    { s:"penal", t:"Furto qualificado", q:"É qualificadora do crime de furto (CP, art. 155, § 4º), entre outras:",
-      o:["a destruição ou rompimento de obstáculo à subtração, o abuso de confiança e o emprego de chave falsa","a subtração de coisa de valor inferior a um salário mínimo","a devolução espontânea da coisa antes da denúncia","o fato de a vítima ser desconhecida do agente","a prática durante o dia, em local movimentado"], a:0,
-      e:"As qualificadoras do § 4º: rompimento de obstáculo, abuso de confiança/fraude/escalada/destreza, chave falsa e concurso de pessoas. Furto qualificado: reclusão de 2 a 8 anos." },
-    /* ---------- IGUALDADE RACIAL E DE GÊNERO ---------- */
-    { s:"igual", t:"Lei 12.711/2012 — cotas", q:"A Lei nº 12.711/2012 (Lei de Cotas) reserva vagas nas universidades e institutos federais para estudantes que cursaram integralmente o ensino médio em escolas públicas, com subcotas por renda e para:",
-      o:["filhos de servidores públicos federais","moradores de capitais","apenas atletas de alto rendimento","estudantes de escolas militares","pretos, pardos, indígenas e pessoas com deficiência, em proporção à população do estado segundo o IBGE"], a:4,
-      e:"A política de cotas combina origem escolar pública, renda e critérios étnico-raciais e de deficiência — instrumento de igualdade material ligado ao Estatuto da Igualdade Racial." },
-    { s:"igual", t:"Estatuto — saúde da população negra", q:"O Estatuto da Igualdade Racial dedica capítulo à saúde, prevendo, entre outras diretrizes:",
-      o:["a promoção da saúde integral da população negra, com atenção a doenças de maior prevalência, como a anemia falciforme","a dispensa de vacinação para a população negra","a extinção dos programas de saúde da família","a proibição de pesquisas sobre doenças prevalentes na população negra","a criação de hospitais exclusivos por raça"], a:0,
-      e:"O Estatuto manda o SUS olhar para as especificidades: anemia falciforme, hipertensão e diabetes têm maior prevalência e exigem políticas específicas." },
-    { s:"igual", t:"Maria da Penha — medidas protetivas", q:"As medidas protetivas de urgência da Lei Maria da Penha (como afastamento do lar e proibição de aproximação) são concedidas por:",
-      o:["o Ministério Público, sem participação do Judiciário","juiz, que decide em até 48 horas após o pedido/expediente policial","delegado de polícia, de forma definitiva","o prefeito do município onde ocorreu a violência","a própria vítima, por declaração em cartório"], a:1,
-      e:"Art. 18: o juiz decide em 48 horas. A autoridade policial pode aplicar medidas imediatas de afastamento em situações específicas (art. 12-C), mas a concessão é judicial." },
-    { s:"igual", t:"Maria da Penha — violência psicológica", q:"Segundo o art. 7º, II, da Lei Maria da Penha, a violência psicológica inclui condutas como:",
-      o:["qualquer discussão entre o casal","a recusa de pensão alimentícia apenas","ameaça, constrangimento, humilhação, manipulação, isolamento, vigilância constante e perseguição contumaz","apenas agressões físicas sem lesão aparente","a separação de fato do casal"], a:2,
-      e:"O rol do art. 7º, II é amplo e exemplificativo: qualquer conduta que cause dano emocional e diminuição da autoestima da mulher." },
-    { s:"igual", t:"Lei 7.716/1989 — crimes de preconceito", q:"Constitui crime previsto na Lei nº 7.716/1989, entre outros:",
-      o:["criticar publicamente uma autoridade","cobrar preço mais alto por um produto em promoção","deixar de cumprimentar um vizinho","recusar ou impedir acesso de alguém a estabelecimento comercial, emprego ou escola em razão de discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional","negar fiado a cliente sem cadastro"], a:3,
-      e:"A Lei 7.716 define os crimes resultantes de preconceito: impedir acesso a serviços, empregos, transporte, escola e hospedagem são condutas típicas dos arts. 3º a 14." },
-    { s:"igual", t:"CEDAW — objetivo", q:"A Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher (CEDAW, 1979) obriga os Estados Partes, entre outras medidas, a:",
-      o:["garantir cotas apenas em empresas privadas estrangeiras","impedir a participação política das mulheres","extinguir as licenças-maternidade","proibir o trabalho feminino fora do lar","eliminar a discriminação contra a mulher em todas as esferas, inclusive com a modificação de padrões sociais e culturais de conduta"], a:4,
-      e:"A CEDAW (Decreto 4.377/2002) é o tratado-matriz da igualdade de gênero: direitos civis, políticos, econômicos, sociais e culturais das mulheres." },
-    { s:"igual", t:"Convenção contra a Discriminação Racial — conceito", q:"Na Convenção Internacional sobre a Eliminação de Todas as Formas de Discriminação Racial (Decreto 65.810/1969), 'discriminação racial' significa:",
-      o:["toda distinção, exclusão, restrição ou preferência baseada em raça, cor, descendência ou origem nacional/étnica que anule ou restrinja direitos e liberdades fundamentais","apenas ofensas verbais motivadas por raça","qualquer diferença de tratamento entre nacionais e estrangeiros","a separação oficial de escolas por desempenho","críticas a políticas públicas de cotas"], a:0,
-      e:"A definição do art. 1º da Convenção é ampla: abrange atos e omissões, em qualquer campo da vida pública, com base nos critérios listados." },
-    { s:"igual", t:"SINAPIR", q:"O Sistema Nacional de Promoção da Igualdade Racial (SINAPIR), instituído pelo Estatuto da Igualdade Racial, tem por finalidade:",
-      o:["substituir os governos estaduais na segurança pública","articular e organizar a implementação de políticas de promoção da igualdade racial entre União, Estados, DF e Municípios","julgar os crimes de racismo em instância única","fiscalizar as eleições municipais","administrar as universidades federais"], a:1,
-      e:"O SINAPIR (arts. 47 a 50 do Estatuto) é o arranjo federativo de gestão das políticas de igualdade racial, com adesão dos entes federados." },
-    { s:"igual", t:"Consciência Negra — feriado", q:"O Dia Nacional de Zumbi e da Consciência Negra, celebrado em 20 de novembro, tornou-se feriado nacional por meio da:",
-      o:["Lei nº 14.532/2023","Lei nº 12.288/2010","Lei nº 14.759/2023","Lei nº 10.639/2003","Lei nº 7.716/1989"], a:2,
-      e:"A Lei 14.759/2023 instituiu o feriado nacional. Antes, a data já era feriado em vários estados e municípios e marco do Estatuto e da Lei 10.639/2003 (história afro-brasileira nas escolas)." },
-    { s:"igual", t:"Maria da Penha — juizados", q:"A Lei Maria da Penha criou, para processar e julgar os casos de violência doméstica e familiar contra a mulher, os:",
-      o:["tribunais militares estaduais","conselhos comunitários de mediação obrigatória","Tribunais do Júri especiais","Juizados de Violência Doméstica e Familiar contra a Mulher","juizados de pequenas causas cíveis"], a:3,
-      e:"Art. 14: Juizados especializados, com competência cível e criminal. E atenção: a lei veda penas de cesta básica e a substituição por multa isolada (art. 17)." },
-    { s:"igual", t:"Lei Caó", q:"A Lei nº 7.437/1985, conhecida como Lei Caó, incluiu entre as contravenções penais:",
-      o:["a perturbação do sossego alheio","a vadiagem e a mendicância","a venda de bebidas alcoólicas a menores","o jogo do bicho","a prática de atos resultantes de preconceito de raça, cor, sexo, estado civil e, depois, outros critérios"], a:4,
-      e:"A Lei Caó tipificou como contravenção recusar hospedagem, atendimento e acesso por preconceito — precursora da Lei 7.716/1989, que elevou várias condutas a crime." },
-    { s:"igual", t:"Estatuto — definição de discriminação racial", q:"Nos termos do art. 1º, parágrafo único, do Estatuto da Igualdade Racial, discriminação racial ou étnico-racial é:",
-      o:["toda distinção, exclusão, restrição ou preferência baseada em raça, cor, descendência ou origem nacional/étnica que tenha por objeto anular ou restringir direitos e liberdades fundamentais","qualquer crítica a políticas afirmativas","o preconceito manifestado apenas por agentes públicos","a diferença de renda entre grupos populacionais","somente a segregação legal expressa em lei"], a:0,
-      e:"O Estatuto reproduz o conceito da Convenção de 1969 — definição que a FCC cobra em letra de lei." },
-    /* ---------- DIREITO PENAL MILITAR ---------- */
-    { s:"pm", t:"Conspiração", q:"O crime de conspiração, previsto no art. 152 do Código Penal Militar, consiste em:",
-      o:["embriagar-se em serviço","recusar obediência a ordem de superior","ausentar-se da unidade por mais de 8 dias","publicar crítica a ato de superior hierárquico","concertarem-se militares para a prática de crimes como motim, revolta ou outros contra a ordem e a disciplina previstos no dispositivo"], a:4,
-      e:"Conspiração é o ajuste (concerto) entre militares para cometer os crimes listados no art. 152 — crime de concurso necessário, punido antes mesmo da execução." },
-    { s:"pm", t:"Desrespeito a superior", q:"O crime de desrespeito a superior (CPM, art. 160) se diferencia do desacato a superior (art. 298) porque:",
-      o:["o desrespeito consiste em faltar com a consideração e o respeito devidos ao superior, sem a ofensa à dignidade ou ao decoro que caracteriza o desacato","o desrespeito é crime comum, não militar","o desacato só ocorre fora do serviço","não há diferença entre os dois crimes","o desrespeito exige violência física"], a:0,
-      e:"Desrespeito (160) é a falta de consideração/respeito; desacato (298) sobe o degrau: ofende a dignidade ou o decoro do superior, em regra diante de outro militar." },
-    { s:"pm", t:"Rigor excessivo", q:"O superior que excede, com violência ou outro meio gravoso, o rigor permitido no exercício da função ou no cumprimento de ordens comete o crime de:",
-      o:["concussão","rigor excessivo","desobediência","abuso de autoridade comum","prevaricação"], a:1,
-      e:"Rigor excessivo (CPM, art. 174): o excesso violento ou gravoso do superior contra o subordinado, no exercício da função." },
-    { s:"pm", t:"Violência contra inferior", q:"Praticar violência contra inferior hierárquico configura, no CPM, o crime do art. 175, denominado:",
-      o:["ofensa aviltante","abandono de posto","violência contra inferior","insubmissão","desacato a inferior"], a:2,
-      e:"Violência contra inferior (art. 175) protege o subordinado da agressão física do superior — crime-espelho da violência contra superior (art. 157)." },
-    { s:"pm", t:"Ofensa aviltante a inferior", q:"O crime de ofensa aviltante a inferior (CPM, art. 176) consiste em:",
-      o:["dormir em posto de serviço","publicar documento oficial sigiloso","faltar ao expediente sem justificativa","ofender inferior mediante palavras, gestos ou atos que o aviltem ou o exponham ao ridículo","recusar cumprimento a superior"], a:3,
-      e:"Sem violência física: a ofensa aviltante atinge a honra do inferior, expondo-o ao vexame diante de outros — vizinha do rigor excessivo e da violência contra inferior." },
-    { s:"pm", t:"Reunião ilícita", q:"Promover ou participar de reunião de militares com finalidade contrária à disciplina, sem permissão da autoridade competente, caracteriza o crime de:",
-      o:["aliciação","motim consumado","conspiração simples","deserção coletiva","reunião ilícita"], a:4,
-      e:"Reunião ilícita (CPM, art. 165): o núcleo é reunir-se sem autorização para fim contrário à disciplina — diferente do motim, que exige ação contra ordem de superior." },
-    { s:"pm", t:"Publicação ou crítica indevida", q:"O militar que, sem licença, publica documentos oficiais não divulgados ou critica publicamente ato de superior, resolução do governo ou decisão de comando incorre no crime de:",
-      o:["publicação ou crítica indevida","prevaricação militar","desrespeito a superior","revelação de segredo comum","insubordinação civil"], a:0,
-      e:"Art. 166 do CPM: protege a disciplina e a reserva funcional — a crítica pública indevida é crime clássico de prova, vizinho do desrespeito." },
-    { s:"pm", t:"Inobservância de lei ou regulamento", q:"Deixar o militar de observar lei, regulamento ou instrução, no que diz respeito ao serviço, quando a inobservância não constitui crime mais grave, configura:",
-      o:["desobediência qualificada","inobservância de lei, regulamento ou instrução","exercício funcional ilegal","favorecimento real","abandono de função"], a:1,
-      e:"Art. 198 do CPM: crime residual de disciplina — só se aplica quando a conduta não se encaixa em tipo mais grave." },
-    { s:"pm", t:"Exercício de comércio", q:"Ao oficial da ativa é vedado o exercício de comércio, ressalvadas as exceções legais (como acionista ou quotista sem gerência). A violação dessa vedação configura o crime de:",
-      o:["administração paralela","tráfico de influência militar","exercício de comércio pelo oficial","concussão","peculato comercial"], a:2,
-      e:"Art. 204 do CPM: o oficial não pode ser comerciante nem participar da gerência/administração de sociedade comercial, salvo exceções do próprio dispositivo." },
-    { s:"pm", t:"Crimes militares — conceito", q:"Segundo o art. 9º do CPM, em tempo de paz, consideram-se crimes militares, entre outros:",
-      o:["apenas os crimes cometidos em serviço, dentro do quartel","somente os crimes de guerra","os crimes eleitorais cometidos por militares da reserva","os crimes definidos no CPM, ainda que com igual definição na lei penal comum, quando praticados por militar em situação de atividade, nas condições previstas no dispositivo","todos os crimes cometidos por qualquer pessoa contra civis"], a:3,
-      e:"O art. 9º define os crimes militares em tempo de paz combinando o tipo do CPM com as condições do agente (militar da ativa, reformado, civil contra instituição militar, conforme o inciso)." },
-    { s:"pm", t:"Pena de morte no CPM", q:"No Código Penal Militar, a pena de morte:",
-      o:["foi abolida também para o tempo de guerra","é a pena comum para a deserção em tempo de paz","aplica-se a qualquer crime contra a disciplina","é executada por enforcamento em todo o país","é prevista como pena máxima para crimes militares em tempo de guerra, executada por fuzilamento"], a:4,
-      e:"O CPM mantém a pena de morte para crimes em tempo de guerra (arts. 55, 'a', e 56), por fuzilamento — a CF a admite apenas nesse caso (art. 5º, XLVII, 'a')." },
-    { s:"pm", t:"Aliciação para motim", q:"Aliciar militares para a prática de motim ou revolta — isto é, convidá-los e instigá-los a aderir ao movimento — configura o crime de:",
-      o:["aliciação para motim ou revolta","reunião ilícita","conspiração consumada","favorecimento pessoal","incitamento simples à desobediência comum"], a:0,
-      e:"Aliciação (CPM, art. 154) é o convite/instigação dirigido a militares para o motim ou a revolta; o incitamento genérico à desobediência tem tipo próprio (art. 155)." }
-    ];
-    </script>
-
-    <script>
-    "use strict";
-    /* ============ ÁREA DE ESTUDO — tópicos do edital SAEB/05/2022 ============ */
-    var ESTUDO = {
-      port: { foco: "Maior matéria da prova (10 questões) e base da redação. Em 2023, tudo veio a partir de textos: interpretação, pronomes e conjunções, vírgula, voz passiva e crase — crase e voz passiva caíram nas três últimas provas.",
-        topicos: [
-          ["Compreensão e interpretação de textos","Básico","A base de quase todas as questões: ideia central, inferência, finalidade do texto e informação explícita × implícita. Treine lendo o enunciado antes do texto."],
-          ["Tipologia e gêneros textuais","Básico","Narração, descrição, dissertação, injunção e exposição; gêneros como crônica, notícia, editorial e artigo de opinião."],
-          ["Classes de palavras","Básico","Pronomes e conjunções são os campeões de cobrança. Revise também verbos (tempos, modos e vozes) e preposições."],
-          ["Ortografia e acentuação gráfica","Básico","Novo Acordo Ortográfico: fim do trema, novas regras do hífen e acentos diferenciais que restaram (pôde, têm, vêm)."],
-          ["Pontuação","Intermediário","Vírgula: vocativo, aposto, termos deslocados e orações. Em 2023 caiu vírgula com vocativo dentro do texto."],
-          ["Sintaxe da oração e do período","Intermediário","Sujeito e seus tipos (incluindo oração sem sujeito), predicado, transitividade verbal e funções sintáticas aplicadas ao texto."],
-          ["Concordância nominal e verbal","Intermediário","Regras gerais e casos especiais: haver/fazer impessoais, verbos no infinitivo, coletivos e expressões partitivas."],
-          ["Regência nominal e verbal","Avançado","Verbos que a FCC adora: assistir, visar, preferir, obedecer, implicar. Regência errada é pegadinha clássica."],
-          ["Crase","Avançado","Caiu nas três últimas provas. Domine: a + a(s), a + aquele, horas determinadas, \"casa\" e \"terra\" determinadas e os casos proibidos."],
-          ["Significação das palavras e reescrita","Avançado","Sinônimos e antônimos no contexto, denotação × conotação e reescrita mantendo o sentido (trocas de conjunção mudam a relação lógica)."]
-        ]},
-      mat: { foco: "Problemas do cotidiano, sem calculadora: montar a conta certa e calcular rápido. Em 2023 caíram razão, sistema de equações, sequências, combinatória, equação do 2º grau, trigonometria, área e volume.",
-        topicos: [
-          ["Razão, proporção e porcentagem","Básico","Regra de três simples e composta, divisão proporcional e porcentagem — a porta de entrada de quase toda a prova."],
-          ["Conjuntos numéricos e operações","Básico","Naturais, inteiros, racionais e reais; potenciação, radiciação e expressões numéricas."],
-          ["Sequências, PA e PG","Básico","Termo geral e soma dos termos. Sequência de figuras (palitos) caiu em 2023 e em 2017."],
-          ["Equações e sistemas lineares","Intermediário","Equações do 1º e 2º graus (soma e produto das raízes) e sistemas 2×2 em problemas de preços e quantidades."],
-          ["Funções","Intermediário","1º grau, 2º grau (gráfico e vértice), modular, exponencial e logarítmica — leitura de gráficos é recorrente."],
-          ["Análise combinatória e probabilidade","Intermediário","Arranjos, permutações e combinações simples; probabilidade em espaços finitos. Placas e códigos são o modelo típico."],
-          ["Geometria plana e espacial","Intermediário","Perímetro e área das figuras planas; volumes de prisma, pirâmide, cilindro, cone e esfera."],
-          ["Trigonometria","Avançado","Razões no triângulo retângulo (seno, cosseno, tangente), lei dos senos/cossenos e ângulos notáveis."],
-          ["Polinômios, matrizes e números complexos","Avançado","Estão no edital, mas caem menos: estude o essencial (operações, determinante 2×2 e 3×3, forma algébrica dos complexos)."]
-        ]},
-      hist: { foco: "Bahia garante cerca de 2 das 8 questões: Sabinada e Revolta dos Malês caíram em 2023; Canudos e Conjuração Baiana nas anteriores. Decore o processo histórico, não só a data.",
-        topicos: [
-          ["Descobrimento e Brasil Colônia","Básico","Capitanias Hereditárias, economia açucareira, extrativismo, pecuária, escravidão e expansão territorial (bandeiras e tratados)."],
-          ["Escravidão e resistência","Básico","Tráfico negreiro, engenhos, quilombos e revoltas escravas — pano de fundo de várias questões."],
-          ["Independência do Brasil (1822)","Intermediário","Dia do Fico, 7 de setembro, guerras de independência e reconhecimento internacional."],
-          ["Primeiro Reinado e Regência","Intermediário","Constituição de 1824 (Poder Moderador), abdicação de D. Pedro I e as revoltas regenciais."],
-          ["História da Bahia: Conjuração e Independência","Intermediário","Conjuração Baiana (1798) e a Independência da Bahia, comemorada no 2 de Julho de 1823."],
-          ["História da Bahia: Malês, Sabinada e Canudos","Avançado","Os três movimentos que mais caem: Malês (1835), Sabinada (1837–38) e Canudos (1896–97). Saiba causa, líderes e desfecho de cada um."],
-          ["Primeira República e tenentismo","Avançado","Coronelismo, Política dos Governadores, Revolta da Armada, tenentismo e Coluna Prestes."],
-          ["Revolução de 1930, Era Vargas e pós-1964","Avançado","Estado Novo, CLT e Constituição de 1937; depois, os presidentes de 1964 à atualidade, com redemocratização."]
-        ]},
-      geo: { foco: "Programa curto e fechado: relevo, clima, urbanização, energia e Bahia rendem quase tudo. Em 2023, duas questões foram sobre a Bahia (hidrografia e agricultura).",
-        topicos: [
-          ["Relevo brasileiro","Básico","Planaltos, planícies e depressões: conceito e localização. Caiu nas três últimas provas, geralmente por associação."],
-          ["Clima do Brasil","Básico","Fatores do clima (latitude, altitude, maritimidade), massas de ar, tipos climáticos e o semiárido nordestino."],
-          ["Biomas e problemas ambientais","Intermediário","Amazônia, Cerrado, Caatinga, Mata Atlântica, Pantanal e Pampa; desmatamento, queimadas e mudanças climáticas."],
-          ["Urbanização e população","Intermediário","Crescimento urbano, metrópoles, problemas estruturais das cidades e dados do IBGE (Censo)."],
-          ["Matriz energética brasileira","Intermediário","Não confunda: matriz energética total (lidera o petróleo) × matriz elétrica (lidera a hidráulica). Eólica e solar em expansão, com a Bahia em destaque no vento."],
-          ["Geografia da Bahia: aspectos físicos","Avançado","Rio São Francisco e Paraguaçu, Chapada Diamantina, sertão semiárido e o litoral."],
-          ["Geografia da Bahia: economia e sociedade","Avançado","Oeste dos grãos (MATOPIBA), cacau no sul, polo petroquímico de Camaçari, turismo e a Região Metropolitana de Salvador."]
-        ]},
-      atual: { foco: "Não se estuda por apostila: é acompanhamento contínuo de notícias. Em 2023 caíram tecnologia, cultura, migrações e globalização — migrações caíram nas três últimas provas.",
-        topicos: [
-          ["Globalização","Básico","Conceito, efeitos e implicações sociais, econômicas, políticas e culturais; cadeias globais de produção e parceiros comerciais do Brasil (China em 1º lugar)."],
-          ["Tecnologias de informação e comunicação","Básico","Redes sociais, inteligência artificial, exclusão digital, desinformação (fake news) e transformações no trabalho."],
-          ["Multiculturalidade e diversidade cultural","Intermediário","Coexistência de culturas, manifestações culturais brasileiras e baianas (como o Afropunk, citado em 2023) e respeito à diversidade."],
-          ["Migrações e refugiados","Intermediário","Venezuelanos (Operação Acolhida), afegãos, haitianos e ucranianos: causas, acolhida humanitária e integração."],
-          ["Meio ambiente e clima","Intermediário","Acordo de Paris, conferências do clima (COPs), eventos extremos e transição energética."],
-          ["Fatos recentes do Brasil e da Bahia","Avançado","Perto da prova, revise os fatos dos últimos 12 meses: política, economia, segurança pública, saúde e cultura — a FCC usa notícias de meses antes da prova."]
-        ]},
-      info: { foco: "Ponto rápido com treino: suítes de escritório (LibreOffice na frente), atalhos, Windows/Linux e comandos básicos renderam 8 questões em 2023.",
-        topicos: [
-          ["Suítes de escritório: conceitos","Básico","Word × Writer, Excel × Calc, PowerPoint × Impress: menus, guias e funções equivalentes. Foi o assunto mais cobrado em 2023."],
-          ["Planilhas: fórmulas e funções","Básico","SOMA, MÉDIA, MÁXIMO, MÍNIMO; dois-pontos (intervalo) × ponto e vírgula (separador); referências relativas e absolutas ($)."],
-          ["Windows 7 e 10","Intermediário","Área de trabalho, ícones, lixeira, Gerenciador de Tarefas e de Arquivos, pastas e organização de arquivos."],
-          ["Atalhos de teclado","Intermediário","Ctrl+C/X/V/Z, Alt+F4, Alt+Tab, Windows+L, Ctrl+Shift+Esc — decore os 15 principais."],
-          ["Linux essencial","Intermediário","Terminal e comandos básicos: mkdir, cd, ls, rm, cp, mv; estrutura de diretórios."],
-          ["Internet, intranet e e-mail","Avançado","Navegadores, endereços IP, ipconfig, campos Para/Cc/Cco e boas práticas de correio eletrônico."],
-          ["Computação em nuvem","Avançado","Conceito, exemplos (Google Drive, OneDrive), vantagens e riscos de armazenar dados em servidores remotos."]
-        ]},
-      const: { foco: "Letra da lei direta: arts. 1º a 5º, 37, 42 e 144 concentram quase tudo. Segurança pública (art. 144) caiu nas três últimas provas.",
-        topicos: [
-          ["Princípios fundamentais (arts. 1º a 4º)","Básico","Fundamentos (art. 1º), objetivos (art. 3º — cuidado: REDUZIR as desigualdades) e princípios das relações internacionais (art. 4º)."],
-          ["Direitos e garantias fundamentais (art. 5º)","Básico","O bloco mais cobrado: incisos de liberdade, casa inviolável, prisão civil, inafiançáveis e mandados de segurança/habeas corpus."],
-          ["Direitos sociais e nacionalidade","Intermediário","Arts. 6º a 11 (direitos dos trabalhadores) e regras de nacionalidade originária e derivada."],
-          ["Organização do Estado","Intermediário","União, Estados, DF e Municípios: competências legislativas e administrativas mais cobradas."],
-          ["Administração Pública (art. 37)","Intermediário","Princípios LIMPE, concurso público (validade de até 2 anos, prorrogável uma vez) e regras de acumulação de cargos."],
-          ["Militares dos Estados (art. 42)","Avançado","PMs e CBMs como militares dos Estados; hierarquia e disciplina; regras previdenciárias próprias."],
-          ["Segurança pública (art. 144)","Avançado","Órgãos do caput, atribuições de cada polícia (§§ 1º a 7º) e guardas municipais (§ 8º). Caiu nas três provas."],
-          ["Constituição da Bahia","Avançado","Princípios fundamentais, direitos e garantias, servidores militares e segurança pública no texto estadual — leitura rápida, caiu em 2017 e 2020."]
-        ]},
-      dh: { foco: "Programa curtíssimo: só 4 documentos, e em 2023 caiu um por questão (Convenção Americana valeu duas). Custo-benefício máximo — dá para gabaritar.",
-        topicos: [
-          ["Declaração Universal dos Direitos Humanos (1948)","Básico","30 artigos. Decore os arts. 1º (livres e iguais), 3º (vida, liberdade e segurança) e 5º (proibição da tortura)."],
-          ["Convenção Americana — Pacto de São José (1969)","Básico","Arts. 1º ao 32 do edital. Destaques: vida desde a concepção (art. 4º), integridade pessoal (art. 5º) e circulação/residência (art. 22)."],
-          ["PIDESC (arts. 1º ao 15)","Intermediário","Direitos econômicos, sociais e culturais: trabalho (art. 6º), previdência, saúde e educação primária obrigatória e gratuita (art. 13)."],
-          ["Declaração de Pequim (1995)","Intermediário","Quarta Conferência Mundial sobre as Mulheres: igualdade, desenvolvimento e paz; áreas críticas de preocupação."],
-          ["Sistema interamericano","Avançado","Comissão e Corte Interamericana de Direitos Humanos (sede em São José, Costa Rica) e como o Brasil se submete à Corte."]
-        ]},
-      adm: { foco: "Princípios, poderes (polícia e abuso de poder) e o Estatuto dos PMs da Bahia (Lei 7.990/2001, arts. 1º–59) são o núcleo. Formas de provimento do art. 12 já caíram duas vezes.",
-        topicos: [
-          ["Administração Pública e princípios","Básico","Administração direta e indireta; princípios expressos (LIMPE) e implícitos (supremacia e indisponibilidade do interesse público)."],
-          ["Poderes administrativos: vinculado e discricionário","Básico","Diferença entre ato vinculado e discricionário; mérito administrativo e seus limites."],
-          ["Poder hierárquico e disciplinar","Intermediário","Delegação e avocação; apuração de infrações e aplicação de penalidades aos servidores."],
-          ["Poder de polícia","Intermediário","Definição clássica (CTN, art. 78), atributos (discricionariedade, autoexecutoriedade e coercibilidade) e limites."],
-          ["Uso e abuso de poder","Intermediário","Excesso de poder × desvio de finalidade: ambos invalidam o ato."],
-          ["Servidores públicos","Avançado","Cargo (estatutário), emprego (CLT) e função; formas de provimento e vacância."],
-          ["Estatuto dos PMs da Bahia (Lei 7.990/2001)","Avançado","Arts. 1º ao 59: hierarquia e disciplina, ingresso, provimento (art. 12), direitos e deveres do militar estadual. Leitura obrigatória."]
-        ]},
-      penal: { foco: "Parte geral em caso prático + pares de crimes que se confundem. Teoria do crime caiu nas três provas; tortura e crimes sexuais repetem.",
-        topicos: [
-          ["Do crime: elementos e consumação","Básico","Fato típico, ilicitude e culpabilidade; consumação e tentativa (art. 14), com a redução de pena de 1 a 2/3 na tentativa."],
-          ["Desistência, arrependimentos e crime impossível","Básico","Desistência voluntária e arrependimento eficaz (art. 15), arrependimento posterior (art. 16 — até o RECEBIMENTO da denúncia) e crime impossível (art. 17)."],
-          ["Exclusão de ilicitude e culpabilidade","Intermediário","Legítima defesa, estado de necessidade, estrito cumprimento do dever legal e exercício regular de direito; inimputabilidade."],
-          ["Crimes contra a vida","Intermediário","Homicídio (simples: 6 a 20 anos), lesão corporal e rixa — condutas e penas."],
-          ["Crimes contra a liberdade pessoal","Intermediário","Constrangimento ilegal, ameaça, perseguição (stalking, art. 147-A), sequestro e cárcere privado."],
-          ["Crimes contra o patrimônio","Avançado","Furto × roubo (violência/grave ameaça), extorsão, apropriação indébita e receptação — os pares que a FCC troca."],
-          ["Crimes contra a dignidade sexual","Avançado","Estupro, importunação sexual (215-A) × assédio sexual (216-A, exige hierarquia/ascendência)."],
-          ["Corrupção ativa e passiva; tortura","Avançado","Ativa = particular oferece (333); passiva = funcionário solicita/recebe (317). Tortura (Lei 9.455/97): regime inicial fechado e aumento de 1/6 a 1/3."]
-        ]},
-      igual: { foco: "Lei seca pura, programa fechado: Estatuto da Igualdade Racial, Maria da Penha, CF arts. 3º/5º e CEDAW caem sempre. Aprenda os artigos-chave de cor.",
-        topicos: [
-          ["CF: arts. 1º, 3º, 4º e 5º","Básico","Igualdade sem distinção (art. 5º, caput), objetivo de promover o bem de todos sem preconceitos (art. 3º, IV) e racismo inafiançável e imprescritível (art. 5º, XLII)."],
-          ["Estatuto da Igualdade Racial (Lei 12.288/2010)","Básico","Definições (população negra = pretos e pardos autodeclarados), educação (art. 11), saúde, cultura e trabalho. Caiu nas três provas."],
-          ["Lei Maria da Penha (Lei 11.340/2006)","Básico","Âmbitos de aplicação (art. 5º), cinco formas de violência (art. 7º) e medidas protetivas de urgência."],
-          ["Crimes de preconceito (Leis 7.716/1989 e 9.459/1997)","Intermediário","Crimes resultantes de preconceito de raça ou cor; injúria racial (CP, art. 140, § 3º) equiparada ao racismo pela Lei 14.532/2023."],
-          ["Convenção contra a Discriminação Racial (Decreto 65.810/1969)","Intermediário","Conceito de discriminação racial e obrigações dos Estados de eliminar práticas discriminatórias."],
-          ["CEDAW (Decreto 4.377/2002)","Intermediário","Eliminação de todas as formas de discriminação contra a mulher: compromissos dos Estados Partes. Caiu em 2023."],
-          ["Legislação complementar do edital","Avançado","Lei Caó (7.437/1985), Lei de Tortura (9.455/1997), Constituição da Bahia Cap. XXIII \"Do Negro\", Lei Estadual 10.549/2006 e Lei 10.678/2003 — leitura dos artigos principais."]
-        ]},
-      pm: { foco: "A matéria que mais repete: desacato caiu nas três provas, quase literal. Decore conduta + artigo + pena dos crimes da lista fechada do CPM.",
-        topicos: [
-          ["Crimes contra a autoridade e a disciplina: motim e revolta","Básico","Motim (art. 149), revolta (motim com armamento), conspiração e aliciação — diferenças entre eles."],
-          ["Violência e desrespeito a superior","Básico","Violência contra superior (art. 157) e desrespeito a superior: condutas e penas."],
-          ["Recusa de obediência e resistência","Intermediário","Recusa de obediência (art. 163) × resistência mediante ameaça ou violência (art. 177): a presença de violência separa os dois."],
-          ["Reunião ilícita e publicação ou crítica indevida","Intermediário","Crimes de disciplina ligados a reunião sem permissão e crítica pública indevida a atos de superior ou do governo."],
-          ["Crimes contra o serviço: deserção","Intermediário","Deserção (art. 187): ausência sem licença por mais de 8 dias. Decore o prazo."],
-          ["Abandono de posto, embriaguez e dormir em serviço","Avançado","Arts. 195, 202 e 203 do CPM: condutas típicas da vida de quartel, cobradas em caso prático."],
-          ["Crimes contra a Administração Militar","Avançado","Desacato a superior (art. 298) e a militar, desobediência (art. 301), peculato e peculato-furto (art. 303), peculato culposo (§ 3º) e concussão (art. 305)."],
-          ["Prevaricação","Avançado","Art. 319 do CPM: retardar ou omitir ato de ofício por interesse ou sentimento pessoal. Caiu em 2020 e 2023 em caso prático."]
-        ]}
-    };
-
-    /* ============ MINI-AULAS (resumos completos por matéria) ============ */
-    var RESUMOS = {
-      port: "Português na FCC não é decoreba de gramática solta: quase tudo nasce de um texto. Comece sempre pelo enunciado da questão, volte ao texto e localize o trecho exato. Interpretação cobra ideia central, inferência (o que se conclui, não o que está escrito igual) e a diferença entre informação explícita e implícita. Nas questões de gramática aplicada, a banca troca uma palavra do trecho e pergunta o efeito: pronome que retoma um termo, conjunção que muda a relação lógica (causa × concessão × condição), vírgula que isola vocativo ou aposto.\nTrês temas decidem a matéria: crase (some a preposição 'a' com o artigo 'a(s)': há crase diante de palavra feminina determinada, em horas determinadas e em 'àquela'; nunca há crase antes de verbo, de pronome pessoal e de palavra masculina), voz passiva (objeto vira sujeito, verbo 'ser' no mesmo tempo do original + particípio: 'prenderam o suspeito' → 'o suspeito foi preso') e concordância com verbos impessoais (haver = existir e fazer de tempo ficam no singular). Na reescrita, só aceite a alternativa que preserva sentido E relação lógica: trocar 'embora' por 'porque' muda tudo.",
-      mat: "A prova de Matemática da PM-BA é de problema aplicado, sem calculadora: quem monta a conta certa, ganha. A espinha dorsal é razão, proporção, regra de três e porcentagem — aparecem sozinhas e dentro de outros temas. Depois vêm equações e sistemas 2×2 (problema de preços: monte as duas equações e resolva por substituição), sequências (identifique se é PA, razão constante somada, ou PG, razão multiplicada; use aₙ = a₁ + (n−1)r na PA) e análise combinatória (ordem importa? arranjo/permutação; não importa? combinação; código com repetição proibida multiplica as casas diminuindo).\nNa geometria, decore as fórmulas com compreensão: área do trapézio é média das bases vezes a altura; volume do cilindro é área da base (πr²) vezes a altura; no triângulo retângulo, seno = oposto/hipotenusa, cosseno = adjacente/hipotenusa, tangente = oposto/adjacente, e os ângulos notáveis 30°, 45° e 60° têm valores fixos (sen 30° = 1/2). Em probabilidade, conte casos favoráveis sobre casos possíveis, simplificando a fração no final. Treine cálculo mental todos os dias: 15 minutos de contas rápidas valem mais que uma fórmula nova.",
-      hist: "História na PM-BA se resolve por processo, não por data solta: causa, personagens, desfecho e consequência. No Brasil Colônia, entenda a lógica da exploração: capitanias (1534) privatizam a colonização, o açúcar enriquece o Nordeste com trabalho escravizado africano, e a resistência aparece em quilombos e revoltas. Na Bahia, três movimentos são obrigatórios: a Revolta dos Malês (1835, africanos muçulmanos escravizados em Salvador, a maior revolta escrava urbana do país), a Sabinada (1837–38, república provisória até a maioridade de D. Pedro II) e Canudos (1896–97, sertanejos de Antônio Conselheiro destruídos pela quarta expedição do Exército).\nComplete o mapa com a Conjuração Baiana (1798, popular, republicana e abolicionista, influenciada pela Revolução Francesa), a Independência da Bahia (2 de julho de 1823, expulsão definitiva dos portugueses — depois do 7 de setembro) e o arco do século XX: República Oligárquica e coronelismo, tenentismo e Coluna Prestes, Era Vargas (Estado Novo de 1937 e CLT de 1943) e a redemocratização que leva à Constituição de 1988. A FCC mistura os movimentos nas alternativas: diferencie sempre quem lutava, contra quem e com qual objetivo.",
-      geo: "Geografia da FCC é conceitual e comparativa. No relevo, o Brasil é país de planaltos e depressões de altitudes modestas, sem grandes cadeias montanhosas; planícies ocupam menor área. No clima, domine os fatores (latitude, altitude, maritimidade e continentalidade) e o semiárido do sertão: chuvas escassas e irregulares, caatinga como vegetação adaptada e o rio São Francisco como exceção perene — nasce na Serra da Canastra (MG), banha a Bahia com a represa de Sobradinho e deságua entre Alagoas e Sergipe.\nA pegadinha mais famosa é matriz energética × matriz elétrica: na energia total do país lidera o petróleo e derivados; na eletricidade, lidera a hidrelétrica, com eólica (Bahia entre os maiores produtores, graças aos ventos constantes do interior) e solar em crescimento. Na Bahia, feche o mapa: Paraguaçu é o maior rio totalmente baiano, a Chapada Diamantina viveu o ciclo do diamante no século XIX e hoje é ecoturismo, o oeste (Barreiras e Luís Eduardo Magalhães) produz soja e algodão no cerrado do MATOPIBA, e o sul mantém o cacau. Urbanização se concentra no Sudeste, e a população brasileira envelhece, como mostrou o Censo 2022.",
-      atual: "Atualidades não tem programa fechado de apostila: tem eixos. O edital cobra globalização, tecnologias de informação e comunicação, multiculturalidade, migrações, meio ambiente e os fatos recentes do Brasil e do mundo. Em globalização, guarde a ideia de interdependência: cadeias produtivas espalhadas pelo mundo e a China como maior parceiro comercial do Brasil desde 2009. Em tecnologia, os temas são exclusão digital, inteligência artificial generativa (regulação, desinformação e trabalho) e o Pix como mudança de hábito de pagamento criada pelo Banco Central em 2020.\nMigrações caíram nas três últimas provas: decore a Operação Acolhida (venezuelanos entrando por Roraima, com interiorização) e a acolhida humanitária a afegãos (2021), haitianos e ucranianos. Em meio ambiente, o eixo é o Acordo de Paris (limitar o aquecimento a bem abaixo de 2 °C, com esforço por 1,5 °C) e os eventos climáticos extremos. Método de estudo: acompanhe notícias toda semana e, perto da prova, revise os fatos dos últimos 12 meses — a FCC transforma manchete recente em questão conceitual.",
-      info: "Informática é a matéria de ponto rápido: o conteúdo é curto e se repete. O coração da prova são as suítes de escritório: Writer, Calc e Impress (LibreOffice) equivalem a Word, Excel e PowerPoint, e os formatos padrão do LibreOffice são .odt, .ods e .odp. Em planilhas, domine SOMA, MÉDIA, MÁXIMO e MÍNIMO, a diferença entre dois-pontos (intervalo A1:A5) e ponto e vírgula (células separadas) e a referência absoluta com cifrão ($A$1 não muda ao copiar a fórmula).\nO segundo bloco é sistema operacional e atalhos: Ctrl+Z desfaz, Alt+F4 fecha a janela ativa, Alt+Tab alterna janelas, Windows+L bloqueia, Ctrl+Shift+Esc abre o Gerenciador de Tarefas e o comando ipconfig mostra o endereço IP; no Linux, mkdir cria pasta, cd navega, ls lista e rm remove. Feche com internet e segurança: intranet é a rede restrita da organização usando a mesma tecnologia da internet, nuvem é acessar arquivos e programas em servidores remotos, Cco oculta destinatários do e-mail, e phishing é a fraude que imita páginas e mensagens para roubar senhas — desconfie de links urgentes e confira o remetente.",
-      const: "Direito Constitucional na PM-BA é letra da lei de poucos artigos: 1º ao 5º, 37, 42 e 144. Nos princípios, separe fundamentos (art. 1º: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político) de objetivos (art. 3º: construir sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e a marginalização e REDUZIR as desigualdades — a FCC troca 'reduzir' por 'erradicar as desigualdades' para te derrubar) e de princípios das relações internacionais (art. 4º).\nNo art. 5º, decore os incisos mais cobrados: III (ninguém será submetido a tortura), IV (livre manifestação, vedado o anonimato), XI (casa inviolável: exceções são flagrante, desastre, socorro ou, durante o dia, ordem judicial), XLII (racismo inafiançável e imprescritível), XLIII (tortura, tráfico, terrorismo e hediondos inafiançáveis e insuscetíveis de graça ou anistia) e LXVII (prisão civil só do devedor de alimentos e do depositário infiel). No art. 37, o LIMPE e a validade do concurso (até 2 anos, prorrogável uma vez). No art. 144, o rol de órgãos e o § 5º: às PMs cabem a polícia ostensiva e a preservação da ordem pública — caiu nas três últimas provas.",
-      dh: "Direitos Humanos tem o menor programa e o maior retorno por hora de estudo: são quatro documentos. A Declaração Universal (1948, 30 artigos) abre com 'todos os seres humanos nascem livres e iguais em dignidade e direitos' (art. 1º), garante vida, liberdade e segurança (art. 3º) e proíbe a tortura (art. 5º). A Convenção Americana, o Pacto de São José da Costa Rica (1969), é cobrada nos arts. 1º a 32: vida protegida em geral desde a concepção (art. 4º), integridade pessoal e proibição de tortura (art. 5º), garantias judiciais (art. 8º) e liberdade de circulação e residência (art. 22).\nO PIDESC cuida dos direitos econômicos, sociais e culturais: trabalho livremente escolhido (art. 6º), saúde (art. 12) e educação com ensino primário obrigatório e gratuito (art. 13). A Declaração de Pequim (1995) nasceu da Quarta Conferência Mundial sobre as Mulheres e amarra igualdade, desenvolvimento e paz. E não confunda as sedes: a Corte Interamericana fica em São José, na Costa Rica; Haia, nos Países Baixos, é a Corte Internacional de Justiça da ONU. Com esses quatro textos lidos duas vezes, a matéria costuma ser gabaritada.",
-      adm: "Direito Administrativo se organiza em três blocos. Primeiro, princípios e estrutura: administração direta (órgãos sem personalidade própria) e indireta (autarquias, fundações públicas, empresas públicas e sociedades de economia mista); princípios expressos do art. 37 (LIMPE) e implícitos (supremacia e indisponibilidade do interesse público). Segundo, poderes: hierárquico (delegação e avocação), disciplinar (apurar e punir servidores), regulamentar (decretos para fiel execução da lei) e de polícia — o mais cobrado, definido no art. 78 do CTN como a atividade que limita direito, interesse ou liberdade em razão do interesse público, com atributos de discricionariedade, autoexecutoriedade e coercibilidade.\nTerceiro, os vícios e o Estatuto baiano: abuso de poder é excesso (agir fora da competência) ou desvio de finalidade (agir com fim diverso do legal), e ambos anulam o ato; ato vinculado não tem margem de escolha, ato discricionário tem mérito dentro da lei. No Estatuto dos Policiais Militares da Bahia (Lei 7.990/2001), a base institucional é hierarquia e disciplina, e o art. 12 traz as formas de provimento (nomeação, reversão, reintegração, readaptação) — remoção é movimentação, não provimento, e essa troca já caiu em prova.",
-      penal: "Direito Penal cobra a parte geral aplicada a casos práticos e os pares de crimes que se confundem. Na teoria do crime, separe: tentativa (art. 14, II — execução iniciada e crime não consumado por circunstâncias alheias à vontade, pena reduzida de 1 a 2/3), desistência voluntária e arrependimento eficaz (art. 15 — só responde pelos atos já praticados), arrependimento posterior (art. 16 — crime sem violência ou grave ameaça, dano reparado até o recebimento da denúncia, redução de 1 a 2/3) e crime impossível (art. 17 — meio absolutamente ineficaz ou objeto absolutamente impróprio, não se pune a tentativa). Nas excludentes, legítima defesa é repelir injusta agressão atual ou iminente com meios necessários e uso moderado.\nNos crimes em espécie, decore os pares: furto (subtração simples) × roubo (violência ou grave ameaça); corrupção ativa (art. 333, o particular oferece) × passiva (art. 317, o funcionário solicita ou recebe — crime formal, consuma-se ao solicitar); concussão (art. 316, o funcionário exige, com o peso da função); importunação sexual (art. 215-A, ato libidinoso sem anuência) × assédio sexual (art. 216-A, exige hierarquia ou ascendência). Penas-âncora: homicídio simples, reclusão de 6 a 20 anos; tortura (Lei 9.455/97), reclusão de 2 a 8 anos com início em regime fechado; perseguição/stalking (art. 147-A), reclusão de 6 meses a 2 anos e multa.",
-      igual: "Igualdade Racial e de Gênero é lei seca de programa fechado — quem lê os textos, gabarita. Na Constituição, o art. 3º, IV manda promover o bem de todos sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação, e o art. 5º, XLII torna o racismo crime inafiançável e imprescritível. No Estatuto da Igualdade Racial (Lei 12.288/2010), população negra é o conjunto de autodeclarados pretos e pardos pelo critério do IBGE, e o art. 11 torna obrigatório o estudo da história geral da África e da história da população negra no Brasil no ensino fundamental e médio, público e privado.\nNa Lei Maria da Penha (Lei 11.340/2006), são três âmbitos (unidade doméstica, família e relação íntima de afeto, mesmo sem coabitação) e cinco formas de violência (física, psicológica, sexual, patrimonial e moral, art. 7º), com medidas protetivas como afastamento do lar e proibição de aproximação. Complete com: injúria racial equiparada ao racismo pela Lei 14.532/2023 (reclusão de 2 a 5 anos), Lei Caó (7.437/1985, contravenções por preconceito), Convenção contra a Discriminação Racial (Decreto 65.810/1969), CEDAW (Decreto 4.377/2002 — não troque os decretos!) e o Capítulo XXIII 'Do Negro' da Constituição da Bahia.",
-      pm: "Direito Penal Militar é a matéria da repetição: a FCC cobra os mesmos crimes, quase com as mesmas palavras. O campeão é o desacato a superior (art. 298): ofender a dignidade ou o decoro do superior diante de outro militar. Ao redor dele, organize os crimes contra a autoridade e a disciplina: violência contra superior (art. 157), desrespeito a superior, recusa de obediência (art. 163 — recusar ordem de serviço, sem violência), resistência (art. 177 — opor-se a ato legal com violência ou ameaça: é a violência que separa os dois), motim (art. 149 — reunião de militares contra ordem de superior) e revolta (motim com emprego de armamento).\nNos crimes contra o serviço, decore o prazo da deserção (art. 187): ausência sem licença por mais de 8 dias. Abandono de posto (art. 195) é largar o posto antes da rendição; embriaguez em serviço (art. 202) e dormir em serviço (art. 203) completam a vida de quartel. Contra a Administração Militar: peculato (art. 303, apropriar-se do que tem na posse pelo cargo), peculato culposo (§ 3º — concorreu culposamente para o crime de outrem; reparar o dano antes da sentença irrecorrível extingue a punibilidade), concussão (art. 305 — exigir vantagem) e prevaricação (art. 319 — retardar ou omitir ato de ofício por interesse ou sentimento pessoal). Método: para cada crime, decore conduta + verbo + artigo."
-    };
-
-    /* ============ AULAS COMPLETAS — aprofundamento do zero ao avançado ============ */
-    var AULAS_EXTRA = {
-      port: "TRILHA COMPLETA — DO ZERO AO AVANÇADO. Comece pela leitura: todo dia, leia um texto de jornal ou crônica e resuma a ideia central em uma frase; quem não interpreta, não resolve nem a gramática, porque a FCC ancora as questões no texto. Avance para as classes gramaticais com função: pronome só cai bem quando você sabe o que ele retoma ou antecipa; conjunção, quando você percebe a relação que ela cria entre orações. Depois ataque a sintaxe aplicada: identifique sujeito, verbo e complementos em frases reais — é isso que destrava concordância, regência e pontuação de uma vez.\nNÍVEL DE PROVA. No nível avançado, o treino é de padrão de pegadinha: a banca troca o conectivo e muda a relação lógica, coloca crase onde há apenas preposição (antes de 
+ do agente público.",
+   "A sanção de proibição de contratar pode atingir qualquer ente federativo sem limites territoriais ou temporais."
+  ],
+  "a": 0,
+  "e": "Art. 23 da Lei 8.429/1992: prescrição de 8 anos. Sanções graves exigem trânsito em julgado em hipóteses legais; ressarcimento por ato doloso é imprescritível conforme STF (Tema 897)."
+ },
+ {
+  "s": "adm",
+  "t": "Licitação - modalidades",
+  "q": "Administração precisa contratar solução inovadora, sem poder definir previamente com precisão as especificações técnicas, e pretende dialogar com licitantes previamente selecionados para desenvolver alternativas. Pela Lei 14.133/2021, a modalidade indicada é:",
+  "o": [
+   "pregão, obrigatório para qualquer objeto inovador.",
+   "leilão, porque envolve disputa de lances.",
+   "concurso, destinado à escolha de trabalho técnico mediante prêmio, para trabalho técnico ou artístico premiado.",
+   "concorrência, única modalidade para objetos complexos, pois é a única modalidade para contratações inovadoras.",
+   "diálogo competitivo, voltado a contratações em que a Administração dialoga com licitantes para desenvolver solução."
+  ],
+  "a": 4,
+  "e": "Art. 6º, XLII, e art. 32 da Lei 14.133/2021: diálogo competitivo é cabível, entre outras hipóteses, para inovação tecnológica/técnica e impossibilidade de definir especificações com precisão suficiente."
+ },
+ {
+  "s": "adm",
+  "t": "Dispensa e inexigibilidade",
+  "q": "Assinale a distinção correta entre dispensa e inexigibilidade de licitação.",
+  "o": [
+   "Dispensa ocorre quando a competição é impossível; inexigibilidade, quando a lei autoriza não licitar apesar de possível competição.",
+   "Na dispensa, a competição é viável, mas a lei autoriza a contratação direta em hipóteses previstas; na inexigibilidade, a competição é inviável.",
+   "Ambas são livres, bastando justificativa genérica de conveniência, sem necessidade de previsão legal específica para afastar a licitação nem de processo formal de contratação.",
+   "Inexigibilidade dispensa qualquer formalização e pesquisa de preços, dispensando formalização do processo de contratação direta e comprovação da compatibilidade dos preços praticados no mercado.",
+   "Dispensa só existe para obras e inexigibilidade só para serviços."
+  ],
+  "a": 1,
+  "e": "Arts. 74 e 75 da Lei 14.133/2021: inexigibilidade decorre de inviabilidade de competição; dispensa é hipótese legal em que, embora possível competir, autoriza-se contratação direta."
+ },
+ {
+  "s": "adm",
+  "t": "Licitação - princípios",
+  "q": "Em licitação, o mesmo servidor elaborou o edital, julgou propostas, fiscalizou o contrato e autorizou pagamentos, sem controles compensatórios. O princípio especialmente comprometido é:",
+  "o": [
+   "publicidade, porque atos internos não precisam ser divulgados.",
+   "vinculação ao edital, porque fiscalizar contrato viola o instrumento convocatório, pelo servidor que elaborou o edital.",
+   "julgamento objetivo, apenas se houver empate entre propostas.",
+   "segregação de funções, que busca evitar concentração de atribuições sensíveis no mesmo agente.",
+   "competitividade, porque servidor não pode participar de licitação."
+  ],
+  "a": 3,
+  "e": "Art. 5º da Lei 14.133/2021 inclui segregação de funções entre os princípios, para reduzir riscos de erro, fraude e conflito de interesses."
+ },
+ {
+  "s": "adm",
+  "t": "Contratos administrativos",
+  "q": "Durante obra pública, surge necessidade de acréscimo quantitativo de 20% do valor inicial atualizado, dentro do objeto contratado. Sobre alteração unilateral pela Administração:",
+  "o": [
+   "É proibida em qualquer contrato administrativo.",
+   "Pode chegar a 100% sem concordância do contratado, podendo a Administração acrescer o contrato sem limite legal.",
+   "É admissível dentro dos limites legais, em regra até 25% para obras, serviços ou compras, com recomposição do equilíbrio econômico-financeiro.",
+   "Só é possível se o contratado renunciar a qualquer reajuste.",
+   "Depende de nova licitação para qualquer acréscimo, mesmo mínimo, ainda que dentro do objeto originalmente contratado."
+  ],
+  "a": 2,
+  "e": "Art. 125 da Lei 14.133/2021: acréscimos/supressões unilaterais até 25% do valor inicial atualizado; para reforma de edifício/equipamento, acréscimo até 50%."
+ },
+ {
+  "s": "adm",
+  "t": "Agentes públicos e estabilidade",
+  "q": "Servidor aprovado em concurso para cargo efetivo completa três anos de efetivo exercício e é aprovado em avaliação especial de desempenho. Ele adquire:",
+  "o": [
+   "estabilidade, só podendo perder o cargo nas hipóteses constitucionais previstas.",
+   "vitaliciedade, própria de magistrados e membros do Ministério Público.",
+   "inamovibilidade absoluta, sem possibilidade de remoção de ofício, ainda que por necessidade fundamentada do serviço.",
+   "irredutibilidade de vencimentos em sentido absoluto, inclusive contra tributos, sem incidência de tributos sobre a remuneração.",
+   "direito de acumular qualquer outro cargo público."
+  ],
+  "a": 0,
+  "e": "Art. 41 da CF: estabilidade após 3 anos de efetivo exercício e avaliação especial; perda apenas por sentença transitada em julgado, processo administrativo com ampla defesa, avaliação periódica na forma de lei complementar ou excesso de despesa com pessoal."
+ },
+ {
+  "s": "adm",
+  "t": "Processo administrativo e decadência",
+  "q": "Administração federal concedeu benefício favorável ao administrado, de boa-fé, há mais de cinco anos, e depois descobre ilegalidade sem má-fé do beneficiário. Pela Lei 9.784/1999:",
+  "o": [
+   "Pode anular a qualquer tempo, pois ilegalidade nunca se convalida, ainda que o beneficiário tenha agido de boa-fé.",
+   "Deve revogar o ato por inconveniência, com efeitos retroativos, por se tratar de ilegalidade originária do ato favorável ao administrado de boa-fé.",
+   "Pode anular apenas se indenizar previamente em dobro.",
+   "O prazo decadencial é de dez anos para atos favoráveis.",
+   "Decaiu, em regra, o direito de anular ato favorável após cinco anos, salvo comprovada má-fé."
+  ],
+  "a": 4,
+  "e": "Art. 54 da Lei 9.784/1999: direito de anular atos com efeitos favoráveis decai em 5 anos da prática, salvo má-fé comprovada."
+ },
+ {
+  "s": "adm",
+  "t": "Controle da Administração",
+  "q": "Tribunal de Contas julga irregulares contas de gestor e imputa débito. Sobre esse controle, é correto afirmar:",
+  "o": [
+   "É controle interno, porque Tribunais de Contas integram o Poder Executivo, sem natureza de órgão auxiliar do Legislativo.",
+   "É controle externo exercido com auxílio do Tribunal de Contas, sem que ele seja órgão do Judiciário.",
+   "Suas decisões nunca podem gerar título executivo.",
+   "Ele pode revogar atos administrativos por conveniência política.",
+   "Ele substitui integralmente o controle judicial de legalidade."
+  ],
+  "a": 1,
+  "e": "Arts. 70 e 71 da CF: controle externo cabe ao Congresso Nacional com auxílio do TCU; decisão que imputa débito/multa tem eficácia de título executivo."
+ },
+ {
+  "s": "adm",
+  "t": "Administração indireta",
+  "q": "Entidade criada por lei específica, com personalidade jurídica de direito público, patrimônio próprio e autonomia administrativa, para executar atividade típica de Estado, é:",
+  "o": [
+   "empresa pública, com capital exclusivamente público e personalidade de direito privado.",
+   "sociedade de economia mista, com capital público e privado e personalidade de direito privado.",
+   "fundação pública de direito privado necessariamente.",
+   "autarquia.",
+   "órgão da administração direta."
+  ],
+  "a": 3,
+  "e": "Autarquia é pessoa jurídica de direito público, criada por lei específica, com autonomia e patrimônio próprios, integrante da administração indireta."
+ },
+ {
+  "s": "adm",
+  "t": "Descentralização e desconcentração",
+  "q": "Estado cria autarquia para executar serviço e, dentro de uma Secretaria, distribui competências entre departamentos sem personalidade jurídica própria. Há, respectivamente:",
+  "o": [
+   "desconcentração e descentralização.",
+   "centralização e desconcentração.",
+   "descentralização e desconcentração.",
+   "delegação de poder de polícia e avocação, a particular e por autoridade superior.",
+   "descentralização política em ambos os casos, com transferência de poder político a entes autônomos."
+  ],
+  "a": 2,
+  "e": "Descentralização transfere atividade a pessoa jurídica distinta; desconcentração distribui competências internamente entre órgãos sem personalidade jurídica."
+ },
+ {
+  "s": "adm",
+  "t": "Serviços públicos",
+  "q": "Sobre concessão e permissão de serviço público, assinale a correta.",
+  "o": [
+   "Ambas exigem licitação; a concessão formaliza-se por contrato e a permissão, em regra, por contrato de adesão, com maior precariedade.",
+   "Permissão dispensa licitação por ser ato unilateral precário em qualquer hipótese, podendo ser outorgada diretamente, sem procedimento competitivo prévio.",
+   "Concessão é ato unilateral revogável a qualquer tempo sem indenização.",
+   "Autorização de serviço público é sempre contrato precedido de concorrência.",
+   "Concessionária não responde por danos a usuários porque exerce atividade estatal, cabendo ao poder concedente responder, sozinho, pelos danos aos usuários."
+  ],
+  "a": 0,
+  "e": "Art. 175 da CF: concessão e permissão de serviços públicos dependem de licitação. A Lei 8.987/1995 disciplina ambas; concessionária responde objetivamente como prestadora de serviço público."
+ },
+ {
+  "s": "adm",
+  "t": "Bens públicos",
+  "q": "Praça pública utilizada pela coletividade é bem:",
+  "o": [
+   "dominical, alienável livremente por decreto.",
+   "de uso especial, porque serve a repartição pública.",
+   "particular do Município, sujeito a usucapião após cinco anos.",
+   "afetado, mas penhorável por dívidas do ente público, respondendo pelo pagamento de precatórios do Município proprietário.",
+   "de uso comum do povo, inalienável enquanto mantiver essa destinação e insuscetível de usucapião."
+  ],
+  "a": 4,
+  "e": "Arts. 98 a 103 do Código Civil e art. 183, §3º, da CF: bens públicos são inalienáveis enquanto afetados, impenhoráveis e não se adquirem por usucapião."
+ },
+ {
+  "s": "adm",
+  "t": "Intervenção do Estado na propriedade",
+  "q": "Em calamidade pública, autoridade usa temporariamente imóvel particular para abrigar desabrigados, com posterior indenização se houver dano. O instituto é:",
+  "o": [
+   "desapropriação indireta definitiva, com perda da propriedade.",
+   "requisição administrativa, fundada em perigo público iminente.",
+   "tombamento, por interesse histórico, para preservar o bem.",
+   "servidão administrativa permanente.",
+   "limitação administrativa genérica sem uso do bem."
+  ],
+  "a": 1,
+  "e": "Art. 5º, XXV, da CF: em iminente perigo público, a autoridade pode usar propriedade particular, assegurada indenização ulterior se houver dano — requisição administrativa."
+ },
+ {
+  "s": "adm",
+  "t": "Controle judicial e mérito administrativo",
+  "q": "Juiz discorda da escolha discricionária legal feita pela Administração entre duas alternativas igualmente lícitas e razoáveis. O controle judicial, em regra:",
+  "o": [
+   "pode substituir a escolha pela que considerar mais conveniente, ainda que a escolha administrativa seja lícita, razoável e motivada.",
+   "só é possível se houver recurso administrativo prévio em todos os casos.",
+   "é proibido até para examinar legalidade, finalidade e proporcionalidade, ficando o ato discricionário imune a qualquer controle jurisdicional.",
+   "não deve substituir o mérito administrativo, mas pode controlar legalidade, finalidade, motivação, razoabilidade e proporcionalidade.",
+   "deve anular o ato sempre que houver discricionariedade."
+  ],
+  "a": 3,
+  "e": "O Judiciário controla legalidade ampla do ato discricionário, inclusive desvio de finalidade e proporcionalidade, mas não substitui o administrador no mérito dentro dos limites legais."
+ },
+ {
+  "s": "adm",
+  "t": "Licença e autorização",
+  "q": "Particular preenche todos os requisitos legais para exercer atividade e pede licença. Outro pede autorização para uso precário de bem público. A distinção central é:",
+  "o": [
+   "Licença é discricionária e autorização é sempre vinculada.",
+   "Ambas são contratos administrativos precedidos de licitação.",
+   "Licença é ato vinculado, devida se preenchidos os requisitos; autorização é, em regra, discricionária e precária.",
+   "Licença pode ser revogada livremente sem indenização em qualquer caso, ainda que preenchidos todos os requisitos legais pelo particular.",
+   "Autorização gera direito adquirido permanente ao uso do bem, insuscetível de revogação por interesse público superveniente."
+  ],
+  "a": 2,
+  "e": "Licença é ato vinculado de consentimento quando atendidos requisitos legais; autorização é ato discricionário e precário, revogável conforme interesse público, observados limites legais."
+ },
+ {
+  "s": "adm",
+  "t": "Silêncio administrativo",
+  "q": "Lei não fixa consequência para omissão da Administração diante de requerimento de particular, e o prazo legal de decisão transcorreu. Em regra, o silêncio:",
+  "o": [
+   "não equivale automaticamente a deferimento nem indeferimento, podendo o interessado buscar tutela para compelir decisão, conforme o caso.",
+   "equivale sempre a deferimento tácito.",
+   "equivale sempre a indeferimento definitivo sem controle judicial, extinguindo o direito de obter decisão fundamentada da Administração.",
+   "extingue o direito do requerente.",
+   "autoriza o particular a praticar ato de polícia em substituição ao Estado, exercendo diretamente o poder de polícia para satisfazer seu pedido."
+  ],
+  "a": 0,
+  "e": "Sem previsão legal específica, o silêncio administrativo não produz automaticamente deferimento ou indeferimento; cabe exigir decisão e controlar a omissão, inclusive judicialmente."
+ },
+ {
+  "s": "adm",
+  "t": "Responsabilidade do Estado e regresso",
+  "q": "Estado indenizou vítima por dano causado dolosamente por agente público. Sobre a ação regressiva contra esse agente, o STF entende que:",
+  "o": [
+   "prescreve em cinco anos em qualquer hipótese, ainda em dano doloso ao erário.",
+   "só cabe se o agente ainda estiver no cargo, extinguindo-se com a exoneração.",
+   "exige prévia condenação penal do agente.",
+   "é proibida, porque a responsabilidade estatal absorve a do agente.",
+   "a pretensão de ressarcimento ao erário fundada em ato doloso é imprescritível."
+  ],
+  "a": 4,
+  "e": "STF, Tema 897: são imprescritíveis as ações de ressarcimento ao erário fundadas em ato doloso de improbidade. O regresso do art. 37, §6º, da CF exige dolo ou culpa do agente."
+ },
+ {
+  "s": "adm",
+  "t": "Regime jurídico-administrativo",
+  "q": "A supremacia do interesse público e a indisponibilidade do interesse público significam, respectivamente:",
+  "o": [
+   "poder ilimitado do Estado e liberdade do agente para renunciar a bens públicos, autorizando o agente a dispor livremente do patrimônio público em nome do Estado.",
+   "prevalência do interesse público nos limites constitucionais e impossibilidade de o agente dispor livremente de interesses e bens públicos.",
+   "superioridade pessoal do servidor e sigilo absoluto dos atos.",
+   "ausência de direitos fundamentais contra a Administração e gratuidade de todos os serviços, afastando direitos fundamentais e impondo gratuidade universal dos serviços.",
+   "discricionariedade absoluta e impossibilidade de controle externo."
+  ],
+  "a": 1,
+  "e": "São pilares do regime jurídico-administrativo: supremacia do interesse público, limitada pela Constituição e direitos fundamentais; indisponibilidade impede renúncia/disposição livre pelo agente."
+ },
+ {
+  "s": "adm",
+  "t": "Princípios constitucionais",
+  "q": "Gestor divulga dados pessoais sensíveis de cidadãos sem necessidade pública e contrata parente sem qualificação para cargo comissionado de direção técnica, em afronta a regras aplicáveis. Os princípios mais diretamente atingidos incluem:",
+  "o": [
+   "apenas eficiência, sem relação com moralidade ou publicidade.",
+   "legalidade apenas, porque princípios não têm força normativa.",
+   "somente impessoalidade, pois publicidade é ilimitada.",
+   "moralidade, impessoalidade e publicidade compreendida com limites constitucionais, como intimidade e proteção de dados.",
+   "nenhum, porque cargo comissionado é de livre nomeação absoluta, pois cargo comissionado é imune aos princípios constitucionais da Administração."
+  ],
+  "a": 3,
+  "e": "Art. 37, caput, da CF: legalidade, impessoalidade, moralidade, publicidade e eficiência. Publicidade não é absoluta e convive com intimidade, sigilo legal e proteção de dados."
+ },
+ {
+  "s": "adm",
+  "t": "Nepotismo",
+  "q": "Prefeito nomeia sua esposa para cargo em comissão de secretária municipal, cargo de natureza política. À luz da Súmula Vinculante 13 e da jurisprudência do STF:",
+  "o": [
+   "É sempre nepotismo, sem qualquer exceção, alcançando a vedação do nepotismo também os cargos de natureza política, sem qualquer exceção reconhecida pela jurisprudência do Supremo Tribunal Federal brasileiro.",
+   "É lícito também nomear parentes para cargos administrativos comuns, estendendo-se a exceção dos cargos políticos a toda a Administração municipal.",
+   "A vedação da Súmula Vinculante 13 não alcança, em regra, cargos políticos, embora possa haver controle por moralidade e desvio de finalidade em caso concreto.",
+   "Só é proibido se houver concurso público para secretário.",
+   "A nomeação exige aprovação do Tribunal de Contas."
+  ],
+  "a": 2,
+  "e": "SV 13 veda nepotismo em cargos em comissão/função de confiança e designações recíprocas. STF excepciona cargos de natureza política, sem afastar controle de moralidade, qualificação e desvio de finalidade."
+ },
+ {
+  "s": "adm",
+  "t": "Acumulação de cargos",
+  "q": "Servidor ocupa cargo efetivo de professor e pretende acumular outro cargo de professor, com compatibilidade de horários e respeito ao teto. A Constituição:",
+  "o": [
+   "permite a acumulação de dois cargos de professor, se houver compatibilidade de horários.",
+   "proíbe qualquer acumulação remunerada de cargos públicos.",
+   "permite acumular três cargos de professor, com compatibilidade de horários.",
+   "só permite acumulação para cargos políticos, vedada a professores efetivos.",
+   "dispensa compatibilidade de horários quando há boa-fé."
+  ],
+  "a": 0,
+  "e": "Art. 37, XVI, da CF: vedada acumulação remunerada, exceto, havendo compatibilidade, dois cargos de professor; um de professor com outro técnico/científico; e dois cargos/empregos privativos de profissionais de saúde regulamentados."
+ },
+ {
+  "s": "adm",
+  "t": "Teto remuneratório",
+  "q": "Servidor recebe remuneração acima do subsídio mensal dos Ministros do STF, somadas vantagens pessoais. Em regra:",
+  "o": [
+   "Vantagens pessoais ficam sempre fora do teto, podendo a remuneração total superar o subsídio dos Ministros do Supremo Tribunal Federal.",
+   "O teto só se aplica a servidores federais do Executivo, ficando servidores estaduais e municipais livres para receber acima do teto constitucional.",
+   "Aposentados nunca se submetem a teto.",
+   "O teto é o salário mínimo multiplicado por dez.",
+   "Aplica-se o teto constitucional do art. 37, XI, observadas as exceções constitucionais expressas, como certas verbas indenizatórias."
+  ],
+  "a": 4,
+  "e": "Art. 37, XI, da CF fixa teto geral no subsídio dos Ministros do STF, com subtetos e exceções expressas. Verbas indenizatórias previstas em lei não se computam, art. 37, §11."
+ },
+ {
+  "s": "adm",
+  "t": "Recurso administrativo",
+  "q": "No processo administrativo federal, salvo disposição legal diversa, o recurso administrativo:",
+  "o": [
+   "exige caução prévia obrigatória, como condição de admissibilidade do recurso perante a autoridade superior.",
+   "tramita no máximo por três instâncias administrativas e, em regra, não tem efeito suspensivo.",
+   "só pode ser interposto por advogado.",
+   "impede sempre o acesso ao Judiciário enquanto não decidido, por exigência constitucional geral.",
+   "deve ser decidido pelo mesmo agente que praticou o ato, sem reapreciação superior, vedado o reexame hierárquico da decisão."
+  ],
+  "a": 1,
+  "e": "Arts. 56 e 57 da Lei 9.784/1999: recurso em regra sem efeito suspensivo, salvo disposição legal, e tramitação por até três instâncias administrativas. Caução é vedada como exigência geral pelo STF (SV 21)."
+ },
+ {
+  "s": "adm",
+  "t": "Controle judicial - mandado de segurança",
+  "q": "Servidor tem direito comprovável por documentos, sem necessidade de dilação probatória, violado por ato ilegal de autoridade pública. O instrumento típico é:",
+  "o": [
+   "habeas corpus, por proteger qualquer direito.",
+   "ação popular, exclusiva para anular ato lesivo ao patrimônio público por cidadão, sendo legitimado apenas o cidadão no gozo de seus direitos políticos.",
+   "mandado de injunção, para suprir norma regulamentadora.",
+   "mandado de segurança, para proteger direito líquido e certo não amparado por habeas corpus ou habeas data.",
+   "reclamação constitucional, cabível contra qualquer ato administrativo, independentemente de violação a decisão ou súmula vinculante do Supremo Tribunal Federal."
+  ],
+  "a": 3,
+  "e": "Art. 5º, LXIX, da CF e Lei 12.016/2009: mandado de segurança protege direito líquido e certo contra ilegalidade ou abuso de poder de autoridade."
+ },
+ {
+  "s": "adm",
+  "t": "Nulidade e efeitos",
+  "q": "Ato ilegal produziu efeitos por anos em favor de terceiros de boa-fé. Ao anular o ato, a Administração e o Judiciário devem considerar:",
+  "o": [
+   "que a nulidade apaga automaticamente todos os efeitos, inclusive de terceiros de boa-fé, sem ponderação.",
+   "que ato ilegal jamais pode ser anulado se produziu efeitos, que o decurso do tempo convalida qualquer ilegalidade.",
+   "que, embora a anulação em regra retroaja, segurança jurídica, boa-fé e direitos adquiridos podem modular ou preservar certos efeitos.",
+   "que a revogação é a medida correta para ilegalidade originária.",
+   "que somente o Legislativo pode preservar efeitos de ato nulo, vedada a modulação de efeitos pelo Judiciário."
+  ],
+  "a": 2,
+  "e": "Anulação tende a efeitos ex tunc, mas segurança jurídica, boa-fé de terceiros e direitos adquiridos podem justificar preservação/modulação de efeitos, conforme Lei 9.784/1999 e jurisprudência."
+ },
+ {
+  "s": "penal",
+  "t": "Tentativa",
+  "q": "Agente dispara contra vítima com intenção de matar, mas erra o alvo por circunstância alheia à sua vontade, após iniciar a execução. Há:",
+  "o": [
+   "crime consumado, porque houve dolo de matar.",
+   "tentativa de homicídio, pois iniciada a execução, o crime não se consumou por circunstâncias alheias à vontade do agente.",
+   "ato preparatório impunível, porque a vítima não foi atingida, permanecendo a conduta na fase de atos preparatórios impuníveis do crime de homicídio.",
+   "desistência voluntária, porque o agente não repetiu o disparo.",
+   "crime impossível, porque errar o alvo torna o meio absolutamente ineficaz."
+  ],
+  "a": 1,
+  "e": "Art. 14, II, do CP: tentativa é iniciar a execução e não consumar por circunstâncias alheias à vontade do agente. A pena é a do crime consumado reduzida de 1/3 a 2/3."
+ },
+ {
+  "s": "penal",
+  "t": "Crime impossível",
+  "q": "Agente tenta subtrair carteira de bolso vazio, sem qualquer bem, usando meio idôneo, mas o objeto é absolutamente impróprio. A hipótese é de:",
+  "o": [
+   "furto consumado, pelo dolo demonstrado.",
+   "tentativa punível de furto, porque houve início de execução, com meio idôneo empregado.",
+   "arrependimento posterior.",
+   "crime putativo por erro de proibição, porque o agente supôs erroneamente que sua conduta era proibida pela lei penal.",
+   "crime impossível, não punível, por absoluta impropriedade do objeto."
+  ],
+  "a": 4,
+  "e": "Art. 17 do CP: não se pune a tentativa quando, por ineficácia absoluta do meio ou absoluta impropriedade do objeto, é impossível consumar o crime."
+ },
+ {
+  "s": "penal",
+  "t": "Desistência voluntária e arrependimento eficaz",
+  "q": "Agente envenena a vítima, mas, arrependido, ministra antídoto eficaz e evita a morte. Ele responde:",
+  "o": [
+   "apenas pelos atos já praticados, se típicos, por arrependimento eficaz.",
+   "por tentativa de homicídio qualificado, sem qualquer benefício, pela conduta posterior de salvar a vítima.",
+   "por homicídio consumado, porque a execução foi concluída.",
+   "por nenhum fato, ainda que a lesão causada seja típica.",
+   "por arrependimento posterior, com redução obrigatória de metade, por ter reparado o dano antes do recebimento da denúncia."
+  ],
+  "a": 0,
+  "e": "Art. 15 do CP: desistência voluntária e arrependimento eficaz excluem a punição pela tentativa; o agente responde pelos atos já praticados. Aqui, impediu o resultado após concluir a execução."
+ },
+ {
+  "s": "penal",
+  "t": "Arrependimento posterior",
+  "q": "Após furtar celular sem violência, agente restitui integralmente o bem antes do recebimento da denúncia. O efeito penal é:",
+  "o": [
+   "extinção automática da punibilidade, pela restituição do bem.",
+   "exclusão da tipicidade, pois a devolução elimina a tipicidade.",
+   "reconhecimento de desistência voluntária.",
+   "redução de pena de um a dois terços, por arrependimento posterior.",
+   "absolvição por ausência de dolo superveniente."
+  ],
+  "a": 3,
+  "e": "Art. 16 do CP: em crimes sem violência ou grave ameaça, reparação do dano ou restituição até o recebimento da denúncia/queixa reduz a pena de 1/3 a 2/3."
+ },
+ {
+  "s": "penal",
+  "t": "Dolo eventual e culpa consciente",
+  "q": "Motorista, em racha, prevê que pode matar pedestre, mas prossegue indiferente ao resultado. Outro prevê o risco, mas confia sinceramente que sua habilidade evitará o acidente. Há, respectivamente:",
+  "o": [
+   "culpa consciente e dolo eventual, pois assumir o risco é culpa consciente.",
+   "dolo direto e culpa inconsciente.",
+   "dolo eventual e culpa consciente.",
+   "preterdolo e dolo eventual.",
+   "ambos dolo direto de segundo grau."
+  ],
+  "a": 2,
+  "e": "Art. 18 do CP: dolo eventual é assumir o risco de produzir o resultado; culpa consciente é prever o resultado, mas confiar que não ocorrerá."
+ },
+ {
+  "s": "penal",
+  "t": "Erro de tipo e erro de proibição",
+  "q": "Caçador atira em vulto acreditando ser animal, mas atinge pessoa. Outro sabe que subtrai bem alheio, mas crê sinceramente que a lei permite fazê-lo para cobrar dívida. Há, respectivamente:",
+  "o": [
+   "erro de proibição e erro de tipo.",
+   "erro de tipo essencial, que exclui o dolo, e erro de proibição, que pode excluir ou reduzir a culpabilidade conforme evitabilidade.",
+   "ambos erro de tipo, sem relevância penal, pois tanto o erro sobre a natureza do alvo quanto o erro sobre a licitude da subtração excluem a relevância penal da conduta praticada.",
+   "erro acidental e crime putativo impunível em qualquer caso, sendo erro acidental e crime putativo sempre impuníveis, ainda com culpa.",
+   "descriminante putativa e erro de execução."
+  ],
+  "a": 1,
+  "e": "Art. 20 do CP: erro sobre elemento constitutivo do tipo exclui dolo, permitindo punição por culpa se prevista. Art. 21: erro de proibição inevitável isenta de pena; evitável reduz de 1/6 a 1/3."
+ },
+ {
+  "s": "penal",
+  "t": "Coação moral irresistível e obediência hierárquica",
+  "q": "Servidor cumpre ordem manifestamente ilegal de superior, sabendo da ilegalidade. Outro pratica fato sob ameaça grave e irresistível de morte. Assinale a correta.",
+  "o": [
+   "Ambos são isentos de pena por obediência hierárquica.",
+   "A ordem manifestamente ilegal exclui a culpabilidade do subordinado.",
+   "Coação moral irresistível exclui a tipicidade, e o coator não responde, excluindo a coação a tipicidade e impedindo a responsabilização penal do autor da ameaça grave.",
+   "Somente o superior responde no primeiro caso, ainda que o subordinado conheça a ilegalidade, respondendo só o superior que expediu a ordem manifestamente ilegal ao subordinado.",
+   "Na coação moral irresistível, só o coator responde; na obediência hierárquica, a isenção exige ordem não manifestamente ilegal."
+  ],
+  "a": 4,
+  "e": "Art. 22 do CP: coação moral irresistível ou obediência a ordem não manifestamente ilegal de superior hierárquico isenta de pena; responde o autor da coação ou da ordem."
+ },
+ {
+  "s": "penal",
+  "t": "Legítima defesa",
+  "q": "Policial, diante de agressão atual e injusta com arma de fogo, repele o agressor com meios necessários e moderados, cessando quando o risco termina. Há:",
+  "o": [
+   "legítima defesa, excludente de ilicitude.",
+   "estado de necessidade, porque havia perigo atual, ainda que decorrente de agressão injusta do agressor armado.",
+   "exercício regular de direito apenas, sem legítima defesa possível para policial.",
+   "excesso punível automático por usar arma de fogo, em qualquer circunstância de repulsa à agressão injusta sofrida pelo policial.",
+   "erro de proibição inevitável."
+  ],
+  "a": 0,
+  "e": "Arts. 23, II, e 25 do CP: legítima defesa exige agressão injusta, atual ou iminente, a direito próprio ou alheio, com meios necessários e uso moderado."
+ },
+ {
+  "s": "penal",
+  "t": "Estado de necessidade",
+  "q": "Para salvar criança de incêndio, pessoa arromba porta de casa vizinha e danifica veículo para afastá-lo das chamas, sem ter provocado o perigo. A conduta pode ser justificada por:",
+  "o": [
+   "legítima defesa, pois houve agressão do proprietário.",
+   "estrito cumprimento do dever legal, ainda sem dever jurídico, porque salvar criança de incêndio é obrigação moral de qualquer pessoa presente.",
+   "arrependimento eficaz.",
+   "estado de necessidade, se o sacrifício do bem era razoável e inevitável diante do perigo atual.",
+   "inexigibilidade de conduta diversa como excludente de tipicidade."
+  ],
+  "a": 3,
+  "e": "Art. 24 do CP: estado de necessidade é praticar fato para salvar de perigo atual, não provocado voluntariamente, direito próprio ou alheio, cujo sacrifício não era razoável exigir."
+ },
+ {
+  "s": "penal",
+  "t": "Estrito cumprimento do dever legal",
+  "q": "Policial cumpre mandado judicial válido de prisão, usando força proporcional apenas para vencer resistência. A conduta é, em tese:",
+  "o": [
+   "crime de abuso de autoridade automaticamente, ainda que o mandado seja válido e a força proporcional.",
+   "legítima defesa putativa.",
+   "fato lícito por estrito cumprimento do dever legal, sem excesso.",
+   "estado de necessidade exculpante.",
+   "fato atípico por ausência de dolo, mesmo com excesso intencional, pois ausência de dolo afasta a tipicidade policial."
+  ],
+  "a": 2,
+  "e": "Art. 23, III, do CP: não há crime em estrito cumprimento do dever legal ou exercício regular de direito; excesso doloso ou culposo é punível, art. 23, parágrafo único."
+ },
+ {
+  "s": "penal",
+  "t": "Imputabilidade",
+  "q": "Assinale a alternativa correta sobre imputabilidade penal.",
+  "o": [
+   "Menor de 18 anos é penalmente imputável se emancipado civilmente, pois a emancipação civil antecipa a maioridade também para fins de responsabilização criminal, sujeitando o menor às penas do Código Penal perante a Justiça comum.",
+   "É isento de pena quem, por doença mental ou desenvolvimento mental incompleto/retardado, era ao tempo do fato inteiramente incapaz de entender o caráter ilícito ou determinar-se conforme esse entendimento.",
+   "Embriaguez voluntária completa sempre exclui a imputabilidade.",
+   "Paixão intensa é causa legal de inimputabilidade.",
+   "Dependência química, por si só, torna o agente inimputável em qualquer crime, independentemente de exame da capacidade de entendimento ao tempo do fato, bastando o diagnóstico de dependência para afastar a culpabilidade em qualquer crime praticado."
+  ],
+  "a": 1,
+  "e": "Arts. 26 a 28 do CP: inimputabilidade por doença mental/desenvolvimento incompleto ou retardado com incapacidade total; menor de 18 é inimputável, art. 27. Emoção/paixão e embriaguez voluntária/culposa não excluem imputabilidade."
+ },
+ {
+  "s": "penal",
+  "t": "Concurso de pessoas",
+  "q": "Dois agentes combinam furto. Um deles, sem conhecimento do outro, leva arma e, durante a fuga, mata vigilante para assegurar a impunidade. Sobre a comunicação de circunstâncias:",
+  "o": [
+   "O comparsa responde automaticamente por latrocínio, pois tudo se comunica, pois circunstâncias de um comparsa se comunicam aos demais.",
+   "Circunstâncias pessoais sempre se comunicam aos coautores.",
+   "O comparsa só responde se tiver executado materialmente o furto.",
+   "A morte é irrelevante para ambos porque o plano era furto, sendo a morte irrelevante, pois o plano era só subtrair.",
+   "Circunstâncias e condições pessoais não se comunicam, salvo se elementares do crime; o comparsa pode responder pelo furto e, conforme previsibilidade, pela regra do art. 29, §2º."
+  ],
+  "a": 4,
+  "e": "Arts. 29 e 30 do CP: cada um responde na medida de sua culpabilidade; circunstâncias pessoais não se comunicam salvo elementares. Se crime diverso era previsível, pena pode ser aumentada até metade."
+ },
+ {
+  "s": "penal",
+  "t": "Concurso de crimes",
+  "q": "Agente, mediante uma só ação dolosa, atinge dois resultados criminosos distintos, sem desígnios autônomos. Outro pratica vários furtos nas mesmas condições de tempo, lugar e modo, devendo os subsequentes ser havidos como continuação do primeiro. Há, respectivamente:",
+  "o": [
+   "concurso formal e crime continuado.",
+   "concurso material e concurso formal.",
+   "crime continuado e concurso material.",
+   "concurso formal impróprio e habitualidade, com desígnios autônomos e furtos repetidos.",
+   "progressão criminosa e concurso material, pois vários furtos nas mesmas condições são progressão criminosa."
+  ],
+  "a": 0,
+  "e": "Art. 70 do CP: concurso formal é uma ação/omissão com dois ou mais crimes. Art. 71: crime continuado exige pluralidade da mesma espécie e condições semelhantes de tempo, lugar, maneira de execução etc."
+ },
+ {
+  "s": "penal",
+  "t": "Penas privativas de liberdade",
+  "q": "Sobre reclusão e detenção, é correto afirmar:",
+  "o": [
+   "Detenção admite regime inicial fechado como regra geral, podendo o juiz fixar regime fechado inicial ao condenado a detenção, independentemente da quantidade de pena e das circunstâncias judiciais do caso.",
+   "Reclusão só pode ser cumprida em regime aberto.",
+   "Ambas são cumpridas inicialmente em regime fechado se o crime for doloso, independentemente da quantidade de pena aplicada e da primariedade do condenado.",
+   "A reclusão pode iniciar em regime fechado, semiaberto ou aberto; a detenção, em semiaberto ou aberto, salvo necessidade de transferência a regime fechado.",
+   "Regime inicial depende apenas da vontade do condenado."
+  ],
+  "a": 3,
+  "e": "Art. 33 do CP: reclusão em regime fechado, semiaberto ou aberto; detenção em semiaberto ou aberto, salvo transferência. A fixação observa pena, reincidência e circunstâncias judiciais."
+ },
+ {
+  "s": "penal",
+  "t": "Extinção da punibilidade",
+  "q": "Assinale hipótese de extinção da punibilidade prevista no Código Penal.",
+  "o": [
+   "Arrependimento posterior em crime com violência, ainda que haja reparação integral do dano causado.",
+   "Pagamento de multa após trânsito em julgado, em qualquer crime.",
+   "Prescrição, decadência ou perempção, nos casos previstos em lei.",
+   "Confissão espontânea do réu.",
+   "Reparação integral do dano em roubo consumado."
+  ],
+  "a": 2,
+  "e": "Art. 107 do CP lista causas extintivas, como morte do agente, anistia/graça/indulto, retroatividade de lei que não mais considera o fato criminoso, prescrição, decadência e perempção."
+ },
+ {
+  "s": "penal",
+  "t": "Homicídio qualificado",
+  "q": "Homem mata companheira por razões da condição de sexo feminino, em contexto de violência doméstica e familiar. No regime do edital SAEB/05/2022, a conduta configura:",
+  "o": [
+   "homicídio simples com agravante genérica apenas, pelo fato de a vítima ser companheira do autor.",
+   "homicídio qualificado pelo feminicídio.",
+   "lesão corporal seguida de morte.",
+   "infanticídio, por relação familiar.",
+   "homicídio privilegiado por violenta emoção automática, pois a emoção da relação conjugal privilegia o homicídio."
+  ],
+  "a": 1,
+  "e": "No texto vigente à época do edital, art. 121, §2º, VI, do CP previa feminicídio como qualificadora do homicídio: matar mulher por razões da condição de sexo feminino."
+ },
+ {
+  "s": "penal",
+  "t": "Lesão corporal",
+  "q": "Agressão causa à vítima perda permanente da função de um olho, sem intenção de matar. A lesão é classificada como:",
+  "o": [
+   "leve, porque não houve risco de vida, sem ultrapassar a gravidade da lesão corporal leve.",
+   "grave apenas se houver incapacidade por mais de trinta dias, para as ocupações habituais da vítima agredida.",
+   "seguida de morte, pela gravidade do resultado.",
+   "culposa, por ausência de intenção homicida.",
+   "gravíssima, por perda ou inutilização de membro, sentido ou função."
+  ],
+  "a": 4,
+  "e": "Art. 129, §2º, III, do CP: lesão corporal gravíssima se resulta perda ou inutilização de membro, sentido ou função."
+ },
+ {
+  "s": "penal",
+  "t": "Sequestro e extorsão mediante sequestro",
+  "q": "Agentes privam vítima de liberdade e exigem resgate da família como condição para libertá-la. O crime é:",
+  "o": [
+   "extorsão mediante sequestro.",
+   "sequestro e cárcere privado simples.",
+   "roubo qualificado pela restrição de liberdade, pela privação da liberdade para exigir resgate.",
+   "constrangimento ilegal.",
+   "extorsão simples, porque a liberdade é meio irrelevante, para obtenção da vantagem exigida dos familiares."
+  ],
+  "a": 0,
+  "e": "Art. 159 do CP: sequestrar pessoa com fim de obter vantagem como condição ou preço do resgate é extorsão mediante sequestro, distinto do art. 148."
+ },
+ {
+  "s": "penal",
+  "t": "Furto qualificado",
+  "q": "Durante repouso noturno, agente escala muro e subtrai bens de residência, sem violência ou grave ameaça. Assinale a correta.",
+  "o": [
+   "Há roubo, porque escalada equivale a violência.",
+   "O repouso noturno é qualificadora do furto e a escalada é mera circunstância judicial, valorada apenas na fixação da pena-base do furto praticado durante a noite.",
+   "Furto noturno é crime impossível se moradores dormem.",
+   "Há furto qualificado pela escalada; a majorante do repouso noturno, segundo o STJ, aplica-se ao furto simples, não ao furto qualificado.",
+   "Há apropriação indébita, porque o bem estava acessível."
+  ],
+  "a": 3,
+  "e": "Art. 155, §1º, do CP prevê aumento de 1/3 no furto durante repouso noturno; §4º, II, qualifica furto com escalada. Sem violência/grave ameaça, não é roubo."
+ },
+ {
+  "s": "penal",
+  "t": "Roubo próprio e impróprio",
+  "q": "Agente subtrai celular sem violência, mas logo depois agride a vítima para assegurar a detenção da coisa e fugir. Há:",
+  "o": [
+   "furto consumado e lesão corporal em concurso material necessariamente, pela agressão posterior à subtração.",
+   "extorsão, porque a vítima colaborou após a agressão.",
+   "roubo impróprio, pois a violência é empregada logo depois da subtração para assegurar impunidade ou detenção da coisa.",
+   "furto qualificado pela violência posterior, pois a violência posterior qualifica o furto sem transformá-lo em roubo.",
+   "apropriação indébita qualificada."
+  ],
+  "a": 2,
+  "e": "Art. 157, §1º, do CP: roubo impróprio é empregar violência ou grave ameaça logo depois da subtração para assegurar impunidade do crime ou detenção da coisa."
+ },
+ {
+  "s": "penal",
+  "t": "Latrocínio",
+  "q": "Durante assalto, agente mata vítima, mas não consegue subtrair qualquer bem por intervenção policial. Conforme entendimento consolidado:",
+  "o": [
+   "Há apenas tentativa de latrocínio, porque nada foi subtraído, pois o latrocínio só se consuma quando o agente também subtrai os bens pretendidos.",
+   "Há latrocínio consumado, pois a morte ocorreu no contexto do roubo, ainda que a subtração não se consumasse.",
+   "Há homicídio simples e furto tentado, sem relação entre eles, sem relação jurídica entre a morte da vítima e a subtração pretendida pelo agente.",
+   "Não há crime patrimonial nem contra a vida se a vítima reagiu.",
+   "Há extorsão mediante sequestro consumada."
+  ],
+  "a": 1,
+  "e": "Súmula 610/STF: há crime de latrocínio, consumado, quando o homicídio se consuma, ainda que não realize a subtração de bens da vítima."
+ },
+ {
+  "s": "penal",
+  "t": "Extorsão e roubo",
+  "q": "Agente ameaça vítima para que ela mesma transfira dinheiro via Pix, sendo sua colaboração indispensável para obtenção da vantagem. A distinção aponta para:",
+  "o": [
+   "roubo, porque toda ameaça patrimonial é roubo.",
+   "furto mediante fraude, porque houve transferência eletrônica, pois a transferência eletrônica mediante ameaça configura furto mediante fraude contra a vítima.",
+   "estelionato, porque a vítima praticou o ato, porque foi a própria vítima quem praticou o ato de transferir o dinheiro, ainda que sob grave ameaça do agente criminoso.",
+   "apropriação indébita, porque o dinheiro foi entregue.",
+   "extorsão, pois o agente constrange a vítima, mediante grave ameaça, a fazer algo para obter indevida vantagem econômica."
+  ],
+  "a": 4,
+  "e": "Art. 158 do CP: extorsão é constranger alguém, mediante violência ou grave ameaça, a fazer, tolerar ou deixar de fazer algo para obter indevida vantagem. No roubo, o agente subtrai diretamente."
+ },
+ {
+  "s": "penal",
+  "t": "Estelionato e furto mediante fraude",
+  "q": "Agente usa ardil para que a vítima, enganada, entregue voluntariamente dinheiro acreditando investir em negócio inexistente. Há:",
+  "o": [
+   "estelionato, porque a vítima entrega o bem por erro provocado pelo agente.",
+   "furto mediante fraude, porque houve engano, pois o engano para obter entrega voluntária caracteriza furto mediante fraude.",
+   "apropriação indébita, porque houve entrega voluntária.",
+   "extorsão, porque a vítima foi constrangida moralmente.",
+   "receptação, porque o agente recebeu vantagem ilícita."
+  ],
+  "a": 0,
+  "e": "Art. 171 do CP: estelionato é obter vantagem ilícita induzindo/mantendo alguém em erro mediante artifício, ardil ou outro meio fraudulento. No furto mediante fraude, a fraude facilita a subtração pelo agente."
+ },
+ {
+  "s": "penal",
+  "t": "Apropriação indébita",
+  "q": "Empregado recebe valores da empresa para depositar no banco, mas, tendo posse lícita inicial, passa a tratá-los como próprios. O crime é:",
+  "o": [
+   "furto qualificado pelo abuso de confiança, sempre, pela quebra de confiança.",
+   "peculato, ainda que o empregado seja de empresa privada sem função pública.",
+   "estelionato, porque houve quebra de confiança.",
+   "apropriação indébita, pois a posse era lícita e houve inversão do ânimo de possuir.",
+   "receptação imprópria, pois recebeu valores para depositar e deles se apropriou."
+  ],
+  "a": 3,
+  "e": "Art. 168 do CP: apropriação indébita é apropriar-se de coisa alheia móvel de que tem posse ou detenção. Difere do furto, em que a posse é obtida ilicitamente pela subtração."
+ },
+ {
+  "s": "penal",
+  "t": "Receptação",
+  "q": "Pessoa adquire celular sabendo ser produto de furto, para uso próprio. Outra, sem saber, compra por preço vil em local suspeito, devendo presumir origem criminosa por sua atividade comercial. Há, respectivamente:",
+  "o": [
+   "furto e apropriação indébita.",
+   "estelionato e receptação culposa, configurando a aquisição do celular sabidamente furtado estelionato, e a compra por preço vil em local suspeito, receptação culposa do comerciante adquirente.",
+   "receptação dolosa e receptação qualificada, se a aquisição ocorreu no exercício de atividade comercial ou industrial e ele devia saber da origem criminosa.",
+   "ambas apenas infração administrativa.",
+   "receptação imprópria e crime impossível, pois a aquisição de produto de crime para uso próprio configura receptação imprópria e a compra em local suspeito, crime impossível por impropriedade do objeto."
+  ],
+  "a": 2,
+  "e": "Art. 180 do CP: adquirir, receber, transportar, conduzir ou ocultar produto de crime sabendo dessa origem é receptação. Há forma qualificada para atividade comercial/industrial e forma culposa no §3º."
+ },
+ {
+  "s": "penal",
+  "t": "Crimes contra a honra",
+  "q": "Agente imputa falsamente a servidor fato definido como crime; depois divulga fato ofensivo à reputação, sem imputar crime; por fim xinga a vítima atingindo sua dignidade. Há, respectivamente:",
+  "o": [
+   "difamação, calúnia e injúria, nessa ordem correspondente aos três fatos descritos.",
+   "calúnia, difamação e injúria.",
+   "injúria, calúnia e difamação, nessa ordem correspondente aos três fatos descritos no enunciado da questão.",
+   "calúnia em todos os casos.",
+   "difamação em todos os casos."
+  ],
+  "a": 1,
+  "e": "Arts. 138 a 140 do CP: calúnia é imputar falsamente fato definido como crime; difamação, imputar fato ofensivo à reputação; injúria, ofender dignidade ou decoro."
+ },
+ {
+  "s": "penal",
+  "t": "Ameaça e constrangimento ilegal",
+  "q": "Agente ameaça matar vítima para obrigá-la a assinar documento que não era obrigada por lei a assinar. A conduta mais específica é:",
+  "o": [
+   "apenas ameaça, porque a assinatura é irrelevante, pois a assinatura obtida mediante ameaça de morte é irrelevante para o crime.",
+   "exercício arbitrário das próprias razões em qualquer hipótese.",
+   "violação de domicílio.",
+   "desacato, se a vítima for particular.",
+   "constrangimento ilegal, pois usa grave ameaça para compelir alguém a fazer o que a lei não manda."
+  ],
+  "a": 4,
+  "e": "Art. 146 do CP: constranger alguém, mediante violência ou grave ameaça, a fazer o que a lei não manda ou não fazer o que ela permite. Ameaça do art. 147 é promessa de mal injusto e grave."
+ },
+ {
+  "s": "penal",
+  "t": "Peculato",
+  "q": "Servidor público, valendo-se da facilidade do cargo, subtrai dinheiro público sob guarda de outro setor. Outro servidor desvia verba que detinha em razão do cargo em proveito próprio. Há:",
+  "o": [
+   "peculato-furto no primeiro caso e peculato-apropriação/desvio no segundo.",
+   "furto simples e apropriação indébita comum, pois é crime comum.",
+   "concussão em ambos, porque ambos exigiram vantagem valendo-se da função.",
+   "corrupção passiva em ambos.",
+   "prevaricação em ambos."
+  ],
+  "a": 0,
+  "e": "Art. 312 do CP: peculato é apropriar-se ou desviar dinheiro, valor ou bem público/particular de que tem posse em razão do cargo; §1º pune subtração valendo-se da facilidade do cargo (peculato-furto)."
+ },
+ {
+  "s": "penal",
+  "t": "Concussão e corrupção passiva",
+  "q": "Fiscal exige dinheiro de comerciante ameaçando fechar o estabelecimento se não pagar. Outro fiscal solicita vantagem para deixar de autuar. Há, respectivamente:",
+  "o": [
+   "corrupção passiva e concussão, correspondendo a exigência sob ameaça à corrupção passiva.",
+   "extorsão comum e estelionato.",
+   "prevaricação e advocacia administrativa, pois exigir sob ameaça é prevaricação e solicitar vantagem é advocacia administrativa.",
+   "concussão e corrupção passiva.",
+   "peculato e concussão."
+  ],
+  "a": 3,
+  "e": "Art. 316 do CP: concussão é exigir vantagem indevida em razão da função. Art. 317: corrupção passiva é solicitar ou receber vantagem indevida, ou aceitar promessa, em razão da função."
+ },
+ {
+  "s": "penal",
+  "t": "Corrupção ativa e passiva",
+  "q": "Particular oferece dinheiro a policial para não ser autuado; policial recusa e prende o ofertante. Assinale a correta.",
+  "o": [
+   "Não há crime porque o policial recusou.",
+   "Só haveria corrupção ativa se o policial aceitasse, pois a corrupção ativa só se consuma quando o funcionário aceita a vantagem indevida oferecida.",
+   "Há corrupção ativa consumada pela oferta, ainda que recusada; não há corrupção passiva do policial que recusou.",
+   "Há apenas tentativa de corrupção ativa.",
+   "O particular responde por desacato necessariamente, por ter oferecido dinheiro a policial no exercício de suas funções públicas durante a abordagem."
+  ],
+  "a": 2,
+  "e": "Art. 333 do CP: oferecer ou prometer vantagem indevida a funcionário público para determiná-lo a praticar, omitir ou retardar ato de ofício consuma a corrupção ativa, independentemente de aceitação."
+ },
+ {
+  "s": "penal",
+  "t": "Prevaricação e condescendência criminosa",
+  "q": "Servidor deixa de praticar ato de ofício para satisfazer sentimento pessoal. Chefe, por indulgência, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo. Há, respectivamente:",
+  "o": [
+   "condescendência criminosa e prevaricação, correspondendo a omissão por sentimento pessoal à condescendência criminosa.",
+   "prevaricação e condescendência criminosa.",
+   "advocacia administrativa e prevaricação.",
+   "corrupção passiva e peculato.",
+   "abandono de função em ambos."
+  ],
+  "a": 1,
+  "e": "Art. 319 do CP: prevaricação é retardar/deixar de praticar ato de ofício ou praticá-lo contra disposição legal para satisfazer interesse ou sentimento pessoal. Art. 320: condescendência criminosa é deixar, por indulgência, de responsabilizar subordinado infrator."
+ },
+ {
+  "s": "penal",
+  "t": "Resistência, desobediência e desacato",
+  "q": "Particular empurra policial para impedir prisão legal; outro simplesmente descumpre ordem legal sem violência; terceiro insulta policial no exercício da função. Há, respectivamente:",
+  "o": [
+   "desobediência, resistência e desacato, correspondendo o empurrão à desobediência e o descumprimento à resistência.",
+   "desacato, desobediência e resistência.",
+   "resistência em todos os casos, pois empurrar policial, descumprir ordem e insultar agente configuram resistência.",
+   "apenas contravenção nos três casos.",
+   "resistência, desobediência e desacato."
+  ],
+  "a": 4,
+  "e": "Art. 329 do CP: resistência é opor-se à execução de ato legal mediante violência ou ameaça. Art. 330: desobedecer ordem legal de funcionário público. Art. 331: desacatar funcionário público no exercício da função ou em razão dela."
+ },
+ {
+  "s": "penal",
+  "t": "Funcionário público para fins penais",
+  "q": "Empregado de empresa privada prestadora de serviço contratado para atividade típica da Administração exerce função pública delegada. Para fins penais, ele pode ser considerado:",
+  "o": [
+   "funcionário público por equiparação, se exercer cargo, emprego ou função em entidade paraestatal ou trabalhar para empresa prestadora de serviço contratada/conveniada para atividade típica da Administração.",
+   "particular comum em qualquer hipótese.",
+   "agente político.",
+   "funcionário público apenas se aprovado em concurso, exigindo-se aprovação em concurso e nomeação para cargo efetivo, ainda que exerça função delegada em atividade típica da Administração.",
+   "testemunha qualificada, sem responsabilidade por crimes funcionais, respondendo apenas como particular, sem incidência dos crimes funcionais previstos para agentes públicos."
+  ],
+  "a": 0,
+  "e": "Art. 327 do CP: funcionário público é quem exerce cargo, emprego ou função pública, ainda transitoriamente ou sem remuneração; §1º equipara quem exerce em entidade paraestatal e quem trabalha para prestadora contratada/conveniada em atividade típica da Administração."
+ },
+ {
+  "s": "penal",
+  "t": "Lei de Tortura",
+  "q": "Agente público constrange preso, mediante violência, causando sofrimento físico intenso para obter confissão. Pela Lei 9.455/1997:",
+  "o": [
+   "Há apenas lesão corporal, porque tortura exige morte, pois a tortura somente se configura quando a violência para obter confissão resulta na morte da pessoa custodiada.",
+   "O crime é afiançável e admite graça e anistia.",
+   "Só há tortura se a vítima for criança.",
+   "Há crime de tortura, inafiançável e insuscetível de graça ou anistia, com aumento de pena por ser cometido por agente público.",
+   "A confissão obtida torna a conduta lícita por interesse público, sendo a confissão assim obtida válida como prova no processo penal."
+  ],
+  "a": 3,
+  "e": "Lei 9.455/1997, art. 1º, I, a: constranger alguém com violência ou grave ameaça causando sofrimento físico ou mental para obter informação, declaração ou confissão é tortura. Art. 1º, §4º, I, aumenta pena se cometido por agente público; §6º veda fiança, graça e anistia."
+ },
+ {
+  "s": "penal",
+  "t": "Tortura e maus-tratos",
+  "q": "Responsável expõe pessoa sob sua autoridade a perigo para saúde, abusando de meios de correção, sem finalidade de obter confissão nem sofrimento intenso como forma de castigo pessoal. A distinção tende a indicar:",
+  "o": [
+   "tortura necessariamente, por haver sofrimento.",
+   "extorsão mediante sequestro.",
+   "maus-tratos, se ausentes os elementos específicos da tortura e presente exposição a perigo por abuso de correção/disciplina.",
+   "lesão corporal gravíssima automática, resultando automaticamente lesão gravíssima da exposição a perigo por abuso de meios de correção ou disciplina do responsável.",
+   "constrangimento ilegal apenas."
+  ],
+  "a": 2,
+  "e": "Art. 136 do CP: maus-tratos é expor a perigo vida/saúde de pessoa sob autoridade, guarda ou vigilância, abusando de meios de correção ou disciplina. Tortura exige condutas e finalidades específicas da Lei 9.455/1997."
+ },
+ {
+  "s": "penal",
+  "t": "Crimes contra a Administração Pública",
+  "q": "Funcionário autorizado insere dados falsos em sistema informatizado da Administração para obter vantagem indevida para si. O crime específico é:",
+  "o": [
+   "falsidade ideológica comum em qualquer hipótese.",
+   "inserção de dados falsos em sistema de informações.",
+   "peculato eletrônico culposo.",
+   "prevaricação informática, pois inserir dados falsos em sistema da Administração é apenas prevaricação informática do funcionário autorizado.",
+   "corrupção ativa, pois o funcionário que insere dados falsos para obter vantagem pratica corrupção ativa contra a Administração."
+  ],
+  "a": 1,
+  "e": "Art. 313-A do CP: inserir ou facilitar, o funcionário autorizado, a inserção de dados falsos, alterar ou excluir indevidamente dados corretos em sistemas informatizados ou bancos de dados da Administração Pública para obter vantagem indevida ou causar dano."
+ },
+ {
+  "s": "igual",
+  "t": "Estatuto da Igualdade Racial — conceitos",
+  "q": "Numa seleção pública, o edital define população negra apenas como pessoas pretas, exclui pardos da política de igualdade de oportunidades e trata qualquer distinção racial, ainda que sem propósito ou efeito de anular direitos, como discriminação racial. À luz da Lei nº 12.288/2010, o edital está:",
+  "o": [
+   "correto nos dois pontos, pois o Estatuto protege somente pretos e pune a mera distinção racial, independentemente de propósito ou efeito sobre direitos, de modo que pardos ficariam fora das políticas do Estatuto e até uma distinção benéfica ou neutra já configuraria discriminação racial",
+   "incorreto só quanto aos pardos, porque discriminação racial dispensa objetivo ou efeito restritivo e se confunde com qualquer preferência fundada em cor",
+   "incorreto nos dois pontos: população negra é o conjunto de pretos e pardos, e discriminação racial é distinção, exclusão, restrição ou preferência com objetivo ou efeito de anular ou restringir direitos em igualdade de condições",
+   "incorreto só quanto à discriminação, porque população negra, para o Estatuto, abrange pretos, pardos e indígenas autodeclarados, reunidos numa única categoria legal de população negra para todos os fins do Estatuto, inclusive cotas, saúde e ações afirmativas",
+   "correto quanto à população negra e incorreto quanto à discriminação, que exige, cumulativamente, propósito discriminatório e dano patrimonial comprovado"
+  ],
+  "a": 2,
+  "e": "Lei 12.288/2010, art. 1º, parágrafo único, I e IV: discriminação racial exige objetivo ou efeito de anular/restringir direitos; população negra = pretos e pardos (classificação IBGE). Indígenas têm proteção própria, não integram esse conceito legal."
+ },
+ {
+  "s": "igual",
+  "t": "Estatuto — ações afirmativas",
+  "q": "Uma empresa e um órgão público adotam, por prazo determinado, programa de capacitação e reserva de vagas para corrigir sub-representação histórica de negros em cargos de chefia. Um candidato alega que ação afirmativa, por definição legal, só pode ser estatal, permanente e vedada à iniciativa privada. A alegação:",
+  "o": [
+   "não procede: ações afirmativas são programas e medidas especiais adotados pelo Estado e pela iniciativa privada para correção das desigualdades raciais e promoção da igualdade de oportunidades",
+   "procede integralmente, pois o Estatuto reserva as ações afirmativas ao poder público e as concebe como políticas permanentes de Estado, cabendo à iniciativa privada apenas cumprir ordens estatais, sem poder instituir por conta própria reserva de vagas ou programa de capacitação voltado à igualdade racial",
+   "procede quanto à iniciativa privada, mas não quanto à permanência, porque medidas temporárias são sempre discriminatórias",
+   "não procede apenas porque a empresa é privada; órgão público não pode adotar medida especial sem lei complementar federal específica",
+   "procede, porque igualdade formal impede qualquer tratamento diferenciado, ainda que voltado a corrigir desigualdade racial comprovada, razão pela qual nem mesmo a sub-representação histórica em cargos de chefia justificaria reserva temporária de vagas, devendo todos concorrer em condições formalmente idênticas"
+  ],
+  "a": 0,
+  "e": "Lei 12.288/2010, art. 1º, parágrafo único, VI, define ações afirmativas como programas e medidas especiais do Estado e da iniciativa privada. O STF reconhece sua compatibilidade com a igualdade material (ADPF 186)."
+ },
+ {
+  "s": "igual",
+  "t": "Estatuto — deveres e direitos",
+  "q": "Prefeitura sustenta que garantir igualdade de oportunidades à população negra, defender direitos étnicos coletivos e combater intolerância étnica são tarefas exclusivas da União, sem dever municipal ou da sociedade. Segundo o Estatuto da Igualdade Racial:",
+  "o": [
+   "a tese é verdadeira, pois o Estatuto é norma programática federal e não impõe deveres a Estados, Municípios ou particulares, pois Estados e Municípios só atuariam por delegação expressa da União e a sociedade não teria dever jurídico algum de combater a intolerância étnica no seu âmbito de atuação",
+   "a tese é falsa só quanto à sociedade, porque o dever estatal recai exclusivamente sobre a União, titular da política nacional",
+   "a tese é verdadeira quanto a direitos coletivos e difusos, que só podem ser defendidos pelo Ministério Público Federal",
+   "a tese é falsa porque o dever é apenas da sociedade civil organizada, cabendo ao Estado somente financiar campanhas educativas, ficando o poder público dispensado de garantir igualdade de oportunidades e de defender direitos étnicos coletivos, ainda que disponha de estrutura administrativa para fazê-lo",
+   "a tese é falsa: é dever do Estado e da sociedade garantir igualdade de oportunidades, defender direitos étnicos individuais, coletivos e difusos e combater discriminação e intolerância étnica"
+  ],
+  "a": 4,
+  "e": "Lei 12.288/2010, arts. 1º e 2º: o Estatuto destina-se a garantir igualdade de oportunidades e defesa de direitos étnicos; é dever do Estado e da sociedade. Não há exclusividade da União."
+ },
+ {
+  "s": "igual",
+  "t": "Estatuto — saúde",
+  "q": "Secretaria municipal de saúde recusa incluir recorte étnico-racial no planejamento, alegando que o SUS é universal e que política específica para a saúde da população negra violaria a igualdade. Conforme o Estatuto:",
+  "o": [
+   "a recusa é devida, porque universalidade do SUS proíbe qualquer política focalizada por raça, cor ou etnia, de forma que o planejamento municipal não poderia considerar desigualdades étnico-raciais em mortalidade, acesso ou qualidade do atendimento",
+   "a recusa é indevida: o direito à saúde da população negra é garantido por políticas universais, sociais e econômicas de redução de risco e acesso igualitário ao SUS, incluída a Política Nacional de Saúde Integral da População Negra",
+   "a recusa é indevida apenas se houver lei municipal, pois o Estatuto não trata de saúde nem de acesso ao SUS",
+   "a recusa é devida quanto ao planejamento, mas o Município deve criar hospital exclusivo para população negra",
+   "a recusa é indevida somente para doenças genéticas, único tema de saúde racial admitido pelo Estatuto, não podendo o recorte racial alcançar planejamento, prevenção ou acesso ao SUS, ainda que dados mostrem piores indicadores de saúde entre pretos e pardos atendidos pela rede municipal"
+  ],
+  "a": 1,
+  "e": "Lei 12.288/2010, arts. 6º a 8º: saúde da população negra mediante políticas universais e acesso igualitário ao SUS; o poder público deve promover ações de enfrentamento ao racismo institucional na saúde. Universalidade não exclui equidade."
+ },
+ {
+  "s": "igual",
+  "t": "Educação — história e cultura afro-brasileira",
+  "q": "Escola particular de ensino médio afirma que o ensino de história e cultura afro-brasileira e africana é facultativo, restrito a escolas públicas e ao mês de novembro. A afirmação:",
+  "o": [
+   "é verdadeira, pois a Lei nº 10.639/2003 tornou o tema facultativo para a rede privada e obrigatório só em novembro",
+   "é falsa só quanto ao mês, porque a obrigatoriedade alcança apenas escolas públicas de ensino fundamental",
+   "é verdadeira quanto à rede privada, mas falsa quanto ao ensino médio público, onde o tema é disciplina autônoma obrigatória",
+   "é falsa: o conteúdo é obrigatório nos estabelecimentos públicos e privados de ensino fundamental e médio, como parte do currículo, sem limitação ao mês da Consciência Negra",
+   "é falsa porque o conteúdo deve ocupar metade da carga horária de história em todos os anos letivos"
+  ],
+  "a": 3,
+  "e": "LDB (Lei 9.394/1996), art. 26-A, incluído pela Lei 10.639/2003 e ampliado pela Lei 11.645/2008: obrigatoriedade no ensino fundamental e médio, público e privado. Lei 12.288/2010, arts. 11 a 13, reforça a educação para igualdade racial."
+ },
+ {
+  "s": "igual",
+  "t": "Estatuto — educação e ações afirmativas",
+  "q": "Universidade pública sustenta que o Estatuto da Igualdade Racial proíbe ações afirmativas no ensino superior e só autoriza campanhas de conscientização. A sustentação:",
+  "o": [
+   "está correta, porque ação afirmativa educacional depende exclusivamente de emenda constitucional estadual, de maneira que, sem alteração da Constituição estadual, nenhuma universidade pública poderia adotar reserva de vagas ou programa de permanência dirigido à população negra",
+   "está correta quanto ao acesso, mas o Estatuto autoriza reserva de vagas apenas para pós-graduação privada",
+   "contraria o Estatuto apenas porque campanhas de conscientização são proibidas em instituições públicas de ensino",
+   "contraria o Estatuto, que prevê adoção de medidas, programas e políticas de ação afirmativa para garantir acesso, permanência e sucesso da população negra no ensino, respeitada a legislação de cotas",
+   "está correta, pois o Estatuto limita a igualdade educacional à distribuição igualitária de livros didáticos, esgotando-se a igualdade educacional no fornecimento idêntico de material, sem medidas de acesso, permanência ou sucesso de estudantes negros"
+  ],
+  "a": 3,
+  "e": "Lei 12.288/2010, arts. 11 a 16, especialmente art. 15: políticas de ação afirmativa na educação. A reserva federal é disciplinada pela Lei 12.711/2012; o Estatuto não a proíbe."
+ },
+ {
+  "s": "igual",
+  "t": "Estatuto — cultura e patrimônio",
+  "q": "Terreiro centenário e roda de capoeira são tratados por órgão municipal como manifestações sem proteção específica, podendo ser removidos sem registro ou salvaguarda. À luz do Estatuto:",
+  "o": [
+   "não há proteção específica, pois cultura afro-brasileira só é protegida quando registrada como patrimônio mundial pela UNESCO, não bastando o reconhecimento nacional da capoeira nem a antiguidade do terreiro para impor ao Município dever de registro, salvaguarda ou proteção contra remoção",
+   "há proteção específica: o poder público deve garantir reconhecimento das sociedades negras, clubes e outras formas de manifestação coletiva, e a capoeira é reconhecida como patrimônio cultural e esporte de criação nacional",
+   "há proteção apenas para a capoeira como esporte olímpico, sem qualquer tutela a terreiros ou sociedades negras",
+   "há proteção apenas se o terreiro se converter em associação civil sem fins religiosos",
+   "não há proteção porque o Estatuto trata exclusivamente de trabalho, saúde e educação da população negra, ficando manifestações culturais e religiosas afro-brasileiras fora de qualquer tutela específica, ainda que sociedades negras e clubes tradicionais sejam expressamente mencionados na lei"
+  ],
+  "a": 1,
+  "e": "Lei 12.288/2010, arts. 17 a 22: cultura, patrimônio afro-brasileiro, capoeira (art. 22) e proteção a manifestações coletivas. A tutela não depende de reconhecimento internacional."
+ },
+ {
+  "s": "igual",
+  "t": "Estatuto — liberdade de consciência e crença",
+  "q": "Preso adepto de religião de matriz africana pede assistência religiosa e acesso a artigos de culto compatíveis com a segurança do presídio; a direção nega afirmando que o Estatuto protege só cultos em templos. A negativa:",
+  "o": [
+   "é devida, porque assistência religiosa em presídio é vedada pela laicidade do Estado, pois o Estado laico não poderia permitir assistência religiosa em estabelecimento prisional, ainda que prestada sem custo e sem prejuízo à segurança e à disciplina interna do presídio",
+   "é indevida só quanto a hospitais, pois em presídios não há direito a assistência religiosa",
+   "é devida, porque religiões de matriz africana não são consideradas religião para fins de proteção legal, tratando-se de manifestação cultural tolerada apenas em templos, sem direito a assistência religiosa, artigos de culto ou proteção das liturgias próprias dessas tradições",
+   "é indevida apenas se o preso for condenado por crime hediondo e cumprir pena em regime fechado",
+   "é indevida: o Estatuto assegura liberdade de consciência e crença, proteção aos locais de culto e liturgias das religiões de matriz africana e assistência religiosa em hospitais e estabelecimentos prisionais, nos termos da lei"
+  ],
+  "a": 4,
+  "e": "Lei 12.288/2010, arts. 23 a 26: liberdade de consciência e crença, proteção a locais de culto de matriz africana e assistência religiosa, inclusive em estabelecimentos prisionais, observadas as normas de segurança."
+ },
+ {
+  "s": "igual",
+  "t": "Estatuto — trabalho",
+  "q": "Empresa exige, em seleção, «boa aparência» como critério eliminatório subjetivo e foto para triagem de candidatos negros, sustentando que o Estatuto só trata de trabalho no setor público. A conduta:",
+  "o": [
+   "ofende o Estatuto e a igualdade no trabalho: cabe ao poder público promover ações que assegurem igualdade de oportunidades na contratação e no emprego da população negra, vedadas práticas discriminatórias de seleção",
+   "é lícita, porque critério estético subjetivo é liberdade empresarial absoluta e o Estatuto não alcança relações privadas de trabalho, podendo o empregador usar foto e impressão subjetiva de aparência para afastar candidatos negros",
+   "é lícita se a exigência de foto for feita a todos, ainda que usada para excluir candidatos por cor",
+   "ofende apenas norma de defesa do consumidor, sem relação com igualdade racial no trabalho",
+   "é lícita no setor privado e ilícita somente quando praticada por órgão público em concurso, de modo que a mesma triagem fotográfica discriminatória seria proibida num concurso público, mas plenamente permitida numa seleção para emprego privado em função equivalente"
+  ],
+  "a": 0,
+  "e": "Lei 12.288/2010, arts. 38 a 42: inclusão da população negra no mercado de trabalho e igualdade de oportunidades na contratação. Critério aparentemente neutro usado para excluir por cor configura discriminação."
+ },
+ {
+  "s": "igual",
+  "t": "SINAPIR — adesão",
+  "q": "Município baiano é informado de que sua participação no Sistema Nacional de Promoção da Igualdade Racial (Sinapir) é automática e compulsória, e que sociedade e iniciativa privada são proibidas de participar. A informação:",
+  "o": [
+   "está correta, pois o Sinapir é sistema federal de adesão obrigatória para todos os entes federativos",
+   "está errada só quanto aos Municípios, porque Estados e Distrito Federal aderem compulsoriamente",
+   "está errada: Estados, Distrito Federal e Municípios podem participar mediante adesão, e o poder público federal deve incentivar a participação da sociedade e da iniciativa privada",
+   "está correta quanto à proibição à iniciativa privada, mas a adesão municipal é voluntária",
+   "está errada porque o Sinapir é órgão do Poder Judiciário, sem participação de entes federativos"
+  ],
+  "a": 2,
+  "e": "Lei 12.288/2010, art. 47 e §§ 1º e 2º: Sinapir organiza/articula políticas federais; entes subnacionais participam mediante adesão; sociedade e iniciativa privada são incentivadas a participar."
+ },
+ {
+  "s": "igual",
+  "t": "SINAPIR — objetivos",
+  "q": "Gestor afirma que o Sinapir tem por único objetivo punir crimes de racismo e que descentralização de ações afirmativas é estranha ao sistema. Segundo o Estatuto, são objetivos do Sinapir, entre outros:",
+  "o": [
+   "punir crimes raciais, julgar ações civis públicas e substituir conselhos estaduais e municipais de igualdade racial, concentrando no Sinapir funções de acusação e julgamento que dispensariam conselhos de igualdade racial e órgãos de persecução penal na repressão ao racismo",
+   "centralizar todas as ações afirmativas na União e vedar políticas estaduais e municipais de promoção da igualdade, impedindo Estados e Municípios de formular políticas próprias de igualdade étnica e obrigando-os a executar apenas programas desenhados e geridos pelo governo federal",
+   "promover igualdade étnica e combater desigualdades do racismo, inclusive por ações afirmativas, formular políticas contra marginalização, descentralizar implementação e articular planos e mecanismos",
+   "financiar exclusivamente campanhas publicitárias, sem articulação de planos, ações ou mecanismos",
+   "promover igualdade apenas formal, com proibição expressa de ações afirmativas no âmbito do sistema"
+  ],
+  "a": 2,
+  "e": "Lei 12.288/2010, art. 48, I a V. O Sinapir é sistema de políticas públicas, não órgão de persecução penal; descentralização é objetivo expresso (inciso III)."
+ },
+ {
+  "s": "igual",
+  "t": "Estatuto — conselhos e ouvidorias",
+  "q": "Lei municipal cria conselho de promoção da igualdade étnica temporário, meramente homologatório, composto só por servidores, e atribui à ouvidoria o julgamento de crimes de racismo. O desenho:",
+  "o": [
+   "diverge do Estatuto: conselhos estaduais, distrital e municipais podem ser instituídos com caráter permanente e consultivo e composição paritária entre poder público e organizações da sociedade civil representativas da população negra; ouvidorias recebem e encaminham denúncias, sem julgar crimes",
+   "está correto, pois o Estatuto exige conselhos temporários, sem participação social, e ouvidorias com competência penal, podendo o Município dissolver o conselho a qualquer tempo, excluir organizações da população negra de sua composição e transformar a ouvidoria em órgão julgador de crimes raciais",
+   "diverge só quanto à ouvidoria, porque conselho paritário e permanente é proibido pelo Estatuto",
+   "está correto quanto ao conselho, mas a ouvidoria deve ser composta exclusivamente por juízes",
+   "diverge porque conselhos de igualdade racial devem ter poder de condenar criminalmente por racismo, cabendo a esses conselhos processar e condenar autores de racismo, em substituição ao Poder Judiciário, ainda que compostos por representantes da sociedade civil e do poder público"
+  ],
+  "a": 0,
+  "e": "Lei 12.288/2010, arts. 50 e 51: conselhos permanentes, consultivos e paritários; ouvidorias no âmbito federal recebem/encaminham denúncias de preconceito e discriminação. Julgamento penal cabe ao Judiciário."
+ },
+ {
+  "s": "igual",
+  "t": "Estatuto — acesso à justiça",
+  "q": "Associação de defesa da população negra pergunta se o Estatuto prevê atuação do Ministério Público e da Defensoria na defesa de direitos étnicos coletivos e difusos, ou se só admite ação individual da vítima. A resposta correta é:",
+  "o": [
+   "não prevê: o Estatuto veda ação coletiva em matéria racial e limita a tutela à vítima individual identificada, de modo que associação de defesa da população negra não poderia provocar atuação institucional em favor de direitos coletivos, ainda que a discriminação atingisse grupo indeterminado de pessoas",
+   "prevê apenas atuação da Defensoria em matéria penal, vedada a defesa de direitos coletivos e difusos",
+   "prevê apenas atuação do Ministério Público Federal, excluídas Defensorias estaduais, ficando Defensorias Públicas estaduais e Ministério Público estadual afastados da matéria, ainda que o fato ocorra no âmbito estadual e atinja direitos étnicos difusos da população local",
+   "não prevê acesso à justiça, tema estranho ao Estatuto, que só disciplina políticas culturais",
+   "prevê atuação institucional: o poder público deve garantir acesso da população negra à justiça, e Ministério Público e Defensoria têm papel na defesa de direitos étnicos individuais, coletivos e difusos, sem excluir a ação individual"
+  ],
+  "a": 4,
+  "e": "Lei 12.288/2010, arts. 52 a 55: acesso à justiça e defesa de direitos étnicos; atuação do MP e da Defensoria, inclusive coletiva. A tutela individual coexiste com a coletiva."
+ },
+ {
+  "s": "igual",
+  "t": "Lei 7.716/1989 — condutas discriminatórias",
+  "q": "Dono de escola particular impede matrícula de criança negra por motivo racial; gerente de empresa nega emprego a candidato pardo pela cor; porteiro impede acesso de morador negro a elevador social do edifício residencial. Na Lei nº 7.716/1989, essas condutas:",
+  "o": [
+   "são apenas infrações administrativas, porque a Lei nº 7.716/1989 pune somente incitação pública ao racismo, sem que impedir matrícula, negar emprego ou barrar elevador por motivo racial constitua crime, bastando multa administrativa aplicada pelo órgão de fiscalização do setor envolvido",
+   "são crimes de racismo tipificados de forma autônoma: impedir acesso a estabelecimento de ensino, negar emprego em empresa privada e impedir acesso a edifício público ou residencial por preconceito de raça ou cor",
+   "configuram injúria racial do art. 2º-A, pois toda discriminação contra pessoa determinada é injúria, nunca racismo dos arts. 3º a 14",
+   "são atípicas se praticadas por particulares, pois a Lei nº 7.716/1989 alcança somente agentes públicos",
+   "configuram somente dano moral, porque negar emprego e matrícula são atos de liberdade contratual imunes ao direito penal, pois escola e empresa poderiam escolher livremente alunos e empregados por critério de cor, respondendo no máximo por indenização civil se a vítima comprovasse prejuízo concreto"
+  ],
+  "a": 1,
+  "e": "Lei 7.716/1989, arts. 4º (negar emprego), 8º (acesso a edifício/elevador) e 11 (estabelecimento de ensino). São formas de segregação/exclusão, distintas da injúria do art. 2º-A, centrada na ofensa à dignidade."
+ },
+ {
+  "s": "igual",
+  "t": "Injúria racial x racismo — distinção",
+  "q": "Em discussão, A dirige a B, pessoa negra determinada, xingamento racial ofensivo à sua dignidade. Em outro fato, C publica vídeo incitando seguidores a discriminar negros em geral e a impedir seu acesso a comércios. A classificação correta, após a Lei nº 14.532/2023, é:",
+  "o": [
+   "ambos praticam apenas injúria do art. 140 do Código Penal, porque ofensa racial nunca é racismo",
+   "A pratica racismo do art. 20 e C pratica injúria racial, pois incitação a grupo indeterminado ofende dignidade individual",
+   "ambos são atípicos se não houver violência física, pois palavra não configura crime racial",
+   "A pratica injúria racial (art. 2º-A da Lei nº 7.716/1989); C pratica racismo por praticar, induzir ou incitar discriminação ou preconceito (art. 20), sem prejuízo de outras tipificações",
+   "A e C praticam o mesmo crime do art. 2º-A, com idênticos elementos, porque a lei aboliu o art. 20"
+  ],
+  "a": 3,
+  "e": "Lei 14.532/2023 inseriu a injúria racial no art. 2º-A da Lei 7.716/1989 (ofensa a pessoa determinada). O art. 20 pune praticar/induzir/incitar discriminação ou preconceito, voltado à coletividade. A distinção clássica permanece útil."
+ },
+ {
+  "s": "igual",
+  "t": "Injúria racial — pena, fiança e prescrição",
+  "q": "Após 2023, dois agentes, em concurso, injuriam racialmente a vítima. A defesa pede fiança, prescrição em poucos anos e ação penal condicionada à representação, invocando o antigo art. 140, § 3º, do CP. O pedido:",
+  "o": [
+   "deve ser acolhido, pois a injúria racial continua no art. 140, § 3º, do CP, com pena de 1 a 3 anos e ação condicionada, mantidas a pena anterior, a possibilidade de fiança na delegacia, a prescrição comum e a necessidade de representação da vítima para o prosseguimento da ação penal",
+   "deve ser acolhido quanto à fiança e à prescrição, porque só o racismo do art. 20 é inafiançável e imprescritível, pois a equiparação da injúria racial ao racismo teria alcance apenas simbólico, sem atrair inafiançabilidade, imprescritibilidade ou ação penal pública incondicionada",
+   "deve ser negado só quanto à pena, porque concurso de agentes reduz a pena pela metade na injúria racial",
+   "deve ser negado no essencial: injúria racial é crime de racismo (art. 2º-A da Lei nº 7.716/1989), reclusão de 2 a 5 anos e multa, aumentada de metade pelo concurso de duas ou mais pessoas, inafiançável e imprescritível, de ação penal pública incondicionada",
+   "deve ser acolhido porque equiparação a racismo é apenas retórica, sem efeitos penais ou processuais"
+  ],
+  "a": 3,
+  "e": "Lei 14.532/2023: art. 2º-A da Lei 7.716/1989, 2 a 5 anos e multa; parágrafo único aumenta de metade no concurso de 2+. CF, art. 5º, XLII: racismo é inafiançável e imprescritível. STF, HC 154.248, já reconhecia a natureza de racismo."
+ },
+ {
+  "s": "igual",
+  "t": "Racismo recreativo e interpretação",
+  "q": "Em festa, para divertir os presentes, agente faz «brincadeira» racista que humilha grupo de pessoas negras, alegando ausência de dolo por ser recreação. Pela Lei nº 7.716/1989, com a Lei nº 14.532/2023:",
+  "o": [
+   "a recreação exclui tipicidade, porque racismo exige seriedade e intenção de segregar institucionalmente, de modo que humilhar pessoas negras em ambiente festivo seria conduta atípica sempre que o agente alegasse intenção de divertir os presentes, ainda que houvesse constrangimento e vergonha",
+   "o contexto de descontração, diversão ou recreação não exclui o crime; ao contrário, aumenta a pena de 1/3 até a metade, e o juiz deve considerar discriminatória atitude que cause constrangimento, humilhação, vergonha, medo ou exposição indevida a minorias",
+   "a recreação reduz a pena pela metade, como causa geral de diminuição do racismo recreativo",
+   "só há crime se a «brincadeira» for feita por funcionário público em serviço",
+   "o juiz deve presumir ausência de discriminação quando o agente disser que era piada, ainda que haja humilhação, prevalecendo a versão do agente sobre a percepção das vítimas e dispensando o juiz de examinar se a atitude causou humilhação, medo ou exposição indevida a minoria racial"
+  ],
+  "a": 1,
+  "e": "Lei 7.716/1989, arts. 20-A (aumento de 1/3 a 1/2 no contexto recreativo) e 20-C (critério interpretativo antidiscriminatório), incluídos pela Lei 14.532/2023. «Era brincadeira» não é excludente."
+ },
+ {
+  "s": "igual",
+  "t": "Racismo — funcionário público e meios de comunicação",
+  "q": "Servidor público, no exercício da função, publica em rede social conteúdo que incita discriminação racial. Além da tipificação do art. 20 da Lei nº 7.716/1989, incidem, em tese:",
+  "o": [
+   "nenhuma circunstância especial, porque internet é espaço privado imune à Lei nº 7.716/1989 e servidor tem imunidade funcional absoluta, pois publicação em rede social seria manifestação privada do servidor",
+   "apenas infração disciplinar, pois funcionário público não responde penalmente por racismo praticado em serviço, respondendo o servidor apenas perante a administração, com sanção disciplinar, ainda que a incitação racial seja pública",
+   "redução de pena pelo uso de rede social e pela condição de servidor, circunstâncias atenuantes expressas",
+   "somente a qualificadora de atividade esportiva, porque publicação em rede social equivale a evento público esportivo",
+   "a forma qualificada pelo uso de meios de comunicação social/redes sociais e o aumento de pena por crime praticado por funcionário público no exercício das funções ou a pretexto de exercê-las"
+  ],
+  "a": 4,
+  "e": "Lei 7.716/1989, art. 20, § 2º (meios de comunicação/redes sociais: 2 a 5 anos e multa) e art. 20-B (aumento de 1/3 a 1/2 para funcionário público), redações da Lei 14.532/2023."
+ },
+ {
+  "s": "igual",
+  "t": "Racismo religioso",
+  "q": "Grupo impede, com violência, a realização de culto de matriz africana, obstando manifestação religiosa por preconceito. A conduta, na Lei nº 7.716/1989:",
+  "o": [
+   "é punida como racismo religioso: obstar, impedir ou empregar violência contra manifestações ou práticas religiosas, sem prejuízo da pena correspondente à violência empregada",
+   "é atípica, porque a Lei nº 7.716/1989 protege raça e cor, mas nunca religião ou prática religiosa",
+   "configura apenas perturbação do sossego, ainda que motivada por preconceito contra religião de matriz africana",
+   "só é crime se o culto ocorrer em templo registrado como patrimônio histórico tombado",
+   "configura injúria racial do art. 2º-A, porque toda ofensa religiosa é, por definição, ofensa à dignidade de pessoa determinada"
+  ],
+  "a": 0,
+  "e": "Lei 7.716/1989, art. 20, § 2º-B (Lei 14.532/2023): obstar/impedir/empregar violência contra manifestações ou práticas religiosas, sem prejuízo da pena da violência. Religião integra o art. 20."
+ },
+ {
+  "s": "igual",
+  "t": "Maria da Penha — âmbito de incidência",
+  "q": "Ex-namorado, que nunca coabitou com a vítima, passa a persegui-la e agredi-la após o fim do relacionamento, alegando que, sem casamento ou morada comum, não há violência doméstica e familiar. Pela Lei nº 11.340/2006:",
+  "o": [
+   "não há incidência, porque a Lei Maria da Penha exige casamento civil e coabitação atual, de forma que ex-namorado que persegue e agride a antiga parceira responderia apenas por crimes comuns, sem medidas protetivas da Lei Maria da Penha, por nunca ter dividido moradia com ela",
+   "há incidência só se houver filhos comuns e guarda compartilhada judicialmente fixada",
+   "há incidência da lei: violência doméstica e familiar abrange unidade doméstica, âmbito da família e qualquer relação íntima de afeto em que o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação",
+   "não há incidência porque ex-namorado é terceiro estranho, ainda que a agressão decorra da relação íntima anterior, ainda que a perseguição e as agressões decorram diretamente do fim do relacionamento e da relação íntima de afeto anteriormente mantida entre agressor e vítima",
+   "há incidência apenas para medidas cíveis, nunca para crimes ou medidas protetivas penais"
+  ],
+  "a": 2,
+  "e": "Lei 11.340/2006, art. 5º, I a III e parágrafo único: relação íntima de afeto independe de coabitação e de orientação sexual. STJ aplica a lei a ex-namorados."
+ },
+ {
+  "s": "igual",
+  "t": "Maria da Penha — formas de violência",
+  "q": "Marido retém documentos e salário da esposa, impede-a de usar contraceptivo, difama-a perante vizinhos, ameaça-a e a humilha psicologicamente, sem agressão física. As formas de violência do art. 7º da Lei Maria da Penha presentes são:",
+  "o": [
+   "apenas psicológica, porque retenção de bens, difamação e impedimento de contraceptivo não são violência doméstica",
+   "apenas patrimonial e moral, pois violência sexual exige conjunção carnal forçada",
+   "patrimonial, sexual, moral e psicológica, ainda que ausente violência física",
+   "nenhuma, porque a Lei Maria da Penha só reconhece violência física com lesão corporal comprovada",
+   "apenas moral, porque ameaça e humilhação são meros conflitos conjugais sem relevância jurídica"
+  ],
+  "a": 2,
+  "e": "Lei 11.340/2006, art. 7º, II a V: psicológica, sexual (inclui impedir método contraceptivo), patrimonial (reter bens/documentos) e moral (calúnia, difamação, injúria). Violência física não é requisito."
+ },
+ {
+  "s": "igual",
+  "t": "Maria da Penha — medidas protetivas: concessão",
+  "q": "Mulher relata risco atual, sem boletim de ocorrência, inquérito ou processo, e pede medida protetiva. O juiz indefere por ausência de tipificação penal prévia e fixa prazo de validade de 30 dias. O indeferimento:",
+  "o": [
+   "contraria a lei: medidas protetivas podem ser concedidas de imediato, independentemente de audiência, de manifestação prévia do MP, de boletim de ocorrência, inquérito ou ação penal e da tipificação da violência, vigorando enquanto persistir o risco",
+   "está correto, porque medida protetiva exige inquérito concluído e denúncia recebida, devendo a mulher aguardar a conclusão das investigações e o recebimento da denúncia antes de obter afastamento do agressor ou proibição de aproximação e contato",
+   "está correto quanto ao prazo de 30 dias, limite máximo legal de qualquer medida protetiva",
+   "contraria a lei só quanto ao prazo, porque sem boletim de ocorrência o juiz não pode conceder medida alguma, pois, sem registro policial prévio, o juiz estaria impedido de proteger a vítima mesmo diante de risco atual e concreto de nova agressão pelo companheiro ou ex-companheiro",
+   "está correto, pois medida protetiva é pena acessória que pressupõe condenação transitada em julgado"
+  ],
+  "a": 0,
+  "e": "Lei 11.340/2006, art. 19, §§ 1º, 4º, 5º e 6º (Lei 14.550/2023): concessão imediata, em juízo sumário, independente de BO/inquérito/ação/tipificação; vigência enquanto persistir o risco. Art. 18: juiz decide em 48 horas."
+ },
+ {
+  "s": "igual",
+  "t": "Maria da Penha — medidas contra o agressor e em favor da ofendida",
+  "q": "Juiz determina afastamento do agressor do lar, proibição de aproximação e contato, suspensão da posse de arma e alimentos provisionais; também ordena restituição de bens indevidamente subtraídos da ofendida. O conjunto:",
+  "o": [
+   "é incompatível, porque a lei só permite uma medida protetiva por processo, vedada a cumulação, devendo o juiz escolher entre afastar o agressor, proibir contato, suspender a arma ou fixar alimentos, sem poder combinar providências distintas para proteger a ofendida e os dependentes",
+   "é incompatível quanto a alimentos, que nunca podem ser fixados em medida protetiva de urgência",
+   "é compatível só quanto ao afastamento, pois proibição de contato e suspensão de arma são penas que exigem condenação, de modo que proibição de aproximação e suspensão da posse de arma só poderiam ser impostas após sentença condenatória definitiva",
+   "é incompatível quanto à restituição de bens, porque violência patrimonial não gera medida protetiva",
+   "é compatível com a lei: as primeiras são medidas protetivas que obrigam o agressor (art. 22) e a restituição de bens é medida protetiva de natureza patrimonial (art. 24), podendo ser aplicadas isolada ou cumulativamente"
+  ],
+  "a": 4,
+  "e": "Lei 11.340/2006, arts. 22 (medidas que obrigam o agressor, inclusive alimentos provisionais e suspensão de arma), 23 (medidas à ofendida) e 24 (patrimoniais). Art. 19, § 2º: aplicação isolada ou cumulativa."
+ },
+ {
+  "s": "igual",
+  "t": "Maria da Penha — descumprimento de medida protetiva",
+  "q": "Agressor intimado descumpre proibição de aproximação deferida por juízo cível e é preso em flagrante. Ele alega que descumprimento é mera desobediência, com fiança na delegacia, e que medida cível não gera crime. Atualmente:",
+  "o": [
+   "a alegação procede: descumprimento de medida protetiva é contravenção punida com multa, sem prisão",
+   "descumprir decisão judicial que defere medida protetiva é crime autônomo (art. 24-A), com reclusão de 2 a 5 anos e multa, independentemente da competência cível ou criminal do juiz, e, no flagrante, só o juiz pode conceder fiança",
+   "descumprimento é crime apenas se a medida tiver sido deferida por juiz criminal, nunca por juiz cível, de forma que descumprir proibição de aproximação deferida por juízo cível não seria crime, ainda que o agressor tenha sido intimado e volte a perseguir a vítima protegida",
+   "a pena atual é detenção de 3 meses a 2 anos, sem multa, e a fiança é sempre arbitrada pela autoridade policial, podendo a autoridade policial arbitrar fiança no flagrante e liberar o agressor de imediato, mesmo diante de descumprimento reiterado de medida protetiva de urgência",
+   "descumprimento só é crime após três violações comprovadas e advertência judicial prévia"
+  ],
+  "a": 1,
+  "e": "Lei 11.340/2006, art. 24-A, com pena elevada pela Lei 14.994/2024: reclusão de 2 a 5 anos e multa; § 1º independe da competência do juiz; § 2º fiança só pelo juiz no flagrante."
+ },
+ {
+  "s": "igual",
+  "t": "Maria da Penha — juizados e penas vedadas",
+  "q": "Em comarca sem Juizado de Violência Doméstica e Familiar contra a Mulher, propõe-se remeter o caso ao Juizado Especial Criminal e aplicar, isoladamente, pagamento de cesta básica ao agressor. A proposta:",
+  "o": [
+   "é correta, porque violência doméstica é infração de menor potencial ofensivo sempre que não houver lesão grave",
+   "é vedada só quanto à cesta básica, mas o Juizado Especial Criminal é o juízo natural da violência doméstica",
+   "é correta se a vítima concordar, pois a Lei Maria da Penha permite transação penal e suspensão condicional em qualquer caso",
+   "é vedada: enquanto não estruturados os juizados especializados, as varas criminais acumulam a competência cível e criminal; não se aplica a Lei nº 9.099/1995 aos crimes de violência doméstica e familiar contra a mulher, nem pena isolada de cesta básica ou prestação pecuniária",
+   "é vedada apenas em capitais, onde a competência é exclusiva do Tribunal do Júri"
+  ],
+  "a": 3,
+  "e": "Lei 11.340/2006, arts. 14, 17, 33 e 41: Juizados com competência cível e criminal; varas criminais acumulam enquanto não estruturados; vedadas penas de cesta básica/pecuniária isolada e aplicação da Lei 9.099/1995."
+ },
+ {
+  "s": "igual",
+  "t": "Maria da Penha — ação penal",
+  "q": "Vítima de lesão corporal leve em contexto doméstico diz que não quer representar contra o companheiro; em outro fato, agressor ameaça mulher por razões da condição do sexo feminino. Quanto à ação penal:",
+  "o": [
+   "em ambos os casos, sem representação da vítima em 6 meses, extingue-se a punibilidade, de modo que, se a vítima de lesão corporal doméstica não representasse no prazo legal, o agressor ficaria livre de punição, ainda que a agressão estivesse comprovada por exame e testemunhas",
+   "na lesão leve doméstica, a representação é indispensável; na ameaça de gênero, a ação é privada, pois a ameaça praticada contra mulher por razões da condição do sexo feminino dependeria de iniciativa privada da ofendida, sem atuação do Ministério Público como titular da ação",
+   "na lesão doméstica, a ação é pública condicionada; na ameaça, a pena é reduzida pela metade",
+   "na lesão corporal doméstica, a ação é pública incondicionada, independentemente de representação; na ameaça contra mulher por razões da condição do sexo feminino, a pena é aplicada em dobro e a ação também não depende de representação, após a Lei nº 14.994/2024",
+   "em ambos, cabe retratação da representação a qualquer tempo, inclusive após a sentença"
+  ],
+  "a": 3,
+  "e": "STF, ADI 4.424: lesão corporal em violência doméstica é de ação pública incondicionada. CP, art. 147, §§ 1º e 2º (Lei 14.994/2024): ameaça contra mulher por razões do sexo feminino tem pena em dobro e ação incondicionada."
+ },
+ {
+  "s": "igual",
+  "t": "Feminicídio — crime autônomo e aumentos",
+  "q": "Em 2025, homem mata ex-companheira em contexto de violência doméstica, na presença de filho menor da vítima, descumprindo medida protetiva. O enquadramento e a pena atuais são:",
+  "o": [
+   "homicídio qualificado pelo feminicídio, art. 121, § 2º, VI, reclusão de 12 a 30 anos, sem aumento por presença de descendente, permanecendo o feminicídio como simples qualificadora do homicídio mesmo após 2024, sem tipo penal autônomo e sem aumento pela presença de filho menor da vítima no local do crime",
+   "feminicídio, crime autônomo do art. 121-A do CP, reclusão de 20 a 40 anos, com aumento de 1/3 até a metade por circunstâncias como presença de descendente e descumprimento de medida protetiva, além de ser crime hediondo",
+   "feminicídio culposo, porque descumprimento de medida protetiva exclui o dolo de matar",
+   "lesão corporal seguida de morte, porque relação doméstica anterior impede o reconhecimento de razões do sexo feminino, pois o vínculo doméstico anterior afastaria as razões da condição do sexo feminino, ainda que a morte decorra de violência doméstica e de descumprimento de medida protetiva vigente",
+   "homicídio simples, pois feminicídio exige que autor e vítima nunca tenham tido relação íntima"
+  ],
+  "a": 1,
+  "e": "Lei 14.994/2024 criou o art. 121-A do CP: matar mulher por razões da condição do sexo feminino, 20 a 40 anos; § 1º define as razões; § 2º aumenta de 1/3 a 1/2 (gestação/pós-parto, idade/deficiência, presença de ascendente/descendente, descumprimento de medida protetiva). É hediondo (Lei 8.072/1990)."
+ },
+ {
+  "s": "igual",
+  "t": "Feminicídio — lei penal no tempo",
+  "q": "Feminicídio praticado em 2023 é julgado em 2026. A acusação pede aplicação da pena de 20 a 40 anos do art. 121-A, criado em 2024, por ser a lei vigente no julgamento. O pedido:",
+  "o": [
+   "deve ser acolhido, porque lei penal nova sempre retroage, seja benéfica ou prejudicial ao réu, aplicando-se ao fato de 2023 a pena mais severa criada em 2024 apenas porque o julgamento ocorre depois da vigência da nova lei, sem consideração da data em que o crime foi praticado",
+   "não deve ser acolhido porque feminicídio só passou a existir em 2024, devendo o fato de 2023 ser tratado como homicídio simples, devendo o feminicídio anterior a 2024 ser punido como homicídio simples, como se antes da Lei nº 14.994/2024 não existisse qualificadora do feminicídio no Código Penal",
+   "deve ser acolhido se o julgamento for pelo Tribunal do Júri, competente para aplicar a lei mais severa",
+   "não deve ser acolhido apenas se o réu for primário, caso em que se aplica a pena mínima de 20 anos",
+   "não deve ser acolhido: lei penal mais grave não retroage; fato anterior à Lei nº 14.994/2024 segue o regime então vigente, de homicídio qualificado pelo feminicídio, com pena de 12 a 30 anos, sem prejuízo de aumentos então aplicáveis"
+  ],
+  "a": 4,
+  "e": "CF, art. 5º, XL, e CP, art. 2º: irretroatividade da lei penal mais grave. Antes da Lei 14.994/2024, feminicídio era qualificadora do homicídio (antigo art. 121, § 2º, VI), pena de 12 a 30 anos."
+ },
+ {
+  "s": "igual",
+  "t": "CEDAW — medidas especiais temporárias",
+  "q": "Estado brasileiro adota, temporariamente, meta de participação de mulheres em cargos de direção para acelerar igualdade de fato. Crítico afirma que a CEDAW considera qualquer medida especial em favor de mulheres discriminação proibida. Pela Convenção:",
+  "o": [
+   "a afirmação é falsa: medidas especiais temporárias destinadas a acelerar a igualdade de fato entre homens e mulheres não são consideradas discriminação, devendo cessar quando alcançados os objetivos de igualdade de oportunidade e tratamento",
+   "a afirmação é verdadeira: a CEDAW proíbe toda e qualquer ação afirmativa de gênero, ainda que temporária, impedindo o Estado de adotar metas temporárias de participação feminina em cargos de direção, ainda que destinadas apenas a acelerar a igualdade
