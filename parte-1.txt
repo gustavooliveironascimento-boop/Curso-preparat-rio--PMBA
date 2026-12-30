@@ -1,149 +1,4 @@
-grícola e serras com campos rupestres. A armadilha embaralha domínios morfoclimáticos vizinhos."
- },
- {
-  "s": "geo",
-  "t": "Manguezal e restinga",
-  "q": "Manguezais e restingas do litoral baiano são importantes porque:",
-  "o": [
-   "São áreas sem vida, adequadas para aterro ilimitado sem impacto ambiental, sem função ecológica relevante para peixes, crustáceos ou comunidades de pescadores artesanais.",
-   "Protegem a costa, servem de berçário para peixes e crustáceos e sustentam pesca artesanal, sendo ecossistemas sensíveis à ocupação e à poluição.",
-   "Funcionam como reservatórios de petróleo bruto na superfície, armazenando petróleo bruto acessível diretamente na superfície das áreas costeiras baianas.",
-   "Impedem totalmente a formação de praias e baías, impedindo a formação de estuários, praias e baías ao longo do litoral do estado.",
-   "Só existem em clima semiárido de altitude, restritos a serras semiáridas de altitude, longe da zona de marés do litoral."
-  ],
-  "a": 1,
-  "e": "Manguezal é ecossistema de transição terra-mar, vital para biodiversidade e comunidades pesqueiras. Tratá-lo como 'terra vazia' é erro conceitual e ambiental frequente."
- },
- {
-  "s": "geo",
-  "t": "Oeste baiano e agronegócio",
-  "q": "O oeste baiano, com Barreiras e Luís Eduardo Magalhães, tornou-se polo de soja, algodão e milho devido a:",
-  "o": [
-   "Solos de massapê do Recôncavo e engenhos coloniais de açúcar, com engenhos de açúcar e mão de obra escravizada nas terras férteis do litoral.",
-   "Clima equatorial superúmido e cultivo tradicional de cacau em cabruca, com cacau em cabruca sob mata atlântica e chuvas regulares durante todo o ano.",
-   "Mineração de diamantes do século XIX em Lençóis, com garimpos históricos e turismo de aventura nas serras do interior baiano.",
-   "Cerrado de relevo relativamente plano, mecanização, correção da acidez do solo, logística e capital do agronegócio, com pressões sobre água e vegetação nativa.",
-   "Pesca artesanal em manguezais da Baía de Todos-os-Santos, com pesca artesanal e mariscagem nas margens da Baía de Todos-os-Santos."
-  ],
-  "a": 3,
-  "e": "O MATOPIBA baiano combina tecnologia e cerrado; latossolos ácidos exigem calagem e adubação. Cacau é do sul baiano e massapê, do Recôncavo — trocas regionais típicas."
- },
- {
-  "s": "geo",
-  "t": "Irrigação no Vale do São Francisco",
-  "q": "Juazeiro (BA) e Petrolina (PE) destacam-se na fruticultura irrigada porque:",
-  "o": [
-   "Combinam água do São Francisco, alta insolação do semiárido, irrigação e logística para produzir frutas como manga e uva fora dos calendários de regiões mais frias.",
-   "Dependem exclusivamente de chuvas abundantes e regulares durante todo o ano, com chuvas abundantes e regulares que dispensam irrigação durante todo o ano agrícola.",
-   "Localizam-se no litoral úmido, em área de mata atlântica preservada, em área de mata atlântica costeira, com alta umidade e solos de massapê férteis.",
-   "Produzem apenas cacau em sistema de cabruca, sem irrigação, sob sombra de mata atlântica, sem uso de água do rio São Francisco para irrigação.",
-   "Estão na Chapada Diamantina, em clima frio de altitude, em clima frio de altitude, com nascentes de rios e garimpos históricos de diamantes."
-  ],
-  "a": 0,
-  "e": "O polo Juazeiro-Petrolina usa o rio para transformar insolação em vantagem produtiva. A armadilha nega justamente o fator decisivo: irrigação em área seca."
- },
- {
-  "s": "geo",
-  "t": "Cacau no sul da Bahia",
-  "q": "A crise do cacau no sul baiano, a partir do fim dos anos 1980, relacionou-se fortemente a:",
-  "o": [
-   "Descoberta de petróleo em Lobato, que substituiu todas as plantações de cacau, substituindo integralmente as plantações cacaueiras por poços e refinarias de petróleo.",
-   "Proibição constitucional do cultivo de cacau em 1988, proibindo legalmente o cultivo em Ilhéus, Itabuna e demais municípios do sul baiano.",
-   "Disseminação da vassoura-de-bruxa, queda de preços e endividamento de produtores, afetando Ilhéus, Itabuna e a economia regional.",
-   "Congelamento permanente das lavouras por massa polar atlântica, destruindo lavouras cacaueiras por geadas prolongadas vindas do sul do continente.",
-   "Transferência da capital baiana para Ilhéus, deslocando a sede do governo estadual para o principal porto exportador de cacau."
-  ],
-  "a": 2,
-  "e": "A vassoura-de-bruxa devastou cacaueiros e agravou crise social e econômica no sul. Petróleo é do Recôncavo e bem anterior; não explica a crise cacaueira."
- },
- {
-  "s": "geo",
-  "t": "Sisal e sertão",
-  "q": "O cultivo de sisal em áreas do sertão baiano, como a região sisaleira, ilustra:",
-  "o": [
-   "Agricultura de várzea superúmida dependente de mata atlântica, dependente de chuvas regulares e de solos aluviais férteis das margens de grandes rios.",
-   "Produção de uvas irrigadas para exportação no Vale do São Francisco, com manga e uva irrigadas destinadas a mercados externos e grandes centros consumidores.",
-   "Extração de diamantes em garimpos da Chapada, com extração mineral em serras e nascentes de rios do interior baiano setentrional.",
-   "Cultivo de soja mecanizada em larga escala no cerrado do oeste, com soja e algodão mecanizados em latossolos corrigidos por calagem e adubação química.",
-   "Adaptação de cultura resistente à seca a condições semiáridas, gerando fibra para cordas e empregos, mas com vulnerabilidade a preços e condições de trabalho."
-  ],
-  "a": 4,
-  "e": "O sisal tolera seca e se difundiu no sertão, com importância social e limites econômicos. Não confundir com fruticultura irrigada nem com agronegócio do cerrado."
- },
- {
-  "s": "geo",
-  "t": "Energia eólica e solar na Bahia",
-  "q": "A expansão de parques eólicos e solares no interior baiano explica-se por:",
-  "o": [
-   "Abundância de carvão mineral e usinas termelétricas a carvão em Salvador, com termelétricas a carvão concentradas no porto e na região metropolitana de Salvador.",
-   "Ventos constantes e alta radiação solar em áreas do sertão e de serras, somados a linhas de transmissão e políticas de energia renovável.",
-   "Clima equatorial nublado, ideal para energia solar sem variação, com nebulosidade permanente que estabiliza a geração solar ao longo de todo o ano.",
-   "Existência de usinas nucleares baianas que exigem painéis solares, exigindo painéis solares para resfriar reatores e abastecer municípios do litoral baiano.",
-   "Proximidade com a corrente de Humboldt, que gera ventos constantes na Bahia, gerando ventos constantes sobre o sertão a partir das águas frias do Pacífico sul."
-  ],
-  "a": 1,
-  "e": "Bahia é destaque nacional em eólica, com parques no interior, e tem forte potencial solar. A armadilha troca a matriz: carvão e nuclear não definem o perfil baiano."
- },
- {
-  "s": "geo",
-  "t": "Polo de Camaçari e RMS",
-  "q": "O Polo Industrial de Camaçari, na Região Metropolitana de Salvador, relaciona-se a:",
-  "o": [
-   "Garimpo de diamantes do século XIX e turismo de aventura, com garimpos históricos, serras elevadas e turismo de aventura no interior baiano.",
-   "Fruticultura irrigada de manga e uva no Vale do São Francisco, com manga e uva irrigadas por águas do São Francisco no semiárido nordestino.",
-   "Produção de sisal em pequenas propriedades sertanejas, com fibra destinada a cordas e empregos rurais em municípios do sertão baiano.",
-   "Indústria petroquímica e, posteriormente, automobilística e de outros ramos, aproveitando porto, infraestrutura e incentivos, com impactos urbanos e ambientais no entorno.",
-   "Extração de borracha em seringais amazônicos, com extração de látex em floresta equatorial e exportação pelo porto de Manaus."
-  ],
-  "a": 3,
-  "e": "Camaçari é núcleo industrial metropolitano ligado a Aratu e à petroquímica. As alternativas deslocam atividades reais baianas — Chapada, Juazeiro, sisal — para o lugar errado."
- },
- {
-  "s": "geo",
-  "t": "Urbanização de Salvador",
-  "q": "A urbanização de Salvador e sua região metropolitana apresenta, como traço estrutural:",
-  "o": [
-   "Crescimento com forte desigualdade socioespacial, ocupação de encostas e áreas de risco por população pobre, e expansão para municípios vizinhos como Lauro de Freitas, Simões Filho e Camaçari.",
-   "Planejamento urbano que eliminou favelas e garantiu moradia formal a toda a população, com moradia formal, saneamento universal e transporte público eficiente em todos os bairros.",
-   "Ausência de conurbação, pois Salvador permanece isolada sem municípios integrados, sem deslocamentos pendulares diários entre capital e municípios do entorno metropolitano.",
-   "Predomínio de população rural na capital, dedicada ao cacau, dedicada majoritariamente ao cultivo de cacau em cabruca e à pesca artesanal costeira.",
-   "Crescimento apenas vertical no centro histórico, sem expansão periférica, sem ocupação de encostas, áreas de risco ou municípios vizinhos da região metropolitana."
-  ],
-  "a": 0,
-  "e": "Metropolização baiana combina centralidade de Salvador, deslocamentos pendulares e segregação socioespacial. A armadilha descreve uma cidade idealizada, contrária à urbanização brasileira marcada por informalidade."
- },
- {
-  "s": "geo",
-  "t": "Hierarquia urbana",
-  "q": "Na rede urbana brasileira, Salvador exerce papel de:",
-  "o": [
-   "Capital federal e sede dos Três Poderes desde 1960, sede dos Três Poderes e centro político-administrativo nacional desde a inauguração de Brasília.",
-   "Pequena cidade local sem influência sobre municípios vizinhos, sem universidades, hospitais especializados ou comércio atacadista de alcance regional baiano.",
-   "Metrópole que concentra serviços especializados, universidades, hospitais, comércio e gestão para grande parte da Bahia, sem superar a centralidade nacional de São Paulo.",
-   "Principal polo financeiro nacional, acima de São Paulo e Rio de Janeiro, concentrando bancos, bolsas e sedes empresariais acima das demais metrópoles brasileiras.",
-   "Cidade exclusivamente turística, sem funções administrativas ou de serviços, sem funções administrativas, universitárias, hospitalares ou comerciais de alcance regional estadual."
-  ],
-  "a": 2,
-  "e": "Salvador comanda fluxos regionais, mas São Paulo concentra comando econômico nacional. Brasília é a capital federal — troca clássica entre capital estadual, regional e nacional."
- },
- {
-  "s": "geo",
-  "t": "Demografia: transição",
-  "q": "A transição demográfica brasileira caracteriza-se por:",
-  "o": [
-   "Aumento contínuo e acelerado da fecundidade até o presente, sem queda, com famílias cada vez maiores e rejuvenescimento contínuo da estrutura etária da população brasileira.",
-   "Mortalidade crescente e fecundidade zero em todo o país, com aumento simultâneo da mortalidade e desaparecimento dos nascimentos em todas as regiões brasileiras.",
-   "Ausência de idosos na estrutura etária brasileira atual, sem participação crescente de pessoas com sessenta anos ou mais na população total do país.",
-   "Crescimento populacional explicado apenas por imigração estrangeira recente, sem contribuição relevante do crescimento vegetativo histórico para a formação da população brasileira.",
-   "Queda inicial da mortalidade, seguida de queda da fecundidade, resultando em desaceleração do crescimento populacional e envelhecimento progressivo."
-  ],
-  "a": 4,
-  "e": "O Brasil já passou da fase de alto crescimento para fecundidade baixa e envelhecimento. A armadilha inverte a tendência e ignora o alargamento do topo da pirâmide etária."
- },
- {
-  "s": "geo",
-  "t": "Migrações nordestinas",
-  "q": "As migrações de nordestinos para o Sudeste, intensas em meados do século XX, ligaram-se a:",
+ados do século XX, ligaram-se a:",
   "o": [
    "Proibição legal de nordestinos permanecerem na Bahia após 1930, expulsando legalmente trabalhadores rurais baianos para centros industriais do Sudeste brasileiro.",
    "Secas e concentração fundiária no Nordeste, combinadas à industrialização e oferta de empregos em São Paulo e Rio de Janeiro, com posteriores fluxos de retorno e migrações intrarregionais.",
@@ -2204,4 +2059,354 @@ grícola e serras com campos rupestres. A armadilha embaralha domínios morfocli
   "q": "Tratado de direitos humanos aprovado em cada Casa do Congresso, em dois turnos, por 3/5 dos membros, equivale a:",
   "o": [
    "Lei ordinária, ainda que aprovado por rito de emenda",
- 
+   "Decreto regulamentar",
+   "Norma supralegal apenas",
+   "Emenda constitucional",
+   "Ato administrativo"
+  ],
+  "a": 3,
+  "e": "CF art.5º, §3º (EC 45/2004): tratados de DH aprovados por rito de emenda são equivalentes às emendas constitucionais. Sem esse rito, STF atribui status supralegal."
+ },
+ {
+  "s": "dh",
+  "t": "Controle de convencionalidade",
+  "q": "Lei interna conflita com Convenção Americana ratificada pelo Brasil. Juiz nacional deve:",
+  "o": [
+   "Aguardar Corte Interamericana em todos os casos, devendo o juiz aguardar pronunciamento prévio da Corte antes de afastar lei interna incompatível com a Convenção",
+   "Aplicar lei posterior sempre",
+   "Exercer controle de convencionalidade, interpretando conforme tratado e afastando norma incompatível nos limites de sua competência",
+   "Remeter ao Congresso para revogação prévia, cabendo ao Congresso revogar previamente a lei interna para que o tratado de direitos humanos possa ser aplicado pelo juiz nacional",
+   "Ignorar tratado por ser norma externa"
+  ],
+  "a": 2,
+  "e": "Convenção Americana arts.1º e 2º; jurisprudência da Corte IDH (Almonacid Arellano; Gomes Lund): juízes internos exercem controle de convencionalidade ex officio."
+ },
+ {
+  "s": "dh",
+  "t": "Anistia e graves violações",
+  "q": "Lei de anistia é invocada para impedir investigação de tortura e desaparecimento forçado praticados por agentes estatais. Na jurisprudência interamericana, anistias que impedem investigação/punição de graves violações:",
+  "o": [
+   "São incompatíveis com Convenção Americana, gerando dever de investigar, julgar e reparar",
+   "Impedem apenas reparação civil",
+   "São válidas para crimes contra humanidade",
+   "São sempre válidas por reconciliação, pois a reconciliação justifica impedir investigação de tortura e desaparecimento forçado",
+   "Valem se aprovadas por plebiscito, desde que a anistia para graves violações seja aprovada diretamente pela população em plebiscito"
+  ],
+  "a": 0,
+  "e": "Corte IDH, Barrios Altos e Gomes Lund vs. Brasil: leis de anistia que obstam investigação de graves violações são incompatíveis com arts.8º e 25 da Convenção Americana."
+ },
+ {
+  "s": "dh",
+  "t": "Desaparecimento forçado",
+  "q": "Agentes detêm pessoa, negam a detenção e ocultam seu paradeiro, subtraindo-a da proteção da lei. Configura-se:",
+  "o": [
+   "Desacato",
+   "Prisão ilegal simples apenas, sem relevância da ocultação",
+   "Exílio administrativo",
+   "Desaparecimento forçado, violação múltipla e continuada de direitos",
+   "Medida cautelar penal, para assegurar a investigação criminal"
+  ],
+  "a": 3,
+  "e": "Convenção Interamericana sobre Desaparecimento Forçado art.II: privação de liberdade por agentes estatais seguida de falta de informação/negativa, impedindo recursos legais."
+ },
+ {
+  "s": "dh",
+  "t": "Direitos econômicos sociais culturais",
+  "q": "Estado corta totalmente programa de alimentação escolar alegando crise, sem avaliar alternativas nem proteger grupos vulneráveis. Em DESC, a medida é problemática por:",
+  "o": [
+   "DESC serem apenas metas morais, porque direitos econômicos, sociais e culturais são apenas metas morais, desprovidas de exigibilidade perante o Estado e os tribunais",
+   "Retrocesso sem justificativa e violação de núcleo essencial, exigindo máxima utilização de recursos e não discriminação",
+   "Alimentação não ser direito humano",
+   "Crise autorizar qualquer corte",
+   "Educação dispensar alimentação"
+  ],
+  "a": 1,
+  "e": "PIDESC arts.11 e 13; Comitê DESC: medidas retroativas exigem justificativa rigorosa, exame de alternativas e proteção de direitos mínimos essenciais."
+ },
+ {
+  "s": "dh",
+  "t": "Trabalho e OIT",
+  "q": "Trabalhador é compelido, sob ameaça de punição, a serviço não oferecido voluntariamente. Isso caracteriza, em regra:",
+  "o": [
+   "Serviço militar obrigatório, pois todo serviço compulsório se equipara ao serviço militar previsto na Constituição",
+   "Estágio supervisionado",
+   "Trabalho voluntário",
+   "Hora extra obrigatória comum, pois impor horas extras sob ameaça é simples poder diretivo do empregador",
+   "Trabalho forçado, vedado por convenções da OIT e pela CF"
+  ],
+  "a": 4,
+  "e": "Convenção OIT nº 29 define trabalho forçado; CF art.5º, XLVII, c veda pena de trabalhos forçados e art.7º protege trabalho digno. Exceções legais estritas não abrangem coerção comum."
+ },
+ {
+  "s": "dh",
+  "t": "Liberdade religiosa",
+  "q": "Aluno é impedido de usar vestimenta religiosa discreta em escola pública sem risco concreto, apenas por uniformidade estética. A restrição tende a violar:",
+  "o": [
+   "Liberdade de consciência e religião, admitidas só restrições legais necessárias à segurança, ordem, saúde, moral ou direitos alheios",
+   "Igualdade formal absoluta, porque a igualdade formal absoluta exige tratamento idêntico a todos os alunos, vedada qualquer vestimenta religiosa discreta no ambiente escolar público",
+   "Autonomia escolar ilimitada",
+   "Laicidade, que impõe eliminar religião do espaço público, pois a laicidade impõe eliminar manifestação religiosa visível em espaços públicos",
+   "Direito à educação apenas"
+  ],
+  "a": 0,
+  "e": "CF art.5º, VI; PIDCP art.18, §3º; Convenção Americana art.12: manifestar religião só pode ser limitado por lei e necessidade proporcional. Laicidade não é hostilidade religiosa."
+ },
+ {
+  "s": "dh",
+  "t": "Direito de reunião",
+  "q": "Manifestação pacífica sem armas em praça pública é proibida porque autoridades discordam da pauta, embora haja aviso prévio e não frustre outra reunião anterior. A proibição viola:",
+  "o": [
+   "Princípio da hierarquia, pois a hierarquia prevalece sobre a reunião pacífica",
+   "Ordem pública sempre, autorizando proibir manifestação contrária às autoridades",
+   "Direito de reunião pacífica, que exige aviso prévio, não autorização ideológica",
+   "Liberdade de locomoção de terceiros de modo absoluto",
+   "Direito de propriedade da praça"
+  ],
+  "a": 2,
+  "e": "CF art.5º, XVI: reunião pacífica sem armas em locais abertos ao público independe de autorização, exigido aviso prévio e não frustração de outra reunião antes convocada."
+ },
+ {
+  "s": "dh",
+  "t": "Acesso à informação e verdade",
+  "q": "Família de desaparecido pede arquivos estatais sobre operação repressiva; Estado nega genericamente por sigilo eterno. Em direitos humanos, prevalece:",
+  "o": [
+   "Sigilo absoluto de arquivos de segurança, podendo o Estado manter sigilo eterno sobre arquivos de segurança, ainda que relativos a graves violações de direitos humanos",
+   "Apenas interesse histórico sem direito subjetivo",
+   "Negativa se documento for antigo",
+   "Acesso só após 100 anos",
+   "Direito à verdade e acesso à informação, com restrições excepcionais, temporais e proporcionais, vedado sigilo para ocultar graves violações"
+  ],
+  "a": 4,
+  "e": "CF art.5º, XIV e XXXIII; Lei 12.527/2011 veda negar acesso a informações sobre condutas violadoras de direitos humanos; Corte IDH reconhece direito à verdade."
+ },
+ {
+  "s": "dh",
+  "t": "Reparação integral",
+  "q": "Após condenação internacional por violação estatal, reparação adequada pode incluir:",
+  "o": [
+   "Apenas pedido de desculpas, consistente em pedido formal de desculpas, dispensadas indenização e investigação dos fatos violadores",
+   "Restituição, indenização, reabilitação, satisfação e garantias de não repetição, conforme o caso",
+   "Extinção de processos internos sem investigação",
+   "Anistia aos agentes",
+   "Apenas pagamento em dinheiro, limitada à indenização pecuniária, sem reabilitação, satisfação ou garantia de não repetição das violações"
+  ],
+  "a": 1,
+  "e": "Convenção Americana art.63, §1º; Princípios da ONU sobre reparação (2005): restituição, compensação, reabilitação, satisfação e garantias de não repetição."
+ },
+ {
+  "s": "dh",
+  "t": "Tribunal Penal Internacional",
+  "q": "Soldado brasileiro é acusado de crime de guerra em território de Estado parte do Estatuto de Roma. O TPI:",
+  "o": [
+   "Só julga chefes de Estado",
+   "Depende de autorização da Comissão Interamericana, dependendo a atuação do Tribunal Penal Internacional de autorização prévia da Comissão Interamericana de Direitos Humanos",
+   "Julga Estados, não indivíduos, pois o Tribunal Penal Internacional julga a responsabilidade dos Estados, e não a responsabilidade penal de indivíduos acusados de crimes internacionais graves",
+   "É complementar às jurisdições nacionais e julga indivíduos por genocídio, crimes contra humanidade, guerra e agressão, nos termos do Estatuto",
+   "Substitui STF em crimes comuns"
+  ],
+  "a": 3,
+  "e": "Estatuto de Roma arts.1º, 5º e 17: TPI é permanente, complementar e julga pessoas por crimes mais graves de transcendência internacional."
+ },
+ {
+  "s": "dh",
+  "t": "Universalismo vs relativismo",
+  "q": "Prática cultural é invocada para justificar mutilação e violência contra meninas. Pela Declaração de Viena, direitos humanos são universais e particularidades culturais devem ser consideradas, mas:",
+  "o": [
+   "Universalidade dispensa diálogo intercultural, porque particularidades culturais prevalecem sobre direitos",
+   "Cultura prevalece sempre sobre direitos",
+   "É dever dos Estados promover e proteger todos os direitos humanos, independentemente de sistemas políticos, econômicos e culturais",
+   "Apenas Ocidente pode definir direitos",
+   "Violência cultural não é violação se tradicional, pois violência contra meninas em nome da tradição não viola direitos humanos"
+  ],
+  "a": 2,
+  "e": "Declaração e Programa de Ação de Viena (1993), §5: universalidade não admite dúvida; particularidades são consideradas, mas Estados devem promover/proteger todos os direitos humanos."
+ },
+ {
+  "s": "adm",
+  "t": "Anulação e revogação",
+  "q": "Município concedeu alvará a empresa que não preenchia requisito legal obrigatório. Dois anos depois, constatada a ilegalidade originária, a Administração pretende extinguir o ato. Simultaneamente, outro alvará, legal, tornou-se inconveniente ao interesse público. Assinale a solução correta.",
+  "o": [
+   "Ambos devem ser revogados, com efeitos retroativos, pois a Administração pode rever os próprios atos a qualquer tempo, tanto para o ato ilegal quanto para o inconveniente.",
+   "O primeiro deve ser revogado e o segundo anulado, ambos com efeitos ex nunc.",
+   "O primeiro deve ser anulado, em regra com efeitos ex tunc; o segundo pode ser revogado, com efeitos ex nunc e respeito aos direitos adquiridos.",
+   "Ambos somente podem ser extintos pelo Poder Judiciário, por força da presunção de legitimidade.",
+   "O primeiro não pode mais ser anulado, pois todo ato administrativo se convalida após um ano."
+  ],
+  "a": 2,
+  "e": "Súmula 473/STF e art. 53 da Lei 9.784/1999: ato ilegal é anulado, em regra ex tunc; ato legal inconveniente é revogado ex nunc, respeitados direitos adquiridos."
+ },
+ {
+  "s": "adm",
+  "t": "Convalidação",
+  "q": "Ato administrativo foi praticado por autoridade incompetente, embora a competência não fosse exclusiva, e com defeito formal não essencial. Não houve lesão ao interesse público nem prejuízo a terceiros. Nesse caso, a Administração:",
+  "o": [
+   "pode convalidar o ato, com efeitos retroativos à data de sua prática.",
+   "deve necessariamente anulá-lo, pois vício de competência é sempre insanável.",
+   "pode revogá-lo por ilegalidade, com efeitos apenas futuros.",
+   "pode convalidá-lo somente se também houver vício de finalidade, único defeito sanável.",
+   "não pode convalidá-lo, porque convalidação exige decisão judicial, prévia do Poder Judiciário."
+  ],
+  "a": 0,
+  "e": "Art. 55 da Lei 9.784/1999: defeitos sanáveis, sem lesão ao interesse público nem prejuízo a terceiros, podem ser convalidados com efeitos retroativos. Vícios de finalidade e objeto, em regra, não se convalidam."
+ },
+ {
+  "s": "adm",
+  "t": "Atributos dos atos administrativos",
+  "q": "Durante fiscalização, agente determina a interdição imediata de estabelecimento em situação de risco, sem prévia ordem judicial, e o particular alega que não concordou com a medida. Sobre os atributos do ato, é correto afirmar:",
+  "o": [
+   "A imperatividade depende da concordância do administrado, mas a autoexecutoriedade é absoluta, de modo que a interdição só produz efeitos após concordância expressa do administrado, embora a execução forçada seja sempre admitida sem lei ou urgência.",
+   "A presunção de legitimidade é absoluta e impede controle judicial.",
+   "Todo ato administrativo é autoexecutório, inclusive a cobrança de multa.",
+   "A tipicidade permite à Administração criar qualquer ato, ainda que sem previsão legal, permitindo criar atos restritivos sem previsão legal, desde que invocado o interesse público.",
+   "O ato presume-se legítimo até prova em contrário, pode impor obrigações independentemente de concordância e, havendo previsão legal ou urgência, pode ser executado diretamente pela Administração."
+  ],
+  "a": 4,
+  "e": "Presunção de legitimidade é relativa; imperatividade independe de anuência; autoexecutoriedade não é universal, exigindo previsão legal ou urgência. Tipicidade vincula o ato às figuras previstas em lei."
+ },
+ {
+  "s": "adm",
+  "t": "Elementos e teoria dos motivos determinantes",
+  "q": "Secretário exonera ocupante de cargo em comissão invocando, no ato, suposta falta grave que depois se comprova inexistente. Embora a exoneração fosse discricionária, o ato é inválido porque:",
+  "o": [
+   "cargo em comissão só admite exoneração por decisão judicial, ainda que a exoneração seja discricionária.",
+   "ao declarar o motivo, a Administração fica vinculada à sua existência e veracidade; motivo falso vicia o ato.",
+   "todo ato discricionário exige motivação detalhada sob pena de nulidade absoluta em qualquer hipótese.",
+   "o vício seria de objeto, pois exoneração é ato vinculado, exigindo comprovação da falta grave invocada.",
+   "a finalidade foi desviada automaticamente, independentemente do motivo declarado."
+  ],
+  "a": 1,
+  "e": "Pela teoria dos motivos determinantes, se a Administração declara o motivo, sua inexistência ou falsidade invalida o ato, ainda que a motivação não fosse inicialmente obrigatória."
+ },
+ {
+  "s": "adm",
+  "t": "Desvio de finalidade",
+  "q": "Prefeito remove servidor estável, formalmente por necessidade do serviço, mas comprovadamente para puni-lo por ter denunciado irregularidade, sem processo disciplinar. O vício predominante é:",
+  "o": [
+   "de competência, porque remoção exige lei específica.",
+   "de forma, porque todo ato punitivo deve ser decreto.",
+   "de objeto, porque servidor estável é inamovível em qualquer hipótese, não podendo ser removido nem por necessidade do serviço.",
+   "de finalidade, pois o ato foi usado para fim diverso do interesse público e da finalidade legal da remoção.",
+   "inexistente, porque a Administração pode remover livremente por conveniência, insuscetível de controle quanto à finalidade realmente perseguida."
+  ],
+  "a": 3,
+  "e": "Desvio de finalidade ou de poder ocorre quando o agente usa competência legal para fim diverso daquele previsto, violando impessoalidade e finalidade pública."
+ },
+ {
+  "s": "adm",
+  "t": "Poderes administrativos",
+  "q": "Assinale a alternativa que relaciona corretamente poder administrativo e seu conteúdo.",
+  "o": [
+   "Poder regulamentar: criar obrigações novas contra a lei, por decreto autônomo em qualquer matéria, ainda sem lei.",
+   "Poder disciplinar: punir qualquer particular, mesmo sem vínculo especial com a Administração, ainda sem vínculo algum.",
+   "Poder de polícia: restringir ou condicionar liberdade e propriedade em favor do interesse público, nos limites da lei.",
+   "Poder hierárquico: aplicar sanções a concessionárias sem previsão contratual ou legal.",
+   "Poder discricionário: escolher livremente até mesmo atuar contra a finalidade legal."
+  ],
+  "a": 2,
+  "e": "Poder de polícia é a prerrogativa de limitar direitos individuais em prol do interesse público, com fundamento legal. Regulamento não inova contra legem; disciplina pressupõe vínculo; discricionariedade é limitada pela lei e finalidade."
+ },
+ {
+  "s": "adm",
+  "t": "Poder de polícia",
+  "q": "Sobre o ciclo do poder de polícia, é correto afirmar:",
+  "o": [
+   "Ele pode compreender ordem de polícia, consentimento, fiscalização e sanção, conforme a atividade e a previsão legal.",
+   "A sanção de polícia sempre exige prévia decisão judicial.",
+   "O consentimento de polícia torna o particular imune à fiscalização posterior, ficando o licenciado imune a qualquer fiscalização sobre a atividade.",
+   "A fiscalização só pode ocorrer após denúncia de outro particular.",
+   "A ordem de polícia pode ser criada por ato interno sem base legal para restringir direitos, podendo restringir liberdade e propriedade dos particulares sem lei."
+  ],
+  "a": 0,
+  "e": "O ciclo clássico do poder de polícia envolve legislação/ordem, consentimento (licença/autorização), fiscalização e sanção. Restrições a direitos exigem base legal e devido processo quando cabível."
+ },
+ {
+  "s": "adm",
+  "t": "Responsabilidade civil do Estado",
+  "q": "Viatura policial, em perseguição, colide com veículo de terceiro sem qualquer culpa do particular. Comprovados conduta estatal, dano e nexo causal, a responsabilidade do Estado é:",
+  "o": [
+   "subjetiva, exigindo prova de dolo do agente, pois perseguição policial é ato de império.",
+   "inexistente, porque perseguição policial é ato de império, ainda que comprovados dano e nexo causal.",
+   "limitada ao agente, sem possibilidade de ação contra o Estado.",
+   "solidária automática do agente, que responde objetivamente perante a vítima.",
+   "objetiva, fundada no risco administrativo, assegurado regresso contra o agente se houver dolo ou culpa."
+  ],
+  "a": 4,
+  "e": "Art. 37, §6º, da CF: pessoas jurídicas de direito público e prestadoras de serviço público respondem objetivamente; regresso contra agente exige dolo ou culpa."
+ },
+ {
+  "s": "adm",
+  "t": "Responsabilidade por omissão",
+  "q": "Moradores alertam reiteradamente o Município sobre árvore pública com risco iminente e visível de queda. Nada é feito e a árvore destrói um carro. A análise mais adequada é:",
+  "o": [
+   "Não há responsabilidade, porque omissão estatal nunca gera dever de indenizar, ainda que haja dever específico de agir e conhecimento do risco iminente.",
+   "Pode haver responsabilidade por falha do serviço, pois havia dever específico de agir, conhecimento do risco e nexo causal.",
+   "A responsabilidade é sempre objetiva integral, mesmo em caso fortuito sem dever de agir.",
+   "Somente o servidor que recebeu o alerta responde, nunca o Município.",
+   "A vítima deve provar dolo do prefeito para qualquer indenização."
+  ],
+  "a": 1,
+  "e": "Na omissão, a jurisprudência frequentemente exige falha do serviço/dever específico de agir e possibilidade de evitar o dano, sem exigir dolo pessoal do governante."
+ },
+ {
+  "s": "adm",
+  "t": "Improbidade administrativa",
+  "q": "Após a Lei 14.230/2021, servidor pratica ato culposo que causa prejuízo ao erário, sem intenção de obter vantagem ou lesar o patrimônio público. Quanto à improbidade administrativa:",
+  "o": [
+   "Configura improbidade por prejuízo ao erário, pois a culpa grave basta, continuando a culpa grave suficiente.",
+   "Configura improbidade por violação de princípios, em rol exemplificativo, admitindo punição por culpa.",
+   "Não configura improbidade, pois os atos previstos nos arts. 9º, 10 e 11 exigem dolo; pode haver outras responsabilidades.",
+   "Configura improbidade apenas se houver enriquecimento de terceiro.",
+   "A culpa é suficiente quando o dano supera determinado valor legal."
+  ],
+  "a": 2,
+  "e": "A Lei 14.230/2021 alterou a Lei 8.429/1992 e exige dolo para improbidade, afastando a modalidade culposa do art. 10. Isso não exclui responsabilidade civil, administrativa ou penal."
+ },
+ {
+  "s": "adm",
+  "t": "Improbidade administrativa",
+  "q": "Prefeito, dolosamente, frustra licitude de processo licitatório para favorecer empresa, causando perda patrimonial efetiva ao Município. A conduta, em tese, enquadra-se principalmente como:",
+  "o": [
+   "ato de improbidade por enriquecimento ilícito do prefeito, ainda que ele nada tenha recebido, em decorrência da licitação frustrada.",
+   "mera irregularidade formal, porque licitação frustrada não gera improbidade.",
+   "ato atentatório a princípios apenas, pois prejuízo ao erário exige enriquecimento do agente, com a conduta dolosa praticada no certame.",
+   "ato de improbidade causador de prejuízo ao erário, se comprovados dolo e perda patrimonial efetiva.",
+   "crime de responsabilidade sem possibilidade de ação de improbidade."
+  ],
+  "a": 3,
+  "e": "Art. 10, VIII, da Lei 8.429/1992, com redação da Lei 14.230/2021: frustrar licitude de licitação, dolosamente e com perda patrimonial efetiva, é ato de improbidade por prejuízo ao erário."
+ },
+ {
+  "s": "adm",
+  "t": "Improbidade administrativa",
+  "q": "Sobre sanções e prescrição na improbidade após a Lei 14.230/2021, assinale a correta.",
+  "o": [
+   "A prescrição da pretensão sancionadora é de oito anos, contados da ocorrência do fato ou, em infrações permanentes, do dia em que cessou a permanência.",
+   "A prescrição é de cinco anos para todos os atos, sem interrupção possível, contados da ocorrência do fato ou da cessação.",
+   "A perda da função pública e a suspensão de direitos políticos são automáticas com a sentença de primeiro grau.",
+   "O ressarcimento ao erário prescreve sempre em oito anos, mesmo em ato doloso, ainda que comprovado dolo do agente público.",
+   "A sanção de proibição de contratar pode atingir qualquer ente federativo sem limites territoriais ou temporais."
+  ],
+  "a": 0,
+  "e": "Art. 23 da Lei 8.429/1992: prescrição de 8 anos. Sanções graves exigem trânsito em julgado em hipóteses legais; ressarcimento por ato doloso é imprescritível conforme STF (Tema 897)."
+ },
+ {
+  "s": "adm",
+  "t": "Licitação - modalidades",
+  "q": "Administração precisa contratar solução inovadora, sem poder definir previamente com precisão as especificações técnicas, e pretende dialogar com licitantes previamente selecionados para desenvolver alternativas. Pela Lei 14.133/2021, a modalidade indicada é:",
+  "o": [
+   "pregão, obrigatório para qualquer objeto inovador.",
+   "leilão, porque envolve disputa de lances.",
+   "concurso, destinado à escolha de trabalho técnico mediante prêmio, para trabalho técnico ou artístico premiado.",
+   "concorrência, única modalidade para objetos complexos, pois é a única modalidade para contratações inovadoras.",
+   "diálogo competitivo, voltado a contratações em que a Administração dialoga com licitantes para desenvolver solução."
+  ],
+  "a": 4,
+  "e": "Art. 6º, XLII, e art. 32 da Lei 14.133/2021: diálogo competitivo é cabível, entre outras hipóteses, para inovação tecnológica/técnica e impossibilidade de definir especificações com precisão suficiente."
+ },
+ {
+  "s": "adm",
+  "t": "Dispensa e inexigibilidade",
+  "q": "Assinale a distinção correta entre dispensa e inexigibilidade de licitação.",
+  "o": [
+   "Dispensa ocorre quando a competição é impossível; inexigibilidade, quando a lei autoriza não licitar apesar de possível competição.",
+   "Na dispensa, a competição é viável, mas a lei autoriza a c

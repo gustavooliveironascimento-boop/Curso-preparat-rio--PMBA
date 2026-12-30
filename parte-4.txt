@@ -1,107 +1,4 @@
-izado — era comunidade sertaneja religiosa"] },
-        { te: "PRIMEIRA REPÚBLICA/República Velha (1889–1930): proclamada em 15 de novembro de 1889 pelo marechal Deodoro da Fonseca. Constituição de 1891: república federativa, presidencialismo, voto masculino (excluídos analfabetos, mulheres e praças). O poder real ficou com as oligarquias estaduais: POLÍTICA DOS GOVERNADORES (acordo de apoio mútuo entre presidente e governadores) e CORONELISMO (chefes locais que controlavam votos — voto de cabresto — em troca de favores), sustentados por fraudes eleitorais.\nEconomia do café (São Paulo) e política do café com leite (alternância SP–MG na presidência, com exceções). Conflitos: Canudos, Contestado, Revolta da Vacina (1904), Revolta da Chibata (1910) e, nos anos 1920, o TENENTISMO: jovens oficiais contra as oligarquias (Revolta dos 18 do Forte, 1922; Revoluções de 1924) e a COLUNA PRESTES (1925–1927), marcha de cerca de 25 mil km pelo interior, incluindo a Bahia, denunciando o coronelismo.\nA crise de 1929 (quebra da Bolsa de Nova York e colapso do café) e a quebra do café com leite (Washington Luís indicou outro paulista, Júlio Prestes) abriram caminho à Revolução de 1930.",
-          ex: "'A Coluna Prestes foi...' Resposta segura: marcha militar tenentista que percorreu o interior do Brasil (inclusive a Bahia) entre 1925 e 1927, pregando reformas políticas contra as oligarquias. Não foi ferrovia, não foi guerra externa, não foi movimento de fazendeiros.",
-          qu: ["1889 Proclamação · 1891 primeira Constituição republicana", "Coronelismo + Política dos Governadores = engrenagem oligárquica", "Tenentismo: 1922 (18 do Forte) · Coluna Prestes 1925–27", "Café com leite quebrado em 1930 → Revolução de 1930"],
-          pe: ["Voto na República Velha excluía analfabetos e mulheres — não era universal", "Coluna Prestes é dos anos 1920, não da Era Vargas", "Deodoro foi o primeiro presidente; a primeira eleição direta foi Prudente de Morais (1894)"] },
-        { te: "REVOLUÇÃO DE 1930: Getúlio Vargas, derrotado nas urnas, chegou ao poder pelo movimento armado da Aliança Liberal após o assassinato de João Pessoa. Era Vargas em fases: Governo Provisório (1930–34), Governo Constitucional (1934–37, com a Constituição de 1934 — voto feminino, voto secreto, Justiça Eleitoral) e ESTADO NOVO (1937–1945), ditadura aberta com a Constituição outorgada de 1937 (a 'Polaca'), censura (DIP), centralização e, ao mesmo tempo, legislação trabalhista consolidada na CLT (1943) e criação de empresas estatais. O Brasil lutou na 2ª Guerra com a FEB (1944–45); Vargas foi deposto em 1945.\nREPÚBLICA POPULISTA (1946–1964): Constituição de 1946, Dutra, retorno de Vargas eleito (1951–54, suicídio em 1954), JK e os '50 anos em 5' (Brasília, 1960), Jânio (renúncia em 1961) e Jango, deposto pelo GOLPE de 1964. REGIME MILITAR (1964–1985): Atos Institucionais, AI-5 (1968) como auge da repressão, censura, cassações; 'milagre econômico' (1968–73), endividamento e crise; abertura lenta (anistia 1979), Diretas Já (1984) e eleição indireta de Tancredo Neves (1985).\nNOVA REPÚBLICA: Constituição Cidadã de 1988; Collor, primeiro presidente eleito pelo voto direto após o regime (1989) e primeiro a sofrer impeachment (1992); Plano Real (1994) sob Itamar/FHC. Monte a linha de presidentes sem decorar todos: foque nos marcos que a FCC pergunta.",
-          ex: "CLT é de 1943 (Estado Novo), Constituição 'Polaca' é de 1937, voto feminino é de 1932/1934, AI-5 é de 1968, Constituição Cidadã é de 1988. Cinco datas que organizam meio século de questões.",
-          qu: ["1930 Revolução · 1937 Estado Novo/Polaca · 1943 CLT", "1946 Constituição democrática · 1960 Brasília (JK)", "1964 golpe · 1968 AI-5 · 1985 fim do regime · 1988 Constituição Cidadã", "1989: primeira eleição direta presidencial pós-regime (Collor)"],
-          pe: ["Tancredo foi eleito pelo Colégio Eleitoral (1985), não por voto direto", "Estado Novo NÃO extinguiu sindicatos: controlou-os e criou a CLT", "Vargas suicidou-se em 1954, no segundo governo — eleito, não no Estado Novo"] }
-      ],
-      geo: [
-        { te: "O relevo brasileiro é antigo e desgastado pela erosão: predominam PLANALTOS (superfícies elevadas e aplainadas, entre 200 m e mais de 1.000 m — ex.: Planalto Central, Borborema, serras do sudeste) e DEPRESSÕES (superfícies rebaixadas em torno dos planaltos — ex.: Depressão Sertaneja no interior do Nordeste). As PLANÍCIES (terrenos planos de sedimentação recente) ocupam a MENOR área: Amazônica, Pantanal e a costeira. Não há dobramentos modernos: o Brasil não tem cordilheiras jovens nem vulcões ativos, e os picos mais altos ficam abaixo de 3.000 m (Pico da Neblina, 2.995 m, na fronteira com a Venezuela).\nA classificação mais usada em prova é a de Jurandyr Ross: 28 unidades combinando planaltos, depressões e planícies, com base na estrutura geológica (escudos cristalinos antigos e bacias sedimentares). Escudos = rochas cristalinas, minerais metálicos e maior altitude; bacias sedimentares = petróleo, carvão e aquíferos (Guarani).\nNa Bahia: o Planalto da Chapada Diamantina domina o centro; a Depressão Sertaneja cobre o interior semiárido; a planície costeira estreita abriga o Recôncavo e o litoral.",
-          ex: "'Predominam planícies no Brasil' — FALSO. Predominam planaltos e depressões; planícies são minoritárias. E 'cadeias acima de 5.000 m' não existem aqui: os Andes ficam nos países vizinhos. Essas duas trocas eliminam 3 alternativas de uma vez.",
-          qu: ["Predominam planaltos + depressões · Planícies = menor área", "Sem dobramentos modernos: nada de cordilheira jovem nem vulcão ativo", "Escudo cristalino = minérios · Bacia sedimentar = petróleo/aquífero", "Pico da Neblina: maior altitude do país, menos de 3.000 m"],
-          pe: ["Serra não é cordilheira de dobramento moderno: são planaltos desgastados", "Depressão não é buraco: é superfície rebaixada entre planaltos", "Pantanal é PLANÍCIE (inundável), não planalto"] },
-        { te: "O CLIMA resulta de fatores (latitude, altitude, maritimidade/continentalidade, relevo) e elementos dinâmicos (massas de ar). Tipos no Brasil: EQUATORIAL (Amazônia: quente e chuvoso o ano todo), TROPICAL (Centro-Oeste e interior do Sudeste: verão chuvoso, inverno seco), TROPICAL DE ALTITUDE (serras do Sudeste: temperaturas amenizadas pela altitude), TROPICAL ATLÂNTICO (litoral do Nordeste/Sudeste: chuvas de inverno no litoral nordestino), SUBTROPICAL (Sul: chuvas regulares, geadas, as menores temperaturas) e SEMIÁRIDO (sertão nordestino e norte de Minas).\nO SEMIÁRIDO é o clima-chave da Bahia e da prova: altas temperaturas, chuvas ESCASSAS E IRREGULARES (concentradas em poucos meses, com grande variação entre anos), longas estiagens — a 'seca' é fenômeno climático e social (Polígono das Secas). Causas da aridez: a massa tropical atlântica perde umidade, o relevo (Borborema) barra ventos úmidos no agreste/sertão e a alta pressão subtropical inibe chuvas. Vegetação adaptada: CAATINGA.\nMassas de ar mais cobradas: mEc (equatorial continental, quente e úmida, 'rios voadores' da Amazônia), mTa (tropical atlântica), mPa (polar atlântica — friagens e geadas no Sul, chuvas frontais no litoral) e mTc (tropical continental, quente e seca, do Chaco).",
-          ex: "'Clima semiárido: baixas temperaturas e chuvas regulares' — duplamente falso. Semiárido é QUENTE e de chuvas escassas e irregulares. A irregularidade (não só a escassez) é a palavra que a FCC espera: há anos de chuva razoável e anos de seca severa.",
-          qu: ["Semiárido = quente + chuva escassa e irregular + caatinga", "Subtropical = só no Sul, com geadas", "mPa = massa polar: friagem, geada e chuva frontal", "Altitude amortece a temperatura: tropical de altitude nas serras"],
-          pe: ["Deserto é mais seco que semiárido — o sertão NÃO é deserto (chove, mas mal distribuído)", "Litoral da Bahia é tropical úmido, não semiárido: o semiárido é o interior", "Maritimidade AMENIZA a variação térmica; continentalidade acentua"] },
-        { te: "BIOMAS brasileiros: AMAZÔNIA (maior floresta tropical, clima equatorial), CERRADO (savana do Planalto Central, solos ácidos corrigidos para o agronegócio), CAATINGA (único bioma EXCLUSIVAMENTE brasileiro, vegetação xerófita do semiárido — perde folhas na seca, troncos retorcidos, cactos e bromélias), MATA ATLÂNTICA (litoral, o mais devastado historicamente, hotspot de biodiversidade), PANTANAL (maior planície inundável, no Centro-Oeste) e PAMPA (campos do sul do RS).\nPROBLEMAS AMBIENTAIS cobrados: desmatamento (Amazônia e Cerrado lideram), queimadas, grilagem, garimpo ilegal (mercúrio nos rios), arenização no Pampa, desertificação no semiárido, poluição hídrica urbana e mudanças climáticas (aumento de eventos extremos: secas, enchentes, ondas de calor). Gases de efeito estufa de origem humana: CO₂ (combustíveis fósseis e desmatamento) e metano (pecuária e resíduos) intensificam o efeito estufa natural.\nConservação: unidades de conservação, Código Florestal (APPs e Reserva Legal) e acordos internacionais (Paris, 2015) formam o repertório de respostas.",
-          ex: "'Único bioma exclusivamente brasileiro' = CAATINGA. Cerrado, Amazônia e Mata Atlântica avançam por países vizinhos. A FCC repete essa pergunta com roupagens diferentes há anos — é ponto gratuito para quem decora.",
-          qu: ["Caatinga = exclusivo do Brasil · Mata Atlântica = mais devastada", "Pantanal = planície inundável · Pampa = campos do Sul", "Desertificação ameaça o semiárido; arenização, o Pampa", "CO₂ e metano = principais gases do aquecimento antrópico"],
-          pe: ["Caatinga não é 'mata seca sem vida': é rica e endêmica, adaptada à seca", "Cerrado fica no Planalto Central (e no oeste baiano), não no litoral", "Efeito estufa natural é vital; o problema é a INTENSIFICAÇÃO humana"] },
-        { te: "O Brasil urbanizou-se depressa: de país rural em 1940 a mais de 85% de população urbana (Censo 2022). Causas: industrialização concentrada, mecanização do campo e busca por serviços — êxodo rural que inchou as metrópoles sem infraestrutura equivalente: favelização, déficit habitacional, mobilidade precária, saneamento incompleto e violência urbana são os problemas estruturais cobrados.\nConceitos: URBANIZAÇÃO (crescimento da parcela urbana), METRÓPOLE (cidade principal de uma rede), REGIÃO METROPOLITANA (municípios conurbados sob gestão integrada), CONURBAÇÃO (manchas urbanas que se fundem), HIERARQUIA URBANA (metrópoles globais/nacionais, regionais, centros sub-regionais) e GENTRIFICAÇÃO (valorização que expulsa moradores pobres de áreas centrais).\nA região mais urbanizada e populosa é o SUDESTE (São Paulo, a maior metrópole; Rio; Belo Horizonte). O Censo 2022 confirmou: crescimento populacional mais lento, fecundidade abaixo da reposição e ENVELHECIMENTO acelerado — menos crianças, mais idosos, com impacto em previdência, saúde e mercado de trabalho.",
-          ex: "'Região com maior grau de urbanização' = Sudeste. E 'tendência confirmada pelo Censo 2022' = envelhecimento + desaceleração do crescimento. As duas frases, juntas, resolvem a maioria das questões de população da FCC.",
-          qu: ["Brasil: +85% urbano (Censo 2022)", "Sudeste = mais populoso e urbanizado", "Censo 2022: envelhecimento + crescimento mais lento", "Conurbação = fusão física das manchas urbanas"],
-          pe: ["Urbanização não é sinônimo de boas condições: houve crescimento sem infraestrutura", "Região metropolitana é recorte institucional; conurbação é o fenômeno físico", "A população ainda cresce — o que caiu foi o RITMO, e a estrutura envelheceu"] },
-        { te: "MATRIZ ENERGÉTICA (todas as fontes consumidas no país, incluindo combustíveis de transporte e indústria) × MATRIZ ELÉTRICA (só a geração de eletricidade): a distinção mais cobrada de Geografia. Na ENERGÉTICA total, lidera o PETRÓLEO E DERIVADOS (transporte rodoviário). Na ELÉTRICA, lidera a HIDRÁULICA (grandes usinas: Itaipu, Belo Monte, Tucuruí; na Bahia, o complexo de Paulo Afonso e Sobradinho no São Francisco), seguida por eólica e solar em forte expansão, biomassa, gás natural e nuclear (Angra).\nEÓLICA: o Nordeste lidera; a BAHIA está entre os maiores produtores, com parques no interior (Caetité, Guanambi, Sento Sé, Campo Formoso) graças a ventos fortes e CONSTANTES. SOLAR: o sertão nordestino tem das maiores irradiações do país; cresce a geração centralizada e a distribuída (telhados).\nVantagens/limites: hidrelétrica é renovável e barata, mas depende de chuvas e alaga áreas; eólica e solar são intermitentes (variam com vento e sol) e pedem complementação; termelétricas a gás entram como reserva. Pré-sal: petróleo em águas ultraprofundas, camada de sal — bacia de Santos lidera a produção nacional.",
-          ex: "Pegadinha-mãe: 'Na matriz energética brasileira, a maior fonte é a hidráulica.' FALSO — hidráulica lidera a matriz ELÉTRICA. Na energética total, quem lidera é o petróleo e derivados. Leia o enunciado palavra por palavra.",
-          qu: ["Energética total: petróleo lidera · Elétrica: hidráulica lidera", "Bahia: destaque nacional em EÓLICA (ventos constantes do interior)", "São Francisco na Bahia: Sobradinho e Paulo Afonso geram energia", "Pré-sal: águas ultraprofundas sob camada de sal"],
-          pe: ["Renovável ≠ sem impacto: hidrelétrica alaga e desloca populações", "Eólica baiana é do INTERIOR, não do litoral", "Solar e eólica são intermitentes — não 'funcionam o tempo todo'"] },
-        { te: "ASPECTOS FÍSICOS DA BAHIA: maior estado do Nordeste, com litoral extenso (Baía de Todos-os-Santos, a maior do país), planalto central (CHAPADA DIAMANTINA, de onde nascem rios importantes) e sertão semiárido a oeste e norte. Rios: o SÃO FRANCISCO nasce na Serra da Canastra (MG), atravessa o norte/oeste baiano (com as represas de Sobradinho e o cânion de Paulo Afonso) e deságua entre Alagoas e Sergipe — é rio PERENE, eixo de irrigação (Juazeiro/Petrolina, fruticultura) e de energia. O PARAGUAÇU é o maior rio GENUINAMENTE baiano: nasce na Chapada e deságua na Baía de Todos-os-Santos, abastecendo Salvador (barragem de Pedra do Cavalo). Outros: Contas, Pardo, Jequitinhonha (nasce em MG), Grande (afluente do São Francisco no oeste).\nA CHAPADA DIAMANTINA viveu o ciclo do diamante e do ouro no século XIX (garimpos em Lençóis, Mucugê, Andaraí); hoje é ecoturismo, com o Parque Nacional (criado em 1985) — grutas, cachoeiras e o Morro do Pai Inácio.\nClimas baianos: tropical úmido no litoral, tropical no centro e semiárido no sertão — três faixas que organizam vegetação (mata atlântica, cerrado a oeste, caatinga no interior) e economia.",
-          ex: "'Maior rio genuinamente baiano' = Paraguaçu. O São Francisco é maior, mas nasce em Minas. E 'Chapada Diamantina' se associa a diamantes/garimpo no século XIX — hoje, a turismo ecológico. Dois pares que a FCC repete.",
-          qu: ["Paraguaçu: maior rio 100% baiano, deságua na Baía de Todos-os-Santos", "São Francisco: nasce em MG, perene, Sobradinho/Paulo Afonso", "Chapada: diamantes no séc. XIX → ecoturismo hoje", "Bahia: litoral úmido, oeste de cerrado, sertão semiárido de caatinga"],
-          pe: ["Sobradinho fica no São Francisco, não no Paraguaçu", "Baía de Todos-os-Santos é a maior baía do Brasil", "Jequitinhonha NÃO é baiano de nascença: nasce em Minas Gerais"] },
-        { te: "ECONOMIA BAIANA por regiões: (1) REGIÃO METROPOLITANA DE SALVADOR — serviços, comércio, turismo e indústria: POLO PETROQUÍMICO DE CAMAÇARI (um dos maiores do país, com montadora e indústria química) e o porto de Aratu; refino em Mataripe. (2) OESTE (Barreiras, Luís Eduardo Magalhães) — fronteira agrícola moderna do CERRADO, dentro do MATOPIBA (Maranhão, Tocantins, Piauí, Bahia): soja, algodão e milho mecanizados e irrigados, agronegócio de exportação. (3) SUL (Ilhéus/Itabuna) — CACAU histórico em sistema CABRUCA (cacau sob a mata), abalado pela doença vassoura-de-bruxa a partir de 1989, hoje com turismo e chocolate de origem. (4) VALE DO SÃO FRANCISCO (Juazeiro) — fruticultura IRRIGADA (manga e uva para exportação) graças ao rio perene em pleno semiárido. (5) SERTÃO — pecuária extensiva, agricultura de subsistência e, crescentemente, parques eólicos e solares.\nPopulação: Salvador é uma das capitais mais populosas do país; o interior tem municípios-polo como Feira de Santana (entroncamento rodoviário e comércio), Vitória da Conquista, Barreiras e Juazeiro.",
-          ex: "Mapa-relâmpago da FCC: oeste = grãos no cerrado (MATOPIBA); sul = cacau cabruca; Camaçari = petroquímica; Juazeiro = fruta irrigada do São Francisco; interior = vento e sol para energia. Associe região→produto e a questão se resolve.",
-          qu: ["Oeste baiano/MATOPIBA: soja, algodão, milho no cerrado", "Camaçari: polo petroquímico · Sul: cacau cabruca", "Juazeiro: fruticultura irrigada no São Francisco", "Feira de Santana: entroncamento e comércio do interior"],
-          pe: ["Cacau é do SUL (Ilhéus), não do oeste — troca clássica das alternativas", "MATOPIBA inclui a Bahia pelo OESTE, não pelo litoral", "Cabruca é cacau cultivado à sombra da mata nativa, não monocultura a pleno sol"] }
-      ],
-      atual: [
-        { te: "GLOBALIZAÇÃO é a intensificação da integração entre países em economia, cultura, comunicação e transporte. Traços: cadeias produtivas globais (um celular tem peças de vários países), empresas transnacionais, fluxos financeiros instantâneos, comércio ampliado e difusão cultural acelerada pela internet. Efeitos ambivalentes: preços menores e acesso a tecnologia, mas também desindustrialização local, dependência externa e crises que se espalham (contágio financeiro e sanitário, como na pandemia).\nO Brasil insere-se exportando commodities (soja, minério de ferro, petróleo, carnes) e importando manufaturados e tecnologia. Maior parceiro comercial: a CHINA (desde 2009), seguida pelos Estados Unidos. Blocos e organismos: Mercosul, BRICS (ampliado recentemente), G20, ONU, OMC e FMI aparecem como repertório.\nCríticas e tensões atuais: guerras comerciais e tarifárias, busca por 'segurança de suprimento' (semicondutores, energia), regionalização de cadeias e debate sobre desigualdade entre e dentro dos países — a antiglobalização e o protecionismo crescentes são o contraponto cobrado em prova.",
-          ex: "'Maior parceiro comercial do Brasil' = China. E a característica central da globalização = INTERDEPENDÊNCIA crescente — não o fim do comércio nem o isolamento, que são exatamente o contrário do conceito.",
-          qu: ["Globalização = interdependência econômica, cultural e informacional", "China: maior parceiro comercial do Brasil desde 2009", "Brasil exporta commodities; importa manufaturados/tecnologia", "Contraponto atual: protecionismo e guerras tarifárias"],
-          pe: ["Globalização não eliminou fronteiras nem Estados nacionais", "BRICS não é bloco militar nem moeda única em vigor", "Crise em um país se espalha justamente POR CAUSA da integração"] },
-        { te: "As tecnologias de informação redesenharam trabalho, consumo e política. Conceitos cobrados: EXCLUSÃO DIGITAL (desigualdade de acesso a dispositivos, conexão de qualidade e letramento digital — aprofunda desigualdades de renda e região), INTELIGÊNCIA ARTIFICIAL GENERATIVA (sistemas que criam texto, imagem, áudio e vídeo; debates sobre regulação, direitos autorais, viés, desinformação e substituição de tarefas), PLATAFORMIZAÇÃO do trabalho (aplicativos de transporte e entrega, com debate sobre direitos trabalhistas) e ECONOMIA DA ATENÇÃO (redes sociais disputando tempo do usuário via algoritmos).\nNo Brasil: o PIX (Banco Central, novembro de 2020) virou o meio de pagamento dominante — instantâneo, gratuito para pessoas físicas, 24/7 — e reduziu o uso de dinheiro e boletos. A LGPD (Lei 13.709/2018, em vigor desde 2020) regula o tratamento de dados pessoais, com a ANPD como autoridade.\nPara a redação e para Atualidades, amarre os temas: tecnologia amplia acesso (educação a distância, telemedicina) e cria riscos (golpes digitais, vício em telas, bolhas informacionais). A FCC cobra o olhar equilibrado, não o tecnofóbico nem o ingênuo.",
-          ex: "Três definições que valem pontos: exclusão digital = desigualdade de ACESSO e uso; Pix = pagamento instantâneo do BC, 2020; LGPD = lei de proteção de dados pessoais. A banca troca os anos e os órgãos (ANPD × ANATEL) para testar precisão.",
-          qu: ["Pix: BC, nov/2020, instantâneo e 24/7", "LGPD: Lei 13.709/2018, dados pessoais, ANPD", "Exclusão digital = acesso + qualidade + letramento", "IA generativa: debate = regulação, autoria, desinformação, trabalho"],
-          pe: ["Pix não é criptomoeda nem produto de banco privado: é infraestrutura do Banco Central", "LGPD é de 2018 (vigência plena a partir de 2020/2021 nas sanções)", "Trabalho por aplicativo é tema de debate jurídico aberto — não afirme 'solução definitiva'"] },
-        { te: "MULTICULTURALIDADE é a coexistência, numa mesma sociedade, de culturas diversas com reconhecimento e direitos — diferente de mera tolerância: implica políticas de respeito, representação e combate à discriminação. O Brasil é sociedade multicultural e pluriétnica, formada por povos indígenas, africanos, europeus e asiáticos; a Constituição protege manifestações culturais populares, indígenas e afro-brasileiras (art. 215) e o patrimônio cultural material e imaterial (art. 216).\nManifestações baianas e brasileiras recorrentes em prova: samba de roda do Recôncavo (patrimônio imaterial), capoeira, marujada, festas populares e religiosas, culinária afro-baiana (acarajé, ofício das baianas reconhecido) e a cultura digital contemporânea (festivais como o Afropunk, citado na prova de 2023 como celebração da cultura negra).\nDebates associados: apropriação cultural × intercâmbio, intolerância religiosa (especialmente contra religiões de matriz africana — crime e violação de direitos), preservação de línguas indígenas e políticas de ação afirmativa. A FCC cobra o conceito e o respeito à diversidade como valor constitucional.",
-          ex: "Se a questão define 'coexistência e reconhecimento de diferentes culturas numa mesma sociedade', a resposta é MULTICULTURALIDADE — não 'separação de culturas' nem 'cultura única', que são os conceitos opostos usados como distratores.",
-          qu: ["Multiculturalidade = coexistência + reconhecimento + direitos", "CF art. 215/216: proteção às culturas e ao patrimônio (material e imaterial)", "Samba de roda e ofício das baianas: patrimônio imaterial ligado à Bahia", "Intolerância a religiões de matriz africana = discriminação a combater"],
-          pe: ["Multiculturalidade não é fusão que apaga as diferenças (isso seria assimilação)", "Patrimônio imaterial = saberes, festas e práticas, não prédios", "Diversidade cultural é valor constitucional, não 'ameaça à unidade'"] },
-        { te: "MIGRAÇÕES internacionais contemporâneas combinam causas econômicas, guerras, perseguições e desastres. Conceitos: MIGRANTE (quem se desloca, em geral por trabalho/vida melhor), REFUGIADO (quem foge de perseguição ou violência grave — proteção da Convenção de 1951 e da Lei brasileira 9.474/1997), asilo político e acolhida humanitária (visto especial criado pelo Brasil para crises específicas). O órgão da ONU é o ACNUR.\nFluxos que caem em prova: VENEZUELANOS — maior fluxo recente para o Brasil, entrando por Pacaraima (Roraima); a OPERAÇÃO ACOLHIDA (2018, governo federal com Forças Armadas e agências da ONU) organiza recepção, documentação, vacinação e INTERIORIZAÇÃO (transferência voluntária para outros estados, com apoio à inserção). AFEGÃOS: visto humanitário após a retomada do poder pelo Talibã (2021). HAITIANOS: fluxo desde o terremoto de 2010, com visto humanitário. UCRANIANOS: acolhida após a invasão russa (2022). SÍRIOS: fluxo da guerra civil dos anos 2010.\nA Lei de Migração brasileira (13.445/2017) trata o migrante sob a ótica de direitos humanos, repudiando a xenofobia — conceito que a FCC cobra junto com os fluxos.",
-          ex: "Pares para decorar: Operação Acolhida ↔ venezuelanos/Roraima/interiorização; Talibã 2021 ↔ afegãos; terremoto 2010 ↔ haitianos; invasão de 2022 ↔ ucranianos. A questão troca os pares; quem decora o mapa acerta em segundos.",
-          qu: ["Operação Acolhida (2018): venezuelanos, Roraima, interiorização", "Refugiado = perseguição/violência · Lei 9.474/1997", "Lei de Migração: 13.445/2017, enfoque de direitos", "ACNUR = agência da ONU para refugiados"],
-          pe: ["Interiorização não é expulsão: é transferência VOLUNTÁRIA com apoio", "Operação Acolhida não é da ONU sozinha: é do governo federal com parceiros", "Nem todo migrante é refugiado — a banca testa a distinção jurídica"] },
-        { te: "O eixo ambiental de Atualidades gira em torno das MUDANÇAS CLIMÁTICAS: aumento da temperatura média por gases de efeito estufa de origem humana, com consequências — eventos extremos (enchentes, secas prolongadas, ondas de calor), elevação do nível do mar, insegurança hídrica e alimentar e impactos na saúde. O ACORDO DE PARIS (2015), assinado por quase 200 países, busca limitar o aquecimento a BEM ABAIXO DE 2 °C, com esforços por 1,5 °C, por meio de metas nacionais (NDCs) revisadas periodicamente. As COPs são as conferências anuais do clima da ONU.\nTRANSIÇÃO ENERGÉTICA: substituição gradual de fósseis por renováveis (solar, eólica, hidrogênio verde), eletrificação do transporte e eficiência energética — com tensões econômicas (empregos, custos) e geopolíticas (minerais críticos). No Brasil: matriz elétrica relativamente limpa, desafios no desmatamento (Amazônia e Cerrado), no transporte a diesel e na adaptação das cidades (drenagem, encostas, ilhas de calor).\nConceitos-satélite: desenvolvimento sustentável (Relatório Brundtland: atender ao presente sem comprometer o futuro), economia circular, créditos de carbono e justiça climática (quem menos emitiu sofre mais os impactos).",
-          ex: "Número da prova: Paris = 2015, meta = bem abaixo de 2 °C (esforço por 1,5 °C). Se a alternativa disser 'proibir todo o petróleo até 2030' ou 'criar imposto mundial único', é invenção — o acordo trabalha com metas nacionais voluntárias.",
-          qu: ["Paris 2015: bem abaixo de 2 °C, esforço por 1,5 °C, metas nacionais (NDCs)", "COP = conferência anual do clima da ONU", "Desenvolvimento sustentável = presente sem comprometer o futuro", "Justiça climática: impactos maiores sobre quem menos emitiu"],
-          pe: ["Acordo de Paris não impõe proibição total de fósseis nem sanções automáticas", "Efeito estufa é fenômeno natural essencial; o problema é sua intensificação", "Brasil: matriz elétrica limpa não elimina o problema do desmatamento e do transporte"] },
-        { te: "ATUALIDADES 'quentes' seguem método, porque o fato muda e o conceito fica. Eixos permanentes para acompanhar nos 12 meses anteriores à prova: (1) política nacional — eleições, reformas (tributária, aprovada em 2023 e regulamentada em seguida), relações entre Poderes; (2) economia — inflação, juros (Selic e Banco Central), emprego, programas sociais; (3) segurança pública — políticas de policiamento, tecnologia (câmeras corporais), sistema prisional; (4) saúde — campanhas de vacinação, dengue e outras arboviroses, saúde mental; (5) Bahia — obras, segurança, cultura e o próprio concurso da PM-BA (vagas autorizadas e previsão de edital); (6) mundo — guerras em curso, eleições nas grandes potências, clima e tecnologia.\nTécnica de estudo: uma vez por semana, leia as manchetes de dois veículos confiáveis e anote, por fato, 'o que houve, por que importa, que conceito do edital ilustra'. Perto da prova, revise o caderno inteiro: a FCC transforma fato recente em questão CONCEITUAL (não pergunta a data, pergunta causas e efeitos).\nCuidado com desinformação: confirme em mais de uma fonte, desconfie de prints sem origem e de 'notícias' só de rede social — o tema fake news é, ele mesmo, conteúdo de prova.",
-          ex: "Diante de qualquer fato novo, treine as quatro perguntas: o que aconteceu? por quê? quem é afetado? que conceito do edital isso ilustra (globalização, migração, clima, tecnologia, direitos)? Essa grade transforma notícia em resposta de questão — e em repertório de redação.",
-          qu: ["Método: fato → causa → afetados → conceito do edital", "Janela da FCC: fatos de 3 a 12 meses antes da prova", "Eixos: política, economia, segurança, saúde, Bahia, mundo", "Confirme em 2+ fontes confiáveis antes de 'estudar' um fato"],
-          pe: ["A banca raramente cobra data exata ou nome efêmero: cobra o processo", "Atualidade de rede social sem confirmação não é fonte de estudo", "O mesmo fato rende questão de Atualidades E tema de redação"] }
-      ],
-      info: [
-        { te: "SUÍTES DE ESCRITÓRIO são o assunto nº 1 de Informática na FCC. Equivalências: LibreOffice WRITER = Microsoft WORD (textos, extensão padrão .odt × .docx); CALC = EXCEL (planilhas, .ods × .xlsx); IMPRESS = POWERPOINT (apresentações, .odp × .pptx). O LibreOffice é software LIVRE e gratuito — e é a suíte padrão de muitos órgãos, por isso a banca o prioriza.\nWRITER/WORD: formatação de fonte e parágrafo, estilos, sumário, cabeçalho/rodapé, numeração de páginas, mala direta (documentos personalizados a partir de uma base de dados), revisão ortográfica, controle de alterações e comentários, localizar e substituir (Ctrl+H no Word; Ctrl+H também no Writer). Atalhos universais: Ctrl+B negrito (no Word em português, Ctrl+N; atenção: no Writer, Ctrl+B é negrito e Ctrl+N é novo documento — a FCC explora diferenças entre as suítes; no Office em português brasileiro, negrito = Ctrl+N).\nIMPRESS/POWERPOINT: slides, layouts, slide mestre, transições (efeito entre slides) × animações (efeito nos objetos), apresentação (F5 do início; Shift+F5 do slide atual no PowerPoint).\nFormatos: o padrão aberto do LibreOffice é ODF (.odt/.ods/.odp); ele abre e salva nos formatos do Office, mas o inverso nem sempre é perfeito — a banca cobra a extensão padrão de cada um.",
-          ex: "Pergunta típica: 'No LibreOffice, os equivalentes de Word, Excel e PowerPoint são...' → Writer, Calc e Impress, NESSA ordem. E 'a extensão padrão de um texto do Writer' → .odt (não .docx, que é o padrão do Word).",
-          qu: ["Writer/Calc/Impress = Word/Excel/PowerPoint", "Padrões: .odt/.ods/.odp (LibreOffice) × .docx/.xlsx/.pptx (Office)", "Transição = entre slides · Animação = nos objetos", "Mala direta = documento modelo + base de dados"],
-          pe: ["Base e Draw existem no LibreOffice, mas não são os equivalentes cobrados", "F5 inicia a apresentação; no Impress também é F5 — não invente outra tecla", "LibreOffice é gratuito e de código aberto — 'pago e proprietário' é o Office"] },
-        { te: "PLANILHAS: célula é o encontro de coluna (letra) e linha (número) — A1, B3. Intervalo usa DOIS-PONTOS (A1:A5 = A1 até A5); células separadas usam PONTO E VÍRGULA (A1;A5 = só as duas). Funções essenciais: SOMA, MÉDIA, MÁXIMO, MÍNIMO, CONT.NÚM (conta números), CONT.VALORES, SE (teste lógico: =SE(A1>=7;'Aprovado';'Reprovado')), SOMASE/CONT.SE (com critério) e PROCV (busca vertical em tabela).\nREFERÊNCIAS: relativa (A1 — muda ao copiar a fórmula para outra linha/coluna), absoluta ($A$1 — não muda; o cifrão trava coluna e/ou linha: $A1 trava a coluna, A$1 trava a linha) e mista. Erros comuns: #DIV/0! (divisão por zero), #VALOR! (tipo errado), #NOME? (função inexistente/mal escrita), ##### (coluna estreita).\nOperadores: ^ potência, * multiplicação, / divisão, com precedência matemática normal; comparações retornam VERDADEIRO/FALSO. No Calc em português, a função é MÉDIA (o Excel também usa MÉDIA); separador de argumentos é ponto e vírgula nas configurações brasileiras.",
-          ex: "=MÉDIA(B3:B6) calcula a média de B3, B4, B5 e B6. Se fosse =MÉDIA(B3;B6), seria só a média de duas células. E copiar =A1*$B$1 para baixo mantém o $B$1 fixo e varia o A1 (A2, A3...) — é assim que se aplica um mesmo índice a uma coluna inteira.",
-          qu: ["A1:A5 = intervalo · A1;A5 = duas células", "SOMA, MÉDIA, MÁXIMO, MÍNIMO, SE: o quinteto da prova", "$ trava a referência ao copiar (absoluta)", "#DIV/0! = divisão por zero · ##### = coluna estreita"],
-          pe: ["=SOMA(A1:A5) soma CINCO células, não duas", "MÉDIA ignora células vazias e textos no intervalo", "No Brasil, separador de argumentos é ';' — a vírgula é separador decimal"] },
-        { te: "WINDOWS 10 (e noções do 7): ÁREA DE TRABALHO (desktop) com ícones, barra de tarefas (Iniciar, pesquisa, aplicativos fixados, área de notificação/relógio), MENU INICIAR, janelas (minimizar, maximizar/restaurar, fechar) e LIXEIRA (arquivos excluídos do disco local vão para ela e podem ser restaurados; Shift+Delete exclui DEFINITIVAMENTE, sem lixeira; arquivos de pendrive/rede não passam pela lixeira).\nGERENCIADOR DE TAREFAS (Ctrl+Shift+Esc): processos em execução, desempenho (CPU, memória, disco) e encerrar tarefas travadas. GERENCIADOR/EXPLORADOR DE ARQUIVOS (Windows+E): navegação em pastas, bibliotecas, Este Computador, modos de exibição, pesquisa e propriedades. PAINEL DE CONTROLE × CONFIGURAÇÕES (Windows+I): no Windows 10, o app Configurações concentra as opções modernas.\nContas e segurança: contas de usuário (administrador × padrão), UAC (confirmação para alterações), Windows Update, Windows Defender (antivírus nativo) e backup. Área de transferência: Ctrl+C copia, Ctrl+X recorta, Ctrl+V cola — colar especial e histórico (Windows+V) no Windows 10.",
-          ex: "Três atalhos que a FCC repete: Ctrl+Shift+Esc abre DIRETO o Gerenciador de Tarefas (Ctrl+Alt+Del abre a tela de segurança, caminho mais longo); Windows+E abre o Explorador; Shift+Delete apaga sem lixeira. Decore o trio.",
-          qu: ["Ctrl+Shift+Esc = Gerenciador de Tarefas direto", "Shift+Delete = exclusão definitiva (sem lixeira)", "Windows+E = Explorador · Windows+I = Configurações · Windows+L = bloquear", "Lixeira não recebe arquivos de pendrive/rede"],
-          pe: ["Ctrl+Alt+Del NÃO abre o Gerenciador diretamente: abre a tela de opções", "Excluir da lixeira é definitivo; excluir PARA a lixeira, não", "Restaurar um arquivo da lixeira devolve à pasta de ORIGEM"] },
-        { te: "ATALHOS DE TECLADO rendem questões diretas — decore por blocos. EDIÇÃO: Ctrl+C copiar, Ctrl+X recortar, Ctrl+V colar, Ctrl+Z desfazer, Ctrl+Y / Ctrl+R refazer (conforme o programa), Ctrl+A selecionar tudo (no Office em português pode ser Ctrl+T para selecionar tudo — atenção ao programa citado), Ctrl+S salvar, Ctrl+P imprimir, Ctrl+F localizar, Ctrl+H localizar e substituir. JANELAS/SISTEMA: Alt+Tab alterna janelas, Alt+F4 fecha a janela/programa ativo (na área de trabalho, abre o desligamento), Windows+D mostra a área de trabalho, Windows+L bloqueia, Windows+E Explorador, Windows+Tab visão de tarefas, Ctrl+Shift+Esc Gerenciador de Tarefas.\nNAVEGADORES: Ctrl+T nova guia, Ctrl+W fecha a guia, Ctrl+Shift+T REABRE a guia fechada, Ctrl+N nova janela, Ctrl+Shift+N janela anônima/privativa (InPrivate no Edge), F5 atualizar, Ctrl+F5 atualizar ignorando cache, F11 tela cheia, Ctrl+D favoritos, Ctrl+H histórico, Ctrl+J downloads.\nTEXTOS: Ctrl+Home/End (início/fim do documento), Ctrl+setas (pula palavras), Shift+setas (seleciona), F7 revisão ortográfica no Office. Monte flashcards mentais: a banca apresenta o atalho e pede a função — ou o contrário.",
-          ex: "Caiu e volta a cair: 'reabrir a última guia fechada no navegador' = Ctrl+Shift+T. E 'fechar a janela ativa' = Alt+F4. São as duas perguntas mais repetidas de atalhos em provas de nível médio.",
-          qu: ["Ctrl+Shift+T = reabre guia fechada · Ctrl+Shift+N = janela anônima", "Alt+F4 fecha · Alt+Tab alterna · Windows+D = desktop", "Ctrl+Z desfaz · F5 atualiza · F11 tela cheia", "Ctrl+H: substituir (editores) × histórico (navegadores) — depende do programa!"],
-          pe: ["Ctrl+H muda de função conforme o aplicativo — leia o enunciado", "Alt+F4 na área de trabalho abre opções de desligar, não 'fecha o Windows' de imediato", "Ctrl+P é imprimir em praticamente todos os programas"] },
-        { te: "LINUX essencial de prova: sistema livre, com interface gráfica e TERMINAL (linha de comando). Comandos: pwd (onde estou), ls (lista arquivos; ls -l detalha), cd (muda de diretório; cd .. volta um nível; cd ~ vai à home), mkdir (CRIA diretório), rmdir (remove diretório vazio), rm (remove arquivos; rm -r remove diretórios com conteúdo), cp (copia), mv (move/renomeia), cat (mostra conteúdo), touch (cria arquivo vazio/atualiza data), chmod (permissões), sudo (executa como administrador/root).\nEstrutura de diretórios: / é a raiz; /home guarda os usuários; /etc, configurações; /bin e /usr/bin, programas; /tmp, temporários. Diferente do Windows, não há letras de unidade (C:, D:) — tudo monta na árvore única, e o Linux diferencia MAIÚSCULAS de minúsculas em nomes (Arquivo ≠ arquivo).\nDistribuições: Ubuntu, Debian, Fedora, Mint. Usuário ROOT é o superusuário. A FCC cobra sobretudo mkdir/cd/ls/rm/cp/mv e a comparação com o Windows (md no Windows ≈ mkdir; dir ≈ ls).",
-          ex: "'Criar um diretório no terminal Linux' = mkdir. 'Listar o conteúdo' = ls. 'Remover arquivo' = rm. Três comandos, três questões possíveis — e a troca clássica é oferecer 'md' (que é do Windows) como resposta para Linux.",
-          qu: ["mkdir cria · cd navega · ls lista · rm remove · cp copia · mv move/renomeia", "Raiz é / · usuários em /home · root = superusuário", "Linux diferencia maiúsculas/minúsculas em nomes", "Windows: md/dir · Linux: mkdir/ls"],
-          pe: ["rmdir só remove diretório VAZIO; com conteúdo, é rm -r", "'md' não é comando Linux — é do prompt do Windows", "cd .. (com espaço e dois pontos) volta um nível; cd/ não existe"] },
-        { te: "INTERNET é a rede mundial; INTRANET é a rede privada de uma organização que usa as MESMAS tecnologias da internet (TCP/IP, navegador), restrita aos membros; EXTRANET abre parte da intranet a parceiros autorizados. Endereço IP identifica dispositivos; o comando IPCONFIG (Windows) exibe IP, máscara e gateway — caiu em 2023 e 2020. DNS traduz nomes (sites) em IPs. URL é o endereço completo do recurso (protocolo://domínio/caminho).\nCORREIO ELETRÔNICO: campos Para (destinatário), Cc (cópia — todos veem), Cco (cópia oculta — os demais NÃO veem quem recebeu em Cco). Protocolos: SMTP envia; POP3 baixa e (em geral) remove do servidor; IMAP sincroniza mantendo no servidor. Boas práticas: responder a todos só quando necessário, assunto claro, cuidado com anexos.\nNAVEGADORES: histórico, favoritos, cookies (dados de sessão/preferências), cache (cópias locais para acelerar), abas e modo anônimo (não salva histórico/cookies localmente — mas NÃO torna o usuário invisível para provedor ou sites). HTTP × HTTPS: o S indica criptografia (TLS) — essencial em senhas e pagamentos.",
-          ex: "'Exibir as configurações de rede/IP no Windows' = ipconfig no prompt. 'Enviar e-mail sem que os outros destinatários saibam' = campo Cco. Dois comandos/campos que a FCC repete em ciclos — garanta-os.",
-          qu: ["Intranet = mesma tecnologia da internet, acesso restrito", "ipconfig mostra IP/máscara/gateway · ping testa a conexão", "Cco oculta os destinatários entre si · Cc expõe", "HTTPS = HTTP + criptografia · IMAP mantém no servidor, POP3 baixa"],
-          pe: ["Modo anônimo não é anonimato real: provedor e sites ainda veem o acesso", "Cookie não é vírus: é arquivo de dados do navegador", "Extranet não é internet pública: é acesso controlado a parceiros"] },
-        { te: "COMPUTAÇÃO EM NUVEM (cloud computing): acessar arquivos, programas e processamento em servidores remotos pela internet, sem instalar nem manter a infraestrutura. Modelos: IaaS (infraestrutura — máquinas virtuais), PaaS (plataforma de desenvolvimento) e SaaS (software como serviço — e-mail web, editores on-line, armazenamento como Google Drive, OneDrive e Dropbox). Vantagens: acesso de qualquer lugar, backup automático, colaboração simultânea e escalabilidade. Riscos/cuidados: dependência de conexão, privacidade dos dados, segurança da conta (senha forte e verificação em duas etapas) e custos de assinatura.\nSEGURANÇA DA INFORMAÇÃO fecha a matéria: MALWARE é o termo guarda-chuva (vírus, worm — que se propaga sozinho —, cavalo de troia, ransomware — que SEQUESTRA arquivos por criptografia e exige resgate — e spyware). PHISHING: fraude que imita sites/mensagens de bancos e órgãos para roubar senhas e dados — desconfie de urgência, erros de português e links que não batem com o domínio oficial. ENGENHARIA SOCIAL: manipular a PESSOA (não a máquina) para obter acesso. Antivírus, firewall, atualizações e backup são as defesas básicas; autenticação em dois fatores é a proteção extra de contas.\nPrincípios: confidencialidade, integridade e disponibilidade (tríade CID).",
-          ex: "'Programa que criptografa os arquivos e exige pagamento para liberá-los' = ransomware. 'Mensagem falsa imitando o banco para roubar a senha' = phishing. A FCC descreve o golpe e pede o nome — decore as definições por extenso.",
-          qu: ["SaaS = software pela internet (Drive, webmail) · Nuvem = servidores remotos", "Ransomware sequestra arquivos · Phishing pesca senhas com páginas falsas", "Worm se propaga sozinho; trojan se disfarça de programa útil", "Defesas: antivírus, firewall, atualização, backup e 2 fatores"],
-          pe: ["Pagar o resgate do ransomware não é a conduta recomendada nem garante a devolução", "Phishing é fraude contra a pessoa — antivírus sozinho não resolve", "Nuvem pública não significa 'dados públicos': o acesso é controlado por conta"] }
-      ],
-      const: [
-        { te: "ART. 1º — FUNDAMENTOS da República: I soberania; II cidadania; III dignidade da pessoa humana; IV valores sociais do trabalho e da livre iniciativa; V pluralismo político. Parágrafo único: todo o poder emana do povo, exercido por representantes eleitos ou diretamente. O Brasil é República FEDERATIVA (União indissolúvel de Estados, Municípios e DF), com separação de Poderes (art. 2º).\nART. 3º — OBJETIVOS fundamentais: I construir uma sociedade livre, justa e solidária; II garantir o desenvolvimento nacional; III erradicar a pobreza e a marginalização e REDUZIR as desigualdades sociais e regionais; IV promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação. A troca 'erradicar as desigualdades' é a pegadinha mais repetida da FCC: erradica-se a POBREZA; desigualdades se REDUZEM.\nART. 4º — Relações internacionais: independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não intervenção, igualdade entre os Estados, defesa da paz, solução pacífica dos conflitos, repúdio ao terrorismo e ao racismo, cooperação e concessão de asilo político. Parágrafo único: integração com a América Latina. Não confunda os três artigos: fundamentos (o que o Brasil É), objetivos (o que ele BUSCA) e princípios internacionais (como ele se RELACIONA).",
-          ex: "Questão: 'É objetivo fundamental erradicar as desigualdades sociais e regionais.' ERRADA. O texto é 'erradicar a pobreza e a marginalização e reduzir as desigualdades'. A banca conta com a leitura apressada — leia o inciso até o fim.",
-          qu: ["Fundamentos (art. 1º): soberania, cidadania, dignidade, trabalho/livre iniciativa, pluralismo", "Objetivos (art. 3º): sociedade livre/justa/solidária; desenvolvimento; erradicar pobreza e REDUZIR desigualdades; bem de todos sem preconceito", "Art. 4º: não intervenção, defesa da paz, repúdio ao racismo e ao terrorismo, asilo político", "Federação brasileira inclui os MUNICÍPIOS como entes federativos"],
-          pe: ["'Erradicar as desigualdades' = pegadinha nº 1 da matéria", "Pluralismo político (fundamento) × pluripartidarismo (consequência)", "Asilo político está no art. 4º; refúgio tem lei própria — a FCC mistura os artigos"] },
-        { te: "O ART. 5º é o coração da prova: todos são iguais perante a lei, com inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade. Incisos-âncora: II (ninguém é obrigado a fazer ou deixar de fazer algo senão em virtude de lei); III (ninguém será submetido a tortura nem a tratamento desumano ou degradante); IV (livre manifestação do pensamento, vedado o anonimato); V (direito de resposta e indenização); VI (liberdade de consciência, crença e culto); X (intimidade, vida privada, honra e imagem invioláveis).\nXI — CASA INVIOLÁVEL: ninguém nela pode penetrar sem consentimento do morador, SALVO em caso de flagrante delito ou desastre, ou para prestar socorro, ou, DURANTE O DIA, por determinação judicial. As quatro exceções e o 'durante o dia' caem literalmente. XIII (livre exercício de profissão, atendidas as qualificações legais); XV (livre locomoção em tempo de paz); XVI (reunião pacífica, sem armas, em locais abertos, com aviso prévio — não se exige autorização).\nPenais e processuais: XXXIX (não há crime sem lei anterior — anterioridade); XL (a lei penal não retroage, salvo para beneficiar o réu); XLII (RACISMO: inafiançável e IMPRESCRITÍVEL, reclusão); XLIII (tortura, tráfico, terrorismo e hediondos: inafiançáveis e insuscetíveis de GRAÇA ou ANISTIA); XLIV (ação de grupos armados contra a ordem constitucional: inafiançável e imprescritível); XLVII (não haverá penas de morte — salvo guerra declarada —, perpétuas, de trabalhos forçados, de banimento ou cruéis); XLIX (integridade física e moral do preso); LVIII (o civilmente identificado não será submetido a identificação criminal, salvo exceções legais).\nRemédios constitucionais: LXVIII habeas corpus (liberdade de locomoção); LXIX mandado de segurança (direito líquido e certo não amparado por HC/HD); LXX mandado de injunção (falta de norma regulamentadora); LXXI habeas data (conhecer/retificar dados pessoais); LXXII (HC e HD gratuitos); LXXIII ação popular (gratuita, salvo má-fé). LXVII — PRISÃO CIVIL: só por dívida de alimentos (inadimplemento voluntário e inescusável) e do depositário infiel.",
-          ex: "'A casa é asilo inviolável; nela se pode entrar à noite, sem consentimento, por ordem judicial.' ERRADA: ordem judicial só autoriza durante o DIA. À noite, sem consentimento, só flagrante, desastre ou socorro. É o inciso XI cobrado palavra por palavra.",
-          qu: ["XI: exceções = flagrante, desastre, socorro, ou de DIA por ordem judicial", "XLII racismo: inafiançável + imprescritível · XLIII tortura/tráfico/terrorismo/hediondos: inafiançáveis, sem graça/anistia", "LXVII prisão civil: alimentos e depositário infiel — só esses dois", "HC locomoção · HD dados · MS direito líquido e certo · MI falta de norma"],
+líquido e certo · MI falta de norma"],
           pe: ["Racismo é IMPRESCRITÍVEL; hediondos NÃO são (só inafiançáveis)", "Reunião exige AVISO prévio, não autorização", "Pena de morte: proibida, SALVO em guerra declarada (art. 5º, XLVII, 'a')"] },
         { te: "ART. 6º — DIREITOS SOCIAIS: educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados. A FCC troca itens da lista (inclui 'propriedade', que é direito individual, ou exclui 'transporte' e 'alimentação', incluídos por emendas). ART. 7º — direitos dos trabalhadores urbanos e rurais: relação de emprego protegida, seguro-desemprego, FGTS, salário mínimo nacionalmente unificado, piso proporcional, 13º, jornada de 8h/44h, repouso semanal remunerado (preferencialmente aos domingos), férias com +1/3, licença-maternidade de 120 dias, aviso prévio proporcional (mínimo 30 dias) e aposentadoria.\nNACIONALIDADE (arts. 12 e 13): brasileiros NATOS (jus soli — nascidos no Brasil, ainda que de pais estrangeiros, desde que não estejam a serviço de seu país; jus sanguinis — nascidos no estrangeiro de pai ou mãe brasileira a serviço do Brasil, ou registrados em repartição brasileira, ou que venham residir e optem após a maioridade) e NATURALIZADOS (originários de países de língua portuguesa com 1 ano de residência e idoneidade; demais estrangeiros com 15 anos ininterruptos e sem condenação, ou nas hipóteses legais). Cargos privativos de nato: Presidente e Vice, presidentes da Câmara e do Senado, ministro do STF, carreira diplomática, oficial das Forças Armadas e Ministro da Defesa. Perda da nacionalidade: cancelamento da naturalização por sentença ou aquisição voluntária de outra (com exceções).\nSímbolos da República: bandeira, hino, armas e selo (art. 13). Língua oficial: português.",
           ex: "'Filho de brasileiros nascido no exterior, registrado em consulado brasileiro' = brasileiro NATO (art. 12, I, 'c'). Não é naturalizado: o registro em repartição competente equipara ao nascimento no Brasil. A FCC adora esse caso.",
@@ -269,4 +166,782 @@ izado — era comunidade sertaneja religiosa"] },
           ex: "Três vinhetas: (a) sentinela deixa a guarita no meio do quarto de hora para ir à cantina → abandono de posto (195). (b) Soldado se apresenta bêbado para a guarda → embriaguez (202). (c) Sentinela dorme no posto → dormir em serviço (203). Cada verbo tem um artigo: é a estrutura da questão.",
           qu: ["Abandono de posto (195): largar antes de terminar/rendição — 3 meses–1 ano", "Embriaguez (202): embriagar-se em serviço OU apresentar-se embriagado — 6 meses–2 anos", "Dormir (203): só em serviço de sentinela/vigia/plantão equivalente — 3 meses–1 ano", "Os três são crimes contra o serviço e o dever militar"],
           pe: ["Dormir em serviço burocrático comum não é o art. 203", "Embriaguez fora de serviço, sem assumir função, é transgressão — não o 202", "Abandono de posto não exige prazo de dias (isso é deserção)"] },
-        { te: "DESACATO A SUPERIOR (CPM, art. 298): desacatar superior, ofendendo-lhe a dignidade ou o decoro, ou procurando deprimir-lhe a autoridade, DIANTE DE OUTRO MILITAR — pena de detenção de 6 meses a 2 anos, se o fato não constitui crime mais grave. É o crime MAIS REPETIDO da matéria (caiu nas três últimas provas, quase literal): grave os três elementos — ofensa à dignidade/decoro (ou depressão da autoridade), contra SUPERIOR, diante de outro militar. DESACATO A MILITAR (art. 299):
+        { te: "DESACATO A SUPERIOR (CPM, art. 298): desacatar superior, ofendendo-lhe a dignidade ou o decoro, ou procurando deprimir-lhe a autoridade, DIANTE DE OUTRO MILITAR — pena de detenção de 6 meses a 2 anos, se o fato não constitui crime mais grave. É o crime MAIS REPETIDO da matéria (caiu nas três últimas provas, quase literal): grave os três elementos — ofensa à dignidade/decoro (ou depressão da autoridade), contra SUPERIOR, diante de outro militar. DESACATO A MILITAR (art. 299): desacatar militar no exercício de função de natureza militar ou em razão dela — detenção de 6 meses a 2 anos. DESOBEDIÊNCIA (art. 301): desobedecer a ordem legal de autoridade militar ou a lei/regulamento/instrução sobre matéria de serviço — detenção de 6 meses a 2 anos (tipo genérico, distinto da recusa do art. 163, que é a negativa a ordem de superior sobre serviço).\nPECULATO (art. 303): apropriar-se de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que o militar tem a posse ou detenção em razão do cargo ou função, ou desviá-lo em proveito próprio ou alheio — reclusão de 3 a 15 anos. PECULATO-FURTO (§ 2º): o militar, embora não tendo a posse, subtrai o bem valendo-se da facilidade do cargo/função. PECULATO CULPOSO (§ 3º): concorrer CULPOSAMENTE para o crime de outrem — detenção de 3 meses a 1 ano; reparado o dano antes da sentença irrecorrível, extinta a punibilidade; depois, reduz a pena pela metade. CONCUSSÃO (art. 305): exigir vantagem indevida em razão da função militar — reclusão de 2 a 8 anos.\nMapa de verbos do bloco: desacatar (298), desobedecer (301), apropriar/desviar com posse (303), subtrair sem posse valendo-se do cargo (303, § 2º), exigir (305).",
+          ex: "'Ofendeu a dignidade do tenente, diante da tropa formada' = desacato a superior (298) — a fórmula 'diante de outro militar' + 'dignidade/decoro' é a assinatura literal do artigo mais cobrado da prova. Se faltar a testemunha militar, pense no desrespeito (158) ou em transgressão.",
+          qu: ["Desacato (298): ofensa à dignidade/decoro do superior DIANTE de outro militar — 6 meses–2 anos", "Peculato (303): apropriar/desviar COM posse pelo cargo — reclusão 3–15 anos", "Peculato-furto: subtrai SEM posse, valendo-se da função", "Peculato culposo: reparar antes da sentença irrecorrível EXTINGUE a punibilidade · Concussão militar (305): exigir — 2–8 anos"],
+          pe: ["Desacato (298) × desrespeito (158): mesma lógica, capítulos e penas diferentes — confira o capítulo pedido", "Peculato do CPM (3–15) é mais grave que o do CP comum (2–12)", "Concussão militar é o art. 305 do CPM (no CP comum é o 316) — não troque os códigos"] },
+        { te: "PREVARICAÇÃO (CPM, art. 319): retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer INTERESSE OU SENTIMENTO PESSOAL — pena de detenção de 6 meses a 2 anos. Elementos: (1) ato de ofício do militar/funcionário militar; (2) retardar, omitir ou praticar contra a lei; (3) elemento subjetivo específico — interesse ou sentimento pessoal (amizade, vingança, simpatia, proveito). Sem esse fim especial, pode haver outro crime ou transgressão, mas não prevaricação.\nÉ crime FORMAL na modalidade 'praticar contra a lei' e omissivo próprio em 'retardar/deixar de praticar': não se exige resultado vantajoso efetivo. Caiu em 2020 e 2023 em CASO PRÁTICO: o enunciado narra o militar que 'segura' um processo, deixa de lavrar uma ocorrência ou decide contra a norma para favorecer/prejudicar alguém — a motivação pessoal narrada é a pista.\nVizinhos: condescendência criminosa (art. 322 do CPM — deixar, por indulgência, de responsabilizar subordinado) e a prevaricação do CP comum (art. 319 também — mesma numeração, códigos diferentes; no CP, detenção de 3 meses a 1 ano). Na prova de PMBA, o artigo é o do CPM.",
+          ex: "'Escrivão militar reteve, por amizade ao investigado, o inquérito que deveria remeter no prazo' = prevaricação (CPM 319): retardou ato de ofício por sentimento pessoal. A amizade no enunciado não é enfeite: é o elemento subjetivo do tipo.",
+          qu: ["Prevaricação CPM (319): retardar/omitir/praticar contra a lei por interesse ou sentimento pessoal — 6 meses–2 anos", "Sem motivação pessoal, não há prevaricação", "É o mesmo número de artigo no CP comum, com pena menor (3 meses–1 ano)", "Condescendência (322): não responsabilizar subordinado por indulgência"],
+          pe: ["Atraso por excesso de trabalho, sem interesse pessoal, não é prevaricação", "Prevaricação não exige proveito econômico (isso aproxima de corrupção/concussão)", "Na prova PMBA o diploma é o CPM — confira o código citado no enunciado"] }
+      ]
+    };
+    var FLASHCARDS = [
+      ["CF, art. 5º, LXVII — prisão civil por dívida","Não haverá prisão civil por dívida, salvo a do responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia e a do depositário infiel."],
+      ["CF, art. 144, § 5º — função das PMs","Às polícias militares cabem a polícia ostensiva e a preservação da ordem pública."],
+      ["CF, art. 3º, III — objetivo da República","Erradicar a pobreza e a marginalização e REDUZIR as desigualdades sociais e regionais. (Não é \"erradicar as desigualdades\"!)"],
+      ["Princípios do art. 37 da CF (LIMPE)","Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência."],
+      ["CF, art. 5º, XLII — racismo","A prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão."],
+      ["CF, art. 5º, XLIII — inafiançáveis","Tortura, tráfico ilícito de entorpecentes e drogas afins, terrorismo e crimes hediondos: inafiançáveis e insuscetíveis de graça ou anistia."],
+      ["Validade do concurso público (CF, art. 37, III)","Até 2 anos, prorrogável uma única vez por igual período."],
+      ["DUDH — ano e número de artigos","Declaração Universal dos Direitos Humanos: adotada em 1948, com 30 artigos."],
+      ["Convenção Americana — outro nome","Pacto de São José da Costa Rica (1969). Edital cobra os arts. 1º ao 32."],
+      ["Convenção Americana, art. 4º — direito à vida","Protegido pela lei e, em geral, desde o momento da concepção."],
+      ["Declaração de Pequim — ano e evento","1995, na Quarta Conferência Mundial sobre as Mulheres: Ação para Igualdade, Desenvolvimento e Paz."],
+      ["CPM — deserção (art. 187)","Ausentar-se o militar, sem licença, por mais de 8 dias."],
+      ["CPM — desacato a superior","Art. 298: desacatar superior, ofendendo-lhe a dignidade ou o decoro. Caiu nas provas de 2017, 2020 e 2023."],
+      ["CPM — prevaricação (art. 319)","Retardar ou deixar de praticar, indevidamente, ato de ofício, para satisfazer interesse ou sentimento pessoal."],
+      ["CPM — peculato culposo (art. 303, § 3º)","Concorrer culposamente para o crime de outrem. Reparado o dano antes da sentença irrecorrível, extingue-se a punibilidade."],
+      ["CP — arrependimento posterior (art. 16)","Crime sem violência ou grave ameaça + reparação do dano até o RECEBIMENTO da denúncia ou queixa = pena reduzida de 1 a 2/3."],
+      ["CP — tentativa (art. 14, II)","Iniciada a execução, o crime não se consuma por circunstâncias alheias à vontade do agente. Pena reduzida de 1 a 2/3."],
+      ["CP — corrupção ativa × passiva","Ativa (art. 333): particular oferece/promete vantagem. Passiva (art. 317): funcionário solicita/recebe ou aceita promessa."],
+      ["Lei de Tortura — regime inicial","Lei 9.455/1997, art. 1º, § 7º: o condenado por tortura inicia o cumprimento da pena em regime FECHADO. Pena-base: reclusão de 2 a 8 anos."],
+      ["Homicídio simples — pena","CP, art. 121, caput: reclusão de 6 a 20 anos. Homicídio qualificado: 12 a 30 anos."],
+      ["Importunação sexual × assédio sexual","Importunação (215-A): ato libidinoso sem anuência. Assédio (216-A): constranger para obter vantagem sexual usando superioridade hierárquica ou ascendência."],
+      ["Maria da Penha — 5 formas de violência (art. 7º)","Física, psicológica, sexual, patrimonial e moral."],
+      ["Estatuto da Igualdade Racial, art. 11","É obrigatório o estudo da história geral da África e da história da população negra no Brasil no ensino fundamental e médio, público e privado."],
+      ["Injúria racial (Lei 14.532/2023)","Equiparada ao crime de racismo: inafiançável e imprescritível, com pena de reclusão de 2 a 5 anos."],
+      ["Estatuto dos PMs da Bahia — base institucional","Lei 7.990/2001: a hierarquia e a disciplina são a base institucional da Polícia Militar da Bahia."],
+      ["Poder de polícia — conceito","Atividade que limita ou disciplina direito, interesse ou liberdade, regulando ato ou abstenção de fato, em razão de interesse público (CTN, art. 78)."],
+      ["Abuso de poder — modalidades","Excesso de poder (fora dos limites da competência) e desvio de finalidade (fim diverso do previsto em lei)."],
+      ["Crase — três casos que sempre caem","Hora determinada (à 1h), \"a Bahia\" (admite artigo) e casa/terra determinadas (à casa do vizinho)."],
+      ["Voz passiva analítica — como montar","Objeto vira sujeito + verbo ser no mesmo tempo + particípio. \"Prenderam o suspeito\" → \"O suspeito foi preso\"."],
+      ["PA — termo geral","aₙ = a₁ + (n − 1) × r. Soma: Sₙ = (a₁ + aₙ) × n ÷ 2."],
+      ["PG — termo geral","aₙ = a₁ × qⁿ⁻¹."],
+      ["Área do trapézio","A = (base maior + base menor) × altura ÷ 2."],
+      ["Volume do cilindro","V = π × r² × h."],
+      ["Soma das raízes — equação do 2º grau","Soma = −b/a; Produto = c/a."],
+      ["Excel/Calc — dois-pontos × ponto e vírgula","Dois-pontos = intervalo (A1:A5). Ponto e vírgula = separa argumentos ou células isoladas (A1;A5)."],
+      ["Linux — criar pasta","mkdir. No Windows (prompt), o equivalente é md."],
+      ["Windows — ver o endereço IP","Comando ipconfig no prompt de comando. Gerenciador de Tarefas: Ctrl + Shift + Esc."],
+      ["CF, art. 5º, XI — casa inviolável","Ninguém penetra sem consentimento do morador, salvo flagrante delito, desastre, prestar socorro ou, durante o dia, por determinação judicial."],
+      ["CF, art. 5º, IV — manifestação do pensamento","É livre, sendo VEDADO o anonimato."],
+      ["Habeas corpus — quando cabe","Sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação na liberdade de locomoção, por ilegalidade ou abuso de poder (CF, art. 5º, LXVIII)."],
+      ["DUDH, art. 3º","Todo ser humano tem direito à vida, à liberdade e à segurança pessoal."],
+      ["Convenção Americana, art. 5º — integridade","Ninguém deve ser submetido a tortura nem a penas ou tratos cruéis, desumanos ou degradantes; processados ficam separados dos condenados."],
+      ["PIDESC, art. 13 — educação","Ensino primário obrigatório e acessível gratuitamente a todos; ensino secundário generalizado e progressivamente gratuito."],
+      ["CPM — abandono de posto (art. 195)","Abandonar, sem ordem superior, o posto ou lugar de serviço, antes de ser substituído."],
+      ["CPM — embriaguez em serviço (art. 202)","Detenção de 6 meses a 2 anos para o militar que se embriaga em serviço ou se apresenta embriagado para prestá-lo."],
+      ["CPM — dormir em serviço (art. 203)","Detenção de 3 meses a 1 ano."],
+      ["CPM — motim (art. 149)","Reunirem-se militares agindo contra ordem de superior, recusando obediência ou resistindo com violência. Com armamento, vira revolta."],
+      ["CP — concussão (art. 316)","Funcionário público EXIGE vantagem indevida em razão da função. Não confunda: corrupção passiva é solicitar/receber."],
+      ["CP — peculato comum (art. 312)","Apropriar-se ou desviar, em proveito próprio ou alheio, de dinheiro ou bem de que tem a posse em razão do cargo."],
+      ["Perseguição / stalking (CP, art. 147-A)","Perseguir alguém reiteradamente, ameaçando sua integridade ou restringindo sua locomoção: reclusão de 6 meses a 2 anos e multa."],
+      ["Feminicídio (CP, art. 121-A)","Matar mulher por razões da condição do sexo feminino: crime autônomo desde a Lei 14.994/2024, pena de reclusão de 20 a 40 anos."],
+      ["Maria da Penha — âmbitos (art. 5º)","Unidade doméstica, família e qualquer relação íntima de afeto, independentemente de coabitação."],
+      ["20 de novembro — feriado nacional","Dia Nacional de Zumbi e da Consciência Negra: feriado em todo o país desde a Lei nº 14.759/2023."],
+      ["Sabinada — resumo em 1 linha","Salvador, 1837–1838: república provisória na Bahia até a maioridade de D. Pedro II, liderada por Francisco Sabino."],
+      ["Revolta dos Malês — resumo em 1 linha","Salvador, 1835: maior revolta urbana de escravizados do Brasil, liderada por africanos muçulmanos (malês)."],
+      ["2 de Julho de 1823","Independência da Bahia: expulsão definitiva das tropas portuguesas de Salvador."],
+      ["Matriz energética × matriz elétrica","Energética total: lidera petróleo e derivados. Elétrica: lidera a hidrelétrica. Pegadinha clássica da FCC."],
+      ["Referência absoluta em planilha","$A$1: o cifrão trava linha e coluna ao copiar a fórmula. Sem cifrão, a referência é relativa e se desloca."],
+      ["Função SE no Excel/Calc","=SE(teste; valor_se_verdadeiro; valor_se_falso). Ex.: =SE(A1>=60;\"Aprovado\";\"Reprovado\")."],
+      ["Phishing — o que é","Fraude que imita bancos, empresas ou órgãos para roubar senhas e dados. Defesa: conferir remetente e endereço real, desconfiar de urgência."],
+      ["Soma dos termos de uma PA","Sₙ = (a₁ + aₙ) × n ÷ 2."],
+      ["Probabilidade — regra de ouro","Casos favoráveis ÷ casos possíveis. Em dois dados, o total de resultados é 36."],
+      ["LibreOffice — formatos padrão","Texto .odt, planilha .ods, apresentação .odp."],
+      ["Crase proibida — memorize","Nunca há crase antes de verbo, de pronome pessoal (a ela, a mim), de palavra masculina e de numeral cardinal isolado."],
+      ["Habeas data — objeto","Conhecer e retificar dados pessoais em registros/bancos de dados de entidades governamentais ou de caráter público (CF, art. 5º, LXXII)."],
+      ["PEC — quórum de aprovação","Dois turnos em cada Casa do Congresso e 3/5 dos votos dos membros (CF, art. 60, § 2º)."],
+      ["CF, art. 144, § 6º","PMs e CBMs: forças auxiliares e reserva do Exército, subordinados aos governadores dos Estados, do DF e dos Territórios."],
+      ["Convenção Americana, art. 22 — circulação","Toda pessoa que se ache legalmente no território de um Estado tem direito de circular nele e de nele residir, com as restrições legais."],
+      ["PIDESC, art. 6º","Direito ao trabalho: oportunidade de ganhar a vida mediante trabalho livremente escolhido ou aceito."],
+      ["Anulação × revogação (Súmula 473 STF)","Anulação: ilegalidade, efeitos retroativos (ex tunc). Revogação: conveniência/oportunidade, efeitos futuros (ex nunc), respeitados os direitos adquiridos."],
+      ["Responsabilidade do Estado (CF, art. 37, § 6º)","Objetiva: o Estado responde pelos danos de seus agentes independentemente de culpa, com regresso contra o agente em caso de dolo ou culpa."],
+      ["Legítima defesa (CP, art. 25)","Repelir, usando moderadamente dos meios necessários, injusta agressão atual ou iminente a direito próprio ou de terceiro."],
+      ["Estado de necessidade (CP, art. 24)","Salvar de perigo atual, não provocado pela vontade do agente, direito próprio ou alheio cujo sacrifício não era razoável exigir-se."],
+      ["Estelionato (CP, art. 171)","Obter vantagem ilícita em prejuízo alheio, induzindo ou mantendo alguém em erro por artifício, ardil ou meio fraudulento."],
+      ["Juros simples — fórmula","J = C × i × t. Montante: M = C + J."],
+      ["Volume do cone","V = (π × r² × h) ÷ 3 — um terço do cilindro de mesma base e altura."],
+      ["Área do círculo","A = π × r². Comprimento da circunferência: C = 2 × π × r."],
+      ["PROCV em planilhas","Procura um valor na primeira coluna de uma tabela e retorna o valor de outra coluna na mesma linha (procura vertical)."],
+      ["Ctrl + Shift + T","Reabre a última guia fechada no navegador. Janela anônima no Chrome: Ctrl + Shift + N."],
+      ["RAM × HD/SSD","RAM é volátil (apaga ao desligar) e guarda o que está em uso. HD/SSD guarda de forma permanente."],
+      ["Canudos — líder e anos","Antônio Conselheiro, 1896–1897: arraial de Belo Monte destruído pela 4ª expedição do Exército."],
+      ["Rio Paraguaçu","Maior rio totalmente baiano: nasce na Chapada Diamantina e deságua na Baía de Todos-os-Santos."],
+      ["Sub-regiões do Nordeste","Zona da Mata, Agreste (transição), Sertão e Meio-Norte."],
+      ["Acordo de Paris — meta","Aquecimento global bem abaixo de 2 °C, com esforços para 1,5 °C sobre os níveis pré-industriais."],
+      ["AI-5 (1968)","Fechou o Congresso, cassou mandatos e suspendeu o habeas corpus para crimes políticos — o ato mais duro do regime militar."],
+      ["Diretas Já","1983–1984: campanha pela Emenda Dante de Oliveira (eleição direta para presidente), rejeitada em 1984, mas decisiva para a redemocratização."],
+      ["CPM — desrespeito × desacato","Desrespeito (art. 160): faltar com consideração/respeito ao superior. Desacato (art. 298): ofender a dignidade ou o decoro do superior."],
+      ["CPM — motim × revolta","Motim (art. 149): militares reunidos contra ordem de superior. Com emprego de armamento, o motim vira revolta."],
+      ["Maria da Penha — decisão em 48h","Recebido o pedido de medidas protetivas de urgência, o juiz decide em até 48 horas (art. 18)."],
+      ["Lei de Cotas (12.711/2012)","Vagas em universidades/institutos federais para alunos de escola pública, com subcotas de renda e para pretos, pardos, indígenas e pessoas com deficiência."],
+      ["CEDAW — decreto","Decreto nº 4.377/2002. Não confunda: Convenção contra a Discriminação Racial = Decreto nº 65.810/1969."],
+      ["Feminicídio (CP, art. 121-A)","Crime autônomo desde a Lei 14.994/2024: matar mulher por razões da condição do sexo feminino — reclusão de 20 a 40 anos."],
+      ["Tortura — aumento de pena","Lei 9.455/1997, art. 1º, § 4º: a pena aumenta de 1/6 a 1/3 se o crime é cometido por agente público, contra criança, gestante, pessoa com deficiência, adolescente ou maior de 60 anos, ou mediante sequestro."],
+      ["Voto — obrigatório e facultativo","Obrigatório: maiores de 18 anos. Facultativo: 16 e 17 anos, maiores de 70 e analfabetos (CF, art. 14, § 1º)."],
+      ["DUDH, art. 19","Liberdade de opinião e de expressão: procurar, receber e transmitir informações e ideias por quaisquer meios e sem fronteiras."],
+      ["Função MÉDIA no Calc/Excel","=MÉDIA(A1:A5) soma o intervalo e divide pela quantidade de valores — parente de SOMA, MÁXIMO e MÍNIMO."],
+      ["PG — soma dos termos","Sₙ = a₁ × (qⁿ − 1) ÷ (q − 1), para q ≠ 1."],
+      ["MMC em problemas de encontro","Sinais, ônibus ou engrenagens que 'voltam a coincidir' pedem MMC dos intervalos — não some os tempos!"],
+      ["Conjuração Baiana (1798)","Revolta dos Alfaiates: movimento popular influenciado pela Revolução Francesa — república, independência e abolição da escravidão."]
+
+    ];
+    /* Banco estilo AOCP (autoral) */
+    var QUESTOES_AOCP = [
+ {
+  "a": 0,
+  "e": "O texto contrapõe o temor inicial ao resultado posterior: mais pedestres e mais movimento nas lojas. As demais invertem a ordem dos fatos ou negam a relação que o trecho estabelece entre obra, pedestres e comércio.",
+  "o": [
+   "O receio dos comerciantes não se confirmou, pois as lojas passaram a receber mais movimento.",
+   "A redução das vagas fez os pedestres evitarem a avenida e prejudicou as vendas das lojas.",
+   "As calçadas largas foram construídas porque o movimento das lojas já havia crescido antes.",
+   "Os comerciantes apoiaram a obra desde o início, certos de que as vendas aumentariam logo.",
+   "O aumento de pedestres ocorreu apesar das calçadas, e não teve relação com a obra feita."
+  ],
+  "q": "Texto: 'Depois que a avenida ganhou canteiros e calçadas largas, o número de pedestres aumentou, embora as vagas de estacionamento tenham diminuído. Comerciantes temiam queda nas vendas; meses depois, porém, o movimento das lojas cresceu.' Assinale a alternativa correta quanto ao que se infere do texto.",
+  "s": "port",
+  "t": "Interpretação de texto"
+ },
+ {
+  "a": 1,
+  "e": "'Voltar a' pressupõe ação anterior interrompida e retomada. A armadilha é ler 'depois da lesão' como início absoluto do treino, ignorando o sentido do verbo 'voltar'.",
+  "o": [
+   "Ele nunca havia treinado antes de sofrer a lesão mencionada na frase.",
+   "Ele já treinava antes, interrompeu o treino e depois o retomou.",
+   "Ele treinará pela primeira vez quando a lesão estiver curada.",
+   "Ele abandonou definitivamente o treino por causa da lesão sofrida.",
+   "Ele só passou a se lesionar depois que começou a treinar de novo."
+  ],
+  "q": "Na frase 'Ele voltou a treinar depois da lesão', assinale a alternativa correta sobre o que está pressuposto.",
+  "s": "port",
+  "t": "Pressuposto e inferência"
+ },
+ {
+  "a": 2,
+  "e": "Pergunta indireta pede 'por que' separado e sem acento; substantivo precedido de artigo pede 'porquê' junto e acentuado. 'Porque' junto e sem acento é conjunção explicativa/causal e não cabe em nenhum dos dois lugares.",
+  "o": [
+   "Não sei porque ele faltou, mas sei o por que da ausência dele ontem.",
+   "Ele faltou porquê estava doente, e ninguém sabe por quê ele não avisou.",
+   "Não sei por que ele faltou, mas sei o porquê da ausência dele ontem.",
+   "Ele faltou por que estava doente, e ninguém sabe porque ele não avisou.",
+   "Não sei por quê ele faltou, mas sei o porque da ausência dele ontem."
+  ],
+  "q": "Assinale a alternativa correta quanto ao emprego dos porquês.",
+  "s": "port",
+  "t": "Porquês"
+ },
+ {
+  "a": 3,
+  "e": "Em I há passiva sintética (casas são alugadas), com verbo no plural. Em II, verbo transitivo indireto + se = indeterminação, verbo no singular. Em III o correto é 'trata-se de', pois 'tratar de' não forma passiva com sujeito 'assuntos'.",
+  "o": [
+   "I, II e III estão corretas segundo a norma-padrão formal.",
+   "II e III, apenas, estão corretas segundo a norma-padrão formal.",
+   "I e III, apenas, estão corretas segundo a norma-padrão formal.",
+   "I e II, apenas, estão corretas segundo a norma-padrão formal.",
+   "III, apenas, está correta segundo a norma-padrão formal."
+  ],
+  "q": "Considere: I. Alugam-se casas próximas ao quartel. II. Precisa-se de voluntários para a campanha. III. Tratam-se de assuntos urgentes na reunião. Assinale a alternativa correta.",
+  "s": "port",
+  "t": "Concordância com 'se'"
+ },
+ {
+  "a": 4,
+  "e": "'Implicar' no sentido de acarretar é transitivo direto: implicou a redução, sem preposição. 'Aspirar' no sentido de desejar é transitivo indireto: aspira ao cargo. Só 'aspirar' = sugar/inalar é direto, e essa troca de sentidos é a armadilha.",
+  "o": [
+   "A medida implicou em redução de custos, e ele aspira o cargo de chefia.",
+   "A medida implicou na redução de custos, e ele aspira ao cargo de chefia.",
+   "A medida implicou a redução de custos, e ele aspira o cargo de chefia.",
+   "A medida implicou em redução de custos, e ele aspira ao cargo de chefia.",
+   "A medida implicou a redução de custos, e ele aspira ao cargo de chefia."
+  ],
+  "q": "Assinale a alternativa correta quanto à regência verbal, segundo a norma-padrão.",
+  "s": "port",
+  "t": "Regência verbal: implicar e aspirar"
+ },
+ {
+  "a": 0,
+  "e": "'À vista' é locução adverbial feminina e leva crase; 'a pé' e 'daqui a pouco' não levam, pois não há artigo feminino definido antes de 'pé' (masculino) nem de 'pouco'. Marcar crase em toda locução é o erro.",
+  "o": [
+   "Pagou à vista, voltou a pé para casa e chegará daqui a pouco.",
+   "Pagou a vista, voltou à pé para casa e chegará daqui à pouco pela manhã.",
+   "Pagou à vista, voltou à pé para casa e chegará daqui a pouco.",
+   "Pagou a vista, voltou a pé para casa e chegará daqui à pouco.",
+   "Pagou à vista, voltou a pé para casa e chegará daqui à pouco."
+  ],
+  "q": "Assinale a alternativa correta quanto ao emprego do acento grave.",
+  "s": "port",
+  "t": "Crase: locuções"
+ },
+ {
+  "a": 1,
+  "e": "'Cujo' indica posse e nunca é seguido de artigo: cujo caderno. 'Aonde' exige ideia de movimento; para lugar fixo usa-se 'onde'. 'Onde' não retoma tempo ('dia'), e 'morar' pede preposição: cidade em que ele mora.",
+  "o": [
+   "O aluno cujo o caderno foi encontrado deve procurar a secretaria hoje.",
+   "O aluno cujo caderno foi encontrado deve procurar a secretaria hoje.",
+   "A sala aonde ele estuda fica no segundo andar do prédio da escola.",
+   "O dia onde ele prestará o exame ainda não foi divulgado pela banca.",
+   "A cidade que ele mora é pequena, mas recebe muitos visitantes sempre."
+  ],
+  "q": "Assinale a alternativa correta quanto ao emprego dos pronomes relativos.",
+  "s": "port",
+  "t": "Pronomes relativos"
+ },
+ {
+  "a": 2,
+  "e": "Em I, 'que' retoma 'livro' e pode ser trocado por 'o qual': pronome relativo. Em II, introduz oração que completa 'afirmou': conjunção integrante. Em III, correlaciona-se com 'tão' e indica consequência, não causa.",
+  "o": [
+   "Conjunção integrante, pronome relativo e conjunção consecutiva, nessa ordem, nos trechos citados.",
+   "Pronome relativo, conjunção consecutiva e conjunção integrante, nessa ordem.",
+   "Pronome relativo, conjunção integrante e conjunção consecutiva, nessa ordem.",
+   "Conjunção consecutiva, pronome relativo e conjunção integrante, nessa ordem.",
+   "Pronome relativo, conjunção integrante e conjunção causal, nessa ordem."
+  ],
+  "q": "Considere: I. O livro que li ontem é excelente. II. Ele afirmou que chegaria cedo. III. Estava tão cansado que dormiu no ônibus. Assinale a alternativa correta sobre a função do 'que' em cada caso.",
+  "s": "port",
+  "t": "Funções do 'que'"
+ },
+ {
+  "a": 3,
+  "e": "'Soldados' é vocativo e vem separado por vírgula; 'nosso instrutor' é aposto explicativo e fica entre vírgulas. Omitir uma das vírgulas do aposto ou do vocativo é o erro das demais.",
+  "o": [
+   "Soldados atenção: o comandante nosso instrutor, falará agora com todos.",
+   "Soldados, atenção: o comandante, nosso instrutor falará agora com todos.",
+   "Soldados atenção, o comandante, nosso instrutor, falará agora com todos.",
+   "Soldados, atenção: o comandante, nosso instrutor, falará agora com todos.",
+   "Soldados, atenção o comandante nosso instrutor, falará agora com todos."
+  ],
+  "q": "Assinale a alternativa correta quanto à pontuação.",
+  "s": "port",
+  "t": "Pontuação: vocativo e aposto"
+ },
+ {
+  "a": 4,
+  "e": "A palavra negativa 'não' atrai o pronome e impõe próclise, mesmo com verbo no futuro: não lhe direi. A mesóclise ('dir-lhe-ei') só caberia sem atrator; com 'não' antes, ela é incorreta.",
+  "o": [
+   "Não dir-lhe-ei nada sobre o caso enquanto durar a apuração interna.",
+   "Não lhe direi nada sobre o caso enquanto durar a apuração interna ontem.",
+   "Direi-lhe não nada sobre o caso enquanto durar a apuração interna.",
+   "Não direi-lhe nada sobre o caso enquanto durar a apuração interna.",
+   "Não lhe direi nada sobre o caso enquanto durar a apuração interna."
+  ],
+  "q": "Assinale a alternativa correta quanto à colocação do pronome oblíquo, segundo a norma-padrão.",
+  "s": "port",
+  "t": "Colocação pronominal"
+ },
+ {
+  "a": 0,
+  "e": "O imperativo afirmativo de 'ser' para você é 'seja' (nunca 'seje'); o negativo usa o subjuntivo: não chegue. 'Chegas' e 'traze' são formas de 'tu' e quebram a uniformidade do tratamento.",
+  "o": [
+   "Seja pontual, não chegue atrasado e traga o documento de identidade.",
+   "Seje pontual, não chegue atrasado e traga o documento de identidade sempre.",
+   "Seja pontual, não chegas atrasado e traga o documento de identidade.",
+   "Seja pontual, não chegue atrasado e traze o documento de identidade.",
+   "Seje pontual, não chegas atrasado e traze o documento de identidade."
+  ],
+  "q": "Assinale a alternativa correta quanto ao emprego do imperativo dirigido a 'você'.",
+  "s": "port",
+  "t": "Verbos: imperativo"
+ },
+ {
+  "a": 1,
+  "e": "'Precisar de' é transitivo indireto, logo não forma passiva sintética: o 'se' indetermina o sujeito e o verbo fica no singular. Confundir com 'vendem-se casas', em que há sujeito paciente, é a armadilha.",
+  "o": [
+   "É partícula apassivadora, e 'voluntários' é o sujeito paciente da oração.",
+   "É índice de indeterminação do sujeito, com o verbo na terceira pessoa.",
+   "É pronome reflexivo, pois quem precisa volta a ação para si mesmo.",
+   "É pronome de realce, dispensável sem prejuízo para o sentido da frase.",
+   "É parte integrante do verbo, que só existe na forma pronominal citada."
+  ],
+  "q": "Em 'Precisa-se de voluntários para a campanha de doação', assinale a alternativa correta sobre a partícula 'se'.",
+  "s": "port",
+  "t": "Partícula 'se'"
+ },
+ {
+  "a": 2,
+  "e": "'Nem todos' nega a totalidade: pelo menos alguns não foram aprovados. Não significa 'nenhum' nem informa se a maioria passou; acrescentar quantidade que a frase não traz é o erro.",
+  "o": [
+   "Nenhum dos candidatos foi aprovado no exame realizado pela banca.",
+   "Todos os candidatos foram reprovados no exame realizado pela banca.",
+   "Alguns candidatos não foram aprovados no exame realizado pela banca.",
+   "A maioria dos candidatos foi aprovada no exame realizado pela banca.",
+   "Quase todos os candidatos foram aprovados no exame realizado pela banca."
+  ],
+  "q": "Assinale a alternativa que reescreve corretamente, sem alterar o sentido, a frase 'Nem todos os candidatos foram aprovados no exame'.",
+  "s": "port",
+  "t": "Reescrita e quantificadores"
+ },
+ {
+  "a": 3,
+  "e": "'Porquanto' é conjunção causal/explicativa, equivalente a 'porque'. 'Portanto' indica conclusão e 'contudo/todavia/entretanto' indicam oposição; trocar causa por conclusão inverte a lógica da frase.",
+  "o": [
+   "portanto, pois se",
+   "contudo, pois se",
+   "todavia, pois se",
+   "porquanto se",
+   "entretanto, pois se"
+  ],
+  "q": "Complete: 'Ele foi promovido _____, dedicou-se ao trabalho durante anos, sem faltar um único dia.' Assinale a alternativa correta com o conector que expressa causa.",
+  "s": "port",
+  "t": "Coesão: conectores"
+ },
+ {
+  "a": 4,
+  "e": "I junta ideias contraditórias (silêncio que ensurdece): paradoxo. II mistura sentidos (paladar e audição): sinestesia. III opõe termos contrários sem contradição lógica: antítese. Confundir antítese com paradoxo é o erro central.",
+  "o": [
+   "Antítese, metáfora e paradoxo, respectivamente, nos trechos citados, nos trechos citados.",
+   "Sinestesia, paradoxo e antítese, respectivamente, nos trechos citados.",
+   "Paradoxo, antítese e sinestesia, respectivamente, nos trechos citados.",
+   "Metáfora, sinestesia e paradoxo, respectivamente, nos trechos citados.",
+   "Paradoxo, sinestesia e antítese, respectivamente, nos trechos citados."
+  ],
+  "q": "Considere: I. Um silêncio ensurdecedor tomou a sala. II. Ouvia-se uma doce melodia ao longe. III. Entre a vida e a morte, ele escolheu lutar. Assinale a alternativa correta com as figuras predominantes, na ordem.",
+  "s": "port",
+  "t": "Figuras de linguagem"
+ },
+ {
+  "a": 0,
+  "e": "'Mal' é advérbio (contrário de bem); 'mas' é conjunção adversativa; tempo futuro pede 'a' (daqui a uma hora) e tempo decorrido pede 'há' (há dias). Inverter 'há' e 'a' é a armadilha mais frequente.",
+  "o": [
+   "Ele está mal, mas virá daqui a uma hora; há dias que não o vejo.",
+   "Ele está mau, mais virá daqui há uma hora; a dias que não o vejo.",
+   "Ele está mal, mais virá daqui a uma hora; há dias que não o vejo.",
+   "Ele está mau, mas virá daqui há uma hora; a dias que não o vejo.",
+   "Ele está mal, mas virá daqui há uma hora; a dias que não o vejo."
+  ],
+  "q": "Assinale a alternativa correta quanto à grafia.",
+  "s": "port",
+  "t": "Ortografia: mal/mau, mas/mais, há/a"
+ },
+ {
+  "a": 1,
+  "e": "O 'i' tônico em hiato, sozinho na sílaba, leva acento: saúde, juízes, saída. Em 'rainha' e 'bainha' o 'i' é seguido de 'nh' e não se acentua. Acentuar tudo ou nada são os dois extremos do erro.",
+  "o": [
+   "saúde, juizes, saída, rainha e bainha, todas grafadas dessa forma aqui.",
+   "saúde, juízes, saída, rainha e bainha, todas grafadas dessa forma.",
+   "saude, juízes, saida, raínha e baínha, todas grafadas dessa forma.",
+   "saúde, juizes, saída, raínha e bainha, todas grafadas dessa forma.",
+   "saude, juizes, saida, rainha e bainha, todas grafadas dessa forma."
+  ],
+  "q": "Assinale a alternativa em que todas as palavras estão acentuadas corretamente.",
+  "s": "port",
+  "t": "Acentuação: hiatos"
+ },
+ {
+  "a": 2,
+  "e": "'Infeliz' acrescenta prefixo a 'feliz'; 'guarda-chuva' une dois radicais (composição); 'rapidamente' acrescenta sufixo a 'rápida'. Trocar prefixo por sufixo é o deslize que as demais exploram.",
+  "o": [
+   "Composição, prefixação e sufixação, respectivamente, nas três palavras.",
+   "Prefixação, sufixação e composição, respectivamente, nas três palavras.",
+   "Prefixação, composição e sufixação, respectivamente, nas três palavras.",
+   "Sufixação, composição e prefixação, respectivamente, nas três palavras.",
+   "Derivação regressiva, prefixação e composição, nas três palavras citadas."
+  ],
+  "q": "Considere as palavras: infeliz, guarda-chuva e rapidamente. Assinale a alternativa correta sobre seus processos de formação, na ordem.",
+  "s": "port",
+  "t": "Formação de palavras"
+ },
+ {
+  "a": 3,
+  "e": "Em I, 'alto' modifica o verbo 'fala' e é invariável: advérbio. Em II, caracteriza 'prédio': adjetivo. Em III, precedido de artigo e com função de núcleo nominal: substantivo. A classe depende da função, não da palavra isolada.",
+  "o": [
+   "Adjetivo, advérbio e substantivo, respectivamente, nos três trechos, nos trechos citados.",
+   "Advérbio, substantivo e adjetivo, respectivamente, nos três trechos.",
+   "Substantivo, adjetivo e advérbio, respectivamente, nos três trechos.",
+   "Advérbio, adjetivo e substantivo, respectivamente, nos três trechos.",
+   "Adjetivo, adjetivo e advérbio, respectivamente, nos três trechos."
+  ],
+  "q": "Considere: I. Ele fala alto durante as reuniões. II. O prédio alto fica na esquina. III. Do alto da torre, via-se a cidade. Assinale a alternativa correta sobre a classe de 'alto' em cada caso.",
+  "s": "port",
+  "t": "Classes gramaticais"
+ },
+ {
+  "a": 4,
+  "e": "O texto é um conselho preventivo: ler o edital para não ser surpreendido. Não divulga datas, não narra caso concreto nem critica a banca; essas leituras extrapolam o que está escrito.",
+  "o": [
+   "Divulgar as datas e as matérias de um concurso específico da área policial.",
+   "Criticar a banca por exigir requisitos considerados simples dos candidatos.",
+   "Relatar a experiência de um candidato que foi eliminado do concurso.",
+   "Descrever as etapas de inscrição em concursos públicos de modo detalhado.",
+   "Alertar o candidato para a importância de ler o edital antes da inscrição."
+  ],
+  "q": "Texto: 'Antes de se inscrever, leia o edital inteiro: é nele que estão os requisitos, as matérias e as datas. Quem pula essa leitura costuma descobrir tarde demais que não atendia a uma exigência simples.' Assinale a alternativa correta sobre a finalidade principal do texto.",
+  "s": "port",
+  "t": "Interpretação de texto: finalidade"
+ },
+ {
+  "a": 4,
+  "e": "Negar 'todo A é B' é afirmar que existe pelo menos um A que não é B. 'Nenhum' e 'todo... não' negam demais; trocar 'aprovado' por 'não aprovado' muda o conjunto de referência.",
+  "o": [
+   "Nenhum policial aprovado no exame foi nomeado para o cargo.",
+   "Todo policial aprovado no exame não foi nomeado para o cargo.",
+   "Algum policial não aprovado no exame foi nomeado para o cargo.",
+   "Nenhum policial não aprovado no exame foi nomeado para o cargo.",
+   "Algum policial aprovado no exame não foi nomeado para o cargo."
+  ],
+  "q": "Assinale a alternativa correta com a negação lógica da proposição 'Todo policial aprovado no exame foi nomeado'.",
+  "s": "mat",
+  "t": "Lógica: negação de proposição universal"
+ },
+ {
+  "a": 0,
+  "e": "Vale a contrapositiva: se a pista não molhou, não choveu. A armadilha é tratar a condicional como equivalência ou concluir a partir da negação do antecedente, o que não é válido.",
+  "o": [
+   "Não choveu durante a noite, necessariamente, segundo a afirmação dada.",
+   "Choveu durante a noite, necessariamente, segundo a afirmação dada.",
+   "Pode ter chovido ou não, pois nada se conclui da afirmação dada.",
+   "A pista amanheceu molhada, apesar do que foi informado no enunciado.",
+   "Choveu pouco durante a noite, por isso a pista secou até amanhecer."
+  ],
+  "q": "Considere verdadeira a afirmação: 'Se chove durante a noite, então a pista amanhece molhada.' Sabendo que a pista não amanheceu molhada, assinale a alternativa correta.",
+  "s": "mat",
+  "t": "Lógica: condicional e contrapositiva"
+ },
+ {
+  "a": 1,
+  "e": "As diferenças são 4, 6, 8, 10 e a próxima é 12: 30+12=42. São os produtos n(n+1): 1·2, 2·3, 3·4, 4·5, 5·6, 6·7=42. Supor acréscimo constante é o erro.",
+  "o": [
+   "36, pois os acréscimos passam a se repetir a partir desse ponto.",
+   "42, pois os acréscimos aumentam de dois em dois a cada passo dado.",
+   "40, pois a sequência cresce de dez em dez a partir do quarto termo.",
+   "44, pois cada termo é o anterior somado ao dobro de sua posição.",
+   "38, pois os acréscimos diminuem depois de atingir o valor máximo."
+  ],
+  "q": "Na sequência 2, 6, 12, 20, 30, ..., mantido o padrão de formação, assinale a alternativa correta com o próximo termo.",
+  "s": "mat",
+  "t": "Sequências numéricas"
+ },
+ {
+  "a": 2,
+  "e": "Quem estuda ao menos uma: 60+50−30=80. Logo, nenhuma: 100−80=20. Somar 60+50 sem descontar a interseção conta duas vezes quem estuda ambas.",
+  "o": [
+   "10 alunos, pois 60 mais 50 menos 100 resulta nesse valor final no total.",
+   "30 alunos, pois esse é o número dos que estudam as duas matérias.",
+   "20 alunos, pois 80 estudam ao menos uma das duas matérias citadas.",
+   "40 alunos, pois 60 alunos estudam apenas uma das matérias citadas.",
+   "0 aluno, pois todos estudam Matemática ou Português na turma toda."
+  ],
+  "q": "Numa turma de 100 alunos, 60 estudam Matemática, 50 estudam Português e 30 estudam as duas matérias. Assinale a alternativa correta com o número de alunos que não estudam nenhuma das duas.",
+  "s": "mat",
+  "t": "Conjuntos: diagrama de Venn"
+ },
+ {
+  "a": 3,
+  "e": "Após a redução, restam 80% do original. Para voltar a 100%, é preciso multiplicar por 1/0,80=1,25, ou seja, aumento de 25% sobre a base reduzida. Aplicar 20% de volta daria só 96% do original.",
+  "o": [
+   "20%, pois basta aplicar o mesmo percentual da redução sofrida antes.",
+   "16%, pois o reajuste compensa apenas parte da redução aplicada.",
+   "22%, pois o percentual fica entre a redução e o valor de retorno.",
+   "25%, pois o aumento incide sobre a base menor do salário reduzido.",
+   "40%, pois somam-se os percentuais de redução e de recuperação."
+  ],
+  "q": "Um salário sofreu redução de 20% e, meses depois, foi reajustado de modo a voltar exatamente ao valor original. Assinale a alternativa correta com o percentual desse reajuste, calculado sobre o salário reduzido.",
+  "s": "mat",
+  "t": "Porcentagem: retorno ao valor original"
+ },
+ {
+  "a": 4,
+  "e": "Vazões: 1/6 + 1/3 = 1/2 do tanque por hora, logo 2 horas. Tirar a média dos tempos (4,5 h) é o erro clássico: somam-se vazões, não tempos.",
+  "o": [
+   "4 horas e 30 minutos, pela média dos tempos das duas torneiras.",
+   "3 horas, pois prevalece o tempo da torneira de maior vazão sozinha.",
+   "1 hora e 30 minutos, somando-se as vazões das duas torneiras.",
+   "2 horas e 30 minutos, descontando-se a diferença entre os tempos.",
+   "2 horas, pois juntas enchem metade do tanque a cada hora de uso."
+  ],
+  "q": "Uma torneira enche um tanque vazio em 6 horas e outra, sozinha, enche o mesmo tanque em 3 horas. Abertas juntas, com vazões constantes, assinale a alternativa correta com o tempo para encher o tanque.",
+  "s": "mat",
+  "t": "Vazão: torneiras"
+ },
+ {
+  "a": 0,
+  "e": "Pares com soma 8: (2,6), (3,5), (4,4), (5,3) e (6,2): 5 casos em 36 possíveis. Contar (4,4) duas vezes ou esquecer a ordem dos dados altera o resultado.",
+  "o": [
+   "5/36, pois cinco pares ordenados produzem soma igual a oito.",
+   "1/6, pois há seis somas possíveis entre dois e doze nos dados.",
+   "7/36, pois sete pares ordenados produzem soma igual a oito.",
+   "1/9, pois quatro pares ordenados produzem soma igual a oito.",
+   "8/36, pois a soma pedida corresponde a oito casos favoráveis."
+  ],
+  "q": "Dois dados honestos de seis faces são lançados simultaneamente. Assinale a alternativa correta com a probabilidade de a soma dos resultados ser igual a 8.",
+  "s": "mat",
+  "t": "Probabilidade: dados"
+ },
+ {
+  "a": 1,
+  "e": "Primeiro algarismo: 9 opções (1 a 9). Restam 9, 8 e 7 opções para as demais casas: 9·9·8·7=4.536. Usar 10 opções na primeira casa ou permitir repetição infla a contagem.",
+  "o": [
+   "5.040 senhas, contando também as iniciadas pelo algarismo zero.",
+   "4.536 senhas, com 9 opções para o primeiro algarismo da senha.",
+   "6.561 senhas, admitindo repetição de algarismos em todas as casas.",
+   "3.024 senhas, com 9 opções para o primeiro algarismo da senha.",
+   "9.000 senhas, pois basta excluir as iniciadas pelo algarismo zero."
+  ],
+  "q": "Uma senha é formada por 4 algarismos distintos, sendo o primeiro diferente de zero. Assinale a alternativa correta com o número de senhas possíveis.",
+  "s": "mat",
+  "t": "Análise combinatória: senhas"
+ },
+ {
+  "a": 2,
+  "e": "Se o filho tem x, o pai tem 3x. Em 10 anos: 3x+10=2(x+10), donde x=10 e o pai tem 30. Esquecer de somar 10 anos também à idade do pai é o erro mais comum.",
+  "o": [
+   "24 anos, pois o filho tem 8 anos e o pai, o triplo dessa idade hoje.",
+   "36 anos, pois o filho tem 12 anos e o pai, o triplo dessa idade.",
+   "30 anos, pois o filho tem 10 anos e o pai, o triplo dessa idade.",
+   "27 anos, pois o filho tem 9 anos e o pai, o triplo dessa idade.",
+   "33 anos, pois o filho tem 11 anos e o pai, o triplo dessa idade."
+  ],
+  "q": "Hoje, a idade de um pai é o triplo da idade do filho. Daqui a 10 anos, a idade do pai será o dobro da idade do filho. Assinale a alternativa correta com a idade atual do pai.",
+  "s": "mat",
+  "t": "Equação do 1º grau: idades"
+ },
+ {
+  "a": 3,
+  "e": "Álcool inicial: 6 L. Com x litros a 50%: (6+0,5x)/(30+x)=0,30, donde 6+0,5x=9+0,3x e x=15. Tirar média simples das concentrações ignora os volumes diferentes.",
+  "o": [
+   "10 litros, pois a concentração final é a média das concentrações.",
+   "20 litros, pois o volume final passa a ser de cinquenta litros.",
+   "12 litros, pois a concentração final fica mais perto da inicial.",
+   "15 litros, pois o balanço de álcool fecha com esse volume final.",
+   "18 litros, pois o volume final passa a ser de quarenta e oito litros."
+  ],
+  "q": "Um recipiente contém 30 litros de uma solução com 20% de álcool. Acrescentando-se uma solução com 50% de álcool, obtém-se uma mistura com 30% de álcool. Assinale a alternativa correta com o volume acrescentado.",
+  "s": "mat",
+  "t": "Misturas e concentração"
+ },
+ {
+  "a": 4,
+  "e": "Para distância d em cada sentido, o tempo total é d/60+d/40=5d/120; a média é 2d dividido por esse tempo: 48 km/h. A média aritmética (50) só valeria para tempos iguais, não distâncias iguais.",
+  "o": [
+   "50 km/h, pela média aritmética das velocidades de ida e de volta.",
+   "52 km/h, pois o trecho mais rápido compensa o trecho mais lento.",
+   "45 km/h, pois a média fica abaixo das duas velocidades registradas.",
+   "55 km/h, pois a distância total percorrida dobra no retorno feito.",
+   "48 km/h, pois o tempo gasto na volta é maior que o tempo da ida."
+  ],
+  "q": "Um veículo percorre um trajeto de ida a 60 km/h e retorna pelo mesmo caminho a 40 km/h, sem paradas. Assinale a alternativa correta com a velocidade média de todo o percurso.",
+  "s": "mat",
+  "t": "Velocidade média"
+ },
+ {
+  "a": 0,
+  "e": "Inversamente proporcional a 2 e 3 equivale a diretamente proporcional a 1/2 e 1/3, ou seja, a 3 e 2. Assim: 300·3/5=180 e 300·2/5=120. Dividir na razão direta 2:3 inverte os valores.",
+  "o": [
+   "R$ 180,00 e R$ 120,00, pois a maior parte cabe ao menor número.",
+   "R$ 120,00 e R$ 180,00, pois a maior parte cabe ao maior número.",
+   "R$ 150,00 e R$ 150,00, pois a divisão deve ser feita em partes iguais.",
+   "R$ 100,00 e R$ 200,00, pois as partes guardam a razão de um para dois.",
+   "R$ 200,00 e R$ 100,00, pois as partes guardam a razão de dois para um."
+  ],
+  "q": "A quantia de R$ 300,00 será dividida entre duas pessoas em partes inversamente proporcionais a 2 e 3, respectivamente. Assinale a alternativa correta com os valores recebidos, nessa ordem.",
+  "s": "mat",
+  "t": "Divisão proporcional inversa"
+ },
+ {
+  "a": 1,
+  "e": "O maior comprimento comum é o mdc(24,36,60)=12 m. Pedaços: 24/12+36/12+60/12=2+3+5=10. Usar um divisor comum menor, como 6 ou 4, não atende ao 'maior possível'.",
+  "o": [
+   "6 m e 20 pedaços, somando-se os cortes das três cordas inteiras.",
+   "12 m e 10 pedaços, somando-se os cortes das três cordas inteiras.",
+   "12 m e 9 pedaços, somando-se os cortes das três cordas inteiras.",
+   "4 m e 30 pedaços, somando-se os cortes das três cordas inteiras.",
+   "8 m e 15 pedaços, somando-se os cortes das três cordas inteiras."
+  ],
+  "q": "Três cordas medem 24 m, 36 m e 60 m. Elas serão cortadas em pedaços de mesmo comprimento, o maior possível, sem sobras. Assinale a alternativa correta com o comprimento de cada pedaço e o total de pedaços.",
+  "s": "mat",
+  "t": "MDC aplicado"
+ },
+ {
+  "a": 2,
+  "e": "100 = 14·7 + 2, ou seja, 14 semanas completas mais 2 dias. Sexta-feira + 2 dias = domingo. Contar o dia de hoje como primeiro dia desloca a resposta em um dia.",
+  "o": [
+   "Sábado, pois cem dias equivalem a quatorze semanas e um dia a mais.",
+   "Segunda-feira, pois cem dias equivalem a quatorze semanas e três dias.",
+   "Domingo, pois cem dias equivalem a quatorze semanas e dois dias a mais.",
+   "Sexta-feira, pois cem dias completam um número inteiro de semanas.",
+   "Quinta-feira, pois cem dias equivalem a quatorze semanas menos um dia."
+  ],
+  "q": "Se hoje é sexta-feira, assinale a alternativa correta com o dia da semana daqui a exatamente 100 dias.",
+  "s": "mat",
+  "t": "Raciocínio lógico: calendário"
+ },
+ {
+  "a": 3,
+  "e": "Não sair 6 em nenhum lançamento: (5/6)·(5/6)=25/36. O complementar é 1−25/36=11/36. Somar 1/6+1/6 conta duas vezes o caso (6,6).",
+  "o": [
+   "1/3, pois somam-se as probabilidades de seis em cada lançamento.",
+   "1/36, pois é preciso sair seis nos dois lançamentos realizados.",
+   "25/36, pois esse é o valor obtido pelo cálculo do complementar.",
+   "11/36, pois esse é o complementar de não sair seis nenhuma vez.",
+   "5/18, pois há dez casos favoráveis entre os trinta e seis possíveis."
+  ],
+  "q": "Um dado honesto de seis faces é lançado duas vezes. Assinale a alternativa correta com a probabilidade de sair o número 6 pelo menos uma vez.",
+  "s": "mat",
+  "t": "Probabilidade: evento complementar"
+ },
+ {
+  "a": 4,
+  "e": "Pelo teorema de Pitágoras, o outro lado é √(13²−5²)=√144=12 cm. Área=5·12=60 cm² e perímetro=2·(5+12)=34 cm. Usar a diagonal como lado ou esquecer de dobrar a soma dos lados são os erros.",
+  "o": [
+   "Área de 65 cm² e perímetro de 36 cm, usando a diagonal como lado.",
+   "Área de 60 cm² e perímetro de 30 cm, pois o outro lado mede 10 cm.",
+   "Área de 78 cm² e perímetro de 38 cm, pois o outro lado mede 13 cm.",
+   "Área de 30 cm² e perímetro de 34 cm, pois o outro lado mede 12 cm.",
+   "Área de 60 cm² e perímetro de 34 cm, pois o outro lado mede 12 cm."
+  ],
+  "q": "Um retângulo tem diagonal de 13 cm e um dos lados medindo 5 cm. Assinale a alternativa correta com a área e o perímetro desse retângulo.",
+  "s": "mat",
+  "t": "Geometria plana: retângulo"
+ },
+ {
+  "a": 0,
+  "e": "A média é 4. Desvios: −2, 0 e 2; quadrados: 4, 0 e 4. Variância populacional=(4+0+4)/3=8/3. Somar sem dividir pelo número de valores, ou tirar média dos desvios (que dá zero), são as armadilhas.",
+  "o": [
+   "8/3, pois é a média dos quadrados dos desvios em relação à média.",
+   "2, pois é a média dos desvios em relação à média do conjunto.",
+   "4, pois é o quadrado do desvio de cada valor extremo do conjunto.",
+   "8, pois é a soma dos quadrados dos desvios em relação à média.",
+   "16/3, pois é a média dos quadrados dos valores do conjunto todo."
+  ],
+  "q": "Os valores de um conjunto são 2, 4 e 6. Assinale a alternativa correta com a variância populacional desse conjunto.",
+  "s": "mat",
+  "t": "Estatística: variância"
+ },
+ {
+  "a": 1,
+  "e": "Em sentidos opostos, as velocidades se somam: 60+90=150 km/h de aproximação. Tempo=300/150=2 h; o mais lento percorre 60·2=120 km. Supor encontro no meio do caminho ignora as velocidades diferentes.",
+  "o": [
+   "2 horas e 180 km, pois o mais lento percorre a maior parte do trajeto.",
+   "2 horas e 120 km, pois a velocidade de aproximação é de 150 km/h.",
+   "3 horas e 180 km, pois o encontro ocorre após três horas de viagem.",
+   "2 horas e 150 km, pois os veículos se encontram no meio do caminho.",
+   "1 hora e 60 km, pois a velocidade de aproximação é de 300 km/h."
+  ],
+  "q": "Dois veículos partem ao mesmo tempo de cidades distantes 300 km entre si, um em direção ao outro, a 60 km/h e 90 km/h, respectivamente. Assinale a alternativa correta com o tempo até o encontro e a distância percorrida pelo veículo mais lento.",
+  "s": "mat",
+  "t": "Movimento: encontro"
+ },
+ {
+  "a": 2,
+  "e": "Pagando 550 no ato, restam financiados 1000−550=450, quitados com 550 após um mês: juros de 100 sobre 450, ou seja, aproximadamente 22,2%. Calcular sobre 1.000 ou sobre 500 subestima a taxa.",
+  "o": [
+   "10% ao mês, pois o total parcelado supera o preço à vista nesse valor.",
+   "5% ao mês, pois cada parcela supera a metade do preço à vista nisso.",
+   "22,2% ao mês, pois financiam-se R$ 450,00 e pagam-se R$ 550,00 depois.",
+   "20% ao mês, pois o acréscimo de R$ 100,00 incide sobre quinhentos reais.",
+   "11% ao mês, pois o acréscimo total se divide pelas duas parcelas pagas."
+  ],
+  "q": "Um produto custa R$ 1.000,00 à vista ou pode ser pago em duas parcelas de R$ 550,00: uma no ato da compra e outra após 30 dias. Assinale a alternativa correta com a taxa de juros mensal embutida no parcelamento.",
+  "s": "mat",
+  "t": "Porcentagem: taxa implícita"
+ },
+ {
+  "a": 3,
+  "e": "Posições: A=1, C=3, F=6, J=10, O=15. Os saltos são 2, 3, 4, 5 e o próximo é 6: 15+6=21, letra U. Manter o salto em 5 daria T, ignorando o crescimento do padrão.",
+  "o": [
+   "T, pois os saltos entre as letras crescem de um em um a cada passo.",
+   "S, pois os saltos entre as letras se mantêm constantes a partir daí.",
+   "V, pois os saltos entre as letras dobram a cada passo da sequência.",
+   "U, pois os saltos entre as letras crescem de um em um a cada passo.",
+   "R, pois os saltos entre as letras diminuem de um em um a cada passo."
+  ],
+  "q": "Na sequência de letras A, C, F, J, O, ..., mantido o padrão de formação no alfabeto, assinale a alternativa correta com a próxima letra.",
+  "s": "mat",
+  "t": "Sequências lógicas: letras"
+ },
+ {
+  "a": 2,
+  "e": "A Coroa transferia custos e riscos aos donatários, que recebiam direitos senhoriais. Distância, falta de recursos e resistência indígena limitaram o sistema; São Vicente e Pernambuco foram as experiências mais bem-sucedidas. Salvador e o Governo-Geral são posteriores (1549).",
+  "o": [
+   "Os donatários eram funcionários assalariados da Coroa, sem direitos sobre terras, tributos ou nomeações na capitania recebida.",
+   "Todas as capitanias prosperaram igualmente, pois a Coroa financiou integralmente a defesa, o povoamento e os engenhos de açúcar.",
+   "Os donatários recebiam amplos poderes e direitos, mas arcavam com os custos da colonização; apenas São Vicente e Pernambuco prosperaram de forma mais consistente.",
+   "O sistema foi criado após a fundação de Salvador, em 1549, para substituir o Governo-Geral por administrações privadas hereditárias.",
+   "As capitanias eram províncias eletivas, governadas por assembleias de colonos livres e de lideranças indígenas aliadas aos portugueses, com representação formal junto às autoridades da metrópole."
+  ],
+  "q": "Sobre o sistema de capitanias hereditárias implantado a partir de 1534, assinale a alternativa correta.",
+  "s": "hist",
+  "t": "Capitanias hereditárias"
+ },
+ {
+  "a": 0,
+  "e": "O pau-brasil era monopólio régio, frequentemente arrendado, e sua extração dependia do trabalho indígena obtido por escambo. A plantation escravista e a mineração pertencem a fases posteriores da colonização.",
+  "o": [
+   "O escambo, pelo qual indígenas cortavam e transportavam a madeira em troca de ferramentas, tecidos e outros produtos europeus.",
+   "O trabalho assalariado de colonos portugueses contratados pelas feitorias para plantar florestas de pau-brasil no litoral, para exportação direta aos mercados consumidores europeus.",
+   "A plantation açucareira com mão de obra africana escravizada, já dominante em todo o litoral brasileiro desde 1500.",
+   "A mineração de ouro e diamantes no interior, financiada pela venda de pau-brasil extraído de plantações regulares.",
+   "O comércio livre entre colonos e estrangeiros, sem monopólio da Coroa nem controle das feitorias instaladas no litoral."
+  ],
+  "q": "Na exploração do pau-brasil nas primeiras décadas do século XVI, predominou:",
+  "s": "hist",
+  "t": "Pau-brasil e escambo"
+ },
+ {
+  "a": 4,
+  "e": "O apresamento de indígenas e, depois, a procura de ouro e pedras preciosas moveram as bandeiras. Longe de respeitar Tordesilhas, elas contribuíram para expandir de fato a ocupação portuguesa além da linha de 1494.",
+  "o": [
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "III, apenas.",
+   "I, II e III.",
+   "I e II, apenas."
+  ],
+  "q": "Considere as afirmações sobre o bandeirismo paulista dos séculos XVII e XVIII: I. Inicialmente, muitas expedições buscaram capturar indígenas para escravização. II. A busca por metais preciosos estimulou a penetração no interior. III. As bandeiras respeitaram rigorosamente os limites do Tratado de Tordesilhas. Está correto o que se afirma em:",
+  "s": "hist",
+  "t": "Bandeirismo e expansão territorial"
+ },
+ {
+  "a": 1,
+  "e": "Colonizadores maranhenses revoltaram-se contra o monopólio comercial e queriam acesso à mão de obra indígena, protegida pelos jesuítas. As alternativas descrevem, respectivamente, movimentos posteriores, Malês, conflitos mineiros e Mascates.",
+  "o": [
+   "A defesa da independência do Brasil e da república pelos senhores de engenho maranhenses contra o domínio português, com apoio unânime de jesuítas, colonos e autoridades locais.",
+   "A insatisfação de colonos com o monopólio da Companhia de Comércio do Maranhão e com a proteção jesuítica aos indígenas.",
+   "A luta de africanos muçulmanos escravizados pela abolição imediata e pela liberdade de culto no Maranhão colonial.",
+   "A reação de mineradores paulistas contra a cobrança do quinto sobre o ouro descoberto nas Minas Gerais.",
+   "O protesto de comerciantes do Recife contra a subordinação política e administrativa da vila à cidade de Olinda."
+  ],
+  "q": "A Revolta de Beckman, ocorrida no Maranhão em 1684, expressou principalmente:",
+  "s": "hist",
+  "t": "Revolta de Beckman"
+ },
+ {
+  "a": 3,
+  "e": "Os 'mascates' eram comerciantes portugueses do Recife, cuja autonomia municipal ameaçava o poder dos senhores de Olinda. Não confundir com Emboabas (Minas) nem com Beckman (Maranhão).",
+  "o": [
+   "Escravizados fugidos e senhores de engenho, em disputa pelo controle de quilombos formados no interior pernambucano.",
+   "Paulistas e forasteiros, em disputa pelas jazidas de ouro recém-descobertas na região das Minas Gerais.",
+   "Jesuítas e colonos maranhenses, em disputa pelo monopólio comercial e pela escravização de povos indígenas.",
+   "Senhores de engenho de Olinda e comerciantes portugueses do Recife, após a elevação deste à condição de vila autônoma.",
+   "Fazendeiros de café e imigrantes europeus, em disputa por salários e condições de trabalho nas fazendas paulistas."
+  ],
+  "q": "A Guerra dos Mascates (1710-1711), em Pernambuco, opôs sobretudo:",
+  "s": "hist",
+  "t": "Guerra dos Mascates"
+ },
+ {
+  "a": 1,
+  "e": "'Emboabas' era o nome dado pelos paulistas aos forasteiros — portugueses e colonos de outras capitanias — que afluíram às Minas. O episódio do Capão da Traição (1709) marcou a derrota paulista.",
+  "o": [
+   "Uma revolta de escravizados africanos contra a proibição do tráfico transatlântico decretada pela Inglaterra.",
+   "Um conflito entre paulistas descobridores das minas e forasteiros que disputavam o controle da região aurífera.",
+   "Uma guerra entre Portugal e Holanda pelo domínio dos engenhos de açúcar e do porto de Salvador.",
+   "Uma insurreição republicana de artesãos baianos inspirada pela Revolução Francesa e pela igualdade racial.",
+   "Uma disputa entre Olinda e Recife provocada pela autonomia municipal concedida aos comerciantes portugueses."
+  ],
+  "q": "A Guerra dos Emboabas (1707-1709) deve ser compreendida como:",
+  "s": "hist",
+  "t": "Guerra dos Emboabas"
+ },
+ {
+  "a": 4,
+  "e": "Palmares, na Serra da Barriga (atual Alagoas), resistiu por décadas. O acordo de Ganga Zumba dividiu os palmarinos; Zumbi manteve a resistência até a destruição do mocambo principal por Domingos Jorge Velho.",
+  "o": [
+   "Foi destruído em 1549, logo após a fundação de Salvador, por tropas comandadas diretamente por Tomé de Sousa.",
+   "Assinou tratado de paz em 1678 e, a partir dele, todos os seus habitantes aceitaram retornar voluntariamente aos engenhos, encerrando definitivamente a resistência armada dos palmarinos.",
+   "Localizava-se no Recôncavo Baiano e era formado exclusivamente por africanos muçulmanos recém-chegados ao Brasil.",
+   "Foi reconhecido pela Coroa portuguesa como república independente, com representação própria nas cortes de Lisboa.",
+   "Ganga Zumba aceitou um acordo com os portugueses em 1678, rejeitado por Zumbi; o quilombo foi destruído em 1694 e Zumbi morreu em 1695."
+  ],
+  "q": "Sobre o Quilombo dos Palmares, assinale a alternativa correta.",
+  "s": "hist",
+  "t": "Quilombo dos Palmares"
+ },
+ {
+  "a": 3,
+  "e": "Madri substituiu a lógica de Tordesilhas pela ocupação efetiva (uti possidetis). A troca Sacramento–Sete Povos gerou resistência guarani e novos conflitos; as fronteiras só seriam completadas muito depois.",
+  "o": [
+   "Restabeleceu integralmente a linha de Tordesilhas e devolveu à Espanha todas as terras ocupadas por bandeirantes.",
+   "Entregou a Colônia do Sacramento a Portugal e transferiu os Sete Povos das Missões ao domínio espanhol.",
+   "Aboliu as capitanias hereditárias e criou o Governo-Geral, centralizando a administração colonial 

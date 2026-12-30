@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- versao: simulado-aocp1 (2026-12-25) -->
+<!-- versao: simulado-fiel1 (2026-12-30) -->
 <!-- versao: somente-simulado1 (2026-12-22) -->
 <html lang="pt-BR">
   <head>
@@ -499,8 +499,9 @@
           <button data-view="treino">Treino por matéria</button>
         </nav>
           <nav class="abas" id="banco-seletor" aria-label="Banco de questões" style="margin-top:8px">
-            <button data-banco="maximo" class="ativa">Nível Máximo (FCC)</button>
+            <button data-banco="maximo">Nível Máximo (FCC)</button>
             <button data-banco="aocp">Estilo AOCP</button>
+            <button data-banco="fiel" class="ativa">Fiel à Prova</button>
           </nav>
           <p id="banco-aviso" style="margin:6px 0 0;font-size:.85rem;opacity:.85"></p>
       </div>
@@ -2302,4 +2303,149 @@
    "Mata atlântica e restinga/manguezal no litoral úmido; caatinga no sertão semiárido; cerrado no oeste; formações de altitude e campos rupestres na Chapada."
   ],
   "a": 4,
-  "e": "A Bahia é um mosaico: litoral úmido, sertão seco, oeste de cerrado a
+  "e": "A Bahia é um mosaico: litoral úmido, sertão seco, oeste de cerrado agrícola e serras com campos rupestres. A armadilha embaralha domínios morfoclimáticos vizinhos."
+ },
+ {
+  "s": "geo",
+  "t": "Manguezal e restinga",
+  "q": "Manguezais e restingas do litoral baiano são importantes porque:",
+  "o": [
+   "São áreas sem vida, adequadas para aterro ilimitado sem impacto ambiental, sem função ecológica relevante para peixes, crustáceos ou comunidades de pescadores artesanais.",
+   "Protegem a costa, servem de berçário para peixes e crustáceos e sustentam pesca artesanal, sendo ecossistemas sensíveis à ocupação e à poluição.",
+   "Funcionam como reservatórios de petróleo bruto na superfície, armazenando petróleo bruto acessível diretamente na superfície das áreas costeiras baianas.",
+   "Impedem totalmente a formação de praias e baías, impedindo a formação de estuários, praias e baías ao longo do litoral do estado.",
+   "Só existem em clima semiárido de altitude, restritos a serras semiáridas de altitude, longe da zona de marés do litoral."
+  ],
+  "a": 1,
+  "e": "Manguezal é ecossistema de transição terra-mar, vital para biodiversidade e comunidades pesqueiras. Tratá-lo como 'terra vazia' é erro conceitual e ambiental frequente."
+ },
+ {
+  "s": "geo",
+  "t": "Oeste baiano e agronegócio",
+  "q": "O oeste baiano, com Barreiras e Luís Eduardo Magalhães, tornou-se polo de soja, algodão e milho devido a:",
+  "o": [
+   "Solos de massapê do Recôncavo e engenhos coloniais de açúcar, com engenhos de açúcar e mão de obra escravizada nas terras férteis do litoral.",
+   "Clima equatorial superúmido e cultivo tradicional de cacau em cabruca, com cacau em cabruca sob mata atlântica e chuvas regulares durante todo o ano.",
+   "Mineração de diamantes do século XIX em Lençóis, com garimpos históricos e turismo de aventura nas serras do interior baiano.",
+   "Cerrado de relevo relativamente plano, mecanização, correção da acidez do solo, logística e capital do agronegócio, com pressões sobre água e vegetação nativa.",
+   "Pesca artesanal em manguezais da Baía de Todos-os-Santos, com pesca artesanal e mariscagem nas margens da Baía de Todos-os-Santos."
+  ],
+  "a": 3,
+  "e": "O MATOPIBA baiano combina tecnologia e cerrado; latossolos ácidos exigem calagem e adubação. Cacau é do sul baiano e massapê, do Recôncavo — trocas regionais típicas."
+ },
+ {
+  "s": "geo",
+  "t": "Irrigação no Vale do São Francisco",
+  "q": "Juazeiro (BA) e Petrolina (PE) destacam-se na fruticultura irrigada porque:",
+  "o": [
+   "Combinam água do São Francisco, alta insolação do semiárido, irrigação e logística para produzir frutas como manga e uva fora dos calendários de regiões mais frias.",
+   "Dependem exclusivamente de chuvas abundantes e regulares durante todo o ano, com chuvas abundantes e regulares que dispensam irrigação durante todo o ano agrícola.",
+   "Localizam-se no litoral úmido, em área de mata atlântica preservada, em área de mata atlântica costeira, com alta umidade e solos de massapê férteis.",
+   "Produzem apenas cacau em sistema de cabruca, sem irrigação, sob sombra de mata atlântica, sem uso de água do rio São Francisco para irrigação.",
+   "Estão na Chapada Diamantina, em clima frio de altitude, em clima frio de altitude, com nascentes de rios e garimpos históricos de diamantes."
+  ],
+  "a": 0,
+  "e": "O polo Juazeiro-Petrolina usa o rio para transformar insolação em vantagem produtiva. A armadilha nega justamente o fator decisivo: irrigação em área seca."
+ },
+ {
+  "s": "geo",
+  "t": "Cacau no sul da Bahia",
+  "q": "A crise do cacau no sul baiano, a partir do fim dos anos 1980, relacionou-se fortemente a:",
+  "o": [
+   "Descoberta de petróleo em Lobato, que substituiu todas as plantações de cacau, substituindo integralmente as plantações cacaueiras por poços e refinarias de petróleo.",
+   "Proibição constitucional do cultivo de cacau em 1988, proibindo legalmente o cultivo em Ilhéus, Itabuna e demais municípios do sul baiano.",
+   "Disseminação da vassoura-de-bruxa, queda de preços e endividamento de produtores, afetando Ilhéus, Itabuna e a economia regional.",
+   "Congelamento permanente das lavouras por massa polar atlântica, destruindo lavouras cacaueiras por geadas prolongadas vindas do sul do continente.",
+   "Transferência da capital baiana para Ilhéus, deslocando a sede do governo estadual para o principal porto exportador de cacau."
+  ],
+  "a": 2,
+  "e": "A vassoura-de-bruxa devastou cacaueiros e agravou crise social e econômica no sul. Petróleo é do Recôncavo e bem anterior; não explica a crise cacaueira."
+ },
+ {
+  "s": "geo",
+  "t": "Sisal e sertão",
+  "q": "O cultivo de sisal em áreas do sertão baiano, como a região sisaleira, ilustra:",
+  "o": [
+   "Agricultura de várzea superúmida dependente de mata atlântica, dependente de chuvas regulares e de solos aluviais férteis das margens de grandes rios.",
+   "Produção de uvas irrigadas para exportação no Vale do São Francisco, com manga e uva irrigadas destinadas a mercados externos e grandes centros consumidores.",
+   "Extração de diamantes em garimpos da Chapada, com extração mineral em serras e nascentes de rios do interior baiano setentrional.",
+   "Cultivo de soja mecanizada em larga escala no cerrado do oeste, com soja e algodão mecanizados em latossolos corrigidos por calagem e adubação química.",
+   "Adaptação de cultura resistente à seca a condições semiáridas, gerando fibra para cordas e empregos, mas com vulnerabilidade a preços e condições de trabalho."
+  ],
+  "a": 4,
+  "e": "O sisal tolera seca e se difundiu no sertão, com importância social e limites econômicos. Não confundir com fruticultura irrigada nem com agronegócio do cerrado."
+ },
+ {
+  "s": "geo",
+  "t": "Energia eólica e solar na Bahia",
+  "q": "A expansão de parques eólicos e solares no interior baiano explica-se por:",
+  "o": [
+   "Abundância de carvão mineral e usinas termelétricas a carvão em Salvador, com termelétricas a carvão concentradas no porto e na região metropolitana de Salvador.",
+   "Ventos constantes e alta radiação solar em áreas do sertão e de serras, somados a linhas de transmissão e políticas de energia renovável.",
+   "Clima equatorial nublado, ideal para energia solar sem variação, com nebulosidade permanente que estabiliza a geração solar ao longo de todo o ano.",
+   "Existência de usinas nucleares baianas que exigem painéis solares, exigindo painéis solares para resfriar reatores e abastecer municípios do litoral baiano.",
+   "Proximidade com a corrente de Humboldt, que gera ventos constantes na Bahia, gerando ventos constantes sobre o sertão a partir das águas frias do Pacífico sul."
+  ],
+  "a": 1,
+  "e": "Bahia é destaque nacional em eólica, com parques no interior, e tem forte potencial solar. A armadilha troca a matriz: carvão e nuclear não definem o perfil baiano."
+ },
+ {
+  "s": "geo",
+  "t": "Polo de Camaçari e RMS",
+  "q": "O Polo Industrial de Camaçari, na Região Metropolitana de Salvador, relaciona-se a:",
+  "o": [
+   "Garimpo de diamantes do século XIX e turismo de aventura, com garimpos históricos, serras elevadas e turismo de aventura no interior baiano.",
+   "Fruticultura irrigada de manga e uva no Vale do São Francisco, com manga e uva irrigadas por águas do São Francisco no semiárido nordestino.",
+   "Produção de sisal em pequenas propriedades sertanejas, com fibra destinada a cordas e empregos rurais em municípios do sertão baiano.",
+   "Indústria petroquímica e, posteriormente, automobilística e de outros ramos, aproveitando porto, infraestrutura e incentivos, com impactos urbanos e ambientais no entorno.",
+   "Extração de borracha em seringais amazônicos, com extração de látex em floresta equatorial e exportação pelo porto de Manaus."
+  ],
+  "a": 3,
+  "e": "Camaçari é núcleo industrial metropolitano ligado a Aratu e à petroquímica. As alternativas deslocam atividades reais baianas — Chapada, Juazeiro, sisal — para o lugar errado."
+ },
+ {
+  "s": "geo",
+  "t": "Urbanização de Salvador",
+  "q": "A urbanização de Salvador e sua região metropolitana apresenta, como traço estrutural:",
+  "o": [
+   "Crescimento com forte desigualdade socioespacial, ocupação de encostas e áreas de risco por população pobre, e expansão para municípios vizinhos como Lauro de Freitas, Simões Filho e Camaçari.",
+   "Planejamento urbano que eliminou favelas e garantiu moradia formal a toda a população, com moradia formal, saneamento universal e transporte público eficiente em todos os bairros.",
+   "Ausência de conurbação, pois Salvador permanece isolada sem municípios integrados, sem deslocamentos pendulares diários entre capital e municípios do entorno metropolitano.",
+   "Predomínio de população rural na capital, dedicada ao cacau, dedicada majoritariamente ao cultivo de cacau em cabruca e à pesca artesanal costeira.",
+   "Crescimento apenas vertical no centro histórico, sem expansão periférica, sem ocupação de encostas, áreas de risco ou municípios vizinhos da região metropolitana."
+  ],
+  "a": 0,
+  "e": "Metropolização baiana combina centralidade de Salvador, deslocamentos pendulares e segregação socioespacial. A armadilha descreve uma cidade idealizada, contrária à urbanização brasileira marcada por informalidade."
+ },
+ {
+  "s": "geo",
+  "t": "Hierarquia urbana",
+  "q": "Na rede urbana brasileira, Salvador exerce papel de:",
+  "o": [
+   "Capital federal e sede dos Três Poderes desde 1960, sede dos Três Poderes e centro político-administrativo nacional desde a inauguração de Brasília.",
+   "Pequena cidade local sem influência sobre municípios vizinhos, sem universidades, hospitais especializados ou comércio atacadista de alcance regional baiano.",
+   "Metrópole que concentra serviços especializados, universidades, hospitais, comércio e gestão para grande parte da Bahia, sem superar a centralidade nacional de São Paulo.",
+   "Principal polo financeiro nacional, acima de São Paulo e Rio de Janeiro, concentrando bancos, bolsas e sedes empresariais acima das demais metrópoles brasileiras.",
+   "Cidade exclusivamente turística, sem funções administrativas ou de serviços, sem funções administrativas, universitárias, hospitalares ou comerciais de alcance regional estadual."
+  ],
+  "a": 2,
+  "e": "Salvador comanda fluxos regionais, mas São Paulo concentra comando econômico nacional. Brasília é a capital federal — troca clássica entre capital estadual, regional e nacional."
+ },
+ {
+  "s": "geo",
+  "t": "Demografia: transição",
+  "q": "A transição demográfica brasileira caracteriza-se por:",
+  "o": [
+   "Aumento contínuo e acelerado da fecundidade até o presente, sem queda, com famílias cada vez maiores e rejuvenescimento contínuo da estrutura etária da população brasileira.",
+   "Mortalidade crescente e fecundidade zero em todo o país, com aumento simultâneo da mortalidade e desaparecimento dos nascimentos em todas as regiões brasileiras.",
+   "Ausência de idosos na estrutura etária brasileira atual, sem participação crescente de pessoas com sessenta anos ou mais na população total do país.",
+   "Crescimento populacional explicado apenas por imigração estrangeira recente, sem contribuição relevante do crescimento vegetativo histórico para a formação da população brasileira.",
+   "Queda inicial da mortalidade, seguida de queda da fecundidade, resultando em desaceleração do crescimento populacional e envelhecimento progressivo."
+  ],
+  "a": 4,
+  "e": "O Brasil já passou da fase de alto crescimento para fecundidade baixa e envelhecimento. A armadilha inverte a tendência e ignora o alargamento do topo da pirâmide etária."
+ },
+ {
+  "s": "geo",
+  "t": "Migrações nordestinas",
+  "q": "As migrações de nordestinos para o Sudeste, intensas em me

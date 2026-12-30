@@ -1,619 +1,4 @@
-na manutenção e desenvolvimento do ensino e nas ações e serviços públicos de saúde. IV. Prefeito perdeu apoio da Câmara Municipal e enfrenta grave crise política local. São hipóteses constitucionais de intervenção as indicadas em:",
-  "s": "const",
-  "t": "Intervenção estadual em Município"
- },
- {
-  "a": 1,
-  "e": "Art. 53, § 2º: desde a expedição do diploma, membros do Congresso não poderão ser presos, salvo em flagrante de crime inafiançável; nesse caso, os autos serão remetidos dentro de 24 horas à Casa respectiva, para que, pelo voto da maioria de seus membros, resolva sobre a prisão. O § 1º fixa o foro no STF desde a diplomação.",
-  "o": [
-   "A prisão é vedada em qualquer hipótese durante o mandato, devendo o parlamentar ser solto de imediato pela autoridade policial",
-   "Autos remetidos em 24 horas à Câmara, que decide sobre a prisão pelo voto da maioria de seus membros, assegurada a inviolabilidade por opiniões, palavras e votos no exercício do mandato",
-   "Os autos serão remetidos dentro de 48 horas ao STF, que decidirá sobre a prisão por maioria absoluta de seus ministros",
-   "A Casa decidirá sobre a prisão pelo voto de dois terços de seus membros, em votação secreta, no prazo de 15 dias",
-   "Desde a posse, e não da diplomação, o parlamentar será submetido a julgamento perante o STF, inclusive por fatos anteriores ao mandato sem relação com ele"
-  ],
-  "q": "Deputado Federal é preso em flagrante pela prática de crime inafiançável. Sobre as imunidades do art. 53 da CF, assinale a alternativa correta.",
-  "s": "const",
-  "t": "Imunidades parlamentares"
- },
- {
-  "a": 4,
-  "e": "Art. 55, III e VI e §§ 2º e 3º: perde o mandato quem deixar de comparecer à terça parte das sessões ordinárias sem licença ou doença, hipótese declarada pela Mesa; nos casos de condenação criminal transitada em julgado, a perda é decidida pela Casa por maioria absoluta, mediante provocação da Mesa ou de partido, assegurada ampla defesa, em votação aberta.",
-  "o": [
-   "ambos perdem o mandato automaticamente, sem qualquer deliberação ou declaração da Casa a que pertencem",
-   "a perda por faltas depende de decisão judicial, e a decorrente de condenação criminal, de votação secreta da Casa",
-   "nenhum perde o mandato, pois as hipóteses do art. 55 dependem de lei complementar ainda não editada pelo Congresso",
-   "a perda por condenação criminal é declarada pela Mesa, e a por faltas exige maioria de dois terços em votação aberta, ressalvada apenas a hipótese de norma específica em sentido contrário editada pelo ente competente",
-   "Faltas: perda declarada pela Mesa; condenação criminal transitada: decisão da Casa por maioria absoluta, em votação aberta"
-  ],
-  "q": "Deputado Federal falta, sem licença ou motivo de doença, a mais de um terço das sessões ordinárias da Casa. Outro parlamentar sofre condenação criminal em sentença transitada em julgado. Nos termos do art. 55 da CF:",
-  "s": "const",
-  "t": "Perda de mandato parlamentar"
- },
- {
-  "a": 0,
-  "e": "Art. 58, § 3º: CPIs terão poderes de investigação próprios das autoridades judiciais, além de outros previstos nos regimentos, e serão criadas pela Câmara e pelo Senado, em conjunto ou separadamente, mediante requerimento de um terço de seus membros, para apuração de fato determinado e por prazo certo, sendo suas conclusões encaminhadas ao MP. Segundo o STF, medidas sujeitas à reserva de jurisdição, como prisão preventiva e busca domiciliar, não podem ser decretadas pela CPI; a quebra de sigilo bancário, fiscal e de dados telefônicos é admitida.",
-  "o": [
-   "Pode quebrar sigilo bancário, mas não decretar prisão preventiva nem busca domiciliar, reservadas ao Judiciário, sem prejuízo da condução coercitiva e da quebra de sigilos fiscal e de dados telefônicos",
-   "a CPI pode decretar prisão preventiva e busca domiciliar, pois seus poderes são idênticos aos de qualquer autoridade judicial em todas as matérias",
-   "a CPI não pode quebrar sigilo bancário, fiscal ou de dados telefônicos, limitando-se a ouvir testemunhas que compareçam voluntariamente",
-   "a CPI pode ser criada por maioria simples dos presentes, para apuração de fatos indeterminados e sem prazo certo de funcionamento",
-   "as conclusões da CPI, se for o caso, serão encaminhadas ao Ministério Público, que fica vinculado a promover a ação penal correspondente"
-  ],
-  "q": "CPI instalada na Câmara dos Deputados pretende decretar a prisão preventiva de investigado e a busca e apreensão domiciliar em sua residência, além de quebrar seu sigilo bancário. Sobre os poderes das CPIs, é correto afirmar que:",
-  "s": "const",
-  "t": "Comissão parlamentar de inquérito"
- },
- {
-  "a": 2,
-  "e": "Art. 68, § 1º: não serão objeto de delegação os atos de competência exclusiva do Congresso, os privativos da Câmara ou do Senado, a matéria reservada à lei complementar, nem a legislação sobre organização do Judiciário e do MP, carreira e garantias de seus membros, nacionalidade, cidadania, direitos individuais, políticos e eleitorais e planos plurianuais, diretrizes orçamentárias e orçamentos. A delegação é feita por resolução que especifica conteúdo e termos (§ 2º).",
-  "o": [
-   "a delegação é admissível nas três matérias, desde que a resolução do Congresso especifique conteúdo e termos do exercício",
-   "a delegação é vedada apenas para direitos individuais, sendo admissível para organização do Judiciário e lei complementar",
-   "Nenhuma das três: a vedação alcança ainda atos de competência exclusiva do Congresso e privativos da Câmara e do Senado, nem planos plurianuais, diretrizes orçamentárias e orçamentos públicos",
-   "a delegação depende de aprovação por três quintos de cada Casa, em dois turnos, por se tratar de matéria de lei complementar",
-   "a lei delegada elaborada pelo Presidente dispensa resolução do Congresso, bastando a solicitação formal do chefe do Executivo"
-  ],
-  "q": "Presidente da República solicita delegação ao Congresso Nacional para legislar sobre organização do Poder Judiciário, direitos individuais e matéria reservada à lei complementar. Nos termos do art. 68 da CF:",
-  "s": "const",
-  "t": "Lei delegada"
- },
- {
-  "a": 4,
-  "e": "Art. 62, § 6º: se a MP não for apreciada em até 45 dias contados de sua publicação, entrará em regime de urgência, subsequentemente, em cada Casa, sobrestando as demais deliberações. O prazo de vigência é de 60 dias, prorrogável uma vez por igual período (§§ 3º e 7º), e é vedada a reedição, na mesma sessão legislativa, de MP rejeitada ou que tenha perdido eficácia (§ 10).",
-  "o": [
-   "A MP perde eficácia automaticamente no 45º dia, devendo o Congresso disciplinar as relações jurídicas dela decorrentes por decreto legislativo",
-   "A MP entra em regime de urgência apenas no Senado Federal, sem sobrestar as demais deliberações legislativas da Câmara",
-   "O prazo de vigência da MP é de 45 dias, prorrogável uma vez por igual período, contado da publicação no Diário Oficial",
-   "Rejeitada a MP, ela pode ser reeditada na mesma sessão legislativa se o Presidente demonstrar nova relevância e urgência",
-   "Entra em regime de urgência em cada Casa, sobrestando as demais deliberações legislativas até ultimar-se a votação, sem prejuízo do prazo de vigência de sessenta dias, prorrogável uma única vez"
-  ],
-  "q": "Medida provisória é publicada e não é apreciada pelo Congresso Nacional nos primeiros 45 dias. Sobre o regime do art. 62 da CF, assinale a alternativa correta.",
-  "s": "const",
-  "t": "Medida provisória - urgência e prazos"
- },
- {
-  "a": 1,
-  "e": "Art. 81: vagando Presidente e Vice, far-se-á eleição 90 dias depois de aberta a última vaga; se a vacância ocorrer nos últimos dois anos do período presidencial, a eleição para ambos os cargos será feita 30 dias depois da última vaga, pelo Congresso Nacional, na forma da lei. Em ambos os casos, os eleitos completam o período de seus antecessores (§ 2º).",
-  "o": [
-   "eleição pelo Congresso Nacional em 30 dias e eleição direta em 90 dias, sempre para mandato completo de quatro anos",
-   "Eleição direta em 90 dias; nos últimos dois anos, eleição pelo Congresso em 30 dias, completando os eleitos o período anterior",
-   "assunção definitiva do Presidente da Câmara dos Deputados e, depois, do Presidente do Senado Federal, até o fim do mandato",
-   "eleição direta em 60 dias e eleição indireta em 60 dias, com mandato de quatro anos contados da posse dos eleitos",
-   "eleição pelo Congresso em 90 dias nas duas hipóteses, pois a dupla vacância afasta a eleição direta em qualquer período"
-  ],
-  "q": "Vagando os cargos de Presidente e Vice-Presidente da República nos dois primeiros anos do mandato, e, em outra hipótese, nos dois últimos anos, a CF determina, respectivamente:",
-  "s": "const",
-  "t": "Vacância da Presidência da República"
- },
- {
-  "a": 0,
-  "e": "Art. 103-B: o CNJ compõe-se de 15 membros com mandato de dois anos, admitida uma recondução; é presidido pelo Presidente do STF, e o Ministro do STJ exerce a função de Ministro-Corregedor. Compete-lhe o controle administrativo e financeiro do Judiciário e dos deveres funcionais dos juízes, sem função jurisdicional.",
-  "o": [
-   "15 membros, mandato de dois anos com uma recondução, presidido pelo Presidente do STF, sem função jurisdicional, competindo-lhe o controle administrativo e financeiro do Poder Judiciário",
-   "compõe-se de 11 membros com mandato de quatro anos, vedada a recondução, e pode rever decisões jurisdicionais transitadas em julgado",
-   "compõe-se de 15 membros, todos magistrados de carreira, e exerce jurisdição disciplinar com poder de demitir juízes vitalícios por maioria simples",
-   "é presidido pelo Presidente do STJ, que exerce a função de Ministro-Corregedor, e seus membros têm mandato de três anos",
-   "compete-lhe julgar, em grau de recurso, as causas decididas pelos tribunais estaduais quando houver violação de princípio constitucional"
-  ],
-  "q": "Sobre a composição e as atribuições do Conselho Nacional de Justiça, nos termos do art. 103-B da CF, é correto afirmar que:",
-  "s": "const",
-  "t": "Conselho Nacional de Justiça"
- },
- {
-  "a": 3,
-  "e": "Art. 125, §§ 3º e 4º: lei estadual poderá criar, mediante proposta do Tribunal de Justiça, a Justiça Militar estadual, constituída em primeiro grau pelos Juízes de Direito e Conselhos de Justiça e, em segundo, pelo próprio TJ ou por Tribunal de Justiça Militar nos Estados em que o efetivo militar seja superior a vinte mil integrantes. Compete-lhe processar e julgar militares estaduais nos crimes militares definidos em lei e ações contra atos disciplinares, ressalvada a competência do júri quando a vítima for civil (art. 125, § 4º; art. 5º, XXXVIII, d).",
-  "o": [
-   "ambos os processos são julgados pela Justiça Militar estadual, pois o acusado é militar estadual em serviço nas duas hipóteses",
-   "ambos os processos são julgados pelo Tribunal do Júri, pois crime praticado por policial militar é sempre crime comum",
-   "o Tribunal de Justiça Militar só pode ser criado por lei federal, nos Estados em que o efetivo militar seja superior a vinte mil integrantes",
-   "O crime militar, à Justiça Militar estadual; o doloso contra a vida de civil, ao Tribunal do Júri",
-   "compete à Justiça Militar estadual julgar também os crimes militares praticados por civis contra instituições militares estaduais"
-  ],
-  "q": "Soldado da PM é acusado de crime doloso contra a vida de civil e, em outro processo, de crime militar definido em lei. Sobre a Justiça Militar estadual, nos termos do art. 125 da CF:",
-  "s": "const",
-  "t": "Justiça Militar estadual"
- },
- {
-  "a": 1,
-  "e": "Art. 127, § 1º (unidade, indivisibilidade, independência funcional); art. 128, §§ 1º a 3º (PGR nomeado pelo Presidente dentre integrantes da carreira maiores de 35 anos, após aprovação por maioria absoluta do Senado, mandato de dois anos, permitida a recondução; Procuradores-Gerais estaduais nomeados pelo Governador de lista tríplice, mandato de dois anos, permitida uma recondução). O art. 128, § 5º, II, veda aos membros do MP, entre outras, exercer a advocacia e atividade político-partidária.",
-  "o": [
-   "I, II, III e IV",
-   "I, II e III, apenas",
-   "I e IV, apenas",
-   "II e IV, apenas",
-   "I, III e IV, apenas, pois o PGR é nomeado sem aprovação do Senado Federal"
-  ],
-  "q": "Analise as assertivas sobre o Ministério Público: I. São princípios institucionais a unidade, a indivisibilidade e a independência funcional. II. O Procurador-Geral da República é nomeado pelo Presidente da República dentre integrantes da carreira maiores de 35 anos, após aprovação de seu nome pela maioria absoluta do Senado Federal, para mandato de dois anos, permitida a recondução. III. Os Procuradores-Gerais nos Estados são nomeados pelo Governador a partir de lista tríplice dentre integrantes da carreira, para mandato de dois anos, permitida uma recondução. IV. Aos membros do MP é permitido exercer atividade político-partidária e advocacia, desde que fora do horário de expediente. Está correto o que se afirma em:",
-  "s": "const",
-  "t": "Ministério Público - princípios e chefia"
- },
- {
-  "a": 2,
-  "e": "Art. 134, caput e § 2º: a Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a orientação jurídica, a promoção dos direitos humanos e a defesa dos direitos individuais e coletivos dos necessitados; às Defensorias estaduais são asseguradas autonomia funcional e administrativa e a iniciativa de sua proposta orçamentária dentro dos limites da LDO. Art. 5º, LXXIV: o Estado prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos.",
-  "o": [
-   "válida, pois a Defensoria integra a estrutura do Poder Executivo estadual e está sujeita à hierarquia do Governador",
-   "válida apenas quanto ao orçamento, pois a autonomia da Defensoria é somente funcional, e não administrativa ou orçamentária, ainda que haja decisão fundamentada da autoridade competente e observância do devido processo legal",
-   "Inválida: a Defensoria tem autonomia funcional e administrativa e iniciativa de sua proposta orçamentária nos limites da LDO",
-   "inválida apenas se houver defensor público concursado, pois a autonomia depende da forma de ingresso na carreira",
-   "válida, pois a assistência jurídica gratuita é devida apenas na esfera penal, e não em ações contra o próprio Estado"
-  ],
-  "q": "Governador determina que a Defensoria Pública estadual deixe de ajuizar ações contra o Estado e submeta sua proposta orçamentária à aprovação prévia da Secretaria de Fazenda. À luz dos arts. 5º, LXXIV, e 134 da CF, a determinação é:",
-  "s": "const",
-  "t": "Defensoria Pública"
- },
- {
-  "a": 3,
-  "e": "Art. 173, caput: ressalvados os casos previstos na CF, a exploração direta de atividade econômica pelo Estado só será permitida quando necessária aos imperativos da segurança nacional ou a relevante interesse coletivo, conforme definidos em lei. Art. 170, IX: é princípio da ordem econômica o tratamento favorecido para empresas de pequeno porte constituídas sob as leis brasileiras e que tenham sua sede e administração no País.",
-  "o": [
-   "ambas as medidas são válidas, pois a livre iniciativa impede qualquer distinção de tratamento entre empresas de portes distintos",
-   "a exploração direta é válida por ser empresa estatal, e o tratamento idêntico viola a busca do pleno emprego como princípio da ordem econômica, desde que a medida seja proporcional, temporária e devidamente motivada pela autoridade responsável",
-   "a exploração direta é inválida apenas se houver prejuízo ao erário, e o tratamento favorecido a pequenas empresas é mera faculdade legislativa",
-   "A exploração direta exige segurança nacional ou relevante interesse coletivo definidos em lei, e as pequenas empresas têm tratamento favorecido",
-   "a exploração direta é permitida sempre que houver lei autorizadora, ainda que sem segurança nacional ou interesse coletivo relevante"
-  ],
-  "q": "Lei autoriza empresa estatal a explorar diretamente atividade econômica comum, sem imperativo de segurança nacional nem relevante interesse coletivo definidos em lei, e impõe tratamento idêntico a microempresas e grandes conglomerados em todas as obrigações. À luz do art. 170 e do art. 173 da CF:",
-  "s": "const",
-  "t": "Ordem econômica - intervenção do Estado"
- },
- {
-  "a": 2,
-  "e": "Art. 225, caput e § 1º, IV: todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações; incumbe ao Poder Público exigir estudo prévio de impacto ambiental, com publicidade. O § 3º sujeita condutas lesivas a sanções penais e administrativas, independentemente da obrigação de reparar os danos.",
-  "o": [
-   "o licenciamento é válido, pois o estudo prévio de impacto ambiental é exigível apenas para atividades nucleares e de mineração",
-   "a multa administrativa substitui a reparação, pois as sanções ambientais não podem ser cumuladas em nenhuma hipótese",
-   "Exige-se estudo prévio de impacto ambiental com publicidade, e a sanção administrativa não dispensa a reparação do dano",
-   "o direito ao meio ambiente ecologicamente equilibrado é dever exclusivo do Poder Público, sem participação da coletividade",
-   "a reparação do dano só é devida se houver condenação penal transitada em julgado do responsável pela degradação ambiental"
-  ],
-  "q": "Obra potencialmente causadora de significativa degradação ambiental é licenciada sem estudo prévio de impacto ambiental e sem publicidade. Empresa responsável por dano ambiental alega que, paga a multa administrativa, está dispensada de reparar o dano. Nos termos do art. 225 da CF:",
-  "s": "const",
-  "t": "Meio ambiente - art. 225"
- },
- {
-  "a": 4,
-  "e": "Art. 143, caput e § 2º: o serviço militar é obrigatório nos termos da lei; as mulheres e os eclesiásticos ficam isentos do serviço militar obrigatório em tempo de paz, sujeitos, porém, a outros encargos que a lei lhes atribuir. O § 1º prevê prestação alternativa aos que alegarem imperativo de consciência; o art. 15, IV, prevê perda ou suspensão de direitos políticos pela recusa de cumprir obrigação a todos imposta ou prestação alternativa. Art. 142: Forças Armadas sob autoridade suprema do Presidente da República.",
-  "o": [
-   "a objeção de consciência é inadmissível, devendo o jovem cumprir o serviço militar sob pena de prisão automática",
-   "mulheres e eclesiásticos estão obrigados ao serviço militar em tempo de paz, sem qualquer isenção constitucional",
-   "a recusa à prestação alternativa não produz efeito algum sobre direitos políticos, pois a escusa de consciência é absoluta",
-   "as Forças Armadas, sob a autoridade suprema do Congresso Nacional, destinam-se à defesa da Pátria e à garantia dos poderes constitucionais, ressalvadas as situações excepcionais expressamente previstas no texto constitucional ou convencional",
-   "Isenção em tempo de paz para mulheres e eclesiásticos, sujeitos a outros encargos; a recusa da prestação alternativa pode acarretar perda de direitos políticos"
-  ],
-  "q": "Jovem invoca imperativo de consciência para não cumprir serviço militar obrigatório e recusa também a prestação alternativa fixada em lei. Mulher e eclesiástico são convocados para o serviço militar obrigatório em tempo de paz. Nos termos dos arts. 142, 143 e 15, IV, da CF:",
-  "s": "const",
-  "t": "Forças Armadas e serviço militar"
- },
- {
-  "a": 0,
-  "e": "Art. 5º, XLVII: não haverá penas de morte, salvo em caso de guerra declarada (art. 84, XIX), de caráter perpétuo, de trabalhos forçados, de banimento e cruéis. Art. 5º, XLV: nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens ser, nos termos da lei, estendidas aos sucessores e contra eles executadas, até o limite do valor do patrimônio transferido.",
-  "o": [
-   "São vedados banimento e trabalhos forçados; a pena não passa do condenado, admitida a extensão patrimonial aos sucessores até o limite transferido",
-   "são vedadas apenas as penas de morte e de caráter perpétuo, sendo admissíveis banimento e trabalhos forçados se previstos em lei",
-   "a pena pode passar da pessoa do condenado quando se tratar de crime hediondo, desde que respeitado o limite do patrimônio transferido",
-   "a pena de morte é vedada em qualquer hipótese, inclusive em caso de guerra declarada, nos termos do art. 84, XIX",
-   "a obrigação de reparar o dano não pode ser estendida aos sucessores, ainda que dentro do limite do patrimônio transferido"
-  ],
-  "q": "Lei penal comina pena de banimento e trabalhos forçados para determinado crime e determina que a pena privativa de liberdade se estenda aos herdeiros do condenado. À luz do art. 5º, XLV e XLVII, da CF:",
-  "s": "const",
-  "t": "Penas vedadas e individualização"
- },
- {
-  "a": 0,
-  "e": "Convenção Americana, art. 27, § 1º, admite suspensão de obrigações em guerra, perigo público ou outra emergência que ameace a independência ou segurança do Estado, na medida e pelo tempo estritamente exigidos, sem discriminação. O § 2º veda suspender os arts. 3º, 4º, 5º, 6º, 9º, 12, 17, 18, 19, 20 e 23, nem as garantias judiciais indispensáveis à proteção de tais direitos. O § 3º exige comunicação imediata aos demais Estados partes.",
-  "o": [
-   "Inválida: são direitos inderrogáveis, assim como as garantias judiciais indispensáveis à sua proteção",
-   "a suspensão é válida por até 30 dias, desde que comunicada aos demais Estados partes por intermédio do Secretário-Geral da OEA",
-   "a suspensão é válida se as medidas forem estritamente exigidas pela situação e não envolverem discriminação por raça, cor, sexo, idioma, religião ou origem social",
-   "a suspensão é inválida apenas quanto ao direito à vida, podendo alcançar os demais direitos em emergência que ameace a nação",
-   "a suspensão é válida porque a Convenção não prevê direitos inderrogáveis, cabendo ao Estado definir os limites da emergência"
-  ],
-  "q": "Em guerra que ameace a independência do Estado, governo parte da Convenção Americana suspende, por decreto, o direito à vida, a proibição da tortura, a liberdade de consciência e religião, os direitos políticos e as garantias judiciais indispensáveis à proteção desses direitos. Nos termos do art. 27 da Convenção:",
-  "s": "dh",
-  "t": "Convenção Americana - suspensão de garantias"
- },
- {
-  "a": 3,
-  "e": "Convenção Americana, art. 7º: ninguém pode ser privado de liberdade senão pelas causas e condições fixadas nas constituições ou leis; ninguém pode ser submetido a detenção arbitrária; toda pessoa detida deve ser informada das razões e notificada sem demora da acusação (§ 4º), conduzida sem demora à presença de juiz e julgada em prazo razoável ou posta em liberdade (§ 5º), e tem direito a recorrer a juiz competente sobre a legalidade da prisão (§ 6º), garantia que não pode ser restringida nem abolida. Ninguém será detido por dívidas, salvo mandado judicial por inadimplemento de obrigação alimentar (§ 7º).",
-  "o": [
-   "a detenção é regular se houver fundada suspeita, dispensadas a informação das razões e a apresentação ao juiz em prazo razoável",
-   "a prisão por dívida é admitida para qualquer obrigação civil, desde que prevista em lei interna do Estado parte",
-   "o detido só tem direito a recorrer a juiz competente se a detenção decorrer de ordem judicial, e não de prisão em flagrante",
-   "Informação das razões, apresentação sem demora a juiz e julgamento em prazo razoável ou liberdade; dívida só gera prisão se alimentar, por mandado judicial",
-   "o direito de recorrer a juiz para que decida sobre a legalidade da prisão pode ser restringido ou abolido em estado de emergência, sem que isso importe restrição desproporcional a outros direitos igualmente protegidos pela ordem jurídica"
-  ],
-  "q": "Detido é mantido preso sem ser informado das razões da detenção, sem ser levado à presença de juiz e sob ameaça de permanecer preso por dívida civil comum, sem caráter alimentar. Nos termos do art. 7º da Convenção Americana:",
-  "s": "dh",
-  "t": "Convenção Americana - liberdade pessoal"
- },
- {
-  "a": 1,
-  "e": "Convenção Americana, art. 8º, § 3º: a confissão só é válida se feita sem coação. O § 4º veda novo julgamento pelos mesmos fatos após absolvição por sentença passada em julgado. O § 2º, e, garante direito irrenunciável a defensor proporcionado pelo Estado, remunerado ou não. O § 5º determina que o processo penal seja público, salvo no necessário para preservar os interesses da justiça.",
-  "o": [
-   "I, II, III e IV",
-   "I, III e IV, apenas",
-   "I e II, apenas",
-   "II, III e IV, apenas",
-   "I e IV, apenas, pois a assistência por defensor estatal depende de pedido expresso e de comprovação de pobreza"
-  ],
-  "q": "Analise as assertivas à luz do art. 8º da Convenção Americana: I. A confissão do acusado só é válida se feita sem coação de nenhuma natureza. II. O acusado absolvido por sentença passada em julgado pode ser submetido a novo julgamento pelos mesmos fatos se surgirem provas novas. III. Toda pessoa acusada tem direito irrenunciável de ser assistida por defensor proporcionado pelo Estado, remunerado ou não, se não se defender por si mesma nem nomear defensor no prazo estabelecido pela lei. IV. O processo penal deve ser público, salvo no que for necessário para preservar os interesses da justiça. Está correto o que se afirma em:",
-  "s": "dh",
-  "t": "Convenção Americana - garantias judiciais"
- },
- {
-  "a": 4,
-  "e": "Convenção Americana, art. 9º: princípio da legalidade e da retroatividade da lei penal mais benéfica — ninguém pode ser condenado por ação ou omissão que não fosse delituosa no momento, nem imposta pena mais grave que a então aplicável; lei posterior que estabeleça pena mais leve beneficia o delinquente. Art. 10: toda pessoa tem direito a ser indenizada conforme a lei se condenada por sentença passada em julgado por erro judiciário.",
-  "o": [
-   "a pena mais grave posterior pode ser aplicada se a lei for mais benéfica à coletividade e anterior ao julgamento definitivo",
-   "a pena mais leve estabelecida depois do fato não beneficia o delinquente já condenado por sentença transitada em julgado",
-   "o erro judiciário só gera indenização se houver dolo do magistrado prolator da sentença condenatória transitada em julgado",
-   "ninguém pode ser condenado por ação ou omissão que não constituísse delito no momento da prática, mas a pena pode ser agravada por lei posterior ao fato",
-   "A pena mais grave posterior é inaplicável, a mais leve beneficia o delinquente e o erro judiciário gera indenização conforme a lei"
-  ],
-  "q": "Lei posterior ao fato aumenta a pena do crime e é aplicada ao acusado; em outro caso, condenado por sentença transitada em julgado tem reconhecido erro judiciário. Nos termos dos arts. 9º e 10 da Convenção Americana:",
-  "s": "dh",
-  "t": "Convenção Americana - legalidade e erro judiciário"
- },
- {
-  "a": 2,
-  "e": "Convenção Americana, art. 13, § 2º: o exercício do direito de expressão não pode estar sujeito a censura prévia, mas a responsabilidades ulteriores expressamente fixadas por lei e necessárias para assegurar respeito aos direitos ou reputação alheios e proteção da segurança nacional, ordem, saúde ou moral públicas. O § 4º admite censura prévia por lei aos espetáculos públicos com fim exclusivo de regular o acesso para proteção moral da infância e adolescência. O § 5º manda proibir por lei propaganda de guerra e apologia ao ódio que incite violência ou discriminação.",
-  "o": [
-   "ambas as medidas são válidas, pois a liberdade de expressão admite censura prévia quando houver risco à ordem pública",
-   "ambas são inválidas, pois a Convenção veda qualquer forma de controle prévio, inclusive sobre espetáculos públicos",
-   "Vedada a censura prévia ao jornal, sem prejuízo de responsabilidades ulteriores legais; a censura a espetáculos só pode regular o acesso de menores",
-   "a censura prévia ao jornal é válida se houver decisão judicial, e a regulação de espetáculos depende de autorização dos pais, desde que assegurados contraditório, ampla defesa e publicidade dos atos praticados pela Administração",
-   "a propaganda de guerra e a apologia ao ódio são protegidas pela liberdade de expressão, não podendo ser proibidas por lei"
-  ],
-  "q": "Lei impõe censura prévia a jornal por críticas ao governo e, em outra norma, regula o acesso de crianças e adolescentes a espetáculos públicos para proteção moral da infância e da adolescência. Nos termos do art. 13 da Convenção Americana:",
-  "s": "dh",
-  "t": "Convenção Americana - liberdade de expressão"
- },
- {
-  "a": 2,
-  "e": "Convenção Americana, art. 14, § 1º: toda pessoa atingida por informações inexatas ou ofensivas emitidas em seu prejuízo por meios de difusão legalmente regulamentados, dirigidos ao público em geral, tem direito de efetuar pelo mesmo órgão sua retificação ou resposta nas condições da lei. O § 2º dispõe que isso não isenta de outras responsabilidades legais, e o § 3º exige que toda publicação jornalística tenha responsável não protegido por imunidades nem foro especial.",
-  "o": [
-   "o direito só existe se o meio de difusão for estatal, não alcançando empresas jornalísticas privadas legalmente regulamentadas",
-   "a retificação ou resposta isenta o jornal de outras responsabilidades legais em que possa ter incorrido pela publicação",
-   "Tem direito a retificação ou resposta pelo mesmo órgão, nas condições da lei, sem isenção de outras responsabilidades do jornal",
-   "o direito de resposta depende de condenação criminal prévia do autor da informação inexata ou ofensiva publicada",
-   "para efetiva proteção da honra e reputação, a lei pode dispensar que toda publicação jornalística tenha responsável não protegido por imunidade"
-  ],
-  "q": "Jornal publica informação inexata e ofensiva sobre servidor público. Sobre o direito de retificação ou resposta previsto no art. 14 da Convenção Americana, é correto afirmar que:",
-  "s": "dh",
-  "t": "Convenção Americana - retificação ou resposta"
- },
- {
-  "a": 3,
-  "e": "Convenção Americana, art. 22: direito de circulação e residência de quem se ache legalmente no território (§ 1º), de sair de qualquer país, inclusive do próprio (§ 2º); proibição de expulsão de nacional e de privação do direito de entrar no próprio país (§ 5º); estrangeiro legalmente no território só pode ser expulso em cumprimento de decisão adotada de acordo com a lei (§ 6º); proibida a expulsão coletiva de estrangeiros (§ 9º).",
-  "o": [
-   "todas as medidas são válidas em razão da soberania estatal sobre fronteiras e permanência de estrangeiros no território",
-   "a expulsão coletiva é admitida se houver risco à segurança nacional, vedada apenas a expulsão de nacional do próprio território",
-   "o estrangeiro legalmente no território pode ser expulso por ato discricionário, sem necessidade de decisão conforme a lei",
-   "Todas violam o art. 22: são vedadas a expulsão coletiva e a de nacional, e o estrangeiro legal só é expulso por decisão conforme a lei",
-   "toda pessoa tem direito de sair de qualquer país, inclusive do próprio, mas não o de circular e residir no território de que seja nacional"
-  ],
-  "q": "Estado parte expulsa coletivamente grupo de estrangeiros, impede nacional de entrar no próprio país e expulsa estrangeiro que se encontra legalmente no território sem decisão adotada conforme a lei. Nos termos do art. 22 da Convenção Americana:",
-  "s": "dh",
-  "t": "Convenção Americana - circulação e residência"
- },
- {
-  "a": 0,
-  "e": "Convenção Americana, art. 23, § 1º: todos os cidadãos devem gozar do direito de participar da direção dos assuntos públicos, votar e ser eleitos em eleições periódicas autênticas, por sufrágio universal e igual e voto secreto, e ter acesso às funções públicas em condições gerais de igualdade. O § 2º admite regulamentação legal exclusivamente por motivos de idade, nacionalidade, residência, idioma, instrução, capacidade civil ou mental, ou condenação, por juiz competente, em processo penal.",
-  "o": [
-   "Idade, nacionalidade, residência, idioma, instrução, capacidade civil ou mental, ou condenação por juiz competente em processo penal",
-   "idade, opinião política, origem social, posição econômica e condenação por autoridade administrativa em processo disciplinar",
-   "nacionalidade, residência, idioma, religião, sexo e capacidade civil ou mental do eleitor ou do candidato a cargo público",
-   "instrução, capacidade civil ou mental, origem nacional e qualquer outro motivo razoável definido discricionariamente pelo legislador",
-   "idade, nacionalidade e residência apenas, sendo vedada qualquer regulamentação fundada em condenação penal transitada em julgado"
-  ],
-  "q": "Lei interna restringe o exercício dos direitos políticos com base em opinião política, origem social e condição econômica do cidadão. Nos termos do art. 23 da Convenção Americana, a lei pode regulamentar o exercício dos direitos e oportunidades políticos exclusivamente por motivos de:",
-  "s": "dh",
-  "t": "Convenção Americana - direitos políticos"
- },
- {
-  "a": 4,
-  "e": "Convenção Americana, art. 25, § 1º: toda pessoa tem direito a recurso simples e rápido ou qualquer outro recurso efetivo, perante juízes ou tribunais competentes, que a ampare contra atos que violem seus direitos fundamentais reconhecidos pela Constituição, pela lei ou pela Convenção, ainda quando cometidos por pessoas no exercício de funções oficiais. O § 2º compromete o Estado a garantir decisão da autoridade competente, desenvolver as possibilidades de recurso judicial e garantir o cumprimento das decisões.",
-  "o": [
-   "o indeferimento é correto, pois atos de autoridade oficial estão imunes a recurso judicial de proteção de direitos fundamentais",
-   "a proteção judicial limita-se a direitos reconhecidos na Convenção, não alcançando direitos reconhecidos na Constituição ou na lei interna",
-   "o recurso só é cabível contra atos de particulares, devendo atos oficiais ser impugnados apenas perante a Comissão Interamericana",
-   "o Estado só se compromete a garantir que a autoridade competente decida sobre os direitos de quem interpuser o recurso, sem desenvolver as possibilidades de recurso judicial nem cumprir as decisões",
-   "Cabe recurso simples, rápido e efetivo, ainda que a violação tenha sido cometida por autoridade no exercício de funções oficiais"
-  ],
-  "q": "Vítima de violação de direito reconhecido na Constituição e na Convenção Americana tem recurso judicial indeferido sem exame, sob o fundamento de que o ato violador foi praticado por autoridade no exercício de suas funções oficiais. Nos termos do art. 25 da Convenção:",
-  "s": "dh",
-  "t": "Convenção Americana - proteção judicial"
- },
- {
-  "a": 2,
-  "e": "Convenção Americana, arts. 34 a 37: a Comissão compõe-se de sete membros, eleitos a título pessoal pela Assembleia Geral da OEA de lista de candidatos propostos pelos governos, com mandato de quatro anos e uma reeleição. Arts. 52 a 54: a Corte compõe-se de sete juízes nacionais dos Estados membros da OEA, eleitos a título pessoal pelos Estados partes, com mandato de seis anos e uma reeleição; o quórum para deliberações é de cinco juízes (art. 56).",
-  "o": [
-   "A Comissão compõe-se de sete membros eleitos pela Assembleia Geral da OEA, com mandato de seis anos e uma reeleição; a Corte, de sete juízes com mandato de quatro anos",
-   "A Comissão compõe-se de onze membros e a Corte de quinze juízes, todos com mandato de quatro anos, admitida uma recondução",
-   "Comissão: sete membros, quatro anos e uma reeleição; Corte: sete juízes, seis anos e uma reeleição, com quórum de cinco",
-   "Os membros da Comissão e os juízes da Corte são eleitos diretamente pelos Estados partes da Convenção, com mandato vitalício",
-   "A Corte compõe-se de sete juízes com mandato de seis anos, vedada a reeleição, e delibera validamente com três juízes presentes"
-  ],
-  "q": "Sobre a composição da Comissão e da Corte Interamericanas de Direitos Humanos, assinale a alternativa correta.",
-  "s": "dh",
-  "t": "Sistema interamericano - composição e mandatos"
- },
- {
-  "a": 1,
-  "e": "Convenção Americana, art. 78: os Estados partes podem denunciar a Convenção depois de expirado o prazo de cinco anos a partir da data de sua entrada em vigor, mediante aviso prévio de um ano, dirigido ao Secretário-Geral da OEA, que informará os demais Estados partes. A denúncia não desobriga o Estado das obrigações relativas a fatos que, podendo constituir violação, tenham ocorrido antes da data em que a denúncia produzir efeito.",
-  "o": [
-   "a denúncia é válida com efeitos imediatos, pois a soberania estatal permite retirar-se de tratado a qualquer tempo",
-   "Só após cinco anos de vigência, com aviso prévio de um ano, sem liberar obrigações por fatos anteriores ao efeito da denúncia",
-   "a denúncia só é admissível após dez anos de vigência e com aprovação de dois terços dos Estados partes da Convenção",
-   "a denúncia produz efeitos após aviso prévio de seis meses e libera o Estado de todas as obrigações, inclusive por fatos anteriores",
-   "a Convenção não admite denúncia em hipótese alguma, por se tratar de tratado de direitos humanos de caráter permanente"
-  ],
-  "q": "Estado parte pretende denunciar a Convenção Americana um ano após sua entrada em vigor para ele, com efeitos imediatos e liberação de obrigações por fatos ocorridos durante a vigência. Nos termos do art. 78 da Convenção:",
-  "s": "dh",
-  "t": "Convenção Americana - denúncia"
- },
- {
-  "a": 0,
-  "e": "Protocolo à Convenção Americana sobre Direitos Humanos relativo à abolição da pena de morte (1990), art. 1º: os Estados partes não aplicarão a pena de morte em seu território a nenhuma pessoa submetida à sua jurisdição. Art. 2º: não se admitirá reserva, exceto a formulada no momento da ratificação ou adesão reservando o direito de aplicar a pena de morte em tempo de guerra, conforme o Direito Internacional, por delitos sumamente graves de caráter militar.",
-  "o": [
-   "Não pode aplicar a pena de morte nem formular reserva ampla; só cabe reserva, na ratificação ou adesão, para guerra e delitos militares sumamente graves",
-   "a pena de morte pode ser aplicada a crimes comuns hediondos, desde que prevista em lei anterior ao fato e imposta por tribunal competente, ainda que preenchidos os demais requisitos formais e materiais exigidos para a hipótese em exame",
-   "reservas ao Protocolo são admitidas a qualquer tempo, inclusive para aplicação da pena de morte em tempo de paz a crimes graves",
-   "o Protocolo só se aplica a Estados que já aboliram a pena de morte na Constituição, sem gerar obrigação nova aos demais",
-   "a abolição alcança apenas execuções públicas, sendo admitida a pena de morte executada de forma sigilosa e indolor"
-  ],
-  "q": "Estado parte do Protocolo à Convenção Americana relativo à abolição da pena de morte pretende aplicá-la a crime comum e formular reserva ampla para tempos de paz. Nos termos do Protocolo:",
-  "s": "dh",
-  "t": "Protocolo sobre abolição da pena de morte"
- },
- {
-  "a": 2,
-  "e": "Convenção de Belém do Pará, art. 1º: violência contra a mulher é qualquer ação ou conduta, baseada no gênero, que cause morte, dano ou sofrimento físico, sexual ou psicológico, tanto na esfera pública como na privada; o art. 2º inclui a ocorrida na família ou unidade doméstica e a perpetrada ou tolerada pelo Estado. O art. 7º impõe deveres de prevenir, punir e erradicar; o art. 12 admite petições à Comissão Interamericana por pessoa, grupo ou entidade não governamental legalmente reconhecida, por violação do art. 7º.",
-  "o": [
-   "a Convenção só alcança violência praticada por agentes do Estado, não a ocorrida na família ou unidade doméstica",
-   "violência contra a mulher é apenas a violência física que cause morte ou lesão corporal grave, excluída a psicológica",
-   "É violência baseada no gênero, na esfera pública ou privada, e a omissão estatal viola deveres de prevenir, punir e erradicar, cabendo petição à Comissão",
-   "a petição à Comissão Interamericana só pode ser apresentada por outro Estado parte, e não por pessoa, grupo ou entidade não governamental",
-   "os deveres estatais limitam-se a editar lei penal específica, sem obrigação de assistência, proteção ou reparação às vítimas"
-  ],
-  "q": "Mulher sofre violência psicológica e patrimonial praticada pelo companheiro no âmbito doméstico, e o Estado se omite em prevenir, investigar e punir. Nos termos da Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher (Belém do Pará):",
-  "s": "dh",
-  "t": "Convenção de Belém do Pará"
- },
- {
-  "a": 4,
-  "e": "Convenção Interamericana sobre Desaparecimento Forçado de Pessoas, art. VII: a ação penal decorrente do desaparecimento forçado e a pena imposta judicialmente não estarão sujeitas a prescrição. Art. IV: os Estados partes tomarão medidas para estabelecer jurisdição quando o delito for cometido em seu território ou por seu nacional; e, quando o suposto delinquente se encontrar em seu território e não for extraditado, estabelecerão jurisdição sobre o delito. O art. V afasta a qualificação como crime político para fins de extradição.",
-  "o": [
-   "a ação penal prescreve nos prazos ordinários da legislação interna, e o Estado da presença do acusado não tem jurisdição sobre o fato",
-   "a jurisdição cabe exclusivamente ao Estado onde o desaparecimento foi cometido, vedada a extradição do suposto autor",
-   "o desaparecimento forçado é crime político para fins de extradição, que por isso deve ser recusada pelo Estado requerido",
-   "a anistia e medidas semelhantes podem extinguir a ação penal, desde que aprovadas por maioria qualificada do parlamento",
-   "Ação penal e pena são imprescritíveis, e, não extraditando, o Estado da presença deve estabelecer jurisdição sobre o delito"
-  ],
-  "q": "Suposto autor de desaparecimento forçado é encontrado no território de Estado parte da Convenção Interamericana sobre Desaparecimento Forçado de Pessoas, que não o extradita. Sobre a persecução penal, a Convenção estabelece que:",
-  "s": "dh",
-  "t": "Desaparecimento forçado - imprescritibilidade e jurisdição"
- },
- {
-  "a": 3,
-  "e": "PIDCP, art. 27: nos Estados em que existam minorias étnicas, religiosas ou linguísticas, as pessoas pertencentes a essas minorias não poderão ser privadas do direito de ter, em comum com os outros membros de seu grupo, sua própria vida cultural, de professar e praticar sua própria religião e de usar seu próprio idioma. É direito das pessoas pertencentes à minoria, exercido em comum com o grupo.",
-  "o": [
-   "a proibição é válida, pois o Pacto não contém norma específica sobre minorias étnicas, religiosas ou linguísticas",
-   "o direito das minorias depende de reconhecimento oficial do grupo pelo Estado e de sua cidadania no país de residência",
-   "a proteção alcança apenas minorias religiosas, não as étnicas ou linguísticas existentes no Estado parte do Pacto",
-   "Não podem ser privadas de vida cultural própria, de professar e praticar sua religião e de usar seu idioma, em comum com o grupo",
-   "o uso do idioma minoritário pode ser proibido em qualquer contexto, desde que assegurado o ensino do idioma oficial nas escolas, ressalvada apenas a hipótese de norma específica em sentido contrário editada pelo ente competente"
-  ],
-  "q": "Lei proíbe minoria linguística de usar o próprio idioma em comunidade e de praticar sua religião, sob o argumento de que seus membros já gozam dos direitos gerais de liberdade de expressão e de religião. Nos termos do art. 27 do Pacto Internacional sobre Direitos Civis e Políticos:",
-  "s": "dh",
-  "t": "PIDCP - direitos das minorias"
- },
- {
-  "a": 3,
-  "e": "Protocolo Facultativo ao PIDCP, art. 1º: Estado parte reconhece a competência do Comitê de Direitos Humanos para receber e examinar comunicações de indivíduos sob sua jurisdição que aleguem violação de direitos do Pacto. Art. 3º: inadmissível comunicação anônima ou abuso do direito. Art. 5º, § 2º: o Comitê não examinará comunicação sem certificar-se do esgotamento dos recursos internos disponíveis, salvo prolongamento injustificado, e de que a matéria não está sendo examinada em outro procedimento internacional.",
-  "o": [
-   "o Comitê deve examinar a comunicação de imediato, pois o esgotamento dos recursos internos não é requisito de admissibilidade",
-   "comunicações anônimas são admitidas, desde que os fatos sejam graves e estejam suficientemente documentados pelo autor",
-   "o Comitê só recebe comunicações apresentadas por Estados partes, e não por indivíduos que aleguem ser vítimas de violação",
-   "Inadmissível: falta o esgotamento dos recursos internos, salvo prolongamento injustificado, e a comunicação é anônima",
-   "o exame pelo Comitê independe de o Estado ser parte do Protocolo Facultativo, bastando ser parte do Pacto principal"
-  ],
-  "q": "Indivíduo sob jurisdição de Estado parte do Protocolo Facultativo ao PIDCP alega violação de direito do Pacto, sem esgotar os recursos internos disponíveis e eficazes, e apresenta comunicação anônima ao Comitê de Direitos Humanos. Nos termos do Protocolo:",
-  "s": "dh",
-  "t": "Protocolo Facultativo ao PIDCP - comunicação individual"
- },
- {
-  "a": 1,
-  "e": "PIDESC, art. 13, § 2º, a: a educação primária deve ser obrigatória e acessível gratuitamente a todos; b e c preveem generalização e acessibilidade progressiva da gratuidade nos ensinos secundário e superior. O § 3º respeita a liberdade dos pais de escolher escolas não públicas que satisfaçam normas mínimas do Estado e assegurar educação religiosa e moral conforme suas convicções; o § 4º preserva a liberdade de estabelecer e dirigir instituições de ensino observados os princípios do § 1º e as normas mínimas estatais.",
-  "o": [
-   "a cobrança é válida, pois a gratuidade do ensino primário é objetivo programático sem qualquer obrigação imediata",
-   "Primária obrigatória e gratuita; escolas não públicas são admitidas se observadas as normas mínimas estatais",
-   "a educação secundária e a superior devem ser imediatamente gratuitas, enquanto a primária pode ser cobrada de quem possa pagar",
-   "os pais não têm liberdade de escolher escolas não públicas para os filhos, devendo matriculá-los apenas na rede oficial",
-   "a educação deve visar apenas à formação profissional, sem referência ao pleno desenvolvimento da personalidade humana"
-  ],
-  "q": "Estado parte do Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais cobra mensalidade no ensino primário público e veda escolas não públicas que atendam às normas mínimas fixadas pelo Estado. Nos termos do art. 13 do Pacto:",
-  "s": "dh",
-  "t": "PIDESC - direito à educação"
- },
- {
-  "a": 4,
-  "e": "CDPD, art. 12: as pessoas com deficiência gozam de capacidade jurídica em igualdade de condições em todos os aspectos da vida (§ 2º); os Estados adotarão medidas apropriadas para prover o apoio necessário ao exercício dessa capacidade (§ 3º) e assegurarão salvaguardas que respeitem direitos, vontade e preferências, livres de conflito de interesses e influência indevida, proporcionais, pelo menor tempo possível e sujeitas a revisão regular por autoridade ou órgão judicial competente, independente e imparcial (§ 4º); assegura-se ainda igualdade quanto a propriedade, herança e controle das próprias finanças (§ 5º).",
-  "o": [
-   "a interdição integral e permanente é a regra, pois a deficiência intelectual afasta a capacidade jurídica em todos os aspectos da vida",
-   "a capacidade jurídica só é reconhecida para atos patrimoniais de pequeno valor, vedados herança e controle de finanças próprias",
-   "as salvaguardas relativas ao exercício da capacidade jurídica podem ignorar a vontade e as preferências da pessoa em nome de sua proteção, sem prejuízo das demais garantias asseguradas ao interessado pela ordem jurídica vigente no País",
-   "o apoio para o exercício da capacidade jurídica deve substituir a vontade da pessoa pela do apoiador em todas as decisões relevantes",
-   "Goza de capacidade jurídica em igualdade de condições, com apoio e salvaguardas proporcionais, temporárias e revisáveis que respeitem sua vontade"
-  ],
-  "q": "Juiz interdita integralmente pessoa com deficiência intelectual, sem ouvir sua vontade, por prazo indeterminado e sem revisão, impedindo-a de controlar suas finanças e herdar bens. Nos termos do art. 12 da Convenção sobre os Direitos das Pessoas com Deficiência:",
-  "s": "dh",
-  "t": "Pessoas com deficiência - capacidade jurídica"
- },
- {
-  "a": 1,
-  "e": "Convenção contra a Tortura, art. 5º: cada Estado parte estabelecerá jurisdição sobre os delitos dos arts. 4º quando cometidos em seu território, por seu nacional e, se julgar apropriado, contra seu nacional; e também quando o suposto autor se encontre em seu território e não seja extraditado. Art. 7º, § 1º: o Estado em cujo território se encontre o suposto autor, se não o extraditar, submeterá o caso às suas autoridades competentes para fins de ação penal — princípio aut dedere aut judicare.",
-  "o": [
-   "expulsá-lo sumariamente para qualquer país que o aceite, sem exame das alegações de tortura pela autoridade competente",
-   "Submeter o caso às autoridades competentes para ação penal, estabelecendo jurisdição sobre o delito",
-   "aguardar pedido formal do Estado da nacionalidade da vítima, sem o qual não pode exercer jurisdição sobre o suposto autor",
-   "conceder-lhe imunidade se os atos tiverem sido praticados no exercício de função pública no Estado de origem",
-   "extraditá-lo obrigatoriamente, pois a Convenção não admite o exercício de jurisdição pelo Estado onde o autor se encontre"
-  ],
-  "q": "Suposto torturador é encontrado no território de Estado parte da Convenção contra a Tortura, que decide não extraditá-lo ao Estado onde os atos foram cometidos. Nos termos dos arts. 5º e 7º da Convenção, o Estado da presença deve:",
-  "s": "dh",
-  "t": "Convenção contra a Tortura - jurisdição universal"
- },
- {
-  "a": 0,
-  "e": "Convenção nº 169 da OIT, art. 6º: os governos deverão consultar os povos interessados, mediante procedimentos apropriados e através de suas instituições representativas, sempre que medidas legislativas ou administrativas possam afetá-los diretamente; as consultas serão de boa-fé, com o objetivo de chegar a acordo ou conseguir consentimento. O art. 1º, § 2º, reconhece a autoidentificação como critério fundamental; o art. 14 reconhece direitos de propriedade e posse sobre terras tradicionalmente ocupadas; o art. 16 veda o traslado salvo, excepcionalmente, com consentimento livre e com pleno conhecimento de causa, ou, não sendo possível obtê-lo, após procedimentos adequados com representação efetiva.",
-  "o": [
-   "Consulta de boa-fé por instituições representativas, visando a acordo ou consentimento; traslado só excepcional, com consentimento livre e informado",
-   "a consulta é facultativa quando a medida legislativa for de interesse nacional, bastando a publicação oficial do ato normativo",
-   "a autoidentificação como indígena ou tribal é irrelevante, cabendo exclusivamente ao Estado definir quem são os povos interessados",
-   "os direitos de propriedade e posse sobre terras tradicionalmente ocupadas não são reconhecidos, mas apenas o uso precário autorizado pelo Estado, ainda que haja decisão fundamentada da autoridade competente e observância do devido processo legal",
-   "a remoção de terras tradicionais é admitida mediante indenização posterior, dispensados consentimento e procedimentos de retorno"
-  ],
-  "q": "Governo aprova medida legislativa que afeta diretamente povo indígena, sem consultá-lo por meio de suas instituições representativas, e autoriza a remoção do povo de suas terras tradicionalmente ocupadas sem seu consentimento livre e informado. Nos termos da Convenção nº 169 da OIT:",
-  "s": "dh",
-  "t": "OIT 169 - povos indígenas e tribais"
- },
- {
-  "s": "adm",
-  "t": "Delegação e avocação de competência",
-  "q": "Diretor de órgão federal pretende delegar a subordinado: I) a edição de ato normativo; II) a decisão de recurso administrativo; III) a assinatura de atos de rotina cuja competência não é exclusiva. Ao mesmo tempo, autoridade superior avoca, temporariamente e com motivos relevantes justificados, processo específico da competência do subordinado. Assinale a alternativa correta.",
-  "o": [
-   "Todos os três itens são delegáveis, pois a hierarquia autoriza transferir qualquer competência a subordinado, mas a avocação é sempre vedada, ainda que temporária, excepcional e fundamentada em motivos relevantes.",
-   "Apenas o item I é indelegável, porque a decisão de recurso pode ser delegada inclusive ao subordinado que praticou o ato recorrido, e a avocação pode ser permanente e sem justificativa expressa.",
-   "São indelegáveis os itens I e II; o item III pode ser delegado, e a avocação temporária e justificada é admitida, devendo a delegação ser publicada e especificar matéria e poderes transferidos.",
-   "O item III é indelegável por se tratar de ato de rotina, ao passo que atos normativos e decisão de recurso são delegáveis desde que a delegação seja publicada e por prazo determinado.",
-   "A delegação transfere definitivamente a titularidade da competência e impede o delegante de rever o ato, enquanto a avocação somente é possível nas matérias de competência exclusiva do subordinado."
-  ],
-  "a": 2,
-  "e": "Lei 9.784/1999, arts. 11 a 15: não podem ser objeto de delegação a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou autoridade. A avocação é excepcional, temporária, por motivos relevantes devidamente justificados e dentro da hierarquia."
- },
- {
-  "s": "adm",
-  "t": "Impedimento e suspeição no processo administrativo",
-  "q": "Em processo administrativo federal, um servidor atua em caso no qual seu cônjuge é representante do interessado, sem comunicar o fato. Outro servidor mantém inimizade notória com o interessado. Sobre a situação, é correto afirmar:",
-  "o": [
-   "O primeiro está impedido e devia comunicar o fato e abster-se de atuar, sob pena de falta grave; o segundo configura hipótese de suspeição arguível, sem prejuízo da responsabilidade disciplinar pela omissão.",
-   "Ambos os casos são de mera suspeição, dependem de arguição pelo interessado e não geram dever de comunicação, de modo que a atuação do primeiro servidor é regular até eventual decisão que o afaste do processo.",
-   "O primeiro só estaria impedido se tivesse interesse financeiro direto e pessoal na matéria, sendo irrelevante a atuação do cônjuge como representante, e a inimizade notória do segundo gera impedimento automático.",
-   "O indeferimento da alegação de suspeição do segundo servidor pode ser objeto de recurso com efeito suspensivo automático, paralisando o processo até a decisão final da autoridade superior competente.",
-   "O impedimento alcança apenas parentes até o segundo grau e a inimizade notória acarreta, por si só, a nulidade absoluta de todos os atos praticados, independentemente de arguição ou de prejuízo demonstrado."
-  ],
-  "a": 0,
-  "e": "Lei 9.784/1999, arts. 18, II, 19, 20 e 21: é impedido quem participou ou venha a participar como perito, testemunha ou representante, ou se tais situações ocorrem quanto ao cônjuge, companheiro ou parente e afins até o terceiro grau; a omissão do dever de comunicar o impedimento é falta grave. Amizade íntima ou inimizade notória é suspeição, e o indeferimento da alegação admite recurso sem efeito suspensivo."
- },
- {
-  "s": "adm",
-  "t": "Motivação dos atos administrativos",
-  "q": "Autoridade federal indefere recurso administrativo, dispensa licitação e aplica sanção a particular, limitando-se a escrever «por conveniência administrativa», sem indicar fatos ou fundamentos. Nos autos há parecer técnico detalhado, ao qual a decisão não faz qualquer referência. Assinale a correta.",
-  "o": [
-   "A motivação é facultativa nos atos discricionários, de modo que a referência genérica à conveniência administrativa basta para indeferir recurso, dispensar licitação e aplicar sanção, sem indicação de fatos ou de fundamentos jurídicos.",
-   "O parecer técnico existente nos autos supre automaticamente a ausência de motivação, ainda que a decisão não o mencione, pois basta que os fundamentos estejam em algum documento do processo administrativo.",
-   "Somente a aplicação de sanção exige motivação expressa, porque o indeferimento de recurso e a dispensa de licitação são atos de gestão interna insuscetíveis de controle quanto aos seus pressupostos de fato e de direito.",
-   "A motivação pode ser apresentada posteriormente, apenas em juízo, se o particular impugnar o ato, sem que a ausência de fundamentos no momento da prática do ato constitua vício capaz de invalidá-lo.",
-   "A motivação era obrigatória nessas hipóteses e só valeria por remissão expressa a parecer ou decisão anterior que a fundamentasse, com indicação dos pressupostos de fato e de direito da decisão adotada."
-  ],
-  "a": 4,
-  "e": "Lei 9.784/1999, art. 50, II, IV e V: devem ser motivados os atos que imponham sanções, dispensem ou declarem inexigível a licitação e decidam recursos administrativos. O §1º exige motivação explícita, clara e congruente, admitindo a declaração de concordância com fundamentos de pareceres, informações, decisões ou propostas anteriores, que serão parte integrante do ato."
- },
- {
-  "s": "adm",
-  "t": "Recurso administrativo e revisão",
-  "q": "Interessado, cientificado de decisão administrativa federal, interpõe recurso no décimo segundo dia, sem que haja lei específica fixando prazo diverso. Anos depois, em processo de que resultou sanção, surgem fatos novos capazes de demonstrar a inadequação da penalidade, e a autoridade cogita agravá-la na revisão. Assinale a correta.",
-  "o": [
-   "O recurso é tempestivo, porque o prazo geral é de quinze dias úteis contados da ciência, e a revisão da sanção somente pode ser pedida em até cinco anos, podendo resultar em agravamento da penalidade aplicada.",
-   "O recurso é intempestivo, pois o prazo geral é de dez dias; a revisão pode ocorrer a qualquer tempo, mas não pode agravar a sanção, observada a vedação de agravamento da sanção na revisão do processo.",
-   "O prazo de dez dias previsto na lei refere-se à decisão do recurso pela autoridade competente, e não à sua interposição pelo interessado, que pode recorrer em até trinta dias da ciência da decisão recorrida.",
-   "A revisão exige, em qualquer hipótese, a constituição de advogado e produz efeito suspensivo automático sobre a sanção, além de permitir o agravamento quando os fatos novos forem desfavoráveis ao sancionado.",
-   "O recurso interposto no décimo segundo dia deve ser conhecido por força do princípio da informalidade, e a revisão é vedada após o trânsito em julgado administrativo, ainda que surjam fatos novos relevantes."
-  ],
-  "a": 1,
-  "e": "Lei 9.784/1999, arts. 59, 63, I, e 65: salvo disposição legal específica, é de dez dias o prazo para interposição de recurso administrativo, que não será conhecido se intempestivo. Os processos de que resultem sanções podem ser revistos a qualquer tempo, a pedido ou de ofício, quando surgirem fatos novos ou circunstâncias suscetíveis de justificar a inadequação da sanção, vedada a agravação."
- },
- {
-  "s": "adm",
-  "t": "Prescrição da ação disciplinar federal",
-  "q": "Servidor público federal pratica infração punível com demissão. O fato torna-se conhecido da autoridade competente e, antes do escoamento do prazo prescricional, é instaurada sindicância, seguida de processo administrativo disciplinar que se arrasta por longo período. Sobre a prescrição da ação disciplinar, assinale a correta.",
-  "o": [
-   "É de oito anos contados da prática do fato, por aplicação analógica do prazo da ação de improbidade administrativa, e somente a sentença judicial condenatória interrompe a prescrição da pretensão punitiva disciplinar.",
-   "É de cinco anos contados sempre da data da prática da infração, ainda que a autoridade só dela tenha conhecimento anos depois, e a instauração de sindicância apenas suspende o prazo sem reiniciá-lo por inteiro.",
-   "É de dois anos para as infrações puníveis com demissão e de cinco anos para as puníveis com suspensão, reiniciando-se a contagem no dia imediatamente seguinte ao ato que interrompeu a prescrição disciplinar.",
-   "É de cinco anos contados do conhecimento do fato pela autoridade; a sindicância ou o PAD interrompe o prazo, que volta a correr após cento e quarenta dias da interrupção, nos termos da legislação disciplinar federal.",
-   "Não corre prescrição contra a Administração quando a infração é punível com demissão, pois o poder disciplinar é imprescritível, admitindo-se apenas a prescrição das sanções de advertência e de suspensão."
-  ],
-  "a": 3,
-  "e": "Lei 9.873/1999, art. 1º, e Lei 8.112/1990, art. 142: a ação disciplinar prescreve em cinco anos quanto às infrações puníveis com demissão, contado o prazo da data em que o fato se tornou conhecido, com interrupção pela abertura de sindicância ou instauração de processo disciplinar. Pela Súmula 635 do STJ, os prazos prescricionais começam a correr após cento e quarenta dias da interrupção."
- },
- {
-  "s": "adm",
-  "t": "Poder regulamentar e decreto autônomo",
-  "q": "Presidente da República edita decreto que reorganiza a administração federal e extingue cargos vagos, sem aumento de despesa nem criação ou extinção de órgãos. Outro decreto, sem lei que o autorize, cria obrigação nova e restrição a direito de particulares. Assinale a alternativa correta.",
-  "o": [
-   "Ambos são decretos autônomos válidos, porque o Chefe do Poder Executivo pode dispor por decreto sobre organização administrativa e também criar obrigações aos particulares sempre que invocar o interesse público e a eficiência.",
-   "Nenhum dos dois é válido, porque toda matéria administrativa, inclusive a organização interna sem aumento de despesa e a extinção de cargos vagos, depende de lei formal aprovada pelo Congresso Nacional.",
-   "A extinção de cargos vagos exige lei específica, ao passo que a criação de obrigação nova aos particulares pode ser feita por decreto de necessidade, desde que posteriormente ratificado pelo Poder Legislativo.",
-   "O primeiro pode ser decreto autônomo, nos limites do art. 84, VI, da Constituição; o segundo viola a legalidade, pois regulamento não inova para restringir direitos sem lei, nos limites da reserva legal constitucional.",
-   "O decreto autônomo pode extinguir órgãos públicos ocupados e criar cargos com aumento de despesa, bastando que não crie tributo, pois a reserva de lei alcança apenas matéria tributária e penal."
-  ],
-  "a": 3,
-  "e": "CF, art. 84, VI: compete privativamente ao Presidente dispor, mediante decreto, sobre organização e funcionamento da administração federal, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos, e sobre extinção de funções ou cargos públicos, quando vagos. Fora dessas hipóteses, o regulamento é subordinado à lei e não pode criar obrigações ou restringir direitos (CF, arts. 5º, II, e 37, caput)."
- },
- {
-  "s": "adm",
-  "t": "Cargo em comissão e função de confiança",
-  "q": "Órgão público nomeia pessoa sem qualquer vínculo com a Administração para função de confiança de chefia e servidor efetivo para cargo em comissão de assessoramento. Pretende, ainda, criar cargos em comissão para tarefas burocráticas e rotineiras de apoio operacional. Assinale a correta.",
-  "o": [
-   "Tanto a função de confiança quanto o cargo em comissão podem ser ocupados por pessoas sem vínculo com a Administração, pois ambos são de livre nomeação e exoneração e não se submetem a qualquer limitação constitucional de atribuições.",
-   "A função de confiança só pode ser exercida por servidor ocupante de cargo efetivo; o cargo em comissão é de livre nomeação e exoneração, mas apenas para direção, chefia e assessoramento.",
-   "A função de confiança é de livre provimento por pessoa estranha aos quadros, ao passo que o cargo em comissão só pode ser ocupado por servidor efetivo, por exigir vínculo permanente com o ente público nomeante.",
-   "Os cargos em comissão podem destinar-se a quaisquer tarefas, inclusive atividades burocráticas, rotineiras e permanentes de apoio operacional, desde que a lei de criação fixe percentual mínimo para servidores de carreira.",
-   "O servidor efetivo nomeado para cargo em comissão perde automaticamente a estabilidade do cargo de origem, só readquirindo-a após novo estágio probatório de três anos no retorno ao cargo efetivo."
-  ],
-  "a": 1,
-  "e": "CF, art. 37, V: as funções de confiança, exercidas exclusivamente por servidores ocupantes de cargo efetivo, e os cargos em comissão, a serem preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento."
- },
- {
-  "s": "adm",
-  "t": "Licitação - pregão e serviços de engenharia",
-  "q": "Município precisa contratar: I) manutenção predial padronizável, enquadrada como serviço comum de engenharia; II) construção de nova sede administrativa; III) consultoria técnica especializada de natureza predominantemente intelectual. Pela Lei 14.133/2021, quanto ao pregão, é correto afirmar:",
-  "o": [
-   "O pregão cabe no serviço comum de engenharia do item I, mas não na obra do item II nem no serviço técnico especializado predominantemente intelectual do item III, por se tratar de objeto com padrões usuais de mercado.",
-   "O pregão é obrigatório nos três casos, porque o critério do menor preço deve prevalecer em toda contratação pública, inclusive em obras de construção e em serviços técnicos especializados de natureza predominantemente intelectual.",
-   "O pregão é vedado em qualquer contratação que envolva engenharia, inclusive no serviço comum de manutenção predial do item I, devendo os três objetos ser licitados exclusivamente pela modalidade concorrência.",
-   "A obra do item II pode ser licitada por pregão sempre que suas especificações forem usuais de mercado, e a consultoria do item III também, desde que o edital defina objetivamente padrões de desempenho e qualidade.",
-   "Os três objetos devem ser contratados por diálogo competitivo, modalidade obrigatória para serviços de engenharia e para serviços técnicos especializados, independentemente da possibilidade de definir previamente as especificações."
-  ],
-  "a": 0,
-  "e": "Lei 14.133/2021, arts. 6º, XXI, a, e XLI, e 29, parágrafo único: o pregão é adotado para bens e serviços comuns e não se aplica às contratações de serviços técnicos especializados de natureza predominantemente intelectual e de obras e serviços de engenharia, exceto os serviços comuns de engenharia."
- },
- {
-  "s": "adm",
-  "t": "Licitação - critério de maior retorno econômico",
-  "q": "Administração pretende celebrar contrato destinado a reduzir suas despesas correntes com energia, remunerando o contratado por percentual da economia efetivamente gerada, e avaliará as propostas pela maior economia proporcionada. O critério de julgamento aplicável é:",
-  "o": [
-   "o maior lance, próprio da modalidade leilão, porque a Administração receberá do contratado um percentual sobre a economia gerada, equiparando-se a proposta a oferta de preço por bem público alienável.",
-   "a melhor técnica ou conteúdo artístico, porque a redução de despesas com energia envolve solução técnica especializada, devendo a proposta ser julgada apenas pela qualidade do projeto apresentado pelos licitantes.",
-   "a técnica e preço, critério obrigatório em todo contrato que envolva remuneração variável vinculada a resultado, ainda que a lei preveja critério específico para os contratos de eficiência energética da Administração.",
-   "o maior desconto, calculado sobre o preço global de referência do edital, porque a economia gerada pelo contratado equivale ao desconto concedido sobre o valor estimado da contratação pública pretendida.",
-   "o maior retorno econômico, exclusivo do contrato de eficiência e remunerado por percentual da economia efetivamente gerada, considerada a maior economia proporcionada à Administração ao longo do contrato."
-  ],
-  "a": 4,
-  "e": "Lei 14.133/2021, arts. 6º, LIII, 33, VI, e 39: o critério de julgamento por maior retorno econômico é utilizado exclusivamente para a celebração de contrato de eficiência, considerando a maior economia para a Administração, e a remuneração do contratado é fixada em percentual da economia efetivamente gerada."
- },
- {
-  "s": "adm",
-  "t": "Dispensa de licitação por emergência",
-  "q": "Após enchente, Município dispensa licitação por emergência para reparar ponte, celebrando contrato de dezoito meses, com cláusula de prorrogação, e pretende recontratar a mesma empresa, por nova dispensa emergencial, para o mesmo objeto. Pela Lei 14.133/2021, assinale a correta.",
-  "o": [
-   "Caracterizada a emergência, a Administração pode contratar pelo prazo que julgar conveniente, prorrogar o contrato enquanto persistir a situação e recontratar a mesma empresa por sucessivas dispensas emergenciais para o mesmo objeto.",
-   "O contrato emergencial pode durar até cinco anos, prorrogáveis por igual período, e a recontratação da mesma empresa é admitida desde que demonstrada a manutenção dos preços praticados na contratação anterior.",
-   "A dispensa emergencial alcança só as parcelas necessárias e o contrato é de no máximo um ano, vedadas a prorrogação e a recontratação da empresa já contratada com base nesse inciso, diante da urgência caracterizada.",
-   "O prazo máximo do contrato emergencial é de cento e oitenta dias consecutivos e ininterruptos, contados da ocorrência da emergência, admitida uma única prorrogação por igual período mediante justificativa fundamentada.",
-   "A dispensa por emergência só é cabível após tentativa frustrada de licitação na modalidade pregão e não dispensa a comprovação de que a empresa contratada foi a autora da proposta de menor preço entre as consultadas."
+ó é cabível após tentativa frustrada de licitação na modalidade pregão e não dispensa a comprovação de que a empresa contratada foi a autora da proposta de menor preço entre as consultadas."
   ],
   "a": 2,
   "e": "Lei 14.133/2021, art. 75, VIII: é dispensável a licitação em emergência ou calamidade pública, quando caracterizada urgência de atendimento de situação que possa ocasionar prejuízo ou comprometer a segurança de pessoas, obras, serviços, equipamentos e outros bens, somente para as parcelas necessárias, com contratos de prazo máximo de um ano, vedadas a prorrogação e a recontratação de empresa já contratada com base nesse inciso."
@@ -1085,4 +470,1890 @@ na manutenção e desenvolvimento do ensino e nas ações e serviços públicos 
   "t": "Convenção Interamericana contra o Racismo",
   "q": "Regra aparentemente neutra de seleção coloca grupo racial em desvantagem particular, sem justificativa razoável; outra candidata sofre discriminação simultânea por raça e gênero. Pela Convenção Interamericana contra o Racismo, promulgada no Brasil:",
   "o": [
-   "não há discriminação, porque a Convenção só pune distinções expressas e intencionais baseadas em raça, ficando fora 
+   "não há discriminação, porque a Convenção só pune distinções expressas e intencionais baseadas em raça, ficando fora de seu alcance critérios neutros com efeito desvantajoso e tratamentos fundados em mais de um motivo discriminatório ao mesmo tempo",
+   "há discriminação indireta no primeiro caso, mas a Convenção, por ser tratado comum, tem status de lei ordinária e não alcança discriminação por gênero",
+   "há apenas discriminação múltipla no segundo caso, pois critério neutro nunca configura discriminação racial indireta",
+   "ambos os casos são atípicos no plano convencional, porque a Convenção ainda não foi promulgada no Brasil",
+   "configuram-se, respectivamente, discriminação racial indireta e discriminação múltipla ou agravada, e a Convenção tem equivalência de emenda constitucional no Brasil"
+  ],
+  "a": 4,
+  "e": "Convenção Interamericana contra o Racismo (Decreto 10.932/2022), art. 1º, 2 e 3: discriminação indireta e múltipla/agravada. Aprovada pelo rito do art. 5º, § 3º, da CF, tem status de emenda constitucional."
+ },
+ {
+  "s": "igual",
+  "t": "Cotas em concursos federais — Lei 15.142/2025",
+  "q": "Edital federal de 2026, com 100 vagas para cargo efetivo, reserva 20 vagas apenas a pretos e pardos, invocando a Lei nº 12.990/2014. O edital:",
+  "o": [
+   "está correto, porque a Lei nº 12.990/2014 permanece vigente e fixa reserva de 20% exclusivamente para pretos e pardos em concursos federais, sem inclusão de indígenas ou quilombolas e sem alteração percentual posterior aplicável aos editais publicados depois de 2025",
+   "está correto quanto ao percentual, mas deveria incluir indígenas e quilombolas dentro dos mesmos 20%",
+   "está desatualizado: a Lei nº 15.142/2025 revogou a Lei nº 12.990/2014 e reserva 30% das vagas a pretos e pardos, indígenas e quilombolas nos concursos federais",
+   "está desatualizado apenas porque a nova reserva é de 50%, metade para pretos e pardos e metade para indígenas e quilombolas",
+   "está correto, pois a reserva de 30% da Lei nº 15.142/2025 aplica-se somente a processos seletivos temporários, nunca a concursos para cargos efetivos da administração pública federal direta, autárquica ou fundacional"
+  ],
+  "a": 2,
+  "e": "Lei 15.142/2025, art. 1º: reserva de 30% a pretos e pardos, indígenas e quilombolas em concursos federais (regulamento reparte 25%/3%/2%); revogou a Lei 12.990/2014."
+ },
+ {
+  "s": "igual",
+  "t": "Racismo — símbolos nazistas e recolhimento",
+  "q": "Loja vende camisetas com suástica para divulgação do nazismo e perfil em rede social divulga mensagens de incitação ao preconceito racial. Na Lei nº 7.716/1989:",
+  "o": [
+   "vender símbolo nazista é atípico se houver finalidade comercial, pois o art. 20 só pune fabricação para uso pessoal, e o juiz não pode determinar recolhimento de material nem interdição de mensagens divulgadas por meio eletrônico ou rede social de qualquer natureza",
+   "a venda configura apenas infração consumerista, e a divulgação em rede social é protegida de forma absoluta pela liberdade de expressão",
+   "é crime fabricar, comercializar, distribuir ou veicular símbolos que utilizem a cruz suástica para fins de divulgação do nazismo, podendo o juiz determinar recolhimento do material e interdição das mensagens; a finalidade de divulgação do nazismo é elemento que distingue a conduta do uso histórico, educativo ou jornalístico do símbolo",
+   "ambas as condutas configuram injúria racial do art. 2º-A, porque todo símbolo ou mensagem racista ofende pessoa determinada",
+   "é crime somente a divulgação em rede social, porque a comercialização de suástica foi descriminalizada pela Lei nº 14.532/2023, que teria limitado a repressão penal ao ambiente digital e aos meios de comunicação social de massa"
+  ],
+  "a": 2,
+  "e": "Lei 7.716/1989, art. 20, §§ 1º e 3º: comercializar/veicular suástica para divulgação do nazismo é crime (2 a 5 anos e multa); o juiz pode determinar recolhimento e interdição de mensagens/meios."
+ },
+ {
+  "s": "igual",
+  "t": "Injúria qualificada — CP, art. 140, § 3º",
+  "q": "Agente ofende a dignidade de vítima determinada (i) por sua religião, (ii) por sua condição de pessoa idosa e (iii), em outro fato, por sua raça. Após a Lei nº 14.532/2023, a classificação é:",
+  "o": [
+   "os três fatos são injúria qualificada do art. 140, § 3º, do CP, porque raça, religião e idade permanecem reunidas no mesmo dispositivo, com pena de reclusão de um a três anos e multa, ação penal condicionada à representação e possibilidade de fiança pela autoridade policial",
+   "os fatos (i) e (ii) são atípicos, porque o art. 140, § 3º, do CP só protege raça, cor, etnia e nacionalidade",
+   "os três fatos são injúria racial do art. 2º-A da Lei nº 7.716/1989, inclusive religião e idade",
+   "o fato (iii) é injúria simples do art. 140, caput, do CP, porque a ofensa racial a pessoa determinada deixou de ser crime em 2023",
+   "os fatos (i) e (ii) configuram injúria qualificada do art. 140, § 3º, do CP; o fato (iii) configura injúria racial do art. 2º-A da Lei nº 7.716/1989"
+  ],
+  "a": 4,
+  "e": "Lei 14.532/2023 retirou raça/cor/etnia/nacionalidade do CP, art. 140, § 3º (restaram religião, condição de pessoa idosa ou com deficiência) e criou o art. 2º-A da Lei 7.716/1989 para a injúria racial."
+ },
+ {
+  "s": "igual",
+  "t": "Maria da Penha — afastamento pela autoridade policial",
+  "q": "Em município que não é sede de comarca, verifica-se risco atual à integridade física de mulher em violência doméstica. O delegado determina o afastamento imediato do agressor do lar e comunica o juiz em 24 horas. A providência:",
+  "o": [
+   "é nula, porque afastamento do lar é medida exclusivamente judicial, vedada qualquer atuação da autoridade policial, ainda que haja risco atual à integridade física da mulher e o município não seja sede de comarca nem disponha de juiz de plantão acessível no momento",
+   "é válida: havendo risco atual ou iminente, a autoridade policial pode afastar o agressor do lar quando o município não for sede de comarca, comunicando o juiz em 24 horas",
+   "é válida apenas se houver prisão em flagrante anterior e denúncia já oferecida pelo Ministério Público",
+   "é nula quanto ao prazo, porque a comunicação ao juiz deve ocorrer em até 5 dias úteis",
+   "é válida somente se o agressor consentir por escrito, pois a autoridade policial não pode impor medida protetiva sem concordância do afastado e sem prévia audiência de justificação perante o juízo competente da comarca vizinha"
+  ],
+  "a": 1,
+  "e": "Lei 11.340/2006, art. 12-C: risco atual/iminente autoriza afastamento imediato do lar pelo juiz ou, se o município não for sede de comarca, pelo delegado (ou policial, se delegado indisponível), com comunicação ao juiz em 24h."
+ },
+ {
+  "s": "igual",
+  "t": "Maria da Penha — renúncia à representação",
+  "q": "Em crime de ação penal pública condicionada à representação, praticado em violência doméstica, a vítima quer renunciar à representação já oferecida, por petição simples, depois de recebida a denúncia. Pela Lei Maria da Penha:",
+  "o": [
+   "a renúncia é válida a qualquer tempo, inclusive após a sentença, bastando petição simples da ofendida, porque a vontade da vítima prevalece sobre a persecução penal em todos os crimes de violência doméstica e familiar contra a mulher, sem exceção legal",
+   "a renúncia depende de concordância do agressor e de homologação pela autoridade policial que lavrou o boletim",
+   "a renúncia é vedada em qualquer hipótese, porque todos os crimes de violência doméstica são de ação pública incondicionada",
+   "a renúncia só é admitida perante o juiz, em audiência especialmente designada, antes do recebimento da denúncia, ouvido o Ministério Público",
+   "a renúncia pode ser feita perante o delegado, a qualquer tempo antes da sentença, sem audiência judicial nem oitiva do Ministério Público, desde que a vítima declare expressamente que não deseja a punição do agressor"
+  ],
+  "a": 3,
+  "e": "Lei 11.340/2006, art. 16: nas ações condicionadas, renúncia à representação só perante o juiz, em audiência especialmente designada, antes do recebimento da denúncia, ouvido o MP."
+ },
+ {
+  "s": "igual",
+  "t": "Maria da Penha — sigilo do nome da vítima",
+  "q": "Em processo por violência doméstica e familiar contra a mulher, portal de notícias pretende divulgar o nome da ofendida, alegando publicidade processual absoluta. Pela legislação atual:",
+  "o": [
+   "o nome da ofendida deve ser mantido em sigilo nos processos de violência doméstica e familiar contra a mulher, sem prejuízo da publicidade dos demais atos processuais",
+   "a publicidade é absoluta e o nome da vítima deve ser divulgado, porque sigilo só existe em processo de criança e adolescente",
+   "o sigilo depende de pedido do agressor, titular do direito à intimidade no processo penal",
+   "o sigilo alcança também o nome do agressor, que jamais pode ser divulgado em qualquer fase",
+   "o nome da ofendida só é sigiloso após condenação transitada em julgado, podendo ser livremente divulgado durante inquérito e instrução, ainda que a exposição cause revitimização e risco concreto à segurança da mulher e de seus dependentes"
+  ],
+  "a": 0,
+  "e": "Lei 11.340/2006, art. 17-A, incluído pela Lei 14.857/2024: sigilo do nome da ofendida em processos de violência doméstica e familiar contra a mulher."
+ },
+ {
+  "s": "igual",
+  "t": "Maria da Penha — monitoração eletrônica",
+  "q": "Agressor descumpriu medida protetiva anterior e há risco iminente à vítima. O juiz cogita impor monitoração eletrônica com dispositivo de alerta à ofendida, mas entende que ela só pode acompanhar prisão preventiva. Atualmente:",
+  "o": [
+   "o entendimento está correto, porque monitoração eletrônica é instituto exclusivo da execução penal e da prisão domiciliar, não podendo ser imposta como medida protetiva de urgência em favor de mulher em situação de violência doméstica e familiar, ainda que haja descumprimento anterior",
+   "a monitoração só pode ser imposta após condenação, como condição do regime aberto",
+   "a monitoração depende de consentimento do agressor e não pode gerar alerta à vítima ou à polícia",
+   "a monitoração eletrônica é medida protetiva autônoma, com prioridade no descumprimento anterior ou risco iminente, disponibilizando-se à vítima aplicativo ou dispositivo de alerta de aproximação",
+   "a monitoração é permitida apenas se a vítima custear o equipamento e o aplicativo de alerta, vedada a emissão de alerta automático à unidade policial mais próxima quando o agressor romper o perímetro de exclusão fixado judicialmente"
+  ],
+  "a": 3,
+  "e": "Lei 11.340/2006, art. 22, VIII e §§ 6º a 9º, na redação da Lei 15.383/2026: monitoração eletrônica como medida protetiva autônoma, prioritária em descumprimento/risco iminente, com alerta à vítima e à polícia."
+ },
+ {
+  "s": "igual",
+  "t": "Lesão corporal contra a mulher — CP, art. 129",
+  "q": "Homem lesiona a integridade corporal de mulher por razões da condição do sexo feminino, fora de relação doméstica; em outro fato, lesiona a companheira prevalecendo-se de relação doméstica. As penas atuais são, respectivamente:",
+  "o": [
+   "reclusão de 2 a 5 anos no primeiro fato e detenção de 1 a 4 anos no segundo, sem prejuízo de qualificadoras por resultado mais grave; a qualificadora por resultado mais grave, quando presente, afasta a aplicação isolada dessas faixas básicas",
+   "detenção de 3 meses a 3 anos nos dois fatos, porque a Lei nº 14.994/2024 não alterou o art. 129 do CP",
+   "reclusão de 20 a 40 anos no primeiro fato, por equiparação ao feminicídio tentado, e detenção de 1 a 4 anos no segundo",
+   "detenção de 1 a 4 anos no primeiro fato e reclusão de 2 a 5 anos no segundo, invertendo-se as faixas conforme haja ou não relação doméstica entre agressor e vítima",
+   "pena idêntica de reclusão de 2 a 5 anos nos dois fatos, porque razões do sexo feminino e violência doméstica foram unificadas em um único tipo penal pela Lei nº 14.994/2024, sem distinção de pena entre as duas hipóteses de lesão corporal"
+  ],
+  "a": 0,
+  "e": "CP, art. 129, § 13 (Lei 14.994/2024): lesão contra mulher por razões do sexo feminino, reclusão de 2 a 5 anos. Art. 129, § 9º: lesão em violência doméstica, detenção de 1 a 4 anos."
+ },
+ {
+  "s": "igual",
+  "t": "Violência política contra a mulher",
+  "q": "Durante campanha, grupo constrange candidata, mediante ameaça e humilhação por sua condição de mulher, para impedir sua campanha eleitoral e o exercício de mandato. A conduta:",
+  "o": [
+   "é mero ilícito eleitoral administrativo, sem tipificação penal, porque violência política de gênero só existe após a posse no mandato, ficando a candidata em campanha protegida apenas por regras de propaganda eleitoral e por sanções de natureza exclusivamente administrativa",
+   "configura apenas injúria simples, ainda que a finalidade seja impedir campanha ou mandato de mulher",
+   "configura violência política contra a mulher, punida penalmente quando houver constrangimento, humilhação, perseguição ou ameaça para impedir ou dificultar campanha ou mandato",
+   "é atípica se praticada por apoiadores de candidatura adversária, pois disputa eleitoral exclui violência de gênero",
+   "só é crime se houver agressão física com lesão corporal grave, não bastando ameaça, humilhação ou perseguição dirigidas a candidata ou detentora de mandato eletivo com o fim de afastá-la da vida política"
+  ],
+  "a": 2,
+  "e": "Lei 14.192/2021; CP, art. 359-P: assediar, constranger, humilhar, perseguir ou ameaçar candidata a cargo eletivo ou detentora de mandato, com a finalidade de impedir ou dificultar sua campanha eleitoral ou o desempenho do mandato (reclusão de 1 a 4 anos e multa, se não constitui crime mais grave)."
+ },
+ {
+  "s": "igual",
+  "t": "Assédio sexual — CP, art. 216-A",
+  "q": "Chefe constrange subordinada, valendo-se de sua ascendência inerente ao emprego, para obter favorecimento sexual; a vítima tem 17 anos e é estagiária. O enquadramento é:",
+  "o": [
+   "importunação sexual do art. 215-A, porque todo ato libidinoso sem anuência recebe essa classificação, ainda que praticado por superior hierárquico que se valha da ascendência do emprego para constranger subordinada a favorecimento sexual no ambiente de trabalho",
+   "assédio sexual do art. 216-A, sem qualquer aumento, porque a idade da vítima é irrelevante nesse tipo penal",
+   "estupro de vulnerável, porque vítima menor de 18 anos torna qualquer constrangimento sexual crime hediondo",
+   "conduta atípica, porque estagiária não é empregada e ascendência só existe entre servidores públicos concursados",
+   "assédio sexual do art. 216-A, com pena aumentada até um terço por ser a vítima menor de 18 anos"
+  ],
+  "a": 4,
+  "e": "CP, art. 216-A: constranger alguém com intuito de obter favorecimento sexual, prevalecendo-se de superioridade hierárquica ou ascendência do emprego/cargo/função; § 2º aumenta até 1/3 se vítima menor de 18 anos."
+ },
+ {
+  "s": "igual",
+  "t": "Importunação sexual — CP, art. 215-A",
+  "q": "Em ônibus lotado, agente pratica ato libidinoso contra passageira, sem sua anuência e sem violência ou grave ameaça, para satisfazer lascívia própria. Não há relação hierárquica. A conduta configura:",
+  "o": [
+   "assédio sexual, porque qualquer ato libidinoso em transporte público pressupõe ascendência do agente sobre a vítima",
+   "importunação sexual, punida com reclusão de 1 a 5 anos, se o fato não constitui crime mais grave",
+   "estupro, porque ato libidinoso sem anuência sempre se equipara a conjunção carnal mediante violência presumida, ainda que ausentes violência, grave ameaça ou impossibilidade de resistência da vítima no momento da prática do ato libidinoso",
+   "mera contravenção de importunação ofensiva ao pudor, revogada sem substituto penal equivalente",
+   "violação sexual mediante fraude, porque o agente se aproveitou da lotação do ônibus para enganar a passageira quanto à natureza do ato praticado contra ela sem o seu consentimento expresso ou tácito"
+  ],
+  "a": 1,
+  "e": "CP, art. 215-A (Lei 13.718/2018): praticar ato libidinoso contra alguém, sem anuência, para satisfazer lascívia própria ou de terceiro; reclusão de 1 a 5 anos, se não constitui crime mais grave."
+ },
+ {
+  "s": "igual",
+  "t": "Divulgação de cena íntima — CP, art. 218-C",
+  "q": "Ex-companheiro divulga, por vingança, vídeo íntimo da vítima sem consentimento. Jornal, em matéria sobre o caso, cogita publicar imagem identificando vítima maior de idade, sem consentimento dela. Segundo o CP:",
+  "o": [
+   "ambas as divulgações são atípicas se o vídeo já circulava em grupos de mensagens, porque a intimidade se perde com a primeira divulgação, ainda que feita sem consentimento e com finalidade de vingança ou humilhação da vítima pelo ex-companheiro",
+   "o ex-companheiro responde pelo art. 218-C sem aumento, e o jornal pode identificar a vítima por interesse público absoluto",
+   "o ex-companheiro responde apenas por injúria, e o jornal responde pelo art. 218-C em qualquer hipótese",
+   "a divulgação jornalística é sempre crime, mesmo com consentimento de vítima maior e preservação de sua identificação",
+   "o ex-companheiro responde pelo art. 218-C com aumento por relação íntima de afeto e fim de vingança/humilhação; a exceção jornalística exige não identificar a vítima e, sendo maior, seu consentimento"
+  ],
+  "a": 4,
+  "e": "CP, art. 218-C: divulgar cena de sexo/nudez/pornografia sem consentimento; § 1º aumenta de 1/3 a 2/3 por relação íntima ou fim de vingança/humilhação. § 2º exclui publicação jornalística/científica/cultural/acadêmica com identificação resguardada e consentimento de maior de 18 anos."
+ },
+ {
+  "s": "igual",
+  "t": "CEDAW — padrões socioculturais",
+  "q": "Política pública busca modificar padrões socioculturais baseados em inferioridade de um sexo e em funções estereotipadas de homens e mulheres, inclusive em material educativo. Crítico diz que a CEDAW só trata de voto e nacionalidade. Pela Convenção:",
+  "o": [
+   "o crítico está certo, porque a CEDAW limita-se a direitos políticos e nacionalidade da mulher, não alcançando educação, cultura, padrões sociais, estereótipos de gênero ou eliminação de conceitos de inferioridade ou superioridade de qualquer dos sexos na sociedade",
+   "a CEDAW impõe aos Estados modificar padrões socioculturais e eliminar preconceitos e práticas baseados em inferioridade/superioridade de sexo ou funções estereotipadas",
+   "a CEDAW permite estereótipos de gênero desde que tradicionais, vedando apenas discriminação em lei escrita",
+   "a CEDAW trata de padrões socioculturais apenas como recomendação sem dever estatal correspondente",
+   "a CEDAW proíbe material educativo sobre igualdade, por violar neutralidade cultural do Estado, devendo a educação limitar-se a reproduzir funções tradicionais de homens e mulheres sem questionar preconceitos baseados na ideia de inferioridade feminina"
+  ],
+  "a": 1,
+  "e": "CEDAW (Decreto 4.377/2002), art. 5º, a: Estados devem modificar padrões socioculturais de conduta para eliminar preconceitos e práticas baseados em inferioridade/superioridade ou estereótipos de gênero."
+ },
+ {
+  "s": "igual",
+  "t": "Belém do Pará — âmbitos e direitos",
+  "q": "Mulher sofre violência psicológica e patrimonial do companheiro em casa e, depois, é discriminada e ameaçada por agente estatal em repartição pública. Pela Convenção de Belém do Pará:",
+  "o": [
+   "só o fato doméstico é violência contra a mulher, porque a Convenção não alcança violência praticada ou tolerada pelo Estado ou seus agentes, limitando-se ao âmbito privado da família e da unidade doméstica em que a mulher conviva com o agressor",
+   "só o fato estatal interessa, porque violência doméstica é assunto privado fora do tratado",
+   "nenhum dos fatos é abrangido, porque a Convenção só reconhece violência física e sexual",
+   "ambos podem ser violência contra a mulher, pois ela abrange âmbitos público e privado, e toda mulher tem direito a vida livre de violência e de discriminação; a proteção convencional alcança também a discriminação que acompanha a violência, ainda que praticada por agente estatal",
+   "o fato doméstico só é abrangido se houver coabitação atual e casamento civil, e o fato estatal só se houver lesão corporal comprovada por exame médico-legal realizado imediatamente após a agressão sofrida na repartição pública"
+  ],
+  "a": 3,
+  "e": "Convenção de Belém do Pará, arts. 1º, 2º e 6º: violência contra a mulher abrange família/unidade doméstica, comunidade e violência praticada ou tolerada pelo Estado; direito a vida livre de violência e discriminação."
+ },
+ {
+  "s": "igual",
+  "t": "Heteroidentificação e fraude em cotas",
+  "q": "Candidato autodeclarado preto tem autodeclaração não confirmada por comissão de heteroidentificação em concurso federal, sem oportunidade de recurso, e é eliminado também da ampla concorrência apesar de nota suficiente. O procedimento:",
+  "o": [
+   "deve respeitar contraditório e ampla defesa; a não confirmação, por si, não equivale automaticamente a fraude nem deve eliminar candidato com nota para ampla concorrência, salvo declaração falsa comprovada",
+   "está correto integralmente, porque comissão de heteroidentificação decide sem recurso e a não confirmação sempre configura fraude, com eliminação de todas as listas, ainda que o candidato tenha nota suficiente para vaga de ampla concorrência no mesmo concurso",
+   "está correto quanto à eliminação da ampla concorrência, mas deveria haver recurso apenas para candidatos indígenas",
+   "é inválido porque heteroidentificação é proibida em qualquer concurso, valendo apenas autodeclaração sem confirmação complementar",
+   "é válido se a comissão for composta só por servidores do órgão, dispensados contraditório, motivação e recurso administrativo do candidato cuja autodeclaração racial não foi confirmada pela banca examinadora do certame"
+  ],
+  "a": 0,
+  "e": "STF, ADC 41: cotas raciais e heteroidentificação são constitucionais, com respeito a contraditório/ampla defesa. Lei 15.142/2025 prevê confirmação complementar; fraude comprovada gera eliminação, não mera divergência de avaliação."
+ },
+ {
+  "s": "igual",
+  "t": "Estatuto — meios de comunicação",
+  "q": "Emissora pública recusa qualquer valorização da herança cultural e da participação da população negra em sua programação, afirmando que o Estatuto nada diz sobre comunicação social. A afirmação:",
+  "o": [
+   "está correta, porque o Estatuto disciplina apenas saúde, educação, trabalho e terras quilombolas, sem qualquer norma sobre meios de comunicação, produção audiovisual, publicidade ou participação da população negra na programação de emissoras públicas ou privadas brasileiras",
+   "está correta quanto a emissora pública, mas falsa quanto a emissora privada, obrigada a cota de programação",
+   "não se sustenta: o Estatuto prevê valorização da herança cultural e da participação da população negra nos meios de comunicação e incentivo à produção audiovisual com protagonismo negro",
+   "está errada porque o Estatuto impõe percentual fixo de 50% de protagonistas negros em toda obra audiovisual",
+   "está errada apenas porque comunicação social é matéria exclusiva da Constituição, sem lei ordinária aplicável"
+  ],
+  "a": 2,
+  "e": "Lei 12.288/2010, arts. 43 a 46: meios de comunicação devem valorizar herança cultural e participação da população negra; incentivo a produção audiovisual e participação de negros em filmes, peças e publicidade."
+ },
+ {
+  "s": "pm",
+  "t": "Pena de morte — tempo de guerra",
+  "q": "Em tempo de paz, militar comete crime gravíssimo e a acusação pede pena de morte prevista no CPM, sustentando que a Constituição a admite para crimes militares em qualquer tempo. O pedido:",
+  "o": [
+   "deve ser acolhido, porque a Constituição admite pena de morte para todo crime militar, em paz ou em guerra, bastando previsão no Código Penal Militar e gravidade concreta do fato praticado pelo militar em serviço ou fora dele, sem necessidade de guerra declarada",
+   "deve ser acolhido se o crime for hediondo e o réu for reincidente específico",
+   "não deve ser acolhido: a pena de morte só é admitida em caso de guerra declarada, nos termos da lei, sendo executada por fuzilamento no CPM",
+   "não deve ser acolhido porque o CPM aboliu a pena de morte inclusive em tempo de guerra declarada",
+   "deve ser acolhido apenas para oficiais, porque praças não podem ser submetidas a pena de morte em tempo de paz, ainda que o crime militar praticado seja considerado gravíssimo pela acusação e pela legislação penal militar aplicável"
+  ],
+  "a": 2,
+  "e": "CF, art. 5º, XLVII, a: pena de morte só em guerra declarada (art. 84, XIX). CPM, arts. 55, a, e 56: pena de morte executada por fuzilamento."
+ },
+ {
+  "s": "pm",
+  "t": "Penas acessórias — oficial e praça",
+  "q": "Oficial é condenado a 3 anos de reclusão por crime militar; praça é condenada, em outro processo, também a 3 anos. Quanto às penas acessórias do CPM:",
+  "o": [
+   "a praça fica sujeita à exclusão das Forças Armadas e o oficial à perda de posto e patente, esta dependente do julgamento constitucional de indignidade/incompatibilidade",
+   "ambos perdem automaticamente posto, patente ou graduação por decisão do comandante da unidade, sem julgamento de tribunal competente e sem necessidade de condenação superior a dois anos de pena privativa de liberdade imposta em sentença definitiva",
+   "nenhum sofre pena acessória, porque penas acessórias foram abolidas pela Lei nº 14.688/2023",
+   "o oficial é excluído das Forças Armadas e a praça perde posto e patente, invertendo-se os institutos",
+   "só há pena acessória se a condenação superar 4 anos, tanto para oficial quanto para praça, ficando condenações de três anos sem qualquer consequência acessória de perda de posto, patente, graduação ou exclusão da corporação militar"
+  ],
+  "a": 0,
+  "e": "CPM, arts. 98, 99 e 102: oficial condenado a mais de 2 anos fica sujeito à perda de posto e patente, mediante julgamento do art. 142, § 3º, VI, da CF; praça condenada a mais de 2 anos é excluída. Para PM estadual, CF, art. 125, § 4º."
+ },
+ {
+  "s": "pm",
+  "t": "Prescrição no CPM — Lei 14.688/2023",
+  "q": "Crime militar praticado em 2025 tem pena máxima inferior a 1 ano. A defesa sustenta prescrição da pretensão punitiva em 2 anos, pela tabela antiga do CPM. Atualmente:",
+  "o": [
+   "a defesa está certa, porque o CPM mantém prescrição de 2 anos para pena máxima inferior a um ano, sem alteração pela Lei nº 14.688/2023, que teria modificado apenas a nomenclatura da prescrição da ação penal para prescrição da pretensão punitiva",
+   "a prescrição é de 4 anos, porque toda pena máxima inferior a 2 anos prescreve nesse prazo no CPM",
+   "a prescrição é de 3 anos apenas para crimes culposos, permanecendo 2 anos para crimes dolosos",
+   "não há prescrição para crime militar, qualquer que seja a pena máxima cominada em abstrato",
+   "a prescrição é de 3 anos, pois a Lei nº 14.688/2023 elevou esse prazo, aplicável a fato posterior à sua vigência; o prazo novo, por ser mais gravoso, só alcança fatos praticados após o início de vigência da lei que o elevou"
+  ],
+  "a": 4,
+  "e": "CPM, art. 125, VII, com redação da Lei 14.688/2023: máximo inferior a 1 ano prescreve em 3 anos (antes, 2). Por ser mais gravosa, não retroage a fatos anteriores à vigência."
+ },
+ {
+  "s": "pm",
+  "t": "Extinção da punibilidade — causas especiais",
+  "q": "Militar condenado por peculato culposo repara o dano antes da sentença irrecorrível; outro, acusado de calúnia militar, retrata-se cabalmente antes da sentença. No CPM:",
+  "o": [
+   "nenhuma das condutas extingue punibilidade, porque reparação do dano e retratação só atenuam a pena em crimes militares, ainda que ocorram antes da sentença irrecorrível e ainda que o peculato seja culposo e a retratação da calúnia seja cabal e completa",
+   "ambas podem extinguir a punibilidade, nas hipóteses expressamente previstas para peculato culposo e para calúnia ou difamação",
+   "só a reparação extingue, porque retratação não é causa extintiva em crime contra a honra militar",
+   "só a retratação extingue, porque peculato, mesmo culposo, é imprescritível e inafiançável",
+   "ambas extinguem apenas se houver perdão do comandante da unidade e homologação administrativa, dispensada previsão expressa no Código Penal Militar sobre reparação do dano ou retratação do agente em crimes contra a honra"
+  ],
+  "a": 1,
+  "e": "CPM, art. 123: extingue-se a punibilidade, entre outras causas, pelo ressarcimento do dano no peculato culposo, antes da sentença irrecorrível, e pela retratação do agente nos crimes de calúnia ou difamação, antes da sentença."
+ },
+ {
+  "s": "pm",
+  "t": "Obediência hierárquica e coação irresistível",
+  "q": "Soldado pratica fato criminoso sob coação irresistível de terceiro; outro cumpre ordem de superior manifestamente criminosa, sabendo de sua ilicitude. Pelo CPM:",
+  "o": [
+   "ambos são culpados em igual medida, porque coação e ordem superior nunca excluem culpabilidade militar, ainda que a coação seja irresistível e ainda que a ordem cumprida pelo subordinado seja manifestamente criminosa e reconhecida como tal por ele",
+   "nenhum é culpado, porque obediência hierárquica sempre protege o subordinado, mesmo diante de ordem manifestamente criminosa",
+   "só o primeiro é culpado, porque ordem de superior sempre transfere responsabilidade ao comandante",
+   "o primeiro não é culpado, respondendo o autor da coação; o segundo não se beneficia da obediência hierárquica diante de ordem manifestamente criminosa",
+   "ambos ficam isentos apenas se confessarem o fato ao comandante em 24 horas, hipótese em que a coação irresistível e a ordem manifestamente criminosa produziriam o mesmo efeito excludente de culpabilidade previsto no Código Penal Militar"
+  ],
+  "a": 3,
+  "e": "CPM, art. 38: não é culpado quem comete crime sob coação irresistível ou em estrito cumprimento de dever legal ou ordem de superior, salvo ordem manifestamente criminosa; responde o autor da coação ou da ordem."
+ },
+ {
+  "s": "pm",
+  "t": "Erro de direito e erro de fato no CPM",
+  "q": "Militar alega desconhecer que sua conduta era crime militar; outro, por erro escusável sobre fato constitutivo do tipo, supõe situação que, se existisse, tornaria a ação legítima. No CPM:",
+  "o": [
+   "ambos ficam isentos, porque ignorância da lei penal militar e erro de fato produzem o mesmo efeito, ainda que o desconhecimento da proibição seja inescusável e ainda que o erro sobre fato constitutivo do tipo pudesse ter sido evitado pelo agente com atenção ordinária",
+   "nenhum fica isento, porque o CPM não admite erro de fato nem erro sobre ilicitude",
+   "o desconhecimento da lei isenta, mas o erro de fato apenas atenua a pena",
+   "a ignorância ou errada compreensão da lei penal não exime de pena, podendo atenuá-la; o erro de fato escusável pode excluir o dolo ou a culpabilidade, conforme o caso",
+   "ambos respondem por crime culposo, ainda que o tipo não preveja modalidade culposa, porque erro de direito e erro de fato sempre convertem crime doloso militar em crime culposo punível com a mesma pena prevista para a forma dolosa"
+  ],
+  "a": 3,
+  "e": "CPM, arts. 35 e 36: ignorância/errada compreensão da lei penal não exime, podendo atenuar; erro de fato que exclui dolo ou, se escusável, a culpabilidade, afasta a punição nos termos do dispositivo."
+ },
+ {
+  "s": "pm",
+  "t": "Tentativa, desistência e crime impossível",
+  "q": "Militar inicia execução de crime militar, mas desiste voluntariamente de prosseguir; outro tenta matar colega com arma absolutamente ineficaz para o resultado pretendido. Pelo CPM:",
+  "o": [
+   "ambos respondem por tentativa, porque desistência voluntária e ineficácia absoluta do meio são irrelevantes no direito penal militar, bastando o início da execução com intenção criminosa para punir o agente pela forma tentada do crime pretendido originalmente",
+   "na desistência voluntária, o agente só responde pelos atos já praticados, se criminosos; na ineficácia absoluta do meio, há crime impossível e não se pune a tentativa",
+   "na desistência, responde pela tentativa com pena integral; no crime impossível, responde pelo crime consumado",
+   "ambos ficam isentos de qualquer responsabilidade, inclusive por atos já praticados que constituam crime autônomo",
+   "a desistência só beneficia oficial, e o crime impossível só beneficia praça, porque o Código Penal Militar distingue a posição hierárquica do agente para fins de punição da tentativa e de reconhecimento da ineficácia absoluta do meio empregado"
+  ],
+  "a": 1,
+  "e": "CPM, arts. 30 a 32: tentativa punida com pena do crime diminuída; desistência voluntária/arrependimento eficaz limitam responsabilidade aos atos praticados; ineficácia absoluta do meio ou impropriedade absoluta do objeto geram crime impossível."
+ },
+ {
+  "s": "pm",
+  "t": "Agravantes e atenuantes no CPM",
+  "q": "Réu militar tinha 20 anos ao tempo do crime, agiu sob provocação injusta da vítima e, ao mesmo tempo, praticou o fato em serviço e com abuso de poder. Na dosimetria militar:",
+  "o": [
+   "menoridade relativa e provocação injusta podem atenuar; prática em serviço e abuso de poder podem agravar, cabendo ao juiz ponderar o conjunto",
+   "serviço e abuso de poder são atenuantes, por demonstrarem atuação funcional do militar",
+   "todas as circunstâncias se compensam automaticamente, vedada qualquer valoração pelo juiz militar",
+   "idade menor de 21 anos é agravante, e provocação injusta é irrelevante, porque o CPM só considera circunstâncias ligadas à hierarquia e ao serviço, sem atenuantes pessoais do agente ou do contexto em que o crime militar foi praticado contra a vítima",
+   "só contam agravantes, porque atenuantes do CPM foram revogadas pela Lei nº 14.688/2023, restando ao juiz militar aplicar exclusivamente circunstâncias que aumentem a pena do réu condenado por crime militar em tempo de paz"
+  ],
+  "a": 0,
+  "e": "CPM, arts. 70 e 72: agravam, entre outras, prática em serviço e abuso de poder; atenuam menoridade de 21 anos, provocação injusta e relevante valor social/moral, conforme o caso."
+ },
+ {
+  "s": "pm",
+  "t": "Furto militar e furto de uso",
+  "q": "Soldado subtrai celular de colega no alojamento para ficar com o aparelho; outro pega viatura sem autorização apenas para uso momentâneo e a repõe logo no lugar, sem dano. No CPM:",
+  "o": [
+   "ambos praticam furto de uso, porque subtração dentro de quartel nunca é furto simples, ainda que o agente pretenda ficar definitivamente com o bem subtraído do colega no alojamento da unidade militar em que ambos servem e convivem diariamente",
+   "ambos praticam furto simples qualificado pelo local militar, sem distinção de finalidade",
+   "o primeiro pratica apropriação indébita e o segundo, peculato de uso, porque viatura é bem público",
+   "o primeiro pratica apenas transgressão disciplinar e o segundo, deserção especial",
+   "o primeiro pratica furto; o segundo pode configurar furto de uso, se comprovados uso momentâneo e pronta restituição ou reposição; a finalidade de uso momentâneo e a pronta reposição são elementos essenciais para afastar o furto comum do art. 240"
+  ],
+  "a": 4,
+  "e": "CPM, art. 240: furto, reclusão até 6 anos (qualificadoras e atenuações nos parágrafos). Art. 241: furto de uso, detenção até 6 meses, quando a coisa é subtraída para uso momentâneo e logo restituída/reposta."
+ },
+ {
+  "s": "pm",
+  "t": "Roubo, extorsão e chantagem no CPM",
+  "q": "Militar (i) subtrai bem da vítima mediante grave ameaça; (ii) constrange vítima, com grave ameaça, a transferir-lhe vantagem econômica; (iii) ameaça revelar fato lesivo à reputação para obter vantagem. Os crimes são, respectivamente:",
+  "o": [
+   "extorsão, roubo e chantagem, porque a ordem dos tipos se define apenas pela presença de ameaça, sem importar se há subtração, constrangimento a ato patrimonial ou ameaça de revelação de fato lesivo à reputação da vítima ou de pessoa que lhe seja cara",
+   "roubo, roubo e extorsão, porque chantagem não é crime autônomo no CPM",
+   "roubo, extorsão e chantagem",
+   "furto qualificado, estelionato e ameaça, porque nenhum deles envolve violência contra pessoa",
+   "extorsão mediante sequestro nos três casos, porque vantagem econômica obtida por ameaça sempre se equipara a sequestro da vítima para fins de obtenção de resgate ou vantagem indevida de natureza patrimonial"
+  ],
+  "a": 2,
+  "e": "CPM, arts. 242 (roubo: subtrair com violência/ameaça), 243 (extorsão: constranger a ato/omissão patrimonial) e 245 (chantagem: ameaça de revelar fato lesivo à reputação)."
+ },
+ {
+  "s": "pm",
+  "t": "Apropriação indébita x peculato",
+  "q": "Militar recebe de colega, em confiança pessoal e fora de função pública, dinheiro para guardar e depois se apropria dele; outro apropria-se de bem público de que tem posse em razão do cargo. A distinção é:",
+  "o": [
+   "ambos praticam peculato, porque qualquer apropriação por militar é peculato, ainda que o bem seja particular, recebido em confiança pessoal e sem qualquer relação com cargo, comissão ou função pública exercida pelo agente na administração militar",
+   "ambos praticam apropriação indébita, porque peculato exige desvio para terceiro",
+   "o primeiro pratica furto e o segundo, apropriação indébita qualificada",
+   "nenhum pratica crime patrimonial, porque confiança pessoal e posse funcional excluem ilicitude",
+   "o primeiro pratica apropriação indébita; o segundo, peculato, porque a posse decorre do cargo ou comissão"
+  ],
+  "a": 4,
+  "e": "CPM, art. 248: apropriação indébita de coisa alheia móvel de que tem posse/detenção. Art. 303: peculato quando bem público ou particular está na posse em razão de cargo ou comissão."
+ },
+ {
+  "s": "pm",
+  "t": "Estelionato militar",
+  "q": "Militar obtém vantagem ilícita em prejuízo da administração militar, induzindo setor de pagamento em erro mediante documentos fraudulentos. No CPM, a conduta:",
+  "o": [
+   "é apenas infração disciplinar, porque fraude contra administração militar não é crime patrimonial, ainda que o agente obtenha vantagem ilícita em prejuízo do erário mediante induzimento de servidor do setor de pagamento a erro por meio de documentos fraudulentos apresentados",
+   "configura peculato-furto em qualquer hipótese, porque há prejuízo à administração militar",
+   "configura estelionato, com agravação quando o prejuízo é da administração militar",
+   "configura apropriação indébita, porque o agente já tinha posse do dinheiro antes da fraude",
+   "é atípica se o valor for devolvido depois da descoberta, ainda que a vantagem ilícita tenha sido obtida mediante artifício ou ardil que induziu a administração militar a erro e causou prejuízo patrimonial concreto ao erário"
+  ],
+  "a": 2,
+  "e": "CPM, art. 251: estelionato, reclusão de 2 a 7 anos; § 3º agrava se o prejuízo é da administração militar. Peculato pressupõe posse prévia em razão do cargo, não obtenção mediante fraude."
+ },
+ {
+  "s": "pm",
+  "t": "Dano em material de utilidade militar",
+  "q": "Militar, dolosamente, inutiliza equipamento de comunicação de utilidade militar recolhido a depósito, sem subtraí-lo. A conduta, no CPM:",
+  "o": [
+   "é furto qualificado, porque inutilizar bem militar equivale a subtraí-lo para si ou para outrem, ainda que o equipamento permaneça no depósito da unidade e o agente não obtenha posse, detenção ou qualquer vantagem patrimonial sobre o bem danificado dolosamente",
+   "é apenas transgressão disciplinar, porque dano a bem público não é crime militar",
+   "configura peculato culposo, porque houve prejuízo à administração sem apropriação",
+   "configura dano em material ou aparelhamento de guerra ou de utilidade militar, tipo específico mais grave que o dano simples",
+   "configura sabotagem apenas em tempo de guerra, sendo atípica em tempo de paz, ainda que o equipamento inutilizado seja de utilidade militar e esteja recolhido a depósito sob responsabilidade da administração militar"
+  ],
+  "a": 3,
+  "e": "CPM, art. 262: dano em material ou aparelhamento de guerra ou de utilidade militar, ainda que em construção/fabricação ou recolhido a depósito. Difere do dano simples do art. 259."
+ },
+ {
+  "s": "pm",
+  "t": "Homicídio e lesão corporal no CPM",
+  "q": "Em briga no quartel, militar ofende levemente a integridade corporal de colega, com lesão levíssima; em outro fato, mata colega dolosamente em serviço. No CPM:",
+  "o": [
+   "a lesão levíssima pode ser considerada infração disciplinar pelo juiz, conforme circunstâncias; o homicídio doloso é crime militar do art. 205, sem prejuízo de competência do Júri se a vítima for civil",
+   "ambos são apenas transgressões disciplinares, porque briga entre militares em quartel não gera crime contra a pessoa, ainda que resulte morte dolosa de um dos envolvidos durante o serviço na unidade militar em que ambos se encontravam de serviço",
+   "a lesão levíssima é sempre crime de lesão grave, e o homicídio entre militares é crime comum",
+   "o homicídio doloso de militar por militar vai sempre ao Tribunal do Júri, mesmo sem vítima civil",
+   "a lesão levíssima só é disciplinar se houver perdão da vítima, e o homicídio em serviço é punido apenas com exclusão da corporação, sem processo penal militar nem aplicação das penas previstas no Código Penal Militar para o crime de homicídio"
+  ],
+  "a": 0,
+  "e": "CPM, art. 209, § 6º: lesão levíssima pode ser considerada infração disciplinar pelo juiz. Art. 205: homicídio. CF, art. 125, § 4º, e CPM, art. 9º, § 2º: doloso contra a vida de civil vai ao Júri."
+ },
+ {
+  "s": "pm",
+  "t": "Crimes contra a honra — exclusão e retratação",
+  "q": "Oficial, no cumprimento do dever de informação, emite conceito desfavorável sobre subordinado, sem intenção de ofender; outro militar calunia colega e se retrata cabalmente antes da sentença. No CPM:",
+  "o": [
+   "ambos respondem por calúnia, porque conceito desfavorável de superior e retratação são irrelevantes, ainda que o conceito seja emitido no cumprimento de dever de informação e ainda que a retratação da calúnia ocorra cabalmente antes da prolação da sentença no processo militar",
+   "o primeiro pode estar excluído de crime contra a honra; o segundo pode ter punibilidade extinta pela retratação antes da sentença; a exclusão não protege ofensa gratuita ou abuso, e a retratação deve ser cabal e anterior à sentença",
+   "nenhum fato é crime, porque crimes contra a honra não existem no CPM",
+   "o conceito desfavorável é sempre injúria, e a retratação só atenua a pena da calúnia",
+   "o primeiro responde por difamação e o segundo fica isento apenas se a vítima perdoar expressamente em audiência, hipótese em que a retratação cabal anterior à sentença não produziria efeito extintivo da punibilidade previsto na legislação penal militar"
+  ],
+  "a": 1,
+  "e": "CPM, art. 218: não constituem calúnia/difamação/injúria, entre outros, conceito desfavorável de superior no cumprimento do dever de informação. Art. 123 prevê extinção pela retratação em calúnia/difamação antes da sentença."
+ },
+ {
+  "s": "pm",
+  "t": "Uso indevido de uniforme e insígnia",
+  "q": "Soldado usa, indevidamente, insígnia de graduação superior à sua; civil usa, indevidamente, uniforme militar a que não tem direito, sem praticar outro crime. No CPM:",
+  "o": [
+   "ambos praticam o mesmo crime, com mesma pena, porque o CPM não distingue militar de civil no uso indevido de uniforme, distintivo ou insígnia, ainda que o militar use insígnia de graduação superior e o civil use uniforme militar sem direito algum",
+   "o soldado pode responder pelo art. 171; o civil, pelo art. 172, com penas distintas",
+   "nenhum pratica crime, porque uso de uniforme é apenas infração administrativa ou disciplinar",
+   "o soldado pratica crime do art. 172 e o civil, crime do art. 171, invertendo-se os sujeitos",
+   "só o civil responde penalmente, porque militar pode usar qualquer insígnia em serviço, ainda que de posto ou graduação superior à sua e sem autorização da autoridade militar competente para conceder-lhe tal distinção hierárquica"
+  ],
+  "a": 1,
+  "e": "CPM, art. 171: militar usar indevidamente uniforme/distintivo/insígnia de posto ou graduação superior (detenção de 6 meses a 1 ano). Art. 172: qualquer pessoa usar indevidamente uniforme/distintivo/insígnia militar (detenção até 6 meses)."
+ },
+ {
+  "s": "pm",
+  "t": "Desrespeito a símbolo nacional e despojamento",
+  "q": "Diante da tropa, militar ultraja a bandeira nacional; outro, por menosprezo, despoja-se de condecoração militar em público. No CPM:",
+  "o": [
+   "ambos praticam desrespeito a superior, porque símbolo nacional e condecoração se equiparam a superior hierárquico para fins penais militares, ainda que nenhum superior esteja presente e ainda que o ultraje seja dirigido exclusivamente à bandeira nacional diante da tropa formada",
+   "nenhum pratica crime, porque liberdade de expressão protege ultraje a símbolo e despojamento de condecoração em qualquer contexto militar",
+   "ambos praticam apenas transgressão disciplinar, sem tipificação penal militar específica",
+   "o primeiro pratica desrespeito a símbolo nacional; o segundo, despojamento desprezível, com aumento por ser em público ou diante da tropa",
+   "o primeiro pratica despojamento desprezível e o segundo, desrespeito a símbolo nacional, porque condecoração militar é símbolo nacional e bandeira é uniforme para fins dos arts. 161 e 162 do Código Penal Militar brasileiro"
+  ],
+  "a": 3,
+  "e": "CPM, art. 161: ultraje a símbolo nacional diante da tropa ou em lugar sujeito à administração militar (detenção de 1 a 2 anos). Art. 162: despojamento desprezível de uniforme/condecoração/insígnia, com aumento da metade diante da tropa ou em público."
+ },
+ {
+  "s": "pm",
+  "t": "Fuga de preso — facilitação, culpa e evasão",
+  "q": "Militar encarregado da custódia facilita dolosamente fuga de preso; outro, por negligência, permite fuga; o próprio preso evade-se mediante violência. No CPM:",
+  "o": [
+   "todos praticam o mesmo crime de fuga de preso, com mesma pena, porque o CPM não distingue facilitação dolosa, negligência do custodiante e evasão violenta do próprio preso legalmente recolhido a estabelecimento penal militar ou civil sob custódia da autoridade",
+   "o preso que foge sem violência comete sempre crime autônomo de evasão, e o custodiante negligente nunca responde penalmente",
+   "a facilitação dolosa, a modalidade culposa do custodiante e a evasão do preso são tratadas em tipos distintos, com penas próprias",
+   "facilitar fuga é atípico se o preso for militar, porque disciplina interna resolve o fato",
+   "só responde o preso, porque custodiante que facilita ou negligencia comete mera transgressão disciplinar, ainda que sua conduta dolosa ou culposa seja a causa direta da fuga de pessoa legalmente presa ou submetida a medida de segurança detentiva"
+  ],
+  "a": 2,
+  "e": "CPM, arts. 178 (promover/facilitar fuga), 179 (modalidade culposa) e 180 (evasão de preso ou internado, inclusive com violência/arrombamento). São figuras distintas."
+ },
+ {
+  "s": "pm",
+  "t": "Falsidade documental militar",
+  "q": "Militar falsifica documento público para uso em processo administrativo; outro insere declaração falsa em documento verdadeiro com fim de alterar a verdade sobre fato juridicamente relevante; terceiro usa documento falso sabendo da falsidade. No CPM, em tese:",
+  "o": [
+   "todos praticam apenas uso de documento falso, porque falsificação e falsidade ideológica foram absorvidas pelo uso posterior do documento, ainda que o agente tenha fabricado documento público falso ou inserido declaração falsa em documento verdadeiro com relevância jurídica",
+   "todos praticam peculato, porque documento falso sempre gera prejuízo patrimonial à administração militar",
+   "nenhum pratica crime se o documento for usado só em processo administrativo, fora do Poder Judiciário",
+   "só responde quem usa o documento, ficando impunes quem falsifica documento público e quem insere declaração falsa em documento verdadeiro, ainda que ambos atuem com o fim de alterar a verdade sobre fato juridicamente relevante para a administração militar",
+   "falsificação, falsidade ideológica e uso de documento falso são tipos distintos no CPM, conforme a conduta de cada agente"
+  ],
+  "a": 4,
+  "e": "CPM, arts. 311 (falsificação de documento), 312 (falsidade ideológica) e 315 (uso de documento falso). A distinção está em fabricar/alterar, inserir declaração falsa ou usar sabendo da falsidade."
+ },
+ {
+  "s": "pm",
+  "t": "Justiça Militar estadual — competência",
+  "q": "Soldado da PM Bahia comete crime militar contra civil, sem ser doloso contra a vida; civil, em outro fato, comete crime militar federal. Quanto à competência:",
+  "o": [
+   "a Justiça Militar estadual julga militares estaduais por crimes militares, cabendo ao tribunal competente decidir sobre perda de posto/patente de oficiais e graduação de praças; civil não é julgado pela Justiça Militar estadual; ressalvada a competência do Tribunal do Júri para crime doloso contra a vida de civil, nos termos constitucionais",
+   "a Justiça Militar estadual julga também civis por qualquer crime militar, estadual ou federal, porque sua competência é definida apenas pela natureza militar do fato, sem importar a condição de militar estadual, militar federal ou civil do acusado no processo penal",
+   "soldado estadual só pode ser julgado pela Justiça comum, porque Justiça Militar estadual julga apenas oficiais",
+   "perda de graduação de praça estadual é decidida pelo comandante-geral, sem tribunal competente",
+   "crime militar de soldado contra civil vai sempre ao Tribunal do Júri, ainda que não seja doloso contra a vida, porque a condição civil da vítima desloca automaticamente a competência da Justiça Militar estadual para a justiça comum estadual"
+  ],
+  "a": 0,
+  "e": "CF, art. 125, §§ 3º e 4º: Justiça Militar estadual julga militares dos Estados nos crimes militares e ações judiciais contra atos disciplinares; tribunal competente decide perda de posto/patente e graduação. Civil não se submete à JM estadual."
+ }
+];
+    /* Banco Fiel à Prova (autoral, curto) */
+    var QUESTOES_FIEL = [
+ {
+  "a": 2,
+  "e": "Chegar a + a escola: ocorre crase, usa-se à.",
+  "o": [
+   "a",
+   "há",
+   "à",
+   "á",
+   "na"
+  ],
+  "q": "Ele chegou ___ escola às sete horas.",
+  "s": "port",
+  "t": "Crase"
+ },
+ {
+  "a": 0,
+  "e": "Existir concorda com o sujeito: existem vagas. Fazer (tempo) e haver (existir) ficam no singular.",
+  "o": [
+   "Existem vagas na turma.",
+   "Fazem dois anos que moro aqui.",
+   "Houveram muitos inscritos.",
+   "Os aluno chegou cedo.",
+   "A gente fomos ao mercado."
+  ],
+  "q": "Assinale a frase com concordância correta.",
+  "s": "port",
+  "t": "Concordância verbal"
+ },
+ {
+  "a": 4,
+  "e": "Assistir, no sentido de presenciar, é transitivo indireto: assistiu ao filme.",
+  "o": [
+   "o",
+   "no",
+   "pelo",
+   "com o",
+   "ao"
+  ],
+  "q": "Ele assistiu ___ filme ontem à noite.",
+  "s": "port",
+  "t": "Regência verbal"
+ },
+ {
+  "a": 1,
+  "e": "O vocativo João deve ser isolado por vírgula: João, venha cá.",
+  "o": [
+   "João venha, cá.",
+   "João, venha cá.",
+   "João venha cá,",
+   "João, venha, cá.",
+   "João venha cá?."
+  ],
+  "q": "Assinale a frase com pontuação correta.",
+  "s": "port",
+  "t": "Pontuação"
+ },
+ {
+  "a": 3,
+  "e": "Muito modifica o verbo estudou, indicando intensidade: é advérbio.",
+  "o": [
+   "substantivo",
+   "adjetivo",
+   "verbo",
+   "advérbio",
+   "pronome"
+  ],
+  "q": "Em “O aluno estudou muito”, “muito” é:",
+  "s": "port",
+  "t": "Classes de palavras"
+ },
+ {
+  "a": 2,
+  "e": "Quem patrulha são os policiais, que formam o sujeito da oração.",
+  "o": [
+   "a cidade",
+   "patrulham",
+   "Os policiais",
+   "policiais patrulham",
+   "cidade"
+  ],
+  "q": "Em “Os policiais patrulham a cidade”, o sujeito é:",
+  "s": "port",
+  "t": "Sintaxe: sujeito"
+ },
+ {
+  "a": 3,
+  "e": "O texto afirma expressamente que Maria saiu às seis horas.",
+  "o": [
+   "às cinco horas",
+   "ao meio-dia",
+   "à noite",
+   "às seis horas",
+   "sem tomar café"
+  ],
+  "q": "Maria acordou cedo, tomou café e saiu para o trabalho às seis horas.\nSegundo o texto, Maria saiu:",
+  "s": "port",
+  "t": "Interpretação de texto"
+ },
+ {
+  "a": 0,
+  "e": "A grafia correta é exceção, com x e ç.",
+  "o": [
+   "exceção",
+   "excessão",
+   "esceção",
+   "exessão",
+   "eceção"
+  ],
+  "q": "Assinale a palavra grafada corretamente.",
+  "s": "port",
+  "t": "Ortografia"
+ },
+ {
+  "a": 4,
+  "e": "Lâmpada é proparoxítona e todas as proparoxítonas são acentuadas.",
+  "o": [
+   "arvore",
+   "medico",
+   "onibus",
+   "lapis",
+   "lâmpada"
+  ],
+  "q": "Assinale a palavra acentuada corretamente.",
+  "s": "port",
+  "t": "Acentuação"
+ },
+ {
+  "a": 1,
+  "e": "Veloz tem sentido equivalente ao de rápido.",
+  "o": [
+   "lento",
+   "veloz",
+   "calmo",
+   "fraco",
+   "tarde"
+  ],
+  "q": "Um sinônimo de “rápido” é:",
+  "s": "port",
+  "t": "Sinônimos"
+ },
+ {
+  "a": 3,
+  "e": "Covarde expressa sentido oposto ao de corajoso.",
+  "o": [
+   "valente",
+   "ousado",
+   "forte",
+   "covarde",
+   "decidido"
+  ],
+  "q": "Um antônimo de “corajoso” é:",
+  "s": "port",
+  "t": "Antônimos"
+ },
+ {
+  "a": 0,
+  "e": "Cidadão faz o plural em cidadãos, com a terminação -ãos.",
+  "o": [
+   "cidadãos",
+   "cidadões",
+   "cidadães",
+   "cidadans",
+   "cidadõeses"
+  ],
+  "q": "O plural de “cidadão” é:",
+  "s": "port",
+  "t": "Plural dos substantivos"
+ },
+ {
+  "a": 2,
+  "e": "Ontem indica passado e o sujeito é nós: fomos.",
+  "o": [
+   "vai",
+   "iremos",
+   "fomos",
+   "vão",
+   "indo"
+  ],
+  "q": "Ontem nós ___ ao parque com a família.",
+  "s": "port",
+  "t": "Verbos"
+ },
+ {
+  "a": 2,
+  "e": "Ver é transitivo direto; o pronome oblíquo átono o exerce função de objeto direto.",
+  "o": [
+   "lhe",
+   "a ele",
+   "o",
+   "para ele",
+   "nele"
+  ],
+  "q": "Vi ___ ontem na feira da cidade.",
+  "s": "port",
+  "t": "Pronomes"
+ },
+ {
+  "a": 1,
+  "e": "Abriu o quê? O portão, que é o objeto direto do verbo.",
+  "o": [
+   "O guarda",
+   "o portão",
+   "abriu",
+   "guarda abriu",
+   "o guarda abriu"
+  ],
+  "q": "Em “O guarda abriu o portão”, o objeto direto é:",
+  "s": "port",
+  "t": "Sintaxe: objeto direto"
+ },
+ {
+  "a": 4,
+  "e": "Após a chuva da noite, as ruas amanheceram alagadas, como diz o texto.",
+  "o": [
+   "não choveu durante a noite",
+   "o trânsito ficou mais rápido",
+   "as ruas amanheceram secas",
+   "a chuva caiu só de manhã",
+   "a chuva alagou as ruas"
+  ],
+  "q": "A chuva caiu a noite toda. Pela manhã, as ruas do bairro estavam alagadas e o trânsito ficou lento.\nÉ correto afirmar que:",
+  "s": "port",
+  "t": "Interpretação de texto"
+ },
+ {
+  "a": 0,
+  "e": "Preferir é transitivo direto e indireto: prefere-se algo a outra coisa, sem do que.",
+  "o": [
+   "a",
+   "do que",
+   "que",
+   "mais que",
+   "de"
+  ],
+  "q": "Prefiro café ___ chá pela manhã.",
+  "s": "port",
+  "t": "Regência verbal"
+ },
+ {
+  "a": 3,
+  "e": "Com o artigo definido a, o particípio concorda: é proibida a entrada.",
+  "o": [
+   "É proibido a entrada.",
+   "É proibidas a entrada.",
+   "É proibidos a entrada.",
+   "É proibida a entrada.",
+   "São proibida a entrada."
+  ],
+  "q": "Assinale a frase com concordância correta (concordância nominal).",
+  "s": "port",
+  "t": "Concordância nominal"
+ },
+ {
+  "a": 1,
+  "e": "Chave é a única palavra grafada com o dígrafo ch; as demais usam x.",
+  "o": [
+   "enxada",
+   "chave",
+   "xícara",
+   "caixa",
+   "peixe"
+  ],
+  "q": "Assinale a palavra grafada com “ch”.",
+  "s": "port",
+  "t": "Ortografia"
+ },
+ {
+  "a": 4,
+  "e": "Os adjuntos adverbiais deslocados ontem e após o treino são isolados por vírgulas.",
+  "o": [
+   "Ontem após o treino, ele descansou.",
+   "Ontem, após o treino ele descansou.",
+   "Ontem após, o treino, ele descansou.",
+   "Ontem após o treino ele, descansou.",
+   "Ontem, após o treino, ele descansou."
+  ],
+  "q": "A frase pontuada corretamente é:",
+  "s": "port",
+  "t": "Pontuação"
+ },
+ {
+  "a": 1,
+  "e": "Cada caderno custa 18 ÷ 3 = R$ 6; cinco custam 5 × 6 = R$ 30.",
+  "o": [
+   "R$ 25",
+   "R$ 30",
+   "R$ 28",
+   "R$ 36",
+   "R$ 15"
+  ],
+  "q": "Três cadernos custam R$ 18. Cinco cadernos custam:",
+  "s": "mat",
+  "t": "Regra de três"
+ },
+ {
+  "a": 3,
+  "e": "20% de 250 = 0,20 × 250 = 50.",
+  "o": [
+   "20",
+   "25",
+   "40",
+   "50",
+   "75"
+  ],
+  "q": "Quanto é 20% de 250?",
+  "s": "mat",
+  "t": "Porcentagem"
+ },
+ {
+  "a": 0,
+  "e": "J = 1.000 × 0,02 × 3 = R$ 60.",
+  "o": [
+   "R$ 60",
+   "R$ 20",
+   "R$ 40",
+   "R$ 100",
+   "R$ 120"
+  ],
+  "q": "R$ 1.000 a 2% ao mês, por 3 meses, rende juros de:",
+  "s": "mat",
+  "t": "Juros simples"
+ },
+ {
+  "a": 4,
+  "e": "80 ÷ 4 = 20; 3 × 20 = 60.",
+  "o": [
+   "20",
+   "40",
+   "45",
+   "75",
+   "60"
+  ],
+  "q": "Quanto é 3/4 de 80?",
+  "s": "mat",
+  "t": "Frações"
+ },
+ {
+  "a": 2,
+  "e": "x = 15 − 7 = 8.",
+  "o": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "22"
+  ],
+  "q": "Se x + 7 = 15, então x vale:",
+  "s": "mat",
+  "t": "Equação do 1º grau"
+ },
+ {
+  "a": 0,
+  "e": "Média = (6 + 8 + 10) ÷ 3 = 24 ÷ 3 = 8.",
+  "o": [
+   "8",
+   "7",
+   "9",
+   "24",
+   "6"
+  ],
+  "q": "A média de 6, 8 e 10 é:",
+  "s": "mat",
+  "t": "Média aritmética"
+ },
+ {
+  "a": 2,
+  "e": "Área do retângulo = 5 × 4 = 20 m².",
+  "o": [
+   "9 m²",
+   "18 m²",
+   "20 m²",
+   "25 m²",
+   "40 m²"
+  ],
+  "q": "Um retângulo de 5 m por 4 m tem área de:",
+  "s": "mat",
+  "t": "Geometria: área"
+ },
+ {
+  "a": 4,
+  "e": "Perímetro do quadrado = 4 × 7 = 28 cm.",
+  "o": [
+   "14 cm",
+   "21 cm",
+   "35 cm",
+   "49 cm",
+   "28 cm"
+  ],
+  "q": "Um quadrado de lado 7 cm tem perímetro de:",
+  "s": "mat",
+  "t": "Geometria: perímetro"
+ },
+ {
+  "a": 1,
+  "e": "A sequência aumenta de 3 em 3: 11 + 3 = 14.",
+  "o": [
+   "12",
+   "14",
+   "13",
+   "15",
+   "16"
+  ],
+  "q": "Na sequência 2, 5, 8, 11, ..., o próximo número é:",
+  "s": "mat",
+  "t": "Sequências"
+ },
+ {
+  "a": 3,
+  "e": "A interseção reúne os elementos comuns aos dois conjuntos: 3 e 4.",
+  "o": [
+   "{1, 2}",
+   "{5}",
+   "{1, 2, 3, 4, 5}",
+   "{3, 4}",
+   "{2, 3}"
+  ],
+  "q": "Sendo A = {1, 2, 3, 4} e B = {3, 4, 5}, A ∩ B é:",
+  "s": "mat",
+  "t": "Conjuntos"
+ },
+ {
+  "a": 4,
+  "e": "O desconto é 10% de 200 = R$ 20; o preço final é 200 − 20 = R$ 180.",
+  "o": [
+   "R$ 190",
+   "R$ 210",
+   "R$ 100",
+   "R$ 20",
+   "R$ 180"
+  ],
+  "q": "Um produto de R$ 200 com 10% de desconto custa:",
+  "s": "mat",
+  "t": "Porcentagem: desconto"
+ },
+ {
+  "a": 1,
+  "e": "1/2 = 2/4; 2/4 + 1/4 = 3/4.",
+  "o": [
+   "2/6",
+   "3/4",
+   "1/6",
+   "2/4",
+   "1/8"
+  ],
+  "q": "Quanto é 1/2 + 1/4?",
+  "s": "mat",
+  "t": "Frações"
+ },
+ {
+  "a": 3,
+  "e": "x = 18 ÷ 2 = 9.",
+  "o": [
+   "16",
+   "20",
+   "36",
+   "9",
+   "6"
+  ],
+  "q": "Se 2x = 18, então x vale:",
+  "s": "mat",
+  "t": "Equação do 1º grau"
+ },
+ {
+  "a": 0,
+  "e": "Dobrar os operários reduz o tempo à metade: 6 ÷ 2 = 3 dias.",
+  "o": [
+   "3 dias",
+   "12 dias",
+   "4 dias",
+   "2 dias",
+   "6 dias"
+  ],
+  "q": "Quatro operários fazem um serviço em 6 dias. Oito operários fazem em:",
+  "s": "mat",
+  "t": "Regra de três inversa"
+ },
+ {
+  "a": 2,
+  "e": "O aumento foi R$ 20 sobre R$ 80: 20 ÷ 80 = 0,25 = 25%.",
+  "o": [
+   "20%",
+   "10%",
+   "25%",
+   "15%",
+   "30%"
+  ],
+  "q": "Um preço subiu de R$ 80 para R$ 100. O aumento foi de:",
+  "s": "mat",
+  "t": "Porcentagem: aumento"
+ },
+ {
+  "a": 3,
+  "e": "Área do triângulo = (10 × 6) ÷ 2 = 30 cm².",
+  "o": [
+   "60 cm²",
+   "16 cm²",
+   "32 cm²",
+   "30 cm²",
+   "15 cm²"
+  ],
+  "q": "Um triângulo de base 10 cm e altura 6 cm tem área de:",
+  "s": "mat",
+  "t": "Geometria: área"
+ },
+ {
+  "a": 4,
+  "e": "Velocidade média = 120 ÷ 2 = 60 km/h.",
+  "o": [
+   "40 km/h",
+   "50 km/h",
+   "120 km/h",
+   "240 km/h",
+   "60 km/h"
+  ],
+  "q": "Um carro percorre 120 km em 2 horas. Sua velocidade média é:",
+  "s": "mat",
+  "t": "Razão e proporção"
+ },
+ {
+  "a": 2,
+  "e": "A união reúne todos os elementos, sem repetir: {1, 2, 3}.",
+  "o": [
+   "{2}",
+   "{1, 3}",
+   "{1, 2, 3}",
+   "{1, 2, 2, 3}",
+   "{3}"
+  ],
+  "q": "Sendo A = {1, 2} e B = {2, 3}, A ∪ B é:",
+  "s": "mat",
+  "t": "Conjuntos"
+ },
+ {
+  "a": 0,
+  "e": "Juros = 500 × 0,10 × 2 = R$ 100; montante = 500 + 100 = R$ 600.",
+  "o": [
+   "R$ 600",
+   "R$ 550",
+   "R$ 100",
+   "R$ 650",
+   "R$ 500"
+  ],
+  "q": "R$ 500 a 10% ao ano, por 2 anos, gera montante de:",
+  "s": "mat",
+  "t": "Juros simples"
+ },
+ {
+  "a": 1,
+  "e": "A soma dos algarismos de 123 é 6, divisível por 3; logo, 123 é divisível por 3.",
+  "o": [
+   "122",
+   "123",
+   "124",
+   "125",
+   "127"
+  ],
+  "q": "Assinale o número divisível por 3.",
+  "s": "mat",
+  "t": "Divisibilidade"
+ },
+ {
+  "a": 2,
+  "e": "O movimento de 1798 defendia a abolição da escravidão, a república e a igualdade entre os habitantes.",
+  "o": [
+   "a manutenção da escravidão",
+   "a volta do domínio espanhol",
+   "a abolição da escravidão",
+   "o absolutismo de D. João VI",
+   "a entrega da Bahia à França"
+  ],
+  "q": "A Conjuração Baiana, de 1798, defendia, entre outras ideias,",
+  "s": "hist",
+  "t": "Conjuração Baiana"
+ },
+ {
+  "a": 0,
+  "e": "Em 2 de julho de 1823, as tropas portuguesas deixaram Salvador, consolidando a independência na Bahia.",
+  "o": [
+   "a expulsão das tropas portuguesas",
+   "a proclamação da República",
+   "a fundação de Salvador",
+   "a abolição da escravidão",
+   "o início do Estado Novo"
+  ],
+  "q": "O 2 de Julho de 1823 marca, na Bahia,",
+  "s": "hist",
+  "t": "Independência da Bahia"
+ },
+ {
+  "a": 4,
+  "e": "Tomé de Sousa fundou Salvador em 1549 como sede do governo-geral e primeira capital do Brasil.",
+  "o": [
+   "capital do Império português",
+   "sede da capitania de Pernambuco",
+   "porto exclusivo do açúcar",
+   "fortaleza contra os holandeses",
+   "sede do governo-geral do Brasil"
+  ],
+  "q": "Salvador foi fundada em 1549 para ser",
+  "s": "hist",
+  "t": "Governo-geral"
+ },
+ {
+  "a": 1,
+  "e": "Os holandeses tomaram Salvador em 1624, sendo expulsos no ano seguinte por forças luso-espanholas.",
+  "o": [
+   "1500",
+   "1624",
+   "1700",
+   "1822",
+   "1889"
+  ],
+  "q": "A primeira invasão holandesa de Salvador ocorreu em",
+  "s": "hist",
+  "t": "Invasões holandesas"
+ },
+ {
+  "a": 3,
+  "e": "A revolta de escravizados muçulmanos, os malês, ocorreu em Salvador em janeiro de 1835.",
+  "o": [
+   "1798",
+   "1823",
+   "1888",
+   "1835",
+   "1930"
+  ],
+  "q": "A Revolta dos Malês, em Salvador, ocorreu em",
+  "s": "hist",
+  "t": "Revolta dos Malês"
+ },
+ {
+  "a": 1,
+  "e": "A Sabinada eclodiu em Salvador em 1837, durante o Período Regencial, e foi reprimida em 1838.",
+  "o": [
+   "em Minas, em 1789",
+   "na Bahia, em 1837",
+   "no Rio, em 1904",
+   "em São Paulo, em 1932",
+   "no Pará, em 1616"
+  ],
+  "q": "A Sabinada foi uma revolta ocorrida",
+  "s": "hist",
+  "t": "Sabinada"
+ },
+ {
+  "a": 4,
+  "e": "Canudos ficava no sertão baiano e foi destruído pelo Exército em 1897, já na República.",
+  "o": [
+   "no litoral de Pernambuco",
+   "na Amazônia paraense",
+   "em Minas Gerais",
+   "no interior de Goiás",
+   "no sertão da Bahia"
+  ],
+  "q": "O arraial de Canudos, liderado por Antônio Conselheiro, ficava",
+  "s": "hist",
+  "t": "Guerra de Canudos"
+ },
+ {
+  "a": 0,
+  "e": "O sistema de capitanias hereditárias foi implantado a partir de 1534 para colonizar o Brasil.",
+  "o": [
+   "1534",
+   "1494",
+   "1549",
+   "1822",
+   "1889"
+  ],
+  "q": "As capitanias hereditárias foram criadas por D. João III em",
+  "s": "hist",
+  "t": "Capitanias hereditárias"
+ },
+ {
+  "a": 3,
+  "e": "Portugal e Espanha dividiram entre si as terras descobertas por uma linha imaginária no Atlântico.",
+  "o": [
+   "França e Inglaterra",
+   "Holanda e França",
+   "Brasil e Argentina",
+   "Portugal e Espanha",
+   "Espanha e Itália"
+  ],
+  "q": "O Tratado de Tordesilhas, de 1494, dividiu terras entre",
+  "s": "hist",
+  "t": "Tratado de Tordesilhas"
+ },
+ {
+  "a": 2,
+  "e": "O ouro atraiu população e administração portuguesa para Minas Gerais, onde surgiram vilas mineradoras.",
+  "o": [
+   "a Amazônia",
+   "o litoral baiano",
+   "Minas Gerais",
+   "o Rio Grande do Sul",
+   "o Maranhão"
+  ],
+  "q": "No século XVIII, a descoberta de ouro impulsionou principalmente",
+  "s": "hist",
+  "t": "Ciclo do ouro"
+ },
+ {
+  "a": 3,
+  "e": "Em 15 de novembro de 1889, Deodoro da Fonseca proclamou a República no Rio de Janeiro.",
+  "o": [
+   "07/09/1822",
+   "13/05/1888",
+   "02/07/1823",
+   "15/11/1889",
+   "21/04/1960"
+  ],
+  "q": "A República brasileira foi proclamada em",
+  "s": "hist",
+  "t": "Proclamação da República"
+ },
+ {
+  "a": 1,
+  "e": "A Lei Áurea foi assinada pela princesa Isabel em 13 de maio de 1888.",
+  "o": [
+   "1823",
+   "1888",
+   "1835",
+   "1937",
+   "1964"
+  ],
+  "q": "A Lei Áurea, que aboliu a escravidão no Brasil, é de",
+  "s": "hist",
+  "t": "Abolição da escravidão"
+ },
+ {
+  "a": 2,
+  "e": "Vargas instaurou o Estado Novo em 1937, fechando o Congresso e governando por decretos.",
+  "o": [
+   "1889",
+   "1914",
+   "1937",
+   "1945",
+   "1985"
+  ],
+  "q": "O Estado Novo, regime autoritário de Getúlio Vargas, começou em",
+  "s": "hist",
+  "t": "Era Vargas"
+ },
+ {
+  "a": 4,
+  "e": "O golpe de 1964 depôs João Goulart e deu início a um regime militar que durou até 1985.",
+  "o": [
+   "1930",
+   "1945",
+   "1954",
+   "1988",
+   "1964"
+  ],
+  "q": "O regime militar brasileiro teve início com o golpe de",
+  "s": "hist",
+  "t": "Ditadura militar"
+ },
+ {
+  "a": 0,
+  "e": "Promulgada na redemocratização, a Constituição de 1988 ampliou direitos civis, sociais e políticos.",
+  "o": [
+   "ampliar direitos e garantias",
+   "instaurar a monarquia",
+   "criar as capitanias",
+   "abolir as eleições diretas no país",
+   "proibir partidos políticos"
+  ],
+  "q": "A Constituição de 1988 é conhecida por",
+  "s": "hist",
+  "t": "Constituição de 1988"
+ },
+ {
+  "a": 4,
+  "e": "O conflito entre a Tríplice Aliança e o Paraguai durou de 1864 a 1870.",
+  "o": [
+   "1500 e 1534",
+   "1822 e 1823",
+   "1939 e 1945",
+   "1914 e 1918",
+   "1864 e 1870"
+  ],
+  "q": "A Guerra do Paraguai ocorreu entre",
+  "s": "hist",
+  "t": "Guerra do Paraguai"
+ },
+ {
+  "a": 2,
+  "e": "Joaquim José da Silva Xavier, o Tiradentes, foi o único inconfidente mineiro executado.",
+  "o": [
+   "Sabinada",
+   "Revolta da Vacina",
+   "Inconfidência Mineira",
+   "Conjuração Baiana de 1798",
+   "Guerra de Canudos"
+  ],
+  "q": "Tiradentes foi executado em 1792 por sua participação na",
+  "s": "hist",
+  "t": "Inconfidência Mineira"
+ },
+ {
+  "a": 3,
+  "e": "Pressionado por crises políticas e econômicas, D. Pedro I abdicou em 7 de abril de 1831.",
+  "o": [
+   "1808",
+   "1822",
+   "1889",
+   "1831",
+   "1840"
+  ],
+  "q": "D. Pedro I abdicou do trono brasileiro em",
+  "s": "hist",
+  "t": "Primeiro Reinado"
+ },
+ {
+  "a": 0,
+  "e": "A vacinação obrigatória contra a varíola provocou protestos violentos no Rio de Janeiro em 1904.",
+  "o": [
+   "no Rio de Janeiro",
+   "em Salvador",
+   "em Recife",
+   "em Belo Horizonte",
+   "em Porto Alegre"
+  ],
+  "q": "A Revolta da Vacina, em 1904, ocorreu",
+  "s": "hist",
+  "t": "Revolta da Vacina"
+ },
+ {
+  "a": 1,
+  "e": "Ilhéus e Itabuna prosperaram com a exportação do cacau, principal riqueza baiana da época.",
+  "o": [
+   "o ciclo do ouro",
+   "a produção de cacau",
+   "a borracha amazônica",
+   "o café do Vale do Paraíba",
+   "a pecuária do Pampa"
+  ],
+  "q": "No fim do século XIX, o sul da Bahia enriqueceu com",
+  "s": "hist",
+  "t": "Cacau no sul da Bahia"
+ },
+ {
+  "a": 1,
+  "e": "O São Francisco nasce na serra da Canastra, em Minas Gerais, e atravessa o sertão nordestino.",
+  "o": [
+   "na Bahia",
+   "em Minas Gerais",
+   "no estado do Piauí",
+   "em Goiás",
+   "no Ceará"
+  ],
+  "q": "O rio São Francisco nasce",
+  "s": "geo",
+  "t": "Rio São Francisco"
+ },
+ {
+  "a": 3,
+  "e": "A caatinga, de vegetação adaptada à seca, predomina no sertão do Nordeste, inclusive na Bahia.",
+  "o": [
+   "no litoral sul",
+   "na Amazônia",
+   "no Pantanal",
+   "no sertão nordestino",
+   "nos Pampas"
+  ],
+  "q": "A caatinga é o bioma predominante",
+  "s": "geo",
+  "t": "Caatinga"
+ },
+ {
+  "a": 0,
+  "e": "O clima semiárido do sertão tem chuvas escassas e mal distribuídas ao longo do ano.",
+  "o": [
+   "chuvas irregulares e escassas",
+   "neve frequente durante o inverno",
+   "chuvas diárias o ano todo",
+   "clima polar de altitude",
+   "umidade igual à amazônica"
+  ],
+  "q": "É correto afirmar que o sertão baiano apresenta",
+  "s": "geo",
+  "t": "Clima semiárido"
+ },
+ {
+  "a": 4,
+  "e": "A mata atlântica cobria o litoral baiano e foi muito reduzida pela ocupação e pela agricultura.",
+  "o": [
+   "floresta amazônica",
+   "cerrado",
+   "pampa",
+   "pantanal",
+   "mata atlântica"
+  ],
+  "q": "Originalmente, o litoral da Bahia era coberto por",
+  "s": "geo",
+  "t": "Mata Atlântica"
+ },
+ {
+  "a": 2,
+  "e": "Barreiras e Luís Eduardo Magalhães são polos de soja e algodão no cerrado do oeste baiano.",
+  "o": [
+   "borracha e castanha",
+   "café e trigo",
+   "soja e algodão",
+   "cacau e cravo",
+   "uva e maçã"
+  ],
+  "q": "O oeste da Bahia, de cerrado, destaca-se pela produção de",
+  "s": "geo",
+  "t": "Cerrado baiano"
+ },
+ {
+  "a": 4,
+  "e": "A capital baiana fica na entrada da baía de Todos-os-Santos, a maior baía do litoral brasileiro.",
+  "o": [
+   "do rio Amazonas",
+   "da lagoa dos Patos",
+   "do rio Paraná",
+   "da baía de Guanabara",
+   "da baía de Todos-os-Santos"
+  ],
+  "q": "Salvador está localizada às margens",
+  "s": "geo",
+  "t": "Salvador"
+ },
+ {
+  "a": 1,
+  "e": "A Chapada Diamantina ocupa o centro da Bahia e abriga nascentes de rios como o Paraguaçu.",
+  "o": [
+   "no litoral sul baiano",
+   "na região central da Bahia",
+   "no extremo oeste baiano",
+   "junto à divisa com Sergipe",
+   "na foz do São Francisco"
+  ],
+  "q": "A Chapada Diamantina localiza-se",
+  "s": "geo",
+  "t": "Chapada Diamantina"
+ },
+ {
+  "a": 0,
+  "e": "A Bahia é o maior estado nordestino em área, embora o Amazonas seja o maior do país.",
+  "o": [
+   "o maior estado do Nordeste",
+   "o menor estado do Nordeste",
+   "menor que Sergipe",
+   "igual em área ao Ceará",
+   "o maior estado do Brasil"
+  ],
+  "q": "Em extensão territorial, a Bahia é",
+  "s": "geo",
+  "t": "Bahia no Nordeste"
+ },
+ {
+  "a": 2,
+  "e": "O IBGE divide o país em Norte, Nordeste, Centro-Oeste, Sudeste e Sul.",
+  "o": [
+   "três regiões",
+   "quatro regiões",
+   "cinco regiões",
+   "seis regiões",
+   "sete regiões"
+  ],
+  "q": "Segundo o IBGE, o Brasil é dividido em",
+  "s": "geo",
+  "t": "Regiões do Brasil"
+ },
+ {
+  "a": 3,
+  "e": "O Amazonas é o rio de maior vazão do mundo e deságua no oceano Atlântico.",
+  "o": [
+   "ser o mais curto",
+   "nascer na Bahia",
+   "congelar no inverno",
+   "ter a maior vazão de água",
+   "desaguar no oceano Pacífico"
+  ],
+  "q": "O rio Amazonas destaca-se mundialmente por",
+  "s": "geo",
+  "t": "Rio Amazonas"
+ },
+ {
+  "a": 0,
+  "e": "A capital federal fica no Planalto Central, em Goiás, e foi inaugurada em 1960.",
+  "o": [
+   "no Planalto Central",
+   "na planície amazônica",
+   "no litoral fluminense",
+   "na serra do Mar",
+   "no sertão baiano"
+  ],
+  "q": "Brasília foi construída",
+  "s": "geo",
+  "t": "Planalto Central"
+ },
+ {
+  "a": 4,
+  "e": "O Brasil não tem dobramentos modernos; predominam planaltos antigos e planícies.",
+  "o": [
+   "vulcões ativos frequentes em todo o país",
+   "cordilheiras jovens e altas",
+   "geleiras permanentes",
+   "desertos de areia extensos",
+   "planaltos e planícies predominantes"
+  ],
+  "q": "O relevo brasileiro caracteriza-se por",
+  "s": "geo",
+  "t": "Relevo brasileiro"
+ },
+ {
+  "a": 3,
+  "e": "O Sudeste concentra a maior população do país, com São Paulo, Rio e Minas entre os mais populosos.",
+  "o": [
+   "o Norte",
+   "o Nordeste",
+   "o Centro-Oeste",
+   "o Sudeste",
+   "o Sul"
+  ],
+  "q": "A região brasileira mais populosa é",
+  "s": "geo",
+  "t": "População brasileira"
+ },
+ {
+  "a": 1,
+  "e": "A industrialização atraiu migrantes do campo para as cidades, acelerando a urbanização.",
+  "o": [
+   "a colonização do século XVI",
+   "a industrialização do século XX",
+   "a chegada dos holandeses",
+   "o ciclo do pau-brasil",
+   "a Guerra do Paraguai"
+  ],
+  "q": "A urbanização brasileira acelerou-se, sobretudo, com",
+  "s": "geo",
+  "t": "Urbanização"
+ },
+ {
+  "a": 2,
+  "e": "Aratu fica na baía de Todos-os-Santos, próximo a Salvador, e movimenta cargas industriais.",
+  "o": [
+   "em Ilhéus",
+   "em Porto Seguro",
+   "na baía de Todos-os-Santos",
+   "na foz do rio Jequitinhonha",
+   "em Juazeiro"
+  ],
+  "q": "O porto de Aratu, na Bahia, localiza-se",
+  "s": "geo",
+  "t": "Portos da Bahia"
+ },
+ {
+  "a": 0,
+  "e": "Sobradinho, no norte da Bahia, gera energia com o represamento do rio São Francisco.",
+  "o": [
+   "do rio São Francisco",
+   "do rio Amazonas",
+   "do rio Paraná",
+   "do rio Tocantins",
+   "do rio Paraguaçu, na Bahia"
+  ],
+  "q": "A usina de Sobradinho aproveita as águas",
+  "s": "geo",
+  "t": "Hidrelétrica de Sobradinho"
+ },
+ {
+  "a": 4,
+  "e": "O Recôncavo reúne municípios históricos ao redor da baía, como Cachoeira e Santo Amaro.",
+  "o": [
+   "do sertão de Juazeiro",
+   "do extremo sul cacaueiro",
+   "da Chapada Diamantina, no centro baiano",
+   "do oeste agrícola",
+   "em torno da baía de Todos-os-Santos"
+  ],
+  "q": "O Recôncavo Baiano corresponde à região",
+  "s": "geo",
+  "t": "Recôncavo Baiano"
+ },
+ {
+  "a": 3,
+  "e": "Com mais de 900 km, a Bahia tem o litoral mais extenso entre os estados brasileiros.",
+  "o": [
+   "É o menor do Brasil.",
+   "Não possui praias arenosas.",
+   "Fica voltado para o Pacífico.",
+   "É o mais extenso entre os estados.",
+   "É banhado pelo rio Amazonas."
+  ],
+  "q": "Assinale a alternativa correta sobre o litoral da Bahia.",
+  "s": "geo",
+  "t": "Litoral baiano"
+ },
+ {
+  "a": 1,
+  "e": "O Brasil faz fronteira com dez países sul-americanos; as exceções são Chile e Equador.",
+  "o": [
+   "a Argentina",
+   "o Chile",
+   "o Peru",
+   "a Bolívia",
+   "a Colômbia"
+  ],
+  "q": "Na América do Sul, o Brasil não faz fronteira com",
+  "s": "geo",
+  "t": "Fronteiras do Brasil"
+ },
+ {
+  "a": 2,
+  "e": "Devido à grande extensão leste-oeste, o Brasil adota quatro fusos horários oficiais.",
+  "o": [
+   "um fuso horário",
+   "dois fusos horários",
+   "quatro fusos horários",
+   "três fusos horários",
+   "seis fusos horários"
+  ],
+  "q": "O território brasileiro possui, oficialmente,",
+  "s": "geo",
+  "t": "Fusos horários"
+ },
+ {
+  "s": "atual",
+  "t": "Efeito estufa",
+  "q": "O gás mais associado ao agravamento do efeito estufa pela queima de combustíveis fósseis é o:",
+  "o": [
+   "dióxido de carbono",
+   "oxigênio atmosférico",
+   "nitrogênio atmosférico",
+   "vapor de água puro",
+   "gás hélio natural"
+  ],
+  "a": 0,
+  "e": "A queima de petróleo, carvão e gás natural libera dióxido de carbono (CO2), principal gás de efeito estufa de origem humana."
+ },
+ {
+  "s": "atual",
+  "t": "Energia renovável",
+  "q": "É correto afirmar que a energia solar fotovoltaica:",
+  "o": [
+   "depende da queima de carvão",
+   "converte luz em eletricidade",
+   "só funciona durante a noite",
+   "produz fumaça ao gerar energia",
+   "exige combustível nuclear"
+  ],
+  "a": 1,
+  "e": "Painéis fotovoltaicos convertem diretamente a luz do Sol em energia elétrica, sem queima de combustível."
+ },
+ {
+  "s": "atual",
+  "t": "Coleta seletiva",
+  "q": "Na coleta seletiva brasileira, a lixeira vermelha destina-se a:",
+  "o": [
+   "papel e papelão",
+   "vidro em geral",
+   "plástico",
+   "metal em geral",
+   "resíduos orgânicos"
+  ],
+  "a": 2,
+  "e": "Pelo padrão de cores: azul é papel, vermelho é plástico, verde é vidro e amarelo é metal."
+ },
+ {
+  "s": "atual",
+  "t": "Desmatamento",
+  "q": "Uma consequência direta do desmatamento em larga escala é:",
+  "o": [
+   "aumento da biodiversidade local",
+   "redução das emissões de carbono",
+   "formação de novas florestas",
+   "perda de habitat de espécies",
+   "aumento das chuvas regulares"
+  ],
+  "a": 3,
+  "e": "Retirar a floresta destrói o habitat de animais e plantas, reduzindo a biodiversidade."
+ },
+ {
+  "s": "atual",
+  "t": "Inteligência artificial",
+  "q": "Sobre inteligência artificial, assinale a alternativa correta.",
+  "o": [
+   "Dispensa dados para aprender",
+   "Nunca comete erros",
+   "Substitui toda decisão humana",
+   "Funciona sem computadores",
+   "Aprende a partir de dados"
+  ],
+  "a": 4,
+  "e": "Sistemas de IA aprendem padrões a partir de grandes volumes de dados e podem errar, exigindo supervisão humana."
+ },
+ {
+  "s": "atual",
+  "t": "Fake news",
+  "q": "Ao receber uma notícia alarmante em rede social, a atitude mais adequada é:",
+  "o": [
+   "verificar em fontes confiáveis",
+   "compartilhar imediatamente com todos",
+   "acreditar se tiver muitas curtidas",
+   "repassar sem ler o conteúdo",
+   "apagar o aplicativo do celular"
+  ],
+  "a": 0,
+  "e": "Checar a informação em fontes confiáveis antes de compartilhar ajuda a combater notícias falsas."
+ },
+ {
+  "s": "atual",
+  "t": "Inflação",
+  "q": "No Brasil, o índice oficial usado para medir a inflação ao consumidor é o:",
+  "o": [
+   "PIB",
+   "IPCA",
+   "CDI",
+   "IBOVESPA",
+   "SELIC"
+  ],
+  "a": 1,
+  "e": "O IPCA, calculado pelo IBGE, é o índice oficial da inflação brasileira e referência da meta de inflação."
+ },
+ {
+  "s": "atual",
+  "t": "Pix",
+  "q": "Sobre o Pix, sistema brasileiro de pagamentos, é correto afirmar que ele:",
+  "o": [
+   "só funciona em dias úteis",
+   "exige pagamento em espécie",
+   "permite transferências instantâneas",
+   "é exclusivo para empresas",
+   "cobra taxa de todo usuário comum"
+  ],
+  "a": 2,
+  "e": "O Pix permite transferências e pagamentos instantâneos, a qualquer hora, inclusive fins de semana."
+ },
+ {
+  "s": "atual",
+  "t": "SUS",
+  "q": "Um princípio do Sistema Único de Saúde (SUS) é a:",
+  "o": [
+   "cobrança por atendimento básico",
+   "exclusividade para trabalhadores formais",
+   "centralização total na União",
+   "universalidade do acesso",
+   "atendimento só em capitais"
+  ],
+  "a": 3,
+  "e": "A universalidade garante acesso à saúde a todas as pessoas, sem distinção, como direito de cidadania."
+ },
+ {
+  "s": "atual",
+  "t": "Dengue",
+  "q": "A principal forma de prevenir a dengue em casa é:",
+  "o": [
+   "usar apenas repelente corporal",
+   "fechar portas durante o dia",
+   "tomar antibiótico preventivo",
+   "manter caixas d'água abertas",
+   "evitar água parada em recipientes"
+  ],
+  "a": 4,
+  "e": "Eliminar água parada impede a reprodução do mosquito Aedes aegypti, transmissor da dengue. Repelente ajuda, mas não é a principal medida."
+ },
+ {
+  "s": "atual",
+  "t": "Vacinação",
+  "q": "A vacinação em massa protege também quem não pode se vacinar por meio da:",
+  "o": [
+   "imunidade de rebanho",
+   "resistência a antibióticos",
+   "memória genética herdada",
+   "proteção apenas individual",
+   "imunidade temporária passiva"
+  ],
+  "a": 0,
+  "e": "Com muitas pessoas imunizadas, o vírus circula menos, protegendo indiretamente os mais vulneráveis."
+ },
+ {
+  "s": "atual",
+  "t": "Acordo de Paris",
+  "q": "O Acordo de Paris trata principalmente de:",
+  "o": [
+   "comércio internacional de armas",
+   "combate às mudanças climáticas",
+   "exploração espacial conjunta",
+   "padronização de moedas mundiais",
+   "controle de fronteiras europeias"
+  ],
+  "a": 1,
+  "e": "O acordo reúne países no compromisso de reduzir emissões e limitar o aquecimento global."
+ },
+ {
+  "s": "atual",
+  "t": "Saneamento básico",
+  "q": "Saneamento básico compreende, entre outros serviços:",
+  "o": [
+   "apenas coleta de lixo",
+   "somente pavimentação de ruas",
+   "água tratada e esgoto",
+   "apenas iluminação pública",
+   "somente transporte coletivo"
+  ],
+  "a": 2,
+  "e": "Saneamento inclui abastecimento de água, esgotamento sanitário, limpeza urbana e drenagem."
+ },
+ {
+  "s": "atual",
+  "t": "Envelhecimento populacional",
+  "q": "O envelhecimento da população brasileira decorre principalmente de:",
+  "o": [
+   "aumento da mortalidade infantil",
+   "queda da expectativa de vida",
+   "crescimento das famílias numerosas",
+   "menor fecundidade e maior longevidade",
+   "imigração em massa de idosos"
+  ],
+  "a": 3,
+  "e": "As famílias têm menos filhos e as pessoas vivem mais, elevando a proporção de idosos."
+ },
+ {
+  "s": "atual",
+  "t": "Trabalho digital",
+  "q": "O trabalho remoto, ou home office, caracteriza-se por:",
+  "o": [
+   "ausência total de metas",
+   "trabalho sem uso de tecnologia",
+   "proibição de reuniões virtuais",
+   "dispensa de contrato formal",
+   "atividade fora da sede da empresa"
+  ],
+  "a": 4,
+  "e": "No home office o trabalho é feito à distância, geralmente de casa, com uso de tecnologia."
+ },
+ {
+  "s": "atual",
+  "t": "Patrimônio cultural",
+  "q": "São exemplos de patrimônio cultural imaterial brasileiro:",
+  "o": [
+   "festas populares e saberes tradicionais",
+   "rodovias federais pavimentadas",
+   "prédios comerciais modernos",
+   "usinas hidrelétricas recentes",
+   "aeroportos internacionais novos"
+  ],
+  "a": 0,
+  "e": "Patrimônio imaterial inclui festas, músicas, saberes e modos de fazer transmitidos entre gerações."
+ },
+ {
+  "s": "atual",
+  "t": "Água",
+  "q": "Uma medida eficaz para economizar água em casa é:",
+  "o": [
+   "lavar calçadas com mangueira",
+   "consertar vazamentos rapidamente",
+   "deixar torneiras abertas escovando dentes",
+   "tomar banhos muito longos",
+   "regar plantas ao meio-dia"
+  ],
+  "a": 1,
+  "e": "Vazamentos desperdiçam grande volume de água; consertá-los é medida simples e eficaz."
+ },
+ {
+  "s": "atual",
+  "t": "Economia circular",
+  "q": "A economia circular propõe, em oposição ao descarte rápido:",
+  "o": [
+   "produzir sempre mais lixo",
+   "usar recursos uma única vez",
+   "reutilizar e reciclar materiais",
+   "proibir qualquer reutilização",
+   "descartar produtos ainda úteis"
+  ],
+  "a": 2,
+  "e": "A economia circula

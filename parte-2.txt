@@ -1,354 +1,4 @@
-  "Decreto regulamentar",
-   "Norma supralegal apenas",
-   "Emenda constitucional",
-   "Ato administrativo"
-  ],
-  "a": 3,
-  "e": "CF art.5º, §3º (EC 45/2004): tratados de DH aprovados por rito de emenda são equivalentes às emendas constitucionais. Sem esse rito, STF atribui status supralegal."
- },
- {
-  "s": "dh",
-  "t": "Controle de convencionalidade",
-  "q": "Lei interna conflita com Convenção Americana ratificada pelo Brasil. Juiz nacional deve:",
-  "o": [
-   "Aguardar Corte Interamericana em todos os casos, devendo o juiz aguardar pronunciamento prévio da Corte antes de afastar lei interna incompatível com a Convenção",
-   "Aplicar lei posterior sempre",
-   "Exercer controle de convencionalidade, interpretando conforme tratado e afastando norma incompatível nos limites de sua competência",
-   "Remeter ao Congresso para revogação prévia, cabendo ao Congresso revogar previamente a lei interna para que o tratado de direitos humanos possa ser aplicado pelo juiz nacional",
-   "Ignorar tratado por ser norma externa"
-  ],
-  "a": 2,
-  "e": "Convenção Americana arts.1º e 2º; jurisprudência da Corte IDH (Almonacid Arellano; Gomes Lund): juízes internos exercem controle de convencionalidade ex officio."
- },
- {
-  "s": "dh",
-  "t": "Anistia e graves violações",
-  "q": "Lei de anistia é invocada para impedir investigação de tortura e desaparecimento forçado praticados por agentes estatais. Na jurisprudência interamericana, anistias que impedem investigação/punição de graves violações:",
-  "o": [
-   "São incompatíveis com Convenção Americana, gerando dever de investigar, julgar e reparar",
-   "Impedem apenas reparação civil",
-   "São válidas para crimes contra humanidade",
-   "São sempre válidas por reconciliação, pois a reconciliação justifica impedir investigação de tortura e desaparecimento forçado",
-   "Valem se aprovadas por plebiscito, desde que a anistia para graves violações seja aprovada diretamente pela população em plebiscito"
-  ],
-  "a": 0,
-  "e": "Corte IDH, Barrios Altos e Gomes Lund vs. Brasil: leis de anistia que obstam investigação de graves violações são incompatíveis com arts.8º e 25 da Convenção Americana."
- },
- {
-  "s": "dh",
-  "t": "Desaparecimento forçado",
-  "q": "Agentes detêm pessoa, negam a detenção e ocultam seu paradeiro, subtraindo-a da proteção da lei. Configura-se:",
-  "o": [
-   "Desacato",
-   "Prisão ilegal simples apenas, sem relevância da ocultação",
-   "Exílio administrativo",
-   "Desaparecimento forçado, violação múltipla e continuada de direitos",
-   "Medida cautelar penal, para assegurar a investigação criminal"
-  ],
-  "a": 3,
-  "e": "Convenção Interamericana sobre Desaparecimento Forçado art.II: privação de liberdade por agentes estatais seguida de falta de informação/negativa, impedindo recursos legais."
- },
- {
-  "s": "dh",
-  "t": "Direitos econômicos sociais culturais",
-  "q": "Estado corta totalmente programa de alimentação escolar alegando crise, sem avaliar alternativas nem proteger grupos vulneráveis. Em DESC, a medida é problemática por:",
-  "o": [
-   "DESC serem apenas metas morais, porque direitos econômicos, sociais e culturais são apenas metas morais, desprovidas de exigibilidade perante o Estado e os tribunais",
-   "Retrocesso sem justificativa e violação de núcleo essencial, exigindo máxima utilização de recursos e não discriminação",
-   "Alimentação não ser direito humano",
-   "Crise autorizar qualquer corte",
-   "Educação dispensar alimentação"
-  ],
-  "a": 1,
-  "e": "PIDESC arts.11 e 13; Comitê DESC: medidas retroativas exigem justificativa rigorosa, exame de alternativas e proteção de direitos mínimos essenciais."
- },
- {
-  "s": "dh",
-  "t": "Trabalho e OIT",
-  "q": "Trabalhador é compelido, sob ameaça de punição, a serviço não oferecido voluntariamente. Isso caracteriza, em regra:",
-  "o": [
-   "Serviço militar obrigatório, pois todo serviço compulsório se equipara ao serviço militar previsto na Constituição",
-   "Estágio supervisionado",
-   "Trabalho voluntário",
-   "Hora extra obrigatória comum, pois impor horas extras sob ameaça é simples poder diretivo do empregador",
-   "Trabalho forçado, vedado por convenções da OIT e pela CF"
-  ],
-  "a": 4,
-  "e": "Convenção OIT nº 29 define trabalho forçado; CF art.5º, XLVII, c veda pena de trabalhos forçados e art.7º protege trabalho digno. Exceções legais estritas não abrangem coerção comum."
- },
- {
-  "s": "dh",
-  "t": "Liberdade religiosa",
-  "q": "Aluno é impedido de usar vestimenta religiosa discreta em escola pública sem risco concreto, apenas por uniformidade estética. A restrição tende a violar:",
-  "o": [
-   "Liberdade de consciência e religião, admitidas só restrições legais necessárias à segurança, ordem, saúde, moral ou direitos alheios",
-   "Igualdade formal absoluta, porque a igualdade formal absoluta exige tratamento idêntico a todos os alunos, vedada qualquer vestimenta religiosa discreta no ambiente escolar público",
-   "Autonomia escolar ilimitada",
-   "Laicidade, que impõe eliminar religião do espaço público, pois a laicidade impõe eliminar manifestação religiosa visível em espaços públicos",
-   "Direito à educação apenas"
-  ],
-  "a": 0,
-  "e": "CF art.5º, VI; PIDCP art.18, §3º; Convenção Americana art.12: manifestar religião só pode ser limitado por lei e necessidade proporcional. Laicidade não é hostilidade religiosa."
- },
- {
-  "s": "dh",
-  "t": "Direito de reunião",
-  "q": "Manifestação pacífica sem armas em praça pública é proibida porque autoridades discordam da pauta, embora haja aviso prévio e não frustre outra reunião anterior. A proibição viola:",
-  "o": [
-   "Princípio da hierarquia, pois a hierarquia prevalece sobre a reunião pacífica",
-   "Ordem pública sempre, autorizando proibir manifestação contrária às autoridades",
-   "Direito de reunião pacífica, que exige aviso prévio, não autorização ideológica",
-   "Liberdade de locomoção de terceiros de modo absoluto",
-   "Direito de propriedade da praça"
-  ],
-  "a": 2,
-  "e": "CF art.5º, XVI: reunião pacífica sem armas em locais abertos ao público independe de autorização, exigido aviso prévio e não frustração de outra reunião antes convocada."
- },
- {
-  "s": "dh",
-  "t": "Acesso à informação e verdade",
-  "q": "Família de desaparecido pede arquivos estatais sobre operação repressiva; Estado nega genericamente por sigilo eterno. Em direitos humanos, prevalece:",
-  "o": [
-   "Sigilo absoluto de arquivos de segurança, podendo o Estado manter sigilo eterno sobre arquivos de segurança, ainda que relativos a graves violações de direitos humanos",
-   "Apenas interesse histórico sem direito subjetivo",
-   "Negativa se documento for antigo",
-   "Acesso só após 100 anos",
-   "Direito à verdade e acesso à informação, com restrições excepcionais, temporais e proporcionais, vedado sigilo para ocultar graves violações"
-  ],
-  "a": 4,
-  "e": "CF art.5º, XIV e XXXIII; Lei 12.527/2011 veda negar acesso a informações sobre condutas violadoras de direitos humanos; Corte IDH reconhece direito à verdade."
- },
- {
-  "s": "dh",
-  "t": "Reparação integral",
-  "q": "Após condenação internacional por violação estatal, reparação adequada pode incluir:",
-  "o": [
-   "Apenas pedido de desculpas, consistente em pedido formal de desculpas, dispensadas indenização e investigação dos fatos violadores",
-   "Restituição, indenização, reabilitação, satisfação e garantias de não repetição, conforme o caso",
-   "Extinção de processos internos sem investigação",
-   "Anistia aos agentes",
-   "Apenas pagamento em dinheiro, limitada à indenização pecuniária, sem reabilitação, satisfação ou garantia de não repetição das violações"
-  ],
-  "a": 1,
-  "e": "Convenção Americana art.63, §1º; Princípios da ONU sobre reparação (2005): restituição, compensação, reabilitação, satisfação e garantias de não repetição."
- },
- {
-  "s": "dh",
-  "t": "Tribunal Penal Internacional",
-  "q": "Soldado brasileiro é acusado de crime de guerra em território de Estado parte do Estatuto de Roma. O TPI:",
-  "o": [
-   "Só julga chefes de Estado",
-   "Depende de autorização da Comissão Interamericana, dependendo a atuação do Tribunal Penal Internacional de autorização prévia da Comissão Interamericana de Direitos Humanos",
-   "Julga Estados, não indivíduos, pois o Tribunal Penal Internacional julga a responsabilidade dos Estados, e não a responsabilidade penal de indivíduos acusados de crimes internacionais graves",
-   "É complementar às jurisdições nacionais e julga indivíduos por genocídio, crimes contra humanidade, guerra e agressão, nos termos do Estatuto",
-   "Substitui STF em crimes comuns"
-  ],
-  "a": 3,
-  "e": "Estatuto de Roma arts.1º, 5º e 17: TPI é permanente, complementar e julga pessoas por crimes mais graves de transcendência internacional."
- },
- {
-  "s": "dh",
-  "t": "Universalismo vs relativismo",
-  "q": "Prática cultural é invocada para justificar mutilação e violência contra meninas. Pela Declaração de Viena, direitos humanos são universais e particularidades culturais devem ser consideradas, mas:",
-  "o": [
-   "Universalidade dispensa diálogo intercultural, porque particularidades culturais prevalecem sobre direitos",
-   "Cultura prevalece sempre sobre direitos",
-   "É dever dos Estados promover e proteger todos os direitos humanos, independentemente de sistemas políticos, econômicos e culturais",
-   "Apenas Ocidente pode definir direitos",
-   "Violência cultural não é violação se tradicional, pois violência contra meninas em nome da tradição não viola direitos humanos"
-  ],
-  "a": 2,
-  "e": "Declaração e Programa de Ação de Viena (1993), §5: universalidade não admite dúvida; particularidades são consideradas, mas Estados devem promover/proteger todos os direitos humanos."
- },
- {
-  "s": "adm",
-  "t": "Anulação e revogação",
-  "q": "Município concedeu alvará a empresa que não preenchia requisito legal obrigatório. Dois anos depois, constatada a ilegalidade originária, a Administração pretende extinguir o ato. Simultaneamente, outro alvará, legal, tornou-se inconveniente ao interesse público. Assinale a solução correta.",
-  "o": [
-   "Ambos devem ser revogados, com efeitos retroativos, pois a Administração pode rever os próprios atos a qualquer tempo, tanto para o ato ilegal quanto para o inconveniente.",
-   "O primeiro deve ser revogado e o segundo anulado, ambos com efeitos ex nunc.",
-   "O primeiro deve ser anulado, em regra com efeitos ex tunc; o segundo pode ser revogado, com efeitos ex nunc e respeito aos direitos adquiridos.",
-   "Ambos somente podem ser extintos pelo Poder Judiciário, por força da presunção de legitimidade.",
-   "O primeiro não pode mais ser anulado, pois todo ato administrativo se convalida após um ano."
-  ],
-  "a": 2,
-  "e": "Súmula 473/STF e art. 53 da Lei 9.784/1999: ato ilegal é anulado, em regra ex tunc; ato legal inconveniente é revogado ex nunc, respeitados direitos adquiridos."
- },
- {
-  "s": "adm",
-  "t": "Convalidação",
-  "q": "Ato administrativo foi praticado por autoridade incompetente, embora a competência não fosse exclusiva, e com defeito formal não essencial. Não houve lesão ao interesse público nem prejuízo a terceiros. Nesse caso, a Administração:",
-  "o": [
-   "pode convalidar o ato, com efeitos retroativos à data de sua prática.",
-   "deve necessariamente anulá-lo, pois vício de competência é sempre insanável.",
-   "pode revogá-lo por ilegalidade, com efeitos apenas futuros.",
-   "pode convalidá-lo somente se também houver vício de finalidade, único defeito sanável.",
-   "não pode convalidá-lo, porque convalidação exige decisão judicial, prévia do Poder Judiciário."
-  ],
-  "a": 0,
-  "e": "Art. 55 da Lei 9.784/1999: defeitos sanáveis, sem lesão ao interesse público nem prejuízo a terceiros, podem ser convalidados com efeitos retroativos. Vícios de finalidade e objeto, em regra, não se convalidam."
- },
- {
-  "s": "adm",
-  "t": "Atributos dos atos administrativos",
-  "q": "Durante fiscalização, agente determina a interdição imediata de estabelecimento em situação de risco, sem prévia ordem judicial, e o particular alega que não concordou com a medida. Sobre os atributos do ato, é correto afirmar:",
-  "o": [
-   "A imperatividade depende da concordância do administrado, mas a autoexecutoriedade é absoluta, de modo que a interdição só produz efeitos após concordância expressa do administrado, embora a execução forçada seja sempre admitida sem lei ou urgência.",
-   "A presunção de legitimidade é absoluta e impede controle judicial.",
-   "Todo ato administrativo é autoexecutório, inclusive a cobrança de multa.",
-   "A tipicidade permite à Administração criar qualquer ato, ainda que sem previsão legal, permitindo criar atos restritivos sem previsão legal, desde que invocado o interesse público.",
-   "O ato presume-se legítimo até prova em contrário, pode impor obrigações independentemente de concordância e, havendo previsão legal ou urgência, pode ser executado diretamente pela Administração."
-  ],
-  "a": 4,
-  "e": "Presunção de legitimidade é relativa; imperatividade independe de anuência; autoexecutoriedade não é universal, exigindo previsão legal ou urgência. Tipicidade vincula o ato às figuras previstas em lei."
- },
- {
-  "s": "adm",
-  "t": "Elementos e teoria dos motivos determinantes",
-  "q": "Secretário exonera ocupante de cargo em comissão invocando, no ato, suposta falta grave que depois se comprova inexistente. Embora a exoneração fosse discricionária, o ato é inválido porque:",
-  "o": [
-   "cargo em comissão só admite exoneração por decisão judicial, ainda que a exoneração seja discricionária.",
-   "ao declarar o motivo, a Administração fica vinculada à sua existência e veracidade; motivo falso vicia o ato.",
-   "todo ato discricionário exige motivação detalhada sob pena de nulidade absoluta em qualquer hipótese.",
-   "o vício seria de objeto, pois exoneração é ato vinculado, exigindo comprovação da falta grave invocada.",
-   "a finalidade foi desviada automaticamente, independentemente do motivo declarado."
-  ],
-  "a": 1,
-  "e": "Pela teoria dos motivos determinantes, se a Administração declara o motivo, sua inexistência ou falsidade invalida o ato, ainda que a motivação não fosse inicialmente obrigatória."
- },
- {
-  "s": "adm",
-  "t": "Desvio de finalidade",
-  "q": "Prefeito remove servidor estável, formalmente por necessidade do serviço, mas comprovadamente para puni-lo por ter denunciado irregularidade, sem processo disciplinar. O vício predominante é:",
-  "o": [
-   "de competência, porque remoção exige lei específica.",
-   "de forma, porque todo ato punitivo deve ser decreto.",
-   "de objeto, porque servidor estável é inamovível em qualquer hipótese, não podendo ser removido nem por necessidade do serviço.",
-   "de finalidade, pois o ato foi usado para fim diverso do interesse público e da finalidade legal da remoção.",
-   "inexistente, porque a Administração pode remover livremente por conveniência, insuscetível de controle quanto à finalidade realmente perseguida."
-  ],
-  "a": 3,
-  "e": "Desvio de finalidade ou de poder ocorre quando o agente usa competência legal para fim diverso daquele previsto, violando impessoalidade e finalidade pública."
- },
- {
-  "s": "adm",
-  "t": "Poderes administrativos",
-  "q": "Assinale a alternativa que relaciona corretamente poder administrativo e seu conteúdo.",
-  "o": [
-   "Poder regulamentar: criar obrigações novas contra a lei, por decreto autônomo em qualquer matéria, ainda sem lei.",
-   "Poder disciplinar: punir qualquer particular, mesmo sem vínculo especial com a Administração, ainda sem vínculo algum.",
-   "Poder de polícia: restringir ou condicionar liberdade e propriedade em favor do interesse público, nos limites da lei.",
-   "Poder hierárquico: aplicar sanções a concessionárias sem previsão contratual ou legal.",
-   "Poder discricionário: escolher livremente até mesmo atuar contra a finalidade legal."
-  ],
-  "a": 2,
-  "e": "Poder de polícia é a prerrogativa de limitar direitos individuais em prol do interesse público, com fundamento legal. Regulamento não inova contra legem; disciplina pressupõe vínculo; discricionariedade é limitada pela lei e finalidade."
- },
- {
-  "s": "adm",
-  "t": "Poder de polícia",
-  "q": "Sobre o ciclo do poder de polícia, é correto afirmar:",
-  "o": [
-   "Ele pode compreender ordem de polícia, consentimento, fiscalização e sanção, conforme a atividade e a previsão legal.",
-   "A sanção de polícia sempre exige prévia decisão judicial.",
-   "O consentimento de polícia torna o particular imune à fiscalização posterior, ficando o licenciado imune a qualquer fiscalização sobre a atividade.",
-   "A fiscalização só pode ocorrer após denúncia de outro particular.",
-   "A ordem de polícia pode ser criada por ato interno sem base legal para restringir direitos, podendo restringir liberdade e propriedade dos particulares sem lei."
-  ],
-  "a": 0,
-  "e": "O ciclo clássico do poder de polícia envolve legislação/ordem, consentimento (licença/autorização), fiscalização e sanção. Restrições a direitos exigem base legal e devido processo quando cabível."
- },
- {
-  "s": "adm",
-  "t": "Responsabilidade civil do Estado",
-  "q": "Viatura policial, em perseguição, colide com veículo de terceiro sem qualquer culpa do particular. Comprovados conduta estatal, dano e nexo causal, a responsabilidade do Estado é:",
-  "o": [
-   "subjetiva, exigindo prova de dolo do agente, pois perseguição policial é ato de império.",
-   "inexistente, porque perseguição policial é ato de império, ainda que comprovados dano e nexo causal.",
-   "limitada ao agente, sem possibilidade de ação contra o Estado.",
-   "solidária automática do agente, que responde objetivamente perante a vítima.",
-   "objetiva, fundada no risco administrativo, assegurado regresso contra o agente se houver dolo ou culpa."
-  ],
-  "a": 4,
-  "e": "Art. 37, §6º, da CF: pessoas jurídicas de direito público e prestadoras de serviço público respondem objetivamente; regresso contra agente exige dolo ou culpa."
- },
- {
-  "s": "adm",
-  "t": "Responsabilidade por omissão",
-  "q": "Moradores alertam reiteradamente o Município sobre árvore pública com risco iminente e visível de queda. Nada é feito e a árvore destrói um carro. A análise mais adequada é:",
-  "o": [
-   "Não há responsabilidade, porque omissão estatal nunca gera dever de indenizar, ainda que haja dever específico de agir e conhecimento do risco iminente.",
-   "Pode haver responsabilidade por falha do serviço, pois havia dever específico de agir, conhecimento do risco e nexo causal.",
-   "A responsabilidade é sempre objetiva integral, mesmo em caso fortuito sem dever de agir.",
-   "Somente o servidor que recebeu o alerta responde, nunca o Município.",
-   "A vítima deve provar dolo do prefeito para qualquer indenização."
-  ],
-  "a": 1,
-  "e": "Na omissão, a jurisprudência frequentemente exige falha do serviço/dever específico de agir e possibilidade de evitar o dano, sem exigir dolo pessoal do governante."
- },
- {
-  "s": "adm",
-  "t": "Improbidade administrativa",
-  "q": "Após a Lei 14.230/2021, servidor pratica ato culposo que causa prejuízo ao erário, sem intenção de obter vantagem ou lesar o patrimônio público. Quanto à improbidade administrativa:",
-  "o": [
-   "Configura improbidade por prejuízo ao erário, pois a culpa grave basta, continuando a culpa grave suficiente.",
-   "Configura improbidade por violação de princípios, em rol exemplificativo, admitindo punição por culpa.",
-   "Não configura improbidade, pois os atos previstos nos arts. 9º, 10 e 11 exigem dolo; pode haver outras responsabilidades.",
-   "Configura improbidade apenas se houver enriquecimento de terceiro.",
-   "A culpa é suficiente quando o dano supera determinado valor legal."
-  ],
-  "a": 2,
-  "e": "A Lei 14.230/2021 alterou a Lei 8.429/1992 e exige dolo para improbidade, afastando a modalidade culposa do art. 10. Isso não exclui responsabilidade civil, administrativa ou penal."
- },
- {
-  "s": "adm",
-  "t": "Improbidade administrativa",
-  "q": "Prefeito, dolosamente, frustra licitude de processo licitatório para favorecer empresa, causando perda patrimonial efetiva ao Município. A conduta, em tese, enquadra-se principalmente como:",
-  "o": [
-   "ato de improbidade por enriquecimento ilícito do prefeito, ainda que ele nada tenha recebido, em decorrência da licitação frustrada.",
-   "mera irregularidade formal, porque licitação frustrada não gera improbidade.",
-   "ato atentatório a princípios apenas, pois prejuízo ao erário exige enriquecimento do agente, com a conduta dolosa praticada no certame.",
-   "ato de improbidade causador de prejuízo ao erário, se comprovados dolo e perda patrimonial efetiva.",
-   "crime de responsabilidade sem possibilidade de ação de improbidade."
-  ],
-  "a": 3,
-  "e": "Art. 10, VIII, da Lei 8.429/1992, com redação da Lei 14.230/2021: frustrar licitude de licitação, dolosamente e com perda patrimonial efetiva, é ato de improbidade por prejuízo ao erário."
- },
- {
-  "s": "adm",
-  "t": "Improbidade administrativa",
-  "q": "Sobre sanções e prescrição na improbidade após a Lei 14.230/2021, assinale a correta.",
-  "o": [
-   "A prescrição da pretensão sancionadora é de oito anos, contados da ocorrência do fato ou, em infrações permanentes, do dia em que cessou a permanência.",
-   "A prescrição é de cinco anos para todos os atos, sem interrupção possível, contados da ocorrência do fato ou da cessação.",
-   "A perda da função pública e a suspensão de direitos políticos são automáticas com a sentença de primeiro grau.",
-   "O ressarcimento ao erário prescreve sempre em oito anos, mesmo em ato doloso, ainda que comprovado dolo do agente público.",
-   "A sanção de proibição de contratar pode atingir qualquer ente federativo sem limites territoriais ou temporais."
-  ],
-  "a": 0,
-  "e": "Art. 23 da Lei 8.429/1992: prescrição de 8 anos. Sanções graves exigem trânsito em julgado em hipóteses legais; ressarcimento por ato doloso é imprescritível conforme STF (Tema 897)."
- },
- {
-  "s": "adm",
-  "t": "Licitação - modalidades",
-  "q": "Administração precisa contratar solução inovadora, sem poder definir previamente com precisão as especificações técnicas, e pretende dialogar com licitantes previamente selecionados para desenvolver alternativas. Pela Lei 14.133/2021, a modalidade indicada é:",
-  "o": [
-   "pregão, obrigatório para qualquer objeto inovador.",
-   "leilão, porque envolve disputa de lances.",
-   "concurso, destinado à escolha de trabalho técnico mediante prêmio, para trabalho técnico ou artístico premiado.",
-   "concorrência, única modalidade para objetos complexos, pois é a única modalidade para contratações inovadoras.",
-   "diálogo competitivo, voltado a contratações em que a Administração dialoga com licitantes para desenvolver solução."
-  ],
-  "a": 4,
-  "e": "Art. 6º, XLII, e art. 32 da Lei 14.133/2021: diálogo competitivo é cabível, entre outras hipóteses, para inovação tecnológica/técnica e impossibilidade de definir especificações com precisão suficiente."
- },
- {
-  "s": "adm",
-  "t": "Dispensa e inexigibilidade",
-  "q": "Assinale a distinção correta entre dispensa e inexigibilidade de licitação.",
-  "o": [
-   "Dispensa ocorre quando a competição é impossível; inexigibilidade, quando a lei autoriza não licitar apesar de possível competição.",
-   "Na dispensa, a competição é viável, mas a lei autoriza a contratação direta em hipóteses previstas; na inexigibilidade, a competição é inviável.",
+ontratação direta em hipóteses previstas; na inexigibilidade, a competição é inviável.",
    "Ambas são livres, bastando justificativa genérica de conveniência, sem necessidade de previsão legal específica para afastar a licitação nem de processo formal de contratação.",
    "Inexigibilidade dispensa qualquer formalização e pesquisa de preços, dispensando formalização do processo de contratação direta e comprovação da compatibilidade dos preços praticados no mercado.",
    "Dispensa só existe para obras e inexigibilidade só para serviços."
@@ -1731,4 +1381,381 @@
  {
   "s": "pm",
   "t": "Superior hierárquico e funcional — CPM art. 24",
-  "q": "Sargento coma
+  "q": "Sargento comanda destacamento e tem sob suas ordens cabos e soldados; tenente de outra unidade, sem comando sobre eles, visita o local. Para os subordinados do destacamento, o sargento comandante é:",
+  "o": [
+   "superior hierárquico de todos os militares do país, inclusive do tenente visitante, exercendo autoridade funcional sobre qualquer militar que visite o destacamento, inclusive oficial de posto superior sem comando sobre os subordinados ali lotados e em serviço naquele local",
+   "mero colega, porque praça nunca pode ser superior de outro militar para fins do CPM, porque função de comando exercida por sargento sobre cabos e soldados não geraria relação de superioridade para fins penais militares, ainda que ele responda pelo destacamento e distribua ordens de serviço",
+   "superior funcional, porque exerce função de comando em relação aos seus subordinados, independentemente de haver oficial de posto superior sem comando sobre eles; superior hierárquico é quem tem posto/graduação superior ou antiguidade no mesmo posto/graduação",
+   "superior funcional apenas se for oficial-general comandante da unidade",
+   "inferior hierárquico dos cabos, porque comando de destacamento inverte a hierarquia"
+  ],
+  "a": 2,
+  "e": "CPM, art. 24, com redação da Lei 14.688/2023: superior hierárquico (posto/graduação/antiguidade) e superior funcional (quem exerce comando/chefia/direção em relação aos subordinados)."
+ },
+ {
+  "s": "pm",
+  "t": "Motim — elementos e pena",
+  "q": "Grupo de soldados reúne-se, recusa conjuntamente obediência a ordem de superior, assentindo em resistência comum, e ocupa viatura militar contra ordem superior, sem armas. Há:",
+  "o": [
+   "revolta, reclusão de 8 a 20 anos, porque ocupação de viatura sempre caracteriza agentes armados",
+   "apenas recusa de obediência individual, porque reunião de militares nunca agrava a desobediência",
+   "motim (art. 149 do CPM), reclusão de 4 a 8 anos, com aumento de 1/3 para os cabeças",
+   "conspiração consumada, porque motim exige apenas combinação prévia, sem reunião nem conduta contra a ordem",
+   "reunião ilícita, detenção de 2 a 6 meses para todos, ainda que haja recusa conjunta e ocupação"
+  ],
+  "a": 2,
+  "e": "CPM, art. 149, I a IV: reunirem-se militares agindo contra ordem, recusando obediência, assentindo em recusa conjunta ou ocupando instalação/viatura militar. Pena de 4 a 8 anos, +1/3 para cabeças. Sem armas, não é revolta."
+ },
+ {
+  "s": "pm",
+  "t": "Revolta e violência autônoma",
+  "q": "Os mesmos militares amotinados estão armados e, durante o motim, ferem superior. A classificação e a punição são:",
+  "o": [
+   "revolta (motim com agentes armados), reclusão de 8 a 20 anos, com aumento de 1/3 para os cabeças, sem prejuízo das penas correspondentes à violência praticada",
+   "motim simples, porque arma só importa se houver morte de superior, pois o emprego de armas pelos amotinados só transformaria o motim em revolta se o superior ferido viesse a morrer em razão da violência praticada durante a resistência conjunta",
+   "revolta, mas a violência fica absorvida e nunca pode ser punida autonomamente, ficando a lesão causada ao superior absorvida pela revolta e impunível autonomamente",
+   "apenas violência contra superior, porque revolta exige declaração formal de guerra",
+   "conspiração, porque agentes armados que já agem ainda estão na fase de combinação"
+  ],
+  "a": 0,
+  "e": "CPM, art. 149, parágrafo único: se os agentes estão armados, há revolta (8 a 20 anos, +1/3 cabeças). Art. 153: penas do motim/revolta aplicam-se sem prejuízo das correspondentes à violência."
+ },
+ {
+  "s": "pm",
+  "t": "Conspiração — denúncia e isenção",
+  "q": "Dois militares concertam-se para praticar motim. Antes da execução, quando ainda era possível evitar suas consequências, um deles denuncia o ajuste à autoridade. Pelo CPM:",
+  "o": [
+   "não há crime algum, porque conspiração só se consuma com o motim efetivamente realizado, de modo que o ajuste entre dois militares para praticar motim seria fato atípico enquanto não executado",
+   "há motim consumado para ambos, sem qualquer benefício a quem denuncia antes da execução, respondendo denunciante e denunciado como se o motim já tivesse sido executado, sem isenção para quem revela o ajuste antes da execução e ainda em tempo de evitar suas consequências",
+   "há conspiração, e a denúncia prévia aumenta a pena do denunciante de metade",
+   "há aliciação, porque concertar-se para motim e aliciar militar são o mesmo tipo penal",
+   "há conspiração (art. 152), reclusão de 3 a 5 anos, mas o denunciante que revela o ajuste antes da execução, quando ainda possível evitar as consequências, fica isento de pena"
+  ],
+  "a": 4,
+  "e": "CPM, art. 152: concertarem-se militares para o crime do art. 149, reclusão de 3 a 5 anos; parágrafo único isenta de pena quem denuncia o ajuste antes da execução, quando ainda possível evitar as consequências."
+ },
+ {
+  "s": "pm",
+  "t": "Aliciação, incitamento e apologia",
+  "q": "Militar A procura convencer colega determinado a aderir a motim planejado; B, em reunião, incita genericamente à indisciplina; C, em lugar sujeito à administração militar, faz apologia de crime militar e de seu autor. Os tipos são, respectivamente:",
+  "o": [
+   "incitamento, aliciação e conspiração, nessa ordem",
+   "aliciação para motim ou revolta (art. 154), incitamento (art. 155) e apologia de fato criminoso ou de seu autor (art. 156)",
+   "conspiração nos três casos, porque toda manifestação de indisciplina é ajuste para motim",
+   "apologia, aliciação e incitamento, nessa ordem",
+   "recusa de obediência nos três casos, porque não houve violência física"
+  ],
+  "a": 1,
+  "e": "CPM, arts. 154 (aliciar militar para crimes do capítulo do motim/revolta, 2 a 4 anos), 155 (incitar à desobediência, indisciplina ou crime militar, 2 a 4 anos) e 156 (apologia em lugar sujeito à administração militar, detenção de 6 meses a 1 ano)."
+ },
+ {
+  "s": "pm",
+  "t": "Omissão de lealdade militar",
+  "q": "Oficial presencia motim de subordinados, tem meios de agir para debelá-lo, nada faz e ainda deixa de levar o fato ao conhecimento do superior. A conduta configura:",
+  "o": [
+   "mera transgressão disciplinar sem relevância penal, porque oficial não tem dever de enfrentar motim",
+   "motim por participação omissiva, com a mesma pena dos cabeças em qualquer caso",
+   "prevaricação do art. 319, porque todo dever funcional descumprido é prevaricação",
+   "omissão de lealdade militar (art. 151 do CPM), reclusão de 3 a 5 anos",
+   "conspiração, porque silenciar diante do motim equivale a concertar-se para praticá-lo"
+  ],
+  "a": 3,
+  "e": "CPM, art. 151: deixar comandante ou oficial de proceder contra amotinados/revoltados, usando os meios ao alcance para debelar o motim/revolta, ou deixar de levar o fato ao superior. Pena de 3 a 5 anos."
+ },
+ {
+  "s": "pm",
+  "t": "Violência contra superior — qualificadoras e cumulação",
+  "q": "Soldado, em serviço, agride com arma o comandante de sua unidade, causando lesão corporal. Pelo art. 157 do CPM:",
+  "o": [
+   "há apenas desrespeito a superior, porque lesão corporal exclui violência contra superior, pois a lesão corporal causada ao comandante afastaria o crime de violência contra superior, restando apenas desrespeito, ainda que a agressão seja praticada com arma e em serviço",
+   "a pena é detenção de 3 meses a 2 anos em qualquer hipótese, sem qualificadoras no art. 157, sem qualquer diferença de pena pelo fato de a vítima comandar a unidade, de o agente estar em serviço ou de empregar arma para agredir o superior hierárquico durante o serviço",
+   "a lesão absorve a violência contra superior, vedada cumulação de penas",
+   "há violência contra superior qualificada por ser a vítima comandante da unidade (reclusão de 3 a 9 anos), com aumento por uso de arma e por ser em serviço, aplicando-se ainda, cumulativamente, a pena do crime contra a pessoa pela lesão",
+   "só há crime se a vítima for oficial-general; comandante de unidade não é protegido pelo art. 157"
+  ],
+  "a": 3,
+  "e": "CPM, art. 157: caput 3 meses a 2 anos; § 1º comandante da unidade ou oficial-general, 3 a 9 anos; § 2º arma +1/3; § 3º lesão cumula pena do crime contra a pessoa; § 4º morte 12 a 30 anos; § 5º em serviço +1/6."
+ },
+ {
+  "s": "pm",
+  "t": "Violência contra militar de serviço",
+  "q": "Tenente agride sentinela em posto de guarda, alegando que, por ser superior hierárquico da vítima, não pode praticar violência contra militar de serviço. A alegação:",
+  "o": [
+   "é verdadeira, porque superior hierárquico tem imunidade penal contra subordinado de serviço, podendo o tenente agredir sentinela em posto de guarda sem responder pelo art. 158, bastando invocar sua superioridade hierárquica sobre a praça que cumpre o serviço de vigilância",
+   "é falsa: o art. 158 pune praticar violência contra oficial de dia, de serviço ou de quarto, ou contra sentinela, vigia ou plantão, independentemente da hierarquia do agente, com reclusão de 3 a 8 anos",
+   "é falsa só se a sentinela for oficial; praça de serviço não é protegida pelo art. 158, pois a proteção do art. 158 alcançaria somente oficial de dia ou de quarto, deixando sentinela, vigia e plantão praças sem tutela penal específica contra violência de superior",
+   "é verdadeira, pois o fato é apenas violência contra inferior, de pena sempre menor e absorvente",
+   "é falsa porque o tipo correto é desrespeito a superior, ainda que haja agressão física a sentinela"
+  ],
+  "a": 1,
+  "e": "CPM, art. 158: violência contra militar de serviço protege a função (oficial de dia/serviço/quarto, sentinela, vigia, plantão), qualquer que seja a hierarquia do agente. Pena de 3 a 8 anos, com aumentos próprios."
+ },
+ {
+  "s": "pm",
+  "t": "Desrespeito a superior x desacato",
+  "q": "Diante de outro militar, soldado desrespeita superior com gestos de menosprezo, sem ofender-lhe dignidade ou decoro nem procurar deprimir-lhe a autoridade e sem violência. Em outra ocasião, a sós, xinga o superior para ofender sua dignidade e deprimir sua autoridade. Os tipos tendem a ser:",
+  "o": [
+   "desacato nos dois fatos, porque desrespeito exige violência física contra superior, porque gesto de menosprezo diante de outro militar, sem ofensa à dignidade e sem violência, já configuraria desacato, e o xingamento a sós receberia exatamente a mesma classificação penal",
+   "desrespeito nos dois fatos, porque desacato a superior só ocorre diante de tropa formada",
+   "nenhum crime nos dois, porque palavra e gesto contra superior são apenas transgressão disciplinar, de forma que nem desrespeitar superior diante de outro militar nem xingá-lo para deprimir sua autoridade constituiria crime, resolvendo-se ambos os fatos apenas na esfera disciplinar da unidade",
+   "violência contra superior nos dois, porque menosprezo equivale a agressão física",
+   "desrespeito a superior (art. 160) no primeiro fato, porque exige presença de outro militar; desacato a superior (art. 298) no segundo, porque ofende dignidade/decoro ou procura deprimir a autoridade, sem exigir outro militar presente"
+  ],
+  "a": 4,
+  "e": "CPM, art. 160: desrespeitar superior diante de outro militar (3 meses a 1 ano, subsidiário; +metade contra comandante/oficial-general/oficial de serviço). Art. 298: desacatar superior ofendendo dignidade/decoro ou procurando deprimir autoridade (reclusão até 4 anos)."
+ },
+ {
+  "s": "pm",
+  "t": "Desacato a militar e a superior",
+  "q": "Civil, em operação, desacata policial militar no exercício de função militar, ofendendo-lhe a dignidade. Soldado desacata seu superior hierárquico. A distinção é:",
+  "o": [
+   "o civil pode praticar desacato a militar (art. 299), pois a vítima está no exercício de função de natureza militar ou em razão dela; o soldado, inferior, pratica desacato a superior (art. 298)",
+   "civil nunca pratica crime militar, e soldado pratica apenas desrespeito, nunca desacato a superior, ainda que o civil ofenda policial militar no exercício de função de natureza militar e o soldado dirija ofensa à dignidade de seu próprio superior hierárquico durante o serviço",
+   "ambos praticam desacato a superior, porque toda vítima militar é superior de qualquer agente, porque qualquer militar ofendido seria considerado superior do agente, mesmo quando o autor é civil sem vínculo hierárquico e a vítima apenas exerce função militar no momento do fato",
+   "ambos praticam apenas desobediência do art. 301, porque desacato exige violência física",
+   "o civil pratica desrespeito a superior e o soldado, desacato a militar, invertidas as vítimas"
+  ],
+  "a": 0,
+  "e": "CPM, arts. 298 (desacato a superior, agente inferior) e 299 (desacato a militar no exercício de função militar ou em razão dela, detenção de 6 meses a 2 anos). Civil pode ser autor do art. 299 em hipótese do art. 9º, III."
+ },
+ {
+  "s": "pm",
+  "t": "Recusa de obediência e ordem manifestamente criminosa",
+  "q": "Superior ordena a soldado que torture detido para obter informação; soldado recusa. Em outro fato, recusa ordem lícita de assumir posto de serviço. Pelo CPM:",
+  "o": [
+   "ambas as recusas são recusa de obediência, porque ordem de superior deve ser cumprida ainda que manifestamente criminosa, devendo o soldado cumprir inclusive ordem de torturar detido para obter informação, sob pena de responder por recusa de obediência, e respondendo o superior apenas disciplinarmente pela ordem ilegal",
+   "nenhuma é crime, porque recusa de obediência foi revogada e virou mera transgressão disciplinar",
+   "a recusa da ordem manifestamente criminosa não configura recusa de obediência punível do subordinado, respondendo o superior pela ordem; a recusa da ordem lícita sobre matéria de serviço configura recusa de obediência (art. 163), detenção de 1 a 2 anos, se não constituir crime mais grave",
+   "a recusa da ordem de tortura é crime mais grave que a recusa de assumir posto",
+   "a recusa de assumir posto é desobediência do art. 301, com detenção até 6 meses, nunca recusa de obediência, pois recusar ordem lícita de assumir posto de serviço seria mera desobediência de pena menor, ainda que a ordem parta do superior e verse diretamente sobre matéria de serviço militar"
+  ],
+  "a": 2,
+  "e": "CPM, art. 163: recusar obedecer ordem do superior sobre serviço ou dever legal/regulamentar, 1 a 2 anos, subsidiário. CPM, art. 38: não é culpado quem age em estrita obediência a ordem, não manifestamente ilegal, de superior hierárquico; se a ordem é manifestamente ilegal, responde também o subordinado que a cumpre, e o autor da ordem responde pelo crime."
+ },
+ {
+  "s": "pm",
+  "t": "Recusa de obediência x desobediência",
+  "q": "Civil desobedece ordem legal de autoridade militar em área sob administração militar. Soldado recusa ordem de seu superior sobre matéria de serviço. Os tipos são, respectivamente:",
+  "o": [
+   "recusa de obediência nos dois casos, porque civil também tem superior hierárquico militar",
+   "desobediência nos dois casos, porque recusa de obediência exige violência contra superior",
+   "desobediência (art. 301 do CPM, detenção até 6 meses) e recusa de obediência (art. 163, detenção de 1 a 2 anos, se não constituir crime mais grave)",
+   "nenhum crime, porque ordem de autoridade militar só vincula militares da ativa",
+   "desacato a militar e desrespeito a superior, nessa ordem"
+  ],
+  "a": 2,
+  "e": "CPM, art. 301: desobedecer ordem legal de autoridade militar (até 6 meses). Art. 163 exige relação de superioridade e ordem sobre serviço/dever imposto em lei, regulamento ou instrução."
+ },
+ {
+  "s": "pm",
+  "t": "Reunião ilícita e publicação ou crítica indevida",
+  "q": "Militar promove reunião de colegas para discutir ato de superior e assunto de disciplina; outro publica, sem licença, documento oficial e critica publicamente ato de superior sobre disciplina. Os tipos são:",
+  "o": [
+   "reunião ilícita (art. 165), com pena maior para quem promove do que para quem participa, e publicação ou crítica indevida (art. 166), detenção de 2 meses a 1 ano, se não constituir crime mais grave",
+   "motim nos dois casos, porque qualquer reunião ou crítica de militares é motim consumado, pois reunir colegas para discutir ato de superior e publicar crítica sobre disciplina já configuraria motim consumado",
+   "conspiração e aliciação, porque discutir disciplina equivale a concertar motim",
+   "apenas transgressões disciplinares, sem tipos penais correspondentes no CPM, sem que reunião para discutir disciplina ou publicação não autorizada de documento oficial encontre tipo penal no CPM, resolvendo-se tudo por sanção administrativa interna da corporação",
+   "deserção e abandono de posto, porque reunião e publicação afastam o militar do serviço"
+  ],
+  "a": 0,
+  "e": "CPM, art. 165: promover reunião para discussão de ato de superior/disciplina (6 meses a 1 ano); participar (2 a 6 meses). Art. 166: publicar sem licença ato/documento oficial ou criticar publicamente superior, disciplina ou resolução do Governo (2 meses a 1 ano, subsidiário)."
+ },
+ {
+  "s": "pm",
+  "t": "Insubmissão x deserção",
+  "q": "Convocado deixa de apresentar-se à incorporação no prazo marcado. Militar já incorporado ausenta-se sem licença por mais de oito dias. Os crimes são:",
+  "o": [
+   "deserção nos dois casos, porque convocado e militar incorporado têm idêntica situação jurídica, porque convocado que não se apresenta à incorporação já seria desertor, ainda que nunca tenha sido incorporado nem assumido a condição de militar para fins de deserção prevista no CPM",
+   "insubmissão nos dois casos, porque deserção exige ausência por mais de 30 dias, exigindo a deserção do militar incorporado ausência superior a trinta dias, de modo que faltar sem licença por mais de oito dias ainda não consumaria o crime previsto no art. 187",
+   "nenhum crime, porque ausência inicial é sempre justificada por desconhecimento da convocação",
+   "abandono de posto nos dois casos, porque não há prazo mínimo em nenhum deles",
+   "insubmissão (art. 183) para o convocado, com pena de impedimento de 3 meses a 1 ano; deserção (art. 187) para o militar incorporado, detenção de 6 meses a 2 anos, agravada se oficial"
+  ],
+  "a": 4,
+  "e": "CPM, art. 183: insubmissão é do convocado que não se apresenta à incorporação ou se ausenta antes do ato oficial. Art. 187: deserção exige militar ausente sem licença por mais de 8 dias."
+ },
+ {
+  "s": "pm",
+  "t": "Deserção — prazo e consumação",
+  "q": "Soldado falta injustificadamente e permanece ausente sem licença. No sexto dia, comandante quer lavrar termo de deserção consumada. A pretensão:",
+  "o": [
+   "está correta, porque deserção se consuma no primeiro dia de falta injustificada, podendo o comandante lavrar termo de deserção consumada já no primeiro dia de falta, sem aguardar o decurso de oito dias completos de ausência sem licença do militar faltoso",
+   "é prematura: deserção exige ausência sem licença por mais de oito dias; a contagem começa à zero hora do dia seguinte à verificação da falta injustificada, consumando-se após ultrapassados oito dias completos",
+   "está correta no sexto dia, porque o prazo legal é de cinco dias de ausência",
+   "é prematura porque deserção exige ausência por mais de trinta dias, como no abandono de emprego civil, pois o prazo da deserção seria o mesmo do abandono de emprego civil, exigindo mais de trinta dias de ausência injustificada para que o crime militar se consumasse na unidade",
+   "está correta se o soldado for praça; oficial só deserta após sessenta dias"
+  ],
+  "a": 1,
+  "e": "CPM, art. 187: ausentar-se sem licença por mais de 8 dias. CPPM, art. 451, § 1º: contagem da zero hora do dia seguinte à falta injustificada. Antes disso há ausência ilegal/transgressão, não deserção consumada."
+ },
+ {
+  "s": "pm",
+  "t": "Deserção — casos assimilados",
+  "q": "Militar em férias não se apresenta no lugar designado dentro de oito dias após o fim das férias; outro, cumprida pena, não se apresenta em oito dias; terceiro simula incapacidade para obter exclusão do serviço ativo. Pelo art. 188 do CPM:",
+  "o": [
+   "nenhum responde por deserção, porque só deserta quem sai fisicamente do quartel sem licença",
+   "só o primeiro responde, porque férias e cumprimento de pena suspendem qualquer dever de apresentação",
+   "só o terceiro responde, e por falsidade ideológica, nunca por deserção assimilada",
+   "os três incorrem na mesma pena da deserção, pois são casos assimilados expressamente previstos",
+   "todos respondem por insubmissão, porque ainda não foram incorporados"
+  ],
+  "a": 3,
+  "e": "CPM, art. 188, I a IV: não se apresentar em 8 dias após trânsito/férias, fim/cassação de licença ou agregação, cumprimento de pena, ou obter exclusão/inatividade criando/simulando incapacidade. Mesma pena do art. 187."
+ },
+ {
+  "s": "pm",
+  "t": "Deserção — apresentação voluntária",
+  "q": "Desertor apresenta-se voluntariamente 5 dias após a consumação; outro, 40 dias após; terceiro, 90 dias após. A atenuante especial do art. 189 do CPM produz:",
+  "o": [
+   "redução de 1/3 para o primeiro, de metade para o segundo e de metade para o terceiro, recebendo quem se apresenta 40 dias depois redução maior que quem retorna em 5 dias, e mantido benefício de metade mesmo para apresentação ocorrida 90 dias após a consumação",
+   "extinção da punibilidade para os três, porque apresentação voluntária sempre apaga a deserção, apagando-se a deserção consumada pela simples apresentação voluntária, ainda que ela ocorra meses depois e sem qualquer redução proporcional ao tempo de ausência do desertor",
+   "nenhuma redução para nenhum, porque deserção não admite atenuante especial",
+   "redução de metade para o primeiro, de 1/3 para o segundo e nenhuma redução especial dessa regra para o terceiro, porque a apresentação deve ocorrer até 60 dias após a consumação",
+   "redução de metade para todos, independentemente do prazo de apresentação"
+  ],
+  "a": 3,
+  "e": "CPM, art. 189, I: apresentação voluntária até 8 dias após a consumação reduz de metade; de mais de 8 até 60 dias, reduz de 1/3. Após 60 dias não incide essa atenuante especial. Unidade em fronteira/estrangeiro agrava de 1/3 (inciso II)."
+ },
+ {
+  "s": "pm",
+  "t": "Deserção especial",
+  "q": "Tripulante deixa de apresentar-se no momento da partida da aeronave de que é tripulante e só se apresenta 10 dias depois. A hipótese é:",
+  "o": [
+   "deserção comum do art. 187 em qualquer caso, sem tipo especial para partida de navio, aeronave ou deslocamento de unidade",
+   "deserção especial (art. 190 do CPM), com pena escalonada pelo tempo até a apresentação; passados mais de oito dias, detenção de 6 meses a 2 anos, com aumentos conforme posto/graduação",
+   "abandono de posto, porque deserção especial exige ausência por mais de 60 dias",
+   "insubmissão, porque tripulante de aeronave é sempre convocado não incorporado",
+   "atípica, porque perder partida de aeronave é apenas atraso administrativo"
+  ],
+  "a": 1,
+  "e": "CPM, art. 190: deixar de apresentar-se na partida de navio/aeronave de que é tripulante ou no deslocamento da unidade/força. Pena: até 3 meses se apresentação em 24h; 4 meses a 1 ano se mais de 24h até 8 dias; 6 meses a 2 anos se mais de 8 dias, com aumentos."
+ },
+ {
+  "s": "pm",
+  "t": "Deserção por evasão ou fuga e asilo a desertor",
+  "q": "Militar preso evade-se do poder da escolta e permanece ausente por mais de oito dias. Sua mãe, sabendo da deserção, dá-lhe asilo. Pelo CPM:",
+  "o": [
+   "o militar pratica apenas fuga de preso, nunca deserção, ainda que ausente por mais de oito dias, respondendo o militar preso que se evade da escolta apenas por fuga, mesmo permanecendo ausente sem licença por mais de oito dias após escapar do poder de quem o conduzia",
+   "a mãe responde sem isenção, porque parentesco agrava o asilo a desertor, agravando-se a pena da mãe que acolhe o filho desertor, sem qualquer isenção por parentesco, ainda que ascendente, descendente, cônjuge e irmão recebam tratamento especial no CPM",
+   "ambos estão isentos, porque evasão de escolta e asilo familiar são condutas atípicas",
+   "o militar pratica insubmissão e a mãe, conspiração para deserção",
+   "o militar pratica deserção por evasão ou fuga (art. 192); quem dá asilo ou transporte a desertor responde pelo art. 193, mas ascendente, descendente, cônjuge ou irmão do desertor fica isento de pena"
+  ],
+  "a": 4,
+  "e": "CPM, art. 192: deserção por evasão/fuga (evadir-se da escolta, quebrar menagem, fugir após crime para evitar prisão, ausente por mais de 8 dias). Art. 193 pune asilo/transporte a desertor, com isenção para ascendente, descendente, cônjuge ou irmão."
+ },
+ {
+  "s": "pm",
+  "t": "Abandono de posto x descumprimento de missão",
+  "q": "Sentinela abandona, sem ordem superior, o posto designado antes de terminar o serviço. Outro militar, incumbido de missão de escolta, deixa de desempenhá-la, sem abandonar posto fixo. Os tipos são:",
+  "o": [
+   "abandono de posto (art. 195, detenção de 3 meses a 1 ano) e descumprimento de missão (art. 196, detenção de 6 meses a 2 anos, se não constituir crime mais grave)",
+   "deserção nos dois casos, porque qualquer afastamento do serviço por minutos é deserção",
+   "descumprimento de missão e abandono de posto, invertidos",
+   "recusa de obediência nos dois, porque abandono e missão exigem ordem expressa desobedecida com violência",
+   "nenhum crime, porque posto e missão são deveres apenas disciplinares"
+  ],
+  "a": 0,
+  "e": "CPM, art. 195: abandonar sem ordem superior posto/lugar/serviço antes de terminá-lo. Art. 196: deixar de desempenhar missão confiada. Abandono não exige prazo de 8 dias, ao contrário da deserção."
+ },
+ {
+  "s": "pm",
+  "t": "Dormir em serviço",
+  "q": "Soldado em serviço de sentinela dorme no posto. Outro, de folga no alojamento, dorme durante o descanso autorizado. Oficial de ronda dorme em serviço. Pelo art. 203 do CPM:",
+  "o": [
+   "todos praticam dormir em serviço, inclusive quem dorme de folga em descanso autorizado, alcançando o tipo também o militar de folga que dorme no alojamento durante descanso autorizado, como se estivesse de sentinela, vigia, plantão ou oficial de ronda em serviço",
+   "nenhum pratica, porque dormir é ato involuntário sempre excludente de crime",
+   "o sentinela e o oficial de ronda podem praticar dormir em serviço (detenção de 3 meses a 1 ano), pois o tipo alcança oficial de quarto/ronda ou equivalente e, não sendo oficial, sentinela, vigia, plantão, ronda ou serviço semelhante; o descanso autorizado de folga é atípico",
+   "só o oficial pratica, porque praça sentinela não é mencionada no tipo",
+   "só o soldado de folga pratica, porque sentinela e oficial de ronda têm dever de vigilância apenas disciplinar, pois sentinela que dorme no posto e oficial de ronda que dorme em serviço responderiam só disciplinarmente, enquanto o descanso autorizado de quem está de folga seria o crime do art. 203"
+  ],
+  "a": 2,
+  "e": "CPM, art. 203: dormir em serviço como oficial de quarto/ronda ou equivalente, ou, não sendo oficial, em serviço de sentinela, vigia, plantão às máquinas/leme, ronda ou semelhante. Pena de 3 meses a 1 ano."
+ },
+ {
+  "s": "pm",
+  "t": "Embriaguez em serviço",
+  "q": "Militar apresenta-se embriagado para prestar serviço e é afastado antes de assumir o posto, sem causar dano. Ele alega atipicidade por não ter efetivamente servido nem causado prejuízo. Pelo art. 202 do CPM:",
+  "o": [
+   "a alegação é verdadeira, porque o tipo exige assumir o posto e causar prejuízo à administração militar, exigindo o art. 202 que o militar efetivamente assuma o posto embriagado e cause prejuízo concreto à administração, de modo que ser afastado antes do serviço excluiria o crime",
+   "só há crime se a embriaguez for por droga ilícita, nunca por álcool",
+   "a alegação é falsa: embriagar-se em serviço ou apresentar-se embriagado para prestá-lo configura o crime, detenção de 6 meses a 2 anos, sem exigir dano concreto",
+   "há apenas transgressão disciplinar, porque embriaguez em serviço não consta do CPM, resolvendo-se a apresentação embriagado para o serviço apenas como transgressão disciplinar",
+   "há deserção, porque apresentar-se embriagado equivale a ausência por mais de oito dias"
+  ],
+  "a": 2,
+  "e": "CPM, art. 202: embriagar-se quando em serviço ou apresentar-se embriagado para prestá-lo. É crime de perigo, consumado com a apresentação embriagado, sem exigir dano."
+ },
+ {
+  "s": "pm",
+  "t": "Peculato militar — apropriação e desvio",
+  "q": "Militar responsável por almoxarifado tem posse, em razão da função, de valores da unidade e desvia parte em proveito próprio, em montante superior a 20 salários mínimos. O tipo e a pena são:",
+  "o": [
+   "peculato (art. 303 do CPM), reclusão de 3 a 15 anos, aumentada de 1/3 porque o valor supera 20 vezes o salário mínimo",
+   "furto simples do art. 240, porque peculato exige que o agente não tenha posse do bem",
+   "peculato culposo, porque desvio em proveito próprio é sempre negligência funcional",
+   "prevaricação, porque apropriação de valor público é mero retardamento de ato de ofício",
+   "peculato com pena de 2 a 12 anos do Código Penal comum, sem aumento por valor no CPM"
+  ],
+  "a": 0,
+  "e": "CPM, art. 303, caput: apropriar-se ou desviar bem móvel público/particular de que tem posse/detenção em razão do cargo/comissão, 3 a 15 anos; § 1º aumenta de 1/3 se valor superior a 20 salários mínimos."
+ },
+ {
+  "s": "pm",
+  "t": "Peculato-furto e peculato culposo",
+  "q": "Militar sem posse do bem subtrai equipamento valendo-se da facilidade de sua condição. Outro, por negligência na guarda, contribui culposamente para que terceiro desvie bem e repara o dano antes da sentença irrecorrível. A classificação é:",
+  "o": [
+   "peculato-apropriação para ambos, porque posse prévia é irrelevante no art. 303, porque subtrair bem valendo-se da facilidade da condição militar e contribuir culposamente para desvio de terceiro receberiam a mesma classificação",
+   "furto comum para o primeiro e nenhum crime para o segundo, porque peculato culposo não existe no CPM, não existindo peculato culposo no CPM, de modo que negligência na guarda que permite desvio por terceiro ficaria impune",
+   "peculato culposo para o primeiro e peculato-furto para o segundo, invertidos os elementos",
+   "prevaricação para ambos, porque facilidade funcional e negligência são elementos da prevaricação",
+   "peculato-furto (art. 303, § 2º), com a mesma pena do caput, para o primeiro; peculato culposo (art. 303, § 3º) para o segundo, com extinção da punibilidade pela reparação do dano antes da sentença irrecorrível"
+  ],
+  "a": 4,
+  "e": "CPM, art. 303, § 2º: peculato-furto é subtrair ou concorrer para subtração valendo-se da facilidade da condição. § 3º: peculato culposo. Reparação antes da sentença irrecorrível extingue a punibilidade no culposo; depois, reduz a pena de metade."
+ },
+ {
+  "s": "pm",
+  "t": "Prevaricação x condescendência criminosa",
+  "q": "Comandante deixa de praticar ato de ofício para satisfazer sentimento pessoal de amizade. Outro superior, por indulgência, deixa de responsabilizar subordinado infrator e de comunicar o fato à autoridade competente. Os tipos são:",
+  "o": [
+   "condescendência criminosa e prevaricação, invertidos",
+   "prevaricação (art. 319) para o primeiro e condescendência criminosa (art. 322) para o segundo",
+   "prevaricação nos dois, porque condescendência criminosa não existe no CPM",
+   "peculato nos dois, porque omissão funcional sempre envolve apropriação de bem",
+   "nenhum crime, porque interesse pessoal e indulgência são excludentes de ilicitude funcional"
+  ],
+  "a": 1,
+  "e": "CPM, art. 319: retardar/deixar de praticar ato de ofício ou praticá-lo contra lei para satisfazer interesse/sentimento pessoal (6 meses a 2 anos). Art. 322: deixar de responsabilizar subordinado infrator ou de comunicar o fato, por indulgência ou negligência."
+ },
+ {
+  "s": "pm",
+  "t": "Exercício de comércio por oficial",
+  "q": "Capitão da ativa gerencia empresa comercial e é sócio administrador; outro oficial é apenas cotista em sociedade por cotas de responsabilidade limitada, sem administração; sargento comercia por conta própria. Pelo art. 204 do CPM:",
+  "o": [
+   "todos praticam o art. 204, inclusive cotista sem gerência e sargento, porque o tipo alcança qualquer militar, alcançando o art. 204 também o oficial apenas cotista em sociedade limitada sem gerência e o sargento que comercia por conta própria, como se o tipo fosse comum a qualquer militar da ativa",
+   "nenhum pratica, porque comércio por oficial foi descriminalizado em 2023",
+   "só o sargento pratica, porque oficial tem liberdade comercial absoluta, podendo capitão da ativa gerenciar empresa comercial sem responder pelo art. 204, enquanto o sargento comerciante seria o único sujeito ativo possível do crime de exercício de comércio",
+   "o capitão pratica exercício de comércio por oficial (detenção de 1 a 2 anos, na redação da Lei nº 14.688/2023); a mera condição de cotista em sociedade limitada, sem gerência, é excepcionada; o tipo tem como sujeito ativo oficial da ativa, não praça",
+   "o capitão pratica peculato, porque gerenciar empresa privada é apropriação de bem público"
+  ],
+  "a": 3,
+  "e": "CPM, art. 204: comerciar oficial da ativa ou tomar parte na administração/gerência de sociedade comercial, ou dela ser sócio/participar, exceto como acionista/cotista em SA ou sociedade limitada. Pena atual: detenção de 1 a 2 anos (Lei 14.688/2023)."
+ },
+ {
+  "s": "pm",
+  "t": "Violência contra inferior e ofensa aviltante",
+  "q": "Superior agride inferior hierárquico causando lesão; outro superior submete inferior a ato de violência aviltante pela natureza do meio empregado, para humilhá-lo. O CPM prevê:",
+  "o": [
+   "nenhum crime, porque hierarquia autoriza violência corretiva ilimitada do superior, podendo o superior agredir inferior hierárquico e submetê-lo a violência aviltante para humilhá-lo, sem crime de violência contra inferior nem de ofensa aviltante previstos nos arts. 175 e 176 do CPM",
+   "desrespeito a superior nos dois casos, porque toda violência na hierarquia é contra superior",
+   "apenas transgressão disciplinar, porque inferior hierárquico não é protegido pelo CPM, porque lesão causada a inferior hierárquico e ato aviltante para humilhá-lo seriam apenas faltas disciplinares",
+   "violência contra inferior hierárquico (art. 175), com aplicação também da pena do crime contra a pessoa se houver lesão ou morte, e ofensa aviltante a inferior hierárquico (art. 176)",
+   "motim nos dois casos, porque violência entre militares sempre caracteriza reunião contra a ordem"
+  ],
+  "a": 3,
+  "e": "CPM, arts. 175 (violência contra inferior hierárquico, detenção de 3 meses a 2 anos na redação atual, com cumulação se lesão/morte) e 176 (ofensa aviltante a inferior, 1 a 2 anos). Hierarquia não autoriza abuso."
+ },
+ {
+  "s": "pm",
+  "t": "Resistência x oposição a ordem de
